@@ -1,0 +1,18 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "chatgpt-20261123-omnigenesis-router-regression-repair",
+  "actor": "ChatGPT",
+  "model_family": "openai",
+  "goal": "Exact PR503 head bdf8481 fails 4 tests because source contains literal backslash-n comment that comments out must_cancel_and_reconcile_externally report key. Repair only formatting of existing safety invariant using fresh blob SHA; add exact output schema regression; document failure and CI. No trading, Codex, broker, merge or deployment.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "unknown",
+  "pr": 503,
+  "started_at_utc": "2026-11-23T09:02:11Z",
+  "stale_after_minutes": 120,
+  "capabilities": [
+    "github"
+  ],
+  "initial_dependencies": [
+    "github:reppiks490/Icarus#503"
+  ]
+}

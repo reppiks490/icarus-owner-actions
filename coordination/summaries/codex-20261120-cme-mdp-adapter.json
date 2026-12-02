@@ -18,5 +18,7 @@
     "Only six of the package exports are wrapped; the remaining exports require separate contracts/tests before any claim of full repository use.",
     "cme.mdp is GPL (>=3); distribution and linkage review remains required."
   ],
-  "next_action": "Resume the broader adapters-first goal with EPAM and Syft after checking current exact files/working tree. Continue local install/adapter inventory; no repository capability integration until every known adapter passes tests and independent review."
+  "next_action": "Resume the broader adapters-first goal with EPAM and Syft after checking current exact files/working tree. Continue local install/adapter inventory; no repository capability integration until every known adapter passes tests and independent review.",
+  "completed_at_utc": "2026-11-20T11:14:32Z",
+  "result": "complete"
 }

@@ -2,14 +2,15 @@
   "schema_version": "icarus-coordination-summary-v2",
   "session_id": "codebuff-20261202-pr-merge-train",
   "status": "COMPLETE",
-  "at_utc": "2026-12-02T06:36:39Z",
+  "at_utc": "2026-12-02T06:38:18Z",
   "summary": "Bounded PR-queue work complete: 20 open PRs were verified and merged into main, with stacked children folded into #486 and #497. #486's real consolidated-CI failures were fixed at 030ed5e9 by renaming the NumPy-only HFT suite out of stdlib discovery and forcing LF in Qlib fixtures. #485 remains open because it conflicts with current main; one authentic peer-packet refresh proved #503's gate, but #504 was reopened because freshness is not durable.",
   "evidence": [
     "github:main is fc509d5e96bb6ce908b7e0af090136077dc53fa8 after merging #486; #497 landed as 7bf25698d1673d1802216c421ed86511b1c2e90f",
     "github:20 PRs merged 2026-12-02: #503 2fd7c67c, #505 f531006b (with #507 28922c61), #506 2d5f19e0, #502 ac8481c9, #501 f0d01d50, #497 7bf25698 (with #498 517843cd and #499 f622a5a4), #486 fc509d5e (with #487 a4530144, #488 6e05901f, #489 218f52d2, #490 2e4b44b5, #491 33ceb825, #492 a9514772, #493 7f985ee8, #494 1e17d9e0, #495 36872aba and #500 55e6eb98)",
     "github:PR #486 head 030ed5e9 had 40 passed checks after the fix; local Qlib suite 13 tests OK (1 skipped), the stdlib discovery no longer imports numpy (only three Windows symlink-privilege errors), and the renamed HFT NumPy suite ran 12 tests with one Windows symlink-privilege error",
-    "github:main post-merge run 46822301709: mobile, engine and engine-windows-python310-restart-setup passed; engine-windows was still in progress when this record was written",
     "github:PR #485 remains open, CONFLICTING/DIRTY against main, 150 files, +32033/-310, based on 2026-10-26; a status comment was posted and no branch changes were forced",
+    "github:main post-merge run 46822301709 passed all four jobs, including engine-windows",
+    "github:Constellation dispatch 46825847582 passed all 12 worker shards, checkpoint gates and the independent tribunal",
     "provider:authentic interrepo-peer-intelligence dispatch 46813438296 refreshed the packet at 2026-12-02T04:59:38Z and the bilateral gate passed once; the packet was 5536 s old again by 06:31Z, so issue #504 was reopened at 06:35:45Z and the 1800 s assertion was not weakened",
     "github:OMNIGENESIS Sovereign Constellation Swarm was dispatched on main as run 46825847582 at 06:35:31Z (workflow_dispatch, head fc509d5e); prior push runs had failed with zero jobs",
     "safety:no live broker arming, execution_authorized=false, credentials, or provider data were changed; the merge train was GitHub-only and the existing local worktree was left untouched"
@@ -17,11 +18,11 @@
   "limitations": [
     "PR #485 is still open and conflicting; it needs a rebase/conflict resolution and fresh exact-head CI before it can be merged.",
     "The Engine peer packet was refreshed by a manual dispatch and expired again within the unchanged 1800 s window; issue #504 is open for a durable producer heartbeat.",
-    "At record time the post-merge main engine-windows job and the dispatched Constellation workflow were still running; their results are not claimed as passed here.",
     "PRs #503, #505, #486 and #497 merged with owner authorization without formal independent approvals; post-merge review found no credentials or live-broker authority changes, but #505 publishes local project paths and #503 enables scheduled research workflows.",
+    "The coordination repository's full-tree validator has pre-existing failures from orphan PLAN events whose sessions were never committed; the three new records validate in isolation.",
     "Live broker arming remains disabled and execution_authorized=false."
   ],
-  "next_action": "Resolve #485, confirm the two pending verification runs, and make peer freshness durable; do not treat future federation CI as green until a second full freshness window passes without manual dispatch.",
-  "completed_at_utc": "2026-12-02T06:36:39Z",
+  "next_action": "Resolve #485, make peer freshness durable, and repair the coordination bus's three orphan PLAN sessions separately; do not treat future federation CI as green until a second full freshness window passes without manual dispatch.",
+  "completed_at_utc": "2026-12-02T06:38:18Z",
   "result": "complete"
 }
