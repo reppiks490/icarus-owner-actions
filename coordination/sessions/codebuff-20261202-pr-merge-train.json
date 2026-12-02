@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codebuff-20261202-pr-merge-train",
+  "actor": "Codebuff",
+  "model_family": "codebuff",
+  "goal": "Verify every open Icarus PR, merge every PR that is green and non-conflicting against current main, fix real CI blockers, and record the remaining conflict and durability gaps.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "main",
+  "pr": 486,
+  "started_at_utc": "2026-12-02T04:46:21Z",
+  "stale_after_minutes": 120,
+  "capabilities": [
+    "github",
+    "local-tests"
+  ],
+  "initial_dependencies": [
+    "reppiks490/Icarus open PR queue #485-#507",
+    "reppiks490/Icarus-engine peer packet freshness issue #504"
+  ]
+}
