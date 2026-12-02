@@ -24,7 +24,140 @@
     "LICENSE.md",
     "docs/CURRENT.md"
   ],
-  "targets": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "LICENSE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/CURRENT.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "LICENSE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/CURRENT.md"
+    },
+    {
+      "repo": "reppiks490/multi-level-csv",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/multi-level-csv",
+      "path": "LICENSE.md"
+    },
+    {
+      "repo": "reppiks490/multi-level-csv",
+      "path": "docs/CURRENT.md"
+    },
+    {
+      "repo": "reppiks490/csv-data-multi-chart-type",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/csv-data-multi-chart-type",
+      "path": "LICENSE.md"
+    },
+    {
+      "repo": "reppiks490/csv-data-multi-chart-type",
+      "path": "docs/CURRENT.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "LICENSE.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/CURRENT.md"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "LICENSE.md"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "docs/CURRENT.md"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "LICENSE.md"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "docs/CURRENT.md"
+    },
+    {
+      "repo": "reppiks490/icarus-csv-evidence-lab",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/icarus-csv-evidence-lab",
+      "path": "LICENSE.md"
+    },
+    {
+      "repo": "reppiks490/icarus-csv-evidence-lab",
+      "path": "docs/CURRENT.md"
+    },
+    {
+      "repo": "reppiks490/icarus-causal-router",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/icarus-causal-router",
+      "path": "LICENSE.md"
+    },
+    {
+      "repo": "reppiks490/icarus-causal-router",
+      "path": "docs/CURRENT.md"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "LICENSE.md"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "docs/CURRENT.md"
+    },
+    {
+      "repo": "reppiks490/ideas-reality",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/ideas-reality",
+      "path": "LICENSE.md"
+    },
+    {
+      "repo": "reppiks490/ideas-reality",
+      "path": "docs/CURRENT.md"
+    }
+  ],
   "dependencies": [],
   "evidence": [
     "Icarus: README 456da5e36d1428402b97357dda2da66679613803; LICENSE 4bd9c5e55b05abac085bc08732e03a6e38ac5413; fresh exact-content readback passed",

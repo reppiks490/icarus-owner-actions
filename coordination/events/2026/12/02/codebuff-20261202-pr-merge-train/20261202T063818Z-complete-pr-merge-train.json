@@ -1,0 +1,52 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261202T063818Z-complete-pr-merge-train",
+  "session_id": "codebuff-20261202-pr-merge-train",
+  "at_utc": "2026-12-02T06:38:18Z",
+  "type": "COMPLETE",
+  "phase": "pr-merge-train-verified-with-explicit-blockers",
+  "summary": "Verified and merged 20 of the 21 open Icarus PRs against current main, consolidating ten HFT/Nautilus/Qlib/RD-Agent children into #486 and two Engine-evidence children into #497 instead of running twenty separate full CI cycles. Repaired #486's consolidated CI by isolating the NumPy-only HFT suite from the stdlib admission job and writing Qlib fixtures with explicit LF. Refreshed the authentic Engine peer packet once to prove #503's federation gate, then reopened #504 because the one-time refresh is not durable. #485 was left open and reported because it conflicts with current main and cannot be merged without a rebase and fresh exact-head CI.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "tests_engine/test_hft_numpy.py",
+    ".github/workflows/external-hft-numpy.yml",
+    "tests_engine/test_external_qlib_verify.py",
+    "coordination/summaries/codebuff-20261202-pr-merge-train.json",
+    "coordination/events/2026/12/02/codebuff-20261202-pr-merge-train/20261202T063818Z-complete-pr-merge-train.json"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/summaries/codebuff-20261202-pr-merge-train.json"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/02/codebuff-20261202-pr-merge-train/20261202T063818Z-complete-pr-merge-train.json"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus@fc509d5e96bb6ce908b7e0af090136077dc53fa8",
+    "constraint:no-live-broker-arming",
+    "constraint:no-weakened-freshness-or-safety-gates",
+    "blocker:PR-485-conflicts-with-main",
+    "blocker:peer-packet-durable-heartbeat-issue-504"
+  ],
+  "evidence": [
+    "github:main is fc509d5e96bb6ce908b7e0af090136077dc53fa8 after merging #486; #497 landed as 7bf25698d1673d1802216c421ed86511b1c2e90f",
+    "github:20 PRs merged 2026-12-02: #503 2fd7c67c, #505 f531006b (with #507 28922c61), #506 2d5f19e0, #502 ac8481c9, #501 f0d01d50, #497 7bf25698 (with #498 517843cd and #499 f622a5a4), #486 fc509d5e (with #487 a4530144, #488 6e05901f, #489 218f52d2, #490 2e4b44b5, #491 33ceb825, #492 a9514772, #493 7f985ee8, #494 1e17d9e0, #495 36872aba and #500 55e6eb98)",
+    "github:PR #486 head 030ed5e9 had 40 passed checks after the fix; local Qlib suite 13 tests OK (1 skipped), the stdlib discovery no longer imports numpy (only three Windows symlink-privilege errors), and the renamed HFT NumPy suite ran 12 tests with one Windows symlink-privilege error",
+    "github:PR #485 remains open, CONFLICTING/DIRTY against main, 150 files, +32033/-310, based on 2026-10-26; a status comment was posted and no branch changes were forced",
+    "github:main post-merge run 46822301709 passed all four jobs: mobile, engine, engine-windows and engine-windows-python310-restart-setup",
+    "github:OMNIGENESIS Sovereign Constellation Swarm dispatch 46825847582 passed all 12 worker shards, the checkpoint gates and the independent 12-worker tribunal (one retry step skipped)",
+    "provider:authentic interrepo-peer-intelligence dispatch 46813438296 refreshed the packet at 2026-12-02T04:59:38Z and the bilateral gate passed once; the packet was 5536 s old again by 06:31Z, so issue #504 was reopened at 06:35:45Z and the 1800 s assertion was not weakened",
+    "github:OMNIGENESIS Sovereign Constellation Swarm was dispatched on main as run 46825847582 at 06:35:31Z (workflow_dispatch, head fc509d5e); prior push runs had failed with zero jobs",
+    "safety:no live broker arming, execution_authorized=false, credentials, or provider data were changed; the merge train was GitHub-only and the existing local worktree was left untouched"
+  ],
+  "next_action": "Rebase #485 onto main and rerun its exact-head checks; make Engine peer-packet freshness durable with a heartbeat or reliable trigger before future federation CI is treated as green. Post-merge main and the dispatched Constellation workflow are verified green.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
