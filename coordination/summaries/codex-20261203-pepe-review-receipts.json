@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261203-pepe-review-receipts",
+  "completed_at_utc": "2026-12-03T07:10:00Z",
+  "result": "complete",
+  "summary": "Committed an isolated fail-closed Ed25519 verifier for Pepe reviewer receipts. Verification requires a separately supplied pinned public key and reviewer ID binding. Signed positive fixture and negative unsigned, altered, wrong-key, unpinned reviewer, malformed, oversized, missing-key and missing-dependency paths are covered. No runtime/UI reload, external connection, private signer-key creation/storage, or package installation occurred.",
+  "evidence": [
+    "icarus:branch:codex/pepe-review-receipt-hardening",
+    "icarus:base:a21507b8b9bb46ec418a0a9b89fae448fb3eae96",
+    "icarus:head:1fff1a3494b9a12be59711e43919f1c4eb319c37",
+    "local:python -m pytest -o addopts='' tests_engine/test_pepe_review_receipts.py -q: 7 passed",
+    "local:python -m compileall -q icarus_engine/pepe_review_receipts.py tests_engine/test_pepe_review_receipts.py: passed",
+    "local:git diff --check: passed"
+  ],
+  "follow_ups": [
+    "Parent must independently review before merging.",
+    "Wire verifier into the native dashboard/observer projection and visibly show PENDING/UNTRUSTED; only task-bound VERIFIED receipts may produce accomplishment.",
+    "Provision cryptography>=41,<52 and reviewer public-key/identity pins in the selected deployment environment; keep private keys outside ICARUS."
+  ]
+}
