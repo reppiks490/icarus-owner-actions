@@ -1,0 +1,59 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T195100Z-update-mffu-rule-gates",
+  "session_id": "chatgpt-20261203-mffu-execution-gateway",
+  "at_utc": "2026-12-03T19:51:00Z",
+  "type": "WAITING",
+  "phase": "current-rule-preview-and-exposure-gates",
+  "summary": "Updated MFFU public rule preview from current official plan/news/instrument/conduct sources; added fail-closed projected exposure checks for existing positions/orders, mini-equivalent aggregate caps, micro metal caps, restricted roots, required order side and mini/micro hedge aliases; expanded the owner panel to display plan risk, limits and blocked gates. Pushed commit da9110e to PR #513. Hosted exact-head Actions are running; Vercel preview status is failing.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_engine/mffu_policy.py",
+    "icarus_engine/connections-ui.js",
+    "tests_engine/test_mffu_policy.py",
+    "coordination/events/2026/12/03/chatgpt-20261203-mffu-execution-gateway/20261203T195100Z-update-mffu-rule-gates.json"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_policy.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_policy.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/chatgpt-20261203-mffu-execution-gateway/20261203T195100Z-update-mffu-rule-gates.json"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#513@da9110e5d66fcaee3760c9ac36ed20fdcd971639",
+    "github-run:47189596015",
+    "github-run:47189596090",
+    "github-run:47189596177",
+    "github-run:47189596071",
+    "github-run:47189596311",
+    "github-run:47189596242",
+    "external:ninjatrader-sdk-and-account-owner-e2e",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "local:focused MFFU policy/bridge tests passed (exit 0)",
+    "local:focused MFFU + account connection + browser regression set passed (exit 0)",
+    "local:node syntax check, Python compile check and git diff --check passed",
+    "remote:da9110e pushed to codex/six-firms-icarus-20261203; worktree clean",
+    "remote:GitHub Actions exact-head runs 47189596015, 47189596090, 47189596177, 47189596071, 47189596311 and 47189596242 in progress",
+    "remote:combined status Vercel failure; NinjaTrader SDK/account route remains unavailable on development PC"
+  ],
+  "next_action": "Keep working on independent MFFU integration gaps while exact-head CI runs; inspect completed checks, fix any failures, and keep the PR draft until actual SDK/account order lifecycle and rule qualification are available.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
