@@ -1,0 +1,44 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T070800Z-plan-pepe-review-receipts",
+  "session_id": "codex-20261203-pepe-review-receipts",
+  "at_utc": "2026-12-03T07:08:00Z",
+  "type": "PLAN",
+  "phase": "receipt-verification",
+  "summary": "Build a fail-closed trust boundary for local Pepe reviewer receipts on an isolated ICARUS branch. Unsigned, unverifiable, altered, or wrong-key receipts cannot produce Task Accomplished; use optional Ed25519 verification with explicitly configured pinned public key only. No private signer key creation/storage, no runtime reload, no external calls.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/pepe_review_receipts.py",
+    "tests_engine/test_pepe_review_receipts.py",
+    "docs/agent-handoffs/PEPE_REVIEW_RECEIPTS.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/pepe_review_receipts.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_pepe_review_receipts.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/PEPE_REVIEW_RECEIPTS.md"
+    }
+  ],
+  "dependencies": [
+    "source-a215@a21507b8b9bb46ec418a0a9b89fae448fb3eae96",
+    "constraint:no-live-broker-arming",
+    "constraint:no-external-live-connections",
+    "review:codex-20261203-pepe-native-workroom targets disjoint"
+  ],
+  "evidence": [
+    "local: isolated worktree codex/pepe-review-receipt-hardening at base a21507b8b9bb46ec418a0a9b89fae448fb3eae96",
+    "github: coordination ACTIVE has two current sessions and collisions.json reports zero collisions; receipt module/tests/handoff do not overlap native-workroom targets"
+  ],
+  "next_action": "Inspect repository instructions and relevant existing receipt/runtime contracts, implement signature verification API and positive/negative fixtures, run focused tests, and publish exact evidence.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
