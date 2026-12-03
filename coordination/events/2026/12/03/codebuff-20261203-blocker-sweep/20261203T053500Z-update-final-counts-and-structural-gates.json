@@ -1,0 +1,46 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T053500Z-update-final-counts-and-structural-gates",
+  "session_id": "codebuff-20261203-blocker-sweep",
+  "at_utc": "2026-12-03T05:35:00Z",
+  "type": "UPDATE",
+  "phase": "final-counts-and-structural-gates",
+  "summary": "This corrects the 05:15 UPDATE, whose numbers were true only at its timestamp and are now superseded. A tenth refresh (252ef7bb, 05:06:45Z) exists, so the observed run is ten refreshes, not nine; the packet was 678 s old at 05:18Z. Icarus #485 finished at 41 pass, 1 skip, 0 pending or failed at head 5eed0659, not 39 with engine-windows pending. The pending queue-first run named in the previous event (47039876455) was replaced; at 05:18Z the pending run was 47040742710 (head 874d9d49, contains #296), and the ID will keep churning by single-slot design, so the handoff now names the mechanism instead of anchoring on a number. Engine #297 (squash 584c683e, 12 checks) makes the ordering gates structural: the queue step must be the first step, the DISPATCHED guard must precede the first export, and no job-level if: may skip the export job; all three mutations fail the contract. The durable handoff was rewritten with these corrections, the ten-refresh table, the final #485 counts, and the note that the 96-test workspace browser file is not deterministic under load.",
+  "repos": [
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    ".github/workflows/interrepo-peer-intelligence.yml",
+    "tests_engine/test_peer_export_workflow.py",
+    "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md",
+    "coordination/summaries/codebuff-20261203-blocker-sweep.json"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T053500Z-update-final-counts-and-structural-gates.json"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus-engine#297@584c683e1ff67b40c59572130e00ab83f7133df1",
+    "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c",
+    "constraint:no-weakened-freshness-or-safety-gates"
+  ],
+  "evidence": [
+    "github:ten packet commits through 252ef7bb 05:06:45Z (delta 20m04s); observed_at 05:06:44Z and age 678 s at 05:18Z; all ten belong to run 47016739064 (head 69099802, #292 chain), whose 14 sleeps put the handoff at ~06:47Z",
+    "github:pending run 47040742710 (head 874d9d49) at 05:18Z replaced the previously named 47039876455; pending run IDs churn by single-slot design and must not be anchored",
+    "github:Icarus #485 head 5eed0659 final hosted state: 41 pass, 1 skip, 0 pending/failed; MERGEABLE and draft",
+    "github:Engine #297 squash 584c683e1ff67b40c59572130e00ab83f7133df1, 12 checks; mutations (dummy step before queue, job-level if: false, guard after first export) each fail the contract; restored 29 passed",
+    "local:Icarus test_world_immersion.py 12 passed; two workspace cases 5/5; the 96-test serial file's single receipt-None failure passed 2/2 isolated and the hosted browser job passed",
+    "safety:execution_authorized=false, production_decision_authorized=false, peer_write_authorized=false; 1800 s freshness and source/lane gates unchanged; no credentials or spend"
+  ],
+  "next_action": "Verify the ~06:47Z handoff live: the queue-first run must export, queue its successor before checkout, proceed with DISPATCHED=1, and start its own cadence. Fetch the then-current pending run ID rather than reusing 47040742710. The owner still must execute the #485 native Windows and PC capture/rendered-UI gate before any restart or merge.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
