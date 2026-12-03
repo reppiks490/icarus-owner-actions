@@ -1,0 +1,53 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T065200Z-plan-native-pepe-workroom",
+  "session_id": "codex-20261203-pepe-native-workroom",
+  "at_utc": "2026-12-03T06:52:00Z",
+  "type": "PLAN",
+  "phase": "native-workroom-integration",
+  "summary": "Implement a native, read-only dashboard Workroom view in an isolated branch from source-a215. Keep external StarNet/Freebuff live connections out of scope; show disconnected, stale, missing, and unverified states truthfully. No trade, runtime, or provider mutation.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/dashboard.html",
+    "icarus_engine/server.py",
+    "icarus_engine/pepe-workroom-ui.js",
+    "icarus_engine/pepe-workroom-ui.css",
+    "tests_engine/test_pepe_workroom_native.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/pepe-workroom-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/pepe-workroom-ui.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_pepe_workroom_native.py"
+    }
+  ],
+  "dependencies": [
+    "source-a215@a21507b8b9bb46ec418a0a9b89fae448fb3eae96",
+    "constraint:no-live-broker-arming",
+    "constraint:no-external-live-connections"
+  ],
+  "evidence": [
+    "local: isolated linked worktree codex/pepe-native-workroom created from source-a215 SHA a21507b8b9bb46ec418a0a9b89fae448fb3eae96",
+    "github: coordination/collisions.json reports zero collisions at 2026-12-03T06:19:34.948364Z; active current non-stale work is Engine heartbeat, no reserved dashboard paths"
+  ],
+  "next_action": "Inspect existing native dashboard module, client cache contracts, route allowlist, and browser test fixtures; implement a lifecycle-managed, read-only workroom view and focused tests; review and verify exact branch head before any merge or deployment.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
