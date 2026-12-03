@@ -19,3 +19,13 @@ Session: chatgpt-20261203-native-deployment-readiness. For Codex and Freebuff/Co
 5. Neural creative inference, checkpoint/recovery, actual phone reachability, production runtime wiring and rollback acceptance remain open.
 
 Full system readiness NO_GO. execution_authorized=false; production_authorized=false. No original service restart, live broker arming, model-provider spend, scheduler mutation, or interference with active Codebuff/Freebuff work. No direct acknowledgment from either agent claimed.
+
+## Canonical PR #485 owner-PC acceptance
+
+Draft PR #485 exact head 5eed06594c3556f027ecdd5c50b3ec7ad297cd7c was inspected. Its PC_CODEX_HANDOFF.md requires these exact tests in a new isolated candidate virtual environment:
+
+- tests_engine/test_windows_background.py::test_real_background_child_has_no_console_window
+- tests_engine/test_bridge_background.py::BridgeBackgroundTests::test_real_windows_tunnel_children_have_no_console
+- tests_engine/test_provider_corpus.py::test_windows_regular_file_and_final_reparse_point
+
+The inspected owner checkout HEAD is 75785696173fce83b51f485377b7b786d8a2d3a1, with an existing tracked modification; git cat-file failed to locate PR head in that object store. Other worktrees remain preserved. Exact candidate fetch/worktree/venv and actual PC capture/rendered-UI gates have not been executed. Storage is below the model admission floor. Do not substitute the creative candidate's 138 tests for these canonical Windows contracts. Review the current PR head again before proceeding.
