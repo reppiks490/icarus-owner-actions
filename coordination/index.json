@@ -318,8 +318,20 @@
       "branch": "chatgpt/trading-risk-numeric-20261203",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "icarus_futures/risk.py",
+        "tests_engine/test_risk_numeric_adversarial.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_futures/risk.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_risk_numeric_adversarial.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
         "constraint:no-live-broker-arming",
         "constraint:no-runtime-restart",
@@ -328,14 +340,26 @@
       "goal": "Trading-only offline verification and risk-governor numeric fail-closed hardening. Preserve running engine, Codex, main worktree and no live execution.",
       "home_repo": "reppiks490/Icarus",
       "last_event_at_utc": "2026-12-03T11:48:02Z",
-      "latest_summary": "Trading-only offline verification and risk-governor numeric fail-closed hardening. Preserve running engine, Codex, main worktree and no live execution.",
-      "latest_type": "REGISTERED",
+      "latest_summary": "Reserve narrowly scoped risk governor finite-numeric and own-contract mark validation plus new regression tests on an isolated draft branch only. Local RED reproduced 32 failing assertions; candidate main-equivalent targeted suite 61 passed, including simulated venue no-send checks. No live runtime mutation, orders, provider requests, restart, or main merge.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "registered",
+      "phase": "offline-risk-qualification",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "icarus_futures/risk.py",
+        "tests_engine/test_risk_numeric_adversarial.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_futures/risk.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_risk_numeric_adversarial.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "chatgpt-20261203-trading-risk-numeric-qualification",
       "stale": false,
       "status": "active"
@@ -2308,7 +2332,7 @@
     "stale": 34,
     "terminal": 33
   },
-  "generated_at_utc": "2026-12-03T11:48:30.372051Z",
+  "generated_at_utc": "2026-12-03T11:48:47.488331Z",
   "owner_status": {
     "claude": {
       "active": false,
