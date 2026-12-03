@@ -16,6 +16,7 @@ SESSION_SCHEMA = "icarus-coordination-session-v2"
 EVENT_SCHEMA = "icarus-coordination-event-v2"
 SUMMARY_SCHEMA = "icarus-coordination-summary-v2"
 OWNER_SCHEMA = "icarus-coordination-owner-status-v1"
+EVIDENCE_SCHEMA = "icarus-evidence-ledger-v1"
 EVENT_TYPES = {
     "START", "PLAN", "CLAIM", "HEARTBEAT", "WAITING", "UPDATE", "BLOCKED",
     "HANDOFF", "RELEASE", "COMPLETE", "CANCELLED", "NOTE",
@@ -23,6 +24,11 @@ EVENT_TYPES = {
 TERMINAL_TYPES = {"COMPLETE", "CANCELLED"}
 SESSION_ID_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,127}\Z")
 REPO_RE = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+\Z")
+CLAIM_ID_RE = re.compile(r"[A-Z][A-Z0-9]*-\d{2,}\Z")
+LEDGER_REF_RE = re.compile(
+    r"ledger:(coordination/evidence/[A-Za-z0-9._-]+\.json)#"
+    r"([A-Z][A-Z0-9]*)-(\d{2,})(?:\.\.([A-Z][A-Z0-9]*)-(\d{2,}))?\Z"
+)
 
 
 def _load(path: Path) -> dict[str, Any]:
@@ -327,6 +333,57 @@ def _validate_summary(doc: dict[str, Any], path: Path, sessions: set[str]) -> di
     return doc
 
 
+def _validate_evidence(root: Path, summaries: dict[str, dict[str, Any]]) -> dict[str, dict[str, Any]]:
+    """Validate the optional canonical evidence ledger and summary references."""
+    evidence_dir = root / "coordination" / "evidence"
+    claims: dict[str, dict[str, Any]] = {}
+    if not evidence_dir.exists():
+        return claims
+    for path in sorted(evidence_dir.glob("*.json")):
+        doc = _load(path)
+        if doc.get("schema_version") != EVIDENCE_SCHEMA:
+            raise ValueError(f"unsupported evidence schema: {path}")
+        items = doc.get("claims")
+        if not isinstance(items, list) or not items:
+            raise ValueError(f"evidence claims must be a non-empty list: {path}")
+        for claim in items:
+            if not isinstance(claim, dict):
+                raise ValueError(f"evidence claim must be an object: {path}")
+            cid = claim.get("claim_id")
+            if not isinstance(cid, str) or not CLAIM_ID_RE.fullmatch(cid):
+                raise ValueError(f"invalid claim_id: {cid!r}: {path}")
+            if cid in claims:
+                raise ValueError(f"duplicate claim_id: {cid}")
+            for field in ("statement", "repo", "ref", "observed_at", "source"):
+                if not isinstance(claim.get(field), str) or not claim[field].strip():
+                    raise ValueError(f"claim {cid} missing {field}: {path}")
+            _safe_repo(claim["repo"])
+            _stamp(claim["observed_at"])
+            if claim["source"] not in {"github", "local"}:
+                raise ValueError(f"claim {cid} source must be github or local: {path}")
+            if not isinstance(claim.get("snapshot"), bool):
+                raise ValueError(f"claim {cid} snapshot must be boolean: {path}")
+            claims[cid] = claim
+    for sid, summary in summaries.items():
+        for item in summary.get("evidence", []):
+            match = LEDGER_REF_RE.fullmatch(item)
+            if not match:
+                continue
+            rel, prefix, start, end_prefix, end = match.groups()
+            if end_prefix is not None and end_prefix != prefix:
+                raise ValueError(f"summary {sid} has a mixed evidence range: {item}")
+            if not (root / rel).exists():
+                raise ValueError(f"summary {sid} references missing evidence file: {rel}")
+            low, high = int(start), int(end or start)
+            if high < low:
+                raise ValueError(f"summary {sid} has a reversed evidence range: {item}")
+            for number in range(low, high + 1):
+                cid = f"{prefix}-{number:02d}"
+                if cid not in claims:
+                    raise ValueError(f"summary {sid} references unknown claim: {cid}")
+    return claims
+
+
 def validate_tree(root: Path | str) -> dict[str, Any]:
     root = Path(root)
     sessions_dir = root / "coordination" / "sessions"
@@ -380,6 +437,8 @@ def validate_tree(root: Path | str) -> dict[str, Any]:
         doc = _validate_summary(_load(path), path, set(sessions))
         summaries[doc["session_id"]] = doc
 
+    evidence = _validate_evidence(root, summaries)
+
     owner_status: dict[str, Any] = {}
     owner_path = root / "coordination" / "owner_status.json"
     if owner_path.exists():
@@ -400,6 +459,7 @@ def validate_tree(root: Path | str) -> dict[str, Any]:
         "sessions": sessions,
         "events": events,
         "summaries": summaries,
+        "evidence": evidence,
         "owner_status": owner_status,
     }
 
