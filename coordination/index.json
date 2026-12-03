@@ -314,67 +314,6 @@
       "status": "active"
     },
     {
-      "actor": "ChatGPT",
-      "branch": "chatgpt/external-compute-router-20261203",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
-        "external_compute",
-        ".github/workflows/external-compute-candidate.yml",
-        "coordination/handoffs/2026-12-03-external-compute.md"
-      ],
-      "declared_targets": [
-        {
-          "path": "external_compute",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": ".github/workflows/external-compute-candidate.yml",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "coordination/handoffs/2026-12-03-external-compute.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
-      "dependencies": [
-        "constraint:full-restart-held",
-        "constraint:live-broker-arming-disabled",
-        "constraint:no-unapproved-spend"
-      ],
-      "goal": "Implement isolated free-only external compute routing and verification without interrupting current workloads.",
-      "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-03T07:25:00Z",
-      "latest_summary": "Build isolated free-only routing and evidence policy plus bounded CI verification. No production dispatch, live orders, provider collection, paid resources, agent interruption or main runtime merge.",
-      "latest_type": "PLAN",
-      "model_family": "gpt-6.2",
-      "phase": "isolated-external-compute",
-      "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "external_compute",
-        ".github/workflows/external-compute-candidate.yml",
-        "coordination/handoffs/2026-12-03-external-compute.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "external_compute",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": ".github/workflows/external-compute-candidate.yml",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "coordination/handoffs/2026-12-03-external-compute.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
-      "session_id": "chatgpt-20261203-external-compute-router",
-      "stale": false,
-      "status": "active"
-    },
-    {
       "actor": "Codebuff",
       "branch": "codebuff/peer-heartbeat-20261203",
       "cooperates_with": [],
@@ -2264,12 +2203,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 36,
+    "active": 35,
     "collisions": 0,
     "stale": 32,
-    "terminal": 30
+    "terminal": 31
   },
-  "generated_at_utc": "2026-12-03T07:31:41.884852Z",
+  "generated_at_utc": "2026-12-03T07:42:13.538622Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -2595,6 +2534,33 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "chatgpt-20261123-omnigenesis-router-regression-repair",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "ChatGPT",
+      "branch": "chatgpt/external-compute-router-20261203",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "constraint:full-restart-held",
+        "constraint:live-broker-arming-disabled",
+        "constraint:no-unapproved-spend"
+      ],
+      "goal": "Implement isolated free-only external compute routing and verification without interrupting current workloads.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-03T07:40:42Z",
+      "latest_summary": "Isolated external source-CI lane implemented and verified: 22 Linux +22 Windows routing contracts and three real hosted Windows PR485 contracts, zero skips; exact lightweight local candidate installed. Release candidate scope; no production activation or system-wide migration.",
+      "latest_type": "COMPLETE",
+      "model_family": "gpt-6.2",
+      "phase": "external-compute-candidate-verified",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "chatgpt-20261203-external-compute-router",
       "stale": false,
       "status": "complete"
     },
