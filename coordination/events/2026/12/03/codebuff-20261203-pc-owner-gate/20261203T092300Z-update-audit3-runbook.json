@@ -1,0 +1,42 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T092300Z-update-audit3-runbook",
+  "session_id": "codebuff-20261203-pc-owner-gate",
+  "at_utc": "2026-12-03T09:23:00Z",
+  "type": "UPDATE",
+  "phase": "pc-evidence-final",
+  "summary": "Final audit corrections applied. The handoff is marked as the canonical current source, and checklist steps 8 and 14 now explicitly require replacing their stale capture path with current-nq-restart-capture-pc.json; the same path is used in the capture, apply and verify commands. The candidate setup was rerun on the rebuilt Python 3.10.11 environment with exit 0, and the exact native contract command still returns 2 passed, 1 skipped. The engine remained live and warm with 35 assets. The remaining actions are the owner token, the symlink-skip decision, and the restart approval; no capture, apply, launch or restart was performed.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "coordination/handoffs/2026-12-03-pr485-pc-evidence.md",
+    "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T092300Z-update-audit3-runbook.json"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/2026-12-03-pr485-pc-evidence.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T092300Z-update-audit3-runbook.json"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c",
+    "constraint:owner-token-not-available",
+    "constraint:restart-requires-owner-approval",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "local:handoff marked canonical; checklist steps 8/14 replacement to current-nq-restart-capture-pc.json is explicit; capture/apply/verify use that same path",
+    "local:candidate setup rerun after 3.10.11 rebuild exited 0; exact native contract command 2 passed, 1 skipped (unprivileged symlink)",
+    "local:engine PID 14132 on 8791 remained ok=true warm=true 35 assets; no stop/restart/apply/bridge/pairing/#485 code change",
+    "local:placeholder-token prepare retry returned 401 in 4s and wrote no capture; owner token remains required"
+  ],
+  "next_action": "Owner supplies the dashboard token locally, decides the symlink skip explicitly, and approves the restart window; then capture, apply, verify, launch and complete the post-launch rendered checks.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
