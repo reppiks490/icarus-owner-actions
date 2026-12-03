@@ -371,7 +371,8 @@
       "coordination_mode": "independent",
       "declared_paths": [
         "icarus_engine/intelligence-command.css",
-        "icarus_engine/intelligence-command.html"
+        "icarus_engine/intelligence-command.html",
+        "coordination/events/2026/12/03/codebuff-20261203-orbital-command-design/20261203T075400Z-update-final-head-and-live-snapshot.json"
       ],
       "declared_targets": [
         {
@@ -381,25 +382,32 @@
         {
           "path": "icarus_engine/intelligence-command.html",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "coordination/events/2026/12/03/codebuff-20261203-orbital-command-design/20261203T075400Z-update-final-head-and-live-snapshot.json",
+          "repo": "reppiks490/icarus-owner-actions"
         }
       ],
       "dependencies": [
+        "github:reppiks490/Icarus#508@15a798cc1158c0f49d67649db568cf8a89aba6a3",
+        "github:reppiks490/Icarus-engine#137@a88ed02543",
+        "github:reppiks490/Icarus#485 owner-gated, not touched",
         "constraint:no-live-broker-arming",
-        "constraint:no-execution-authority",
-        "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c owner-gated, not modified"
+        "constraint:no-execution-authority"
       ],
       "goal": "Redesign the intelligence command console as a distinct orbital command deck without changing its DOM or JavaScript contract, execution authority, or the owner-gated #485 work.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-03T07:18:00Z",
-      "latest_summary": "The command console keeps its DOM and JavaScript contract but gets a new visual system: void/cyan/amber orbital deck with a scan sweep, star grid, orbit dial, telemetry rail, hex section indices, beveled instrument panels, a custom checkbox and a sticky mobile section rail. Local Chromium review at desktop and phone widths shows no console errors, no horizontal overflow, all controls visible, and the empty status toast hidden. This claim is published before push and PR so the shared UI path is reserved rather than silently overwritten.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-03T07:54:00Z",
+      "latest_summary": "The command-deck PR is at final head 15a798cc with exact-head checks pending. Audit fixes after the claim: keyboard focus uses an inset ring inside the clipped buttons; field borders and placeholders now measure 3.51:1 and 6.41:1; 16px controls and 12px actions extend through tablet widths; empty output/status regions are visually collapsed to 1x1 while keeping aria-live and role=status; section indices align 00-07; desktop action buttons share rows. This supersedes the claim's 139/139 CSS brace evidence with the current 157/157. The live-chain snapshot is also corrected: the 06:47:14Z successor 47052710231 was cancelled by 07:16:48Z and replaced by pending 47056634823 (8188ba24); 47043261660 holds the slot in progress, so no dispatched successor has started or dispatched its own successor. Engine PR bodies #260/#142/#209 were corrected against #137's actual merge a88ed02543.",
+      "latest_type": "UPDATE",
       "model_family": "codebuff",
-      "phase": "local-design-verified",
-      "pr": null,
+      "phase": "ci-pending",
+      "pr": 508,
       "reclaimable": false,
       "reserved_paths": [
         "icarus_engine/intelligence-command.css",
-        "icarus_engine/intelligence-command.html"
+        "icarus_engine/intelligence-command.html",
+        "coordination/events/2026/12/03/codebuff-20261203-orbital-command-design/20261203T075400Z-update-final-head-and-live-snapshot.json"
       ],
       "reserved_targets": [
         {
@@ -409,6 +417,10 @@
         {
           "path": "icarus_engine/intelligence-command.html",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "coordination/events/2026/12/03/codebuff-20261203-orbital-command-design/20261203T075400Z-update-final-head-and-live-snapshot.json",
+          "repo": "reppiks490/icarus-owner-actions"
         }
       ],
       "session_id": "codebuff-20261203-orbital-command-design",
@@ -2189,7 +2201,7 @@
     "stale": 32,
     "terminal": 31
   },
-  "generated_at_utc": "2026-12-03T07:49:03.152617Z",
+  "generated_at_utc": "2026-12-03T07:57:33.381263Z",
   "owner_status": {
     "claude": {
       "active": false,
