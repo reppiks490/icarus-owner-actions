@@ -1,0 +1,59 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T193500Z-plan-mffu-execution-gateway",
+  "session_id": "chatgpt-20261203-mffu-execution-gateway",
+  "at_utc": "2026-12-03T19:35:00Z",
+  "type": "PLAN",
+  "phase": "execution-gateway-contract",
+  "summary": "Claim the MFFU-only boundary in the existing six-firm PR to implement a bounded simulation order-lifecycle gateway behind independent fail-closed gates, with acknowledgement/fill reconciliation and focused tests. Current MFFU bridge remains read-only; no live arming will be enabled.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
+    "icarus_engine/server.py",
+    "tests_engine/test_mffu_ninjatrader_bridge.py",
+    "tests_engine/test_mffu_order_gateway.py",
+    "integration/mffu-ninjatrader/README.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "integration/mffu-ninjatrader/IcarusMffuBridge.cs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_order_gateway.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "integration/mffu-ninjatrader/README.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#513@7d7a1dd17606b918df6203963f09d09ddda5964f",
+    "constraint:no-live-broker-arming",
+    "external:mffu-account-owner-ninjatrader-sdk-and-e2e"
+  ],
+  "evidence": [
+    "reppiks490/Icarus#513 is open draft; head 7d7a1dd; worktree clean",
+    "Focused MFFU/account/browser tests previously passed 93 tests at cdf8d99/7d7a1dd base",
+    "NinjaTrader official AddOn API exposes Account.CreateOrder, Submit, Cancel, Change, Flatten; local owner PC has no installed NinjaTrader SDK"
+  ],
+  "next_action": "Implement the gateway only if preconditions remain intact; first validate protocol/account identity/intent schema and integrate broker order events into status. Disarm by default; simulation route must be opt-in and cannot claim MFFU E2E verification.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
