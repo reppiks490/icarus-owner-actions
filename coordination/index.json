@@ -1780,8 +1780,8 @@
       ],
       "goal": "Add fail-closed verification for Pepe reviewer accomplishment receipts in an isolated ICARUS branch. No external StarNet/Freebuff calls and no live runtime changes.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-03T07:46:00Z",
-      "latest_summary": "Addressed independent Sol review findings in the isolated receipt verifier. Trust now requires exact caller-supplied task/report hash/report time, strict accepted + independent reviewer semantics and pinned identity/key; signatures use an ICARUS domain prefix and unique v3 schema. Strict ASCII scalar fields are length-bounded before serialization.",
+      "last_event_at_utc": "2026-12-03T07:47:00Z",
+      "latest_summary": "Added an exact pre-serialization JSON byte-size estimate using the strict bounded ASCII field contract; retained the value-length bound and canonical payload cap.",
       "latest_type": "UPDATE",
       "model_family": "codex",
       "phase": "receipt-verification-sol-fixes",
@@ -2270,7 +2270,7 @@
     "stale": 32,
     "terminal": 30
   },
-  "generated_at_utc": "2026-12-03T07:46:28.718742Z",
+  "generated_at_utc": "2026-12-03T07:48:05.097988Z",
   "owner_status": {
     "claude": {
       "active": false,
