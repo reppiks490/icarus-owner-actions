@@ -1,0 +1,36 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203t221119z-update-mffu-policy-gaps",
+  "session_id": "chatgpt-20261203-mffu-strategy-seam",
+  "at_utc": "2026-12-03T22:11:19Z",
+  "type": "HANDOFF",
+  "phase": "current-mffu-order-gate-audit",
+  "summary": "Independent review of current PR #513 mffu_policy.py confirms its preview/preflight correctly always denies authorization, but the preflight currently only checks account freshness/risk fields are present and projected contract exposure, restricted roots and hedging. It does not yet enforce measured drawdown/MLL breach, plan-specific daily loss, session boundaries, tier-1/all-news order and position closure, consistency/minimum-day rules, or portfolio-wide account count. The display values alone must not be treated as rule enforcement. Current official MFFU News Trading Policy requires no positions or orders 2 minutes before/after releases, with Tier-1 restrictions varying by stage; current Fair Play page allows tailored automation while prohibiting HFT/sim-fill exploitation and shared devices.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_engine/mffu_policy.py",
+    "coordination/events/2026/12/03/chatgpt-20261203-mffu-strategy-seam/20261203t221119z-update-mffu-policy-gaps.json"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/chatgpt-20261203-mffu-strategy-seam/20261203t221119z-update-mffu-policy-gaps.json"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#513@b852ed32234118f5f4080670132260b87871da06",
+    "session:chatgpt-20261203-mffu-execution-gateway",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "Current source policy module read at fb6d84d0e8d40f96f5e3351b04719b78e90dcfe8; evaluate_mffu_intent always returns execution_authorized=false.",
+    "Official current MFFU News Trading Policy: https://help.myfundedfutures.com/en/articles/8230009-news-trading-policy",
+    "Official current MFFU Fair Play and Prohibited Trading Practices: https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices"
+  ],
+  "next_action": "Keep orders disabled until the execution gateway receives these complete current account/plan rule gates, including cancel/flatten behavior and reconciliation around news; do not infer enforcement from the display-only preview.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
