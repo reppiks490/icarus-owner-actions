@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261203-six-propfirm-integration",
+  "actor": "Codex",
+  "model_family": "gpt-6.2",
+  "goal": "Implement and qualify six selected futures prop-firm connection panels, account-specific policy and margin-aware asset exposure, and verified-only main dashboard status; keep unsupported or rule-prohibited automation fail-closed.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/six-propfirm-integration-20261203",
+  "pr": null,
+  "started_at_utc": "2026-12-03T14:08:36Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github-app-read-write"
+  ],
+  "initial_dependencies": [
+    "policy:live-execution-disabled",
+    "constraint:no-live-broker-arming",
+    "external:firm-platform-api-and-account-entitlements",
+    "external:local-runtime-and-test-verification"
+  ]
+}
