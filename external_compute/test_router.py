@@ -48,5 +48,22 @@ class RouterTests(unittest.TestCase):
     def test_malformed_memory(self):
         self.assertEqual(plan({**TASK,"kind":"local_runtime"},PROVIDER,{**LOCAL,"available_mib":True})["route"],"defer")
 
+    def test_native_windows_profile_has_a_real_adapter(self):
+        task={**TASK,"id":"pc-native-485","profile":"windows-native-contracts","repo":"reppiks490/Icarus","head":"5eed06594c3556f027ecdd5c50b3ec7ad297cd7c"}
+        policy={**PROVIDER,"repo":task["repo"],"head":task["head"],"approved_profiles":[task["profile"]]}
+        self.assertEqual(plan(task,policy,LOCAL)["route"],"github-hosted")
+    def test_undeployed_build_profile_is_not_routable(self):
+        task={**TASK,"kind":"source_build","profile":"public-source-build"}
+        policy={**PROVIDER,"approved_profiles":[task["profile"]]}
+        self.assertEqual(plan(task,policy,LOCAL)["route"],"blocked")
+    def test_native_profile_cannot_be_redirected(self):
+        task={**TASK,"profile":"windows-native-contracts"}
+        self.assertEqual(plan(task,{**PROVIDER,"approved_profiles":[task["profile"]]},LOCAL)["route"],"blocked")
+    def test_native_profile_requires_the_reviewed_source_head(self):
+        task={**TASK,"profile":"windows-native-contracts","repo":"reppiks490/Icarus"}
+        self.assertEqual(plan(task,{**PROVIDER,"repo":task["repo"],"approved_profiles":[task["profile"]]},LOCAL)["route"],"blocked")
+    def test_source_build_cannot_reuse_test_adapter(self):
+        self.assertEqual(plan({**TASK,"kind":"source_build"},PROVIDER,LOCAL)["route"],"blocked")
+
 if __name__=="__main__":
     unittest.main()
