@@ -1,0 +1,43 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T072500Z-plan",
+  "session_id": "chatgpt-20261203-external-compute-router",
+  "at_utc": "2026-12-03T07:25:00Z",
+  "type": "PLAN",
+  "phase": "isolated-external-compute",
+  "summary": "Build isolated free-only routing and evidence policy plus bounded CI verification. No production dispatch, live orders, provider collection, paid resources, agent interruption or main runtime merge.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "external_compute",
+    ".github/workflows/external-compute-candidate.yml",
+    "coordination/handoffs/2026-12-03-external-compute.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "external_compute"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/external-compute-candidate.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/2026-12-03-external-compute.md"
+    }
+  ],
+  "dependencies": [
+    "constraint:full-restart-held",
+    "constraint:live-broker-arming-disabled",
+    "constraint:no-unapproved-spend"
+  ],
+  "evidence": [
+    "github:public standard hosted runners eligible",
+    "local:940 MiB available RAM in latest owner-machine evidence"
+  ],
+  "next_action": "Create isolated branch and verify route-policy tests externally; publish handoff with actual execution evidence and blockers.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
