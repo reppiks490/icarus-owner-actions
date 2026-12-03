@@ -1,0 +1,50 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T120007Z-claim-sentinel-dormancy",
+  "session_id": "chatgpt-20261203-trading-risk-numeric-qualification",
+  "at_utc": "2026-12-03T12:00:07Z",
+  "type": "CLAIM",
+  "phase": "offline-sentinel-qualification",
+  "summary": "Additional narrow Engine sentinel candidate fixes intentionally excluded Databento roots being mislabeled collection failures, while preserving old caches as STALE (not OK/live) and preserving spend guards. Existing cross-platform evidence path test repaired by POSIX serialization. 31 local tests passed; actual 54-entry canonical manifest replay changed 34 FAILING to 34 STALE, retained 20 OK, zero requests. Draft branch only; risk PR #509 remains under review.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [
+    "icarus_futures/risk.py",
+    "tests_engine/test_risk_numeric_adversarial.py",
+    "tools/data_sentinel.py",
+    "tests/test_dormant_feed_health.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_futures/risk.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_risk_numeric_adversarial.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/data_sentinel.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_dormant_feed_health.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#509",
+    "constraint:no-provider-spend",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "local:sentinel-dormant-candidate-20261203/green-final.xml:31 passed",
+    "local:sentinel-dormant-candidate-20261203/manifest-replay-receipt.json",
+    "source:Engine sentinel baseline 007d18a9c58cf46429e0bc4839e96ccbbe2c502a"
+  ],
+  "next_action": "Recheck collision state, publish two tested files to new Engine draft branch, await review/CI without modifying runtime or collection.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
