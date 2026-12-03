@@ -1730,10 +1730,8 @@
         ".github/workflows/live-engine-federation-gate.yml",
         "tests_engine/test_workflow_hardening.py",
         "config/data_ingestion_manifest.json",
-        "config/federated_repo_evidence.json",
-        "docs/agent-handoffs",
         "automation_intelligence/sentinel/data_health.json",
-        "coordination/sessions/freebuff-20261203-parallel-expansion.json",
+        "docs/agent-handoffs",
         "coordination/events/2026/12/03/freebuff-20261203-parallel-expansion"
       ],
       "declared_targets": [
@@ -1758,20 +1756,12 @@
           "repo": "reppiks490/Icarus-engine"
         },
         {
-          "path": "config/federated_repo_evidence.json",
+          "path": "automation_intelligence/sentinel/data_health.json",
           "repo": "reppiks490/Icarus-engine"
         },
         {
           "path": "docs/agent-handoffs",
           "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/sentinel/data_health.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "coordination/sessions/freebuff-20261203-parallel-expansion.json",
-          "repo": "reppiks490/icarus-owner-actions"
         },
         {
           "path": "coordination/events/2026/12/03/freebuff-20261203-parallel-expansion",
@@ -1783,9 +1773,9 @@
       ],
       "goal": "Close repo-addressable ICARUS reliability/control-plane gaps and verify them through the restored desktop/GitHub connection: H2/H3/F-001, OMNIVISION Stage 1 plan reconciliation, canonical bus publication, and Engine data-evidence refresh.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-03T08:45:00Z",
-      "latest_summary": "Desktop and GitHub connection are live: gh is authenticated as reppiks490 with repo+workflow scopes, the canonical bus and Engine read paths are reachable, and the remote freebuff branch is an ancestor of the local branch (36 ahead, 0 behind). Claim the connection-dependent closeout: fast-forward publish the local branch for CI, exercise the non-cancelling federation gate, refresh Engine data evidence, correct stale NEXUS/ARGUS discovery status, and publish the outbox records. The earlier local work is committed at 52a6c537..3f2ee16a and the outbox COMPLETE event is anchored to 52a6c537. No live broker arming, provider collection, main merge, or execution-authority change.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-03T09:01:33Z",
+      "latest_summary": "Connection-dependent work advanced. The session and CLAIM were published to the canonical bus at aafe18d after validation; the Icarus branch was fast-forwarded 3768a747..3f2ee16a; the federation gate was dispatched twice and demonstrated queueing instead of cancellation (47069379605 success, 47069412531 queued then success); tests run 47069337858 passed the Linux engine job, the Windows job was still in progress at this update, and the mobile job failed on pre-existing Expo patch drift. Engine data-health at 078316fe was observed (86 sources; OK 34 / FAILING 37 / BLOCKED 6 / DEGRADED 3 / STALE 6; execution_authorized=false). NEXUS was found in-repo and is wired into subsystem_connections; ARGUS/ATHENA/ORACLE still lack canonical code trees.",
+      "latest_type": "UPDATE",
       "model_family": "codebuff",
       "phase": "connection-enabled-verification",
       "pr": null,
@@ -1796,10 +1786,8 @@
         ".github/workflows/live-engine-federation-gate.yml",
         "tests_engine/test_workflow_hardening.py",
         "config/data_ingestion_manifest.json",
-        "config/federated_repo_evidence.json",
-        "docs/agent-handoffs",
         "automation_intelligence/sentinel/data_health.json",
-        "coordination/sessions/freebuff-20261203-parallel-expansion.json",
+        "docs/agent-handoffs",
         "coordination/events/2026/12/03/freebuff-20261203-parallel-expansion"
       ],
       "reserved_targets": [
@@ -1824,20 +1812,12 @@
           "repo": "reppiks490/Icarus-engine"
         },
         {
-          "path": "config/federated_repo_evidence.json",
+          "path": "automation_intelligence/sentinel/data_health.json",
           "repo": "reppiks490/Icarus-engine"
         },
         {
           "path": "docs/agent-handoffs",
           "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/sentinel/data_health.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "coordination/sessions/freebuff-20261203-parallel-expansion.json",
-          "repo": "reppiks490/icarus-owner-actions"
         },
         {
           "path": "coordination/events/2026/12/03/freebuff-20261203-parallel-expansion",
@@ -2308,7 +2288,7 @@
     "stale": 33,
     "terminal": 32
   },
-  "generated_at_utc": "2026-12-03T08:56:34.696104Z",
+  "generated_at_utc": "2026-12-03T09:03:43.852055Z",
   "owner_status": {
     "claude": {
       "active": false,
