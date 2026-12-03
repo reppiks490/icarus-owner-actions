@@ -1,0 +1,37 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T120507Z-handoff-trading-verification",
+  "session_id": "chatgpt-20261203-trading-risk-numeric-qualification",
+  "at_utc": "2026-12-03T12:05:07Z",
+  "type": "HANDOFF",
+  "phase": "draft-review-and-platform-verification",
+  "summary": "Trading-only continuation final local receipt: 1,206 distinct baseline tests passed, 115 skipped, one Windows symlink-fixture privilege failure (WinError 1314 before behavior). Additional 92 candidate passing executions across risk and sentinel; draft PRs #509 and Engine #299, exact heads confirmed. CPU-only Torch 2.8.0+cpu, Databento 0.92.0 and PyArrow 19.0.1 qualified in isolated venv with NumPy 1.26.4; 33/33 GRU/trainer/data-integrity and 235/235 depth/paper/economics. Live engine 35 assets warm, protected PIDs unchanged; final available RAM 4729 MiB. No creative work or deployment.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [
+    "icarus_futures/risk.py",
+    "tests_engine/test_risk_numeric_adversarial.py",
+    "tools/data_sentinel.py",
+    "tests/test_dormant_feed_health.py"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#509@a375333c4bd4e78e2c2f38ff825ad29ca7ea044c",
+    "pr:reppiks490/Icarus-engine#299@f511beee5c36886ee8953bf5ab6f33364a58c1d3",
+    "ci:47099662055",
+    "ci:47101558701",
+    "constraint:no-live-broker-arming",
+    "constraint:no-runtime-restart"
+  ],
+  "evidence": [
+    "local:ICARUS-VERIFICATION-20261202/TRADING_CONTINUATION_FINAL_20261203.json",
+    "local:ICARUS-VERIFICATION-20261202/TRADING_CONTINUATION_FINAL_20261203.md",
+    "local:GRU minimum sampled available memory 4527 MiB",
+    "local:offline metadata replay 34 dormant cached feeds STALE, 20 OK unchanged"
+  ],
+  "next_action": "Review both draft PRs and exact-head CI; verify POSIX-only corpus behavior on Linux. Continue independently on authorized non-conflicting trading work, never grant symlink privilege or enable paid acquisition automatically. No live deployment.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
