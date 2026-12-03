@@ -365,69 +365,6 @@
       "status": "active"
     },
     {
-      "actor": "Codebuff",
-      "branch": "codebuff/orbital-command-design",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
-        "icarus_engine/intelligence-command.css",
-        "icarus_engine/intelligence-command.html",
-        "coordination/events/2026/12/03/codebuff-20261203-orbital-command-design/20261203T075400Z-update-final-head-and-live-snapshot.json"
-      ],
-      "declared_targets": [
-        {
-          "path": "icarus_engine/intelligence-command.css",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/intelligence-command.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "coordination/events/2026/12/03/codebuff-20261203-orbital-command-design/20261203T075400Z-update-final-head-and-live-snapshot.json",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
-      "dependencies": [
-        "github:reppiks490/Icarus#508@15a798cc1158c0f49d67649db568cf8a89aba6a3",
-        "github:reppiks490/Icarus-engine#137@a88ed02543",
-        "github:reppiks490/Icarus#485 owner-gated, not touched",
-        "constraint:no-live-broker-arming",
-        "constraint:no-execution-authority"
-      ],
-      "goal": "Redesign the intelligence command console as a distinct orbital command deck without changing its DOM or JavaScript contract, execution authority, or the owner-gated #485 work.",
-      "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-03T07:54:00Z",
-      "latest_summary": "The command-deck PR is at final head 15a798cc with exact-head checks pending. Audit fixes after the claim: keyboard focus uses an inset ring inside the clipped buttons; field borders and placeholders now measure 3.51:1 and 6.41:1; 16px controls and 12px actions extend through tablet widths; empty output/status regions are visually collapsed to 1x1 while keeping aria-live and role=status; section indices align 00-07; desktop action buttons share rows. This supersedes the claim's 139/139 CSS brace evidence with the current 157/157. The live-chain snapshot is also corrected: the 06:47:14Z successor 47052710231 was cancelled by 07:16:48Z and replaced by pending 47056634823 (8188ba24); 47043261660 holds the slot in progress, so no dispatched successor has started or dispatched its own successor. Engine PR bodies #260/#142/#209 were corrected against #137's actual merge a88ed02543.",
-      "latest_type": "UPDATE",
-      "model_family": "codebuff",
-      "phase": "ci-pending",
-      "pr": 508,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/intelligence-command.css",
-        "icarus_engine/intelligence-command.html",
-        "coordination/events/2026/12/03/codebuff-20261203-orbital-command-design/20261203T075400Z-update-final-head-and-live-snapshot.json"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/intelligence-command.css",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/intelligence-command.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "coordination/events/2026/12/03/codebuff-20261203-orbital-command-design/20261203T075400Z-update-final-head-and-live-snapshot.json",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
-      "session_id": "codebuff-20261203-orbital-command-design",
-      "stale": false,
-      "status": "active"
-    },
-    {
       "actor": "ChatGPT / Codex",
       "branch": "codex/a200-probe-provider-scope-20261016",
       "cooperates_with": [],
@@ -2196,12 +2133,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 35,
+    "active": 34,
     "collisions": 0,
     "stale": 32,
-    "terminal": 31
+    "terminal": 32
   },
-  "generated_at_utc": "2026-12-03T07:57:33.381263Z",
+  "generated_at_utc": "2026-12-03T08:32:44.019559Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -2609,6 +2546,37 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codebuff-20261202-pr-merge-train",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "Codebuff",
+      "branch": "codebuff/orbital-command-design",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "github:reppiks490/Icarus#508@8e4e68176281be4a74a7e720e74d3275deabf7fe",
+        "merged:reppiks490/Icarus@fce203485a176895a22dc5084a5b1fda9a739696",
+        "github:reppiks490/icarus-owner-actions#102@1bbe879",
+        "github:reppiks490/icarus-owner-actions#103@72954d8",
+        "github:reppiks490/Icarus#485 owner-gated, not touched",
+        "constraint:no-live-broker-arming",
+        "constraint:no-execution-authority"
+      ],
+      "goal": "Redesign the intelligence command console as a distinct orbital command deck without changing its DOM or JavaScript contract, execution authority, or the owner-gated #485 work.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-03T08:31:00Z",
+      "latest_summary": "The /command page is now a distinct orbital command deck and merged as fce20348 at 08:30:13Z after every exact-head check passed on 8e4e6817: engine 9m06s and 10m03s, Windows 20m28s and 23m00s, restart setup, and mobile. The final stylesheet is 161/161 braces and 525 lines. Every HTML id and form name, and the entire JavaScript contract, are unchanged; there are no inline styles, scripts, execution-authority changes, or safety-gate changes. Audit findings were fixed and re-verified: clipped button focus replaced with an inset ring, field border contrast raised to 3.51:1, 16px controls extended to every coarse-pointer tablet width, empty live regions collapsed to 1x1 while retaining aria-live/role=status, empty output frames hidden, section indices aligned 00-07, and desktop actions made to share rows. Claim #102 merged as 1bbe879 and the correcting UPDATE #103 merged as 72954d8.",
+      "latest_type": "COMPLETE",
+      "model_family": "codebuff",
+      "phase": "merged",
+      "pr": 508,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codebuff-20261203-orbital-command-design",
       "stale": false,
       "status": "complete"
     },
