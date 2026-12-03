@@ -1617,6 +1617,33 @@
       "status": "active"
     },
     {
+      "actor": "Codex",
+      "branch": "codex/pepe-native-workroom",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "source-a215@a21507b8b9bb46ec418a0a9b89fae448fb3eae96",
+        "constraint:no-live-broker-arming",
+        "constraint:no-external-live-connections"
+      ],
+      "goal": "Implement a native ICARUS Workroom dashboard view for the five Pepe roles, connecting rooms, annexes and leisure spaces using existing read-only contracts. Keep agent/provider live connections out of scope and preserve paper-only boundaries.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-03T06:51:51Z",
+      "latest_summary": "Implement a native ICARUS Workroom dashboard view for the five Pepe roles, connecting rooms, annexes and leisure spaces using existing read-only contracts. Keep agent/provider live connections out of scope and preserve paper-only boundaries.",
+      "latest_type": "REGISTERED",
+      "model_family": "codex",
+      "phase": "registered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261203-pepe-native-workroom",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "Icarus 1 / Codex",
       "branch": "icarus1/restart-readiness-20261020",
       "cooperates_with": [
@@ -2071,12 +2098,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 33,
+    "active": 34,
     "collisions": 0,
     "stale": 32,
     "terminal": 29
   },
-  "generated_at_utc": "2026-12-03T06:19:34.948364Z",
+  "generated_at_utc": "2026-12-03T06:52:22.519853Z",
   "owner_status": {
     "claude": {
       "active": false,
