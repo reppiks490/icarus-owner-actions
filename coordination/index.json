@@ -319,34 +319,44 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T030500Z-update-dispatch-first.json"
+        "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T050500Z-update-queue-first-and-handoff.json",
+        "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md"
       ],
       "declared_targets": [
         {
-          "path": "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T030500Z-update-dispatch-first.json",
+          "path": "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T050500Z-update-queue-first-and-handoff.json",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md",
           "repo": "reppiks490/icarus-owner-actions"
         }
       ],
       "dependencies": [
-        "github:reppiks490/Icarus-engine@84a12fd2645325b67c1889d865b6038b29f96230",
-        "github:reppiks490/Icarus#485@4634bd2e8b3584f7fec229f117fdac34e7584e0b",
+        "github:reppiks490/Icarus-engine#296@c337444925728509e84bb73738b1d6b6e2ab9f0a",
+        "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c",
         "constraint:no-weakened-freshness-or-safety-gates"
       ],
       "goal": "Make Engine peer-packet freshness durable without weakening the 1800 s gate, clear the Icarus #485 conflict and CI blocker, and triage the remaining Engine PR queue.",
       "home_repo": "reppiks490/Icarus-engine",
-      "last_event_at_utc": "2026-12-03T03:05:00Z",
-      "latest_summary": "An audit of the completed sweep found one remaining strandable path and two stale run references. Engine #294 (squash 84a12fd2) now dispatches the successor before the first export, falls back to one export if the dispatch itself fails, and asserts the ordering in the producer contract; 12 checks passed before merge. Three consecutive packet refreshes are now observed (02:06:16Z, 02:26:21Z, 02:46:24Z). Pending successors are not a single durable run: under single-slot concurrency newer chain-mode events cancel and replace them, and the newest pending run takes over at window end; the #504 comment and this session summary were corrected accordingly. Icarus #485's dropped browser case was not a duplicate: main only has a Node VM unit test and the removed fixture omitted data-world-topology-node, so the runtime never measured panels. Head 4634bd2e restores a corrected real-Chromium test that asserts live SVG identity retention and highlight survival; it passes locally and in dashboard-scroll.",
+      "last_event_at_utc": "2026-12-03T05:15:00Z",
+      "latest_summary": "Two audit findings were fixed rather than documented around. Engine #296 (squash ee02ac13, 12 checks passed) moves the successor dispatch to the first job step, before checkout/setup/pip install, so a setup failure can no longer end a window with nothing queued; the export step still refreshes once and fails visibly if all three dispatch attempts fail. Its contract test now scopes the retry assertion to the queue step, because the old 'for attempt in 1 2 3' substring also matched the push loop's '1 2 3 4 5' and would not have failed if the retry were deleted; mutation-confirmed. Nine consecutive refreshes are now observed (02:06:16Z to 04:46:41Z); the correct handoff for the 15th export at +14 sleeps is ~06:47Z, not the previously stated 07:04Z, and the 04:26:38Z/04:46:41Z commits are added. Icarus #485 at 5eed0659 has 39 pass, 1 skip and only engine-windows pending; the hosted browser job passed after the DOM-churn geometry retry (745d5e97) and the workspace retryable busy-409 fix (5eed0659). The Codex handoff is published at coordination/handoffs/2026-12-03-codebuff-codex-handoff.md.",
       "latest_type": "UPDATE",
       "model_family": "codebuff",
-      "phase": "first-export-safety-and-record-correction",
+      "phase": "queue-first-hardening-and-final-handoff",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T030500Z-update-dispatch-first.json"
+        "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T050500Z-update-queue-first-and-handoff.json",
+        "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md"
       ],
       "reserved_targets": [
         {
-          "path": "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T030500Z-update-dispatch-first.json",
+          "path": "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T050500Z-update-queue-first-and-handoff.json",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md",
           "repo": "reppiks490/icarus-owner-actions"
         }
       ],
@@ -2066,7 +2076,7 @@
     "stale": 32,
     "terminal": 28
   },
-  "generated_at_utc": "2026-12-03T03:03:18.628547Z",
+  "generated_at_utc": "2026-12-03T05:07:47.090256Z",
   "owner_status": {
     "claude": {
       "active": false,
