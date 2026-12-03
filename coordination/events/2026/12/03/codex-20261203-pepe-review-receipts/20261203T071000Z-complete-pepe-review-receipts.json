@@ -1,0 +1,48 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T071000Z-complete-pepe-review-receipts",
+  "session_id": "codex-20261203-pepe-review-receipts",
+  "at_utc": "2026-12-03T07:10:00Z",
+  "type": "COMPLETE",
+  "phase": "receipt-verification",
+  "summary": "Committed an isolated fail-closed Ed25519 review-receipt verifier and focused tests. Only receipts verifying under an explicitly supplied pinned public key and matching pinned reviewer_id are trusted. Missing dependency/configuration remains PENDING; unsigned/legacy, altered, malformed, wrong-key, or unpinned-identity receipts are UNTRUSTED. No runtime/UI was reloaded and no external service was contacted.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/pepe_review_receipts.py",
+    "tests_engine/test_pepe_review_receipts.py",
+    "docs/agent-handoffs/PEPE_REVIEW_RECEIPTS.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/pepe_review_receipts.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_pepe_review_receipts.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/PEPE_REVIEW_RECEIPTS.md"
+    }
+  ],
+  "dependencies": [
+    "source-a215@a21507b8b9bb46ec418a0a9b89fae448fb3eae96",
+    "constraint:no-live-broker-arming",
+    "constraint:no-external-live-connections"
+  ],
+  "evidence": [
+    "icarus:branch:codex/pepe-review-receipt-hardening",
+    "icarus:base:a21507b8b9bb46ec418a0a9b89fae448fb3eae96",
+    "icarus:head:1fff1a3494b9a12be59711e43919f1c4eb319c37",
+    "local:python -m pytest -o addopts='' tests_engine/test_pepe_review_receipts.py -q: 7 passed",
+    "local:python -m compileall -q icarus_engine/pepe_review_receipts.py tests_engine/test_pepe_review_receipts.py: passed",
+    "local:git diff --check: passed",
+    "github:coordination/collisions.json: zero collisions at 2026-12-03T07:09:00.778340Z"
+  ],
+  "next_action": "Independent review and integration by the parent/workroom owner. The verified module is not wired to either dashboard or the standalone observer yet; do not claim Task Accomplished until the UI consumes its trusted status and verifies task/report binding.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
