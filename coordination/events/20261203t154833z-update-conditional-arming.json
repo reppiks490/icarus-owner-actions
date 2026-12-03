@@ -1,0 +1,32 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203t154833z-update-conditional-arming",
+  "session_id": "codex-20261203-six-propfirm-integration",
+  "at_utc": "2026-12-03T15:48:33Z",
+  "type": "UPDATE",
+  "phase": "six-firm-scope",
+  "summary": "Owner conditionally authorized live arming only after the six prop firms are confirmed fully integrated, accessible, and usable. That condition is not met. Current branch therefore adds read-only Tradovate account/margin monitoring and dashboard status only; per-firm rules remain unverified, contract eligibility is unavailable from the account snapshot, and no order path is introduced.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/account_connections.py",
+    "icarus_engine/connections-ui.js",
+    "icarus_engine/workspace-dashboard.html",
+    "icarus_engine/workspace-dashboard.js"
+  ],
+  "dependencies": [
+    "policy:conditional-owner-authorization-not-yet-satisfied",
+    "external:firm-platform-API-and-account-entitlement",
+    "external:account-specific-firm-rules",
+    "external:per-contract-margin-and-tradability-data"
+  ],
+  "evidence": [
+    "Branch codex/six-firms-icarus-20261203 pushed; draft PR #513 opened.",
+    "Static syntax and diff checks completed; no live credentials or live account calls used.",
+    "All live order operations remain absent and blocked until the stated gate is satisfied."
+  ],
+  "next_action": "Complete per-firm platform adapters and account-specific rule/margin verification; where a firm disallows automation or the account lacks API access, keep that firm disarmed and expose the blocker.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
