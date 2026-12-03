@@ -333,17 +333,18 @@
         }
       ],
       "dependencies": [
+        "pr:reppiks490/Icarus#509@a375333c4bd4e78e2c2f38ff825ad29ca7ea044c",
+        "ci:47099662055",
         "constraint:no-live-broker-arming",
-        "constraint:no-runtime-restart",
-        "constraint:no-provider-spend"
+        "constraint:no-runtime-restart"
       ],
       "goal": "Trading-only offline verification and risk-governor numeric fail-closed hardening. Preserve running engine, Codex, main worktree and no live execution.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-03T11:48:02Z",
-      "latest_summary": "Reserve narrowly scoped risk governor finite-numeric and own-contract mark validation plus new regression tests on an isolated draft branch only. Local RED reproduced 32 failing assertions; candidate main-equivalent targeted suite 61 passed, including simulated venue no-send checks. No live runtime mutation, orders, provider requests, restart, or main merge.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-03T11:51:27Z",
+      "latest_summary": "Published draft Icarus PR #509, exact head a375333c4bd4e78e2c2f38ff825ad29ca7ea044c, two files only. Main-equivalent local candidate 61 passed, RED 32 failures reproduced. Source blobs verified byte-for-byte. Exact-head CI and independent review pending; preserve no merge/restart/live arming. Separate RAM-dependent baseline regression batches 428 passed/8 skipped, 173 passed/8 platform skips, 233 passed/1 fail/1 skip (missing SDK). SDK installation then found PyArrow/NumPy ABI mismatch; isolated repair underway.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "offline-risk-qualification",
+      "phase": "draft-pr-review",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2332,7 +2333,7 @@
     "stale": 34,
     "terminal": 33
   },
-  "generated_at_utc": "2026-12-03T11:48:47.488331Z",
+  "generated_at_utc": "2026-12-03T11:52:40.360978Z",
   "owner_status": {
     "claude": {
       "active": false,
