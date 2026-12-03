@@ -1,0 +1,38 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T114802Z-claim-numeric-risk",
+  "session_id": "chatgpt-20261203-trading-risk-numeric-qualification",
+  "at_utc": "2026-12-03T11:48:02Z",
+  "type": "CLAIM",
+  "phase": "offline-risk-qualification",
+  "summary": "Reserve narrowly scoped risk governor finite-numeric and own-contract mark validation plus new regression tests on an isolated draft branch only. Local RED reproduced 32 failing assertions; candidate main-equivalent targeted suite 61 passed, including simulated venue no-send checks. No live runtime mutation, orders, provider requests, restart, or main merge.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_futures/risk.py",
+    "tests_engine/test_risk_numeric_adversarial.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_futures/risk.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_risk_numeric_adversarial.py"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-runtime-restart",
+    "constraint:no-provider-spend"
+  ],
+  "evidence": [
+    "local:495d153 risk baseline blob 390d6a29957cb27d5be916389cfce10b45b2d704 matches GitHub main",
+    "local:isolated candidate main-qualification.xml 61 passed"
+  ],
+  "next_action": "Recheck current coordination view, publish only the two verified files to a new draft branch, obtain exact-head CI/review and release reservation when handoff complete.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
