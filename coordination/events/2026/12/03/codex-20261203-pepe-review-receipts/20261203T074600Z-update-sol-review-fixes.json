@@ -1,0 +1,49 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T074600Z-update-sol-review-fixes",
+  "session_id": "codex-20261203-pepe-review-receipts",
+  "at_utc": "2026-12-03T07:46:00Z",
+  "type": "UPDATE",
+  "phase": "receipt-verification-sol-fixes",
+  "summary": "Addressed independent Sol review findings in the isolated receipt verifier. Trust now requires exact caller-supplied task/report hash/report time, strict accepted + independent reviewer semantics and pinned identity/key; signatures use an ICARUS domain prefix and unique v3 schema. Strict ASCII scalar fields are length-bounded before serialization.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/pepe_review_receipts.py",
+    "tests_engine/test_pepe_review_receipts.py",
+    "docs/agent-handoffs/PEPE_REVIEW_RECEIPTS.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/pepe_review_receipts.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_pepe_review_receipts.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/PEPE_REVIEW_RECEIPTS.md"
+    }
+  ],
+  "dependencies": [
+    "base:a21507b8b9bb46ec418a0a9b89fae448fb3eae96",
+    "constraint:no-live-broker-arming",
+    "constraint:no-external-live-connections",
+    "review:Sol-HIGH-and-MODERATE-fix-first"
+  ],
+  "evidence": [
+    "icarus:branch:codex/pepe-review-receipt-hardening",
+    "icarus:previous_head:1fff1a3494b9a12be59711e43919f1c4eb319c37",
+    "icarus:new_head:e914dbf658981ab2a7d96edf7ee431fa49f61154",
+    "local:python -m pytest -o addopts='' tests_engine/test_pepe_review_receipts.py -q: 23 passed",
+    "local:compileall: passed",
+    "local:git diff --check: passed",
+    "github:coordination/collisions.json: zero collisions at 2026-12-03T07:42:22.636389Z"
+  ],
+  "next_action": "Obtain a fresh independent Sol review at the new head. Keep this candidate unwired until reviewer acceptance; then require parent to integrate the verifier and expose non-verified states truthfully.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
