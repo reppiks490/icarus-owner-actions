@@ -1719,115 +1719,6 @@
       "status": "active"
     },
     {
-      "actor": "Buffy (Codebuff)",
-      "branch": "freebuff/icarus-reliability-audit-and-claim",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
-        "docs/icarus-control-plane",
-        "coordination/outbox/icarus-expansion-20261203",
-        ".github/workflows/live-engine-federation-gate.yml",
-        "tests_engine/test_workflow_hardening.py",
-        "config/data_ingestion_manifest.json",
-        "automation_intelligence/sentinel/data_health.json",
-        "docs/agent-handoffs",
-        "coordination/events/2026/12/03/freebuff-20261203-parallel-expansion"
-      ],
-      "declared_targets": [
-        {
-          "path": "docs/icarus-control-plane",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "coordination/outbox/icarus-expansion-20261203",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/live-engine-federation-gate.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workflow_hardening.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "config/data_ingestion_manifest.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/sentinel/data_health.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "docs/agent-handoffs",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "coordination/events/2026/12/03/freebuff-20261203-parallel-expansion",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
-      "dependencies": [
-        "policy:live-execution-disabled"
-      ],
-      "goal": "Close repo-addressable ICARUS reliability/control-plane gaps and verify them through the restored desktop/GitHub connection: H2/H3/F-001, OMNIVISION Stage 1 plan reconciliation, canonical bus publication, and Engine data-evidence refresh.",
-      "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-03T09:27:00Z",
-      "latest_summary": "Corrected and appended final evidence for the connection phase. The NEXUS focused-test count is 20 passed, 1 skipped, 21 collected. The tested code head 3f2ee16a passed both engine and Windows in run 47069337858; the docs-only head 00a5cfdb passed engine in run 47073905345, with Windows still in progress at this update. The H3 queue behavior, Engine data-health snapshot, AION/DAEDALUS defect persistence, and NEXUS presence are recorded. This event is appended after the 09:01 event rather than rewriting it; no merge, deployment, provider collection, or execution authority.",
-      "latest_type": "UPDATE",
-      "model_family": "codebuff",
-      "phase": "connection-enabled-verification",
-      "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "docs/icarus-control-plane",
-        "coordination/outbox/icarus-expansion-20261203",
-        ".github/workflows/live-engine-federation-gate.yml",
-        "tests_engine/test_workflow_hardening.py",
-        "config/data_ingestion_manifest.json",
-        "automation_intelligence/sentinel/data_health.json",
-        "docs/agent-handoffs",
-        "coordination/events/2026/12/03/freebuff-20261203-parallel-expansion"
-      ],
-      "reserved_targets": [
-        {
-          "path": "docs/icarus-control-plane",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "coordination/outbox/icarus-expansion-20261203",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/live-engine-federation-gate.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workflow_hardening.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "config/data_ingestion_manifest.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/sentinel/data_health.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "docs/agent-handoffs",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "coordination/events/2026/12/03/freebuff-20261203-parallel-expansion",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
-      "session_id": "freebuff-20261203-parallel-expansion",
-      "stale": false,
-      "status": "active"
-    },
-    {
       "actor": "Icarus 1 / Codex",
       "branch": "icarus1/restart-readiness-20261020",
       "cooperates_with": [
@@ -2282,12 +2173,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 36,
+    "active": 35,
     "collisions": 0,
     "stale": 33,
-    "terminal": 32
+    "terminal": 33
   },
-  "generated_at_utc": "2026-12-03T09:28:01.753217Z",
+  "generated_at_utc": "2026-12-03T10:01:26.092964Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -3144,6 +3035,31 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261203-pepe-native-workroom",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "Buffy (Codebuff)",
+      "branch": "freebuff/icarus-reliability-audit-and-claim",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "policy:live-execution-disabled"
+      ],
+      "goal": "Close repo-addressable ICARUS reliability/control-plane gaps and verify them through the restored desktop/GitHub connection: H2/H3/F-001, OMNIVISION Stage 1 plan reconciliation, canonical bus publication, and Engine data-evidence refresh.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-03T10:00:00Z",
+      "latest_summary": "Closed the connection-dependent phase. The desktop was reachable and GitHub was authenticated as reppiks490. The Icarus branch was fast-forwarded 3768a747..3f2ee16a and then received docs-only commits ending d7498c2321bfb87efc8ad8976d7158f98ae0b041; the canonical bus held the session and CLAIM at aafe18d with updates c2a572d and 67a462c. H3 was externally demonstrated: 47069379605 succeeded while 47069412531 stayed queued, then 47069412531 succeeded. Code-head run 47069337858 passed engine and Windows (09:11:20Z), with overall red only from the pre-existing mobile Expo drift. Engine data-health at 078316fe was observed; NEXUS was found in-repo and its focused run is 20 passed, 1 skipped, 21 collected; AION/DAEDALUS defects were revalidated and persist. No merge, deployment, provider collection, or execution authority.",
+      "latest_type": "COMPLETE",
+      "model_family": "codebuff",
+      "phase": "connection-enabled-closeout",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "freebuff-20261203-parallel-expansion",
       "stale": false,
       "status": "complete"
     }

@@ -1,0 +1,77 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T100000Z-complete-connection-closeout",
+  "session_id": "freebuff-20261203-parallel-expansion",
+  "at_utc": "2026-12-03T10:00:00Z",
+  "type": "COMPLETE",
+  "phase": "connection-enabled-closeout",
+  "summary": "Closed the connection-dependent phase. The desktop was reachable and GitHub was authenticated as reppiks490. The Icarus branch was fast-forwarded 3768a747..3f2ee16a and then received docs-only commits ending d7498c2321bfb87efc8ad8976d7158f98ae0b041; the canonical bus held the session and CLAIM at aafe18d with updates c2a572d and 67a462c. H3 was externally demonstrated: 47069379605 succeeded while 47069412531 stayed queued, then 47069412531 succeeded. Code-head run 47069337858 passed engine and Windows (09:11:20Z), with overall red only from the pre-existing mobile Expo drift. Engine data-health at 078316fe was observed; NEXUS was found in-repo and its focused run is 20 passed, 1 skipped, 21 collected; AION/DAEDALUS defects were revalidated and persist. No merge, deployment, provider collection, or execution authority.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus-control-plane"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "coordination/outbox/icarus-expansion-20261203"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/live-engine-federation-gate.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workflow_hardening.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "config/data_ingestion_manifest.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/sentinel/data_health.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/agent-handoffs"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/freebuff-20261203-parallel-expansion"
+    }
+  ],
+  "commit": "d7498c2321bfb87efc8ad8976d7158f98ae0b041",
+  "publication_state": "CANONICAL_COMPLETE",
+  "supersedes_event_id": "20261203T092700Z-update-final-evidence",
+  "evidence": [
+    "Desktop: NQMoney_Machine / tripl; write probe ok. GitHub: reppiks490 with gist, read:org, repo, workflow.",
+    "Branch fast-forward 3768a747..3f2ee16a (36 ahead, 0 behind, no force); later docs-only heads 00a5cfdb, 294fbc25 and d7498c2321bfb87efc8ad8976d7158f98ae0b041.",
+    "Docs-head runs 00a5cfdb and 294fbc25 were superseded/cancelled by subsequent docs pushes; code and Windows evidence is scoped to 3f2ee16a.",
+    "Canonical bus: session + CLAIM aafe18d887c326ec9f5127a9e9cc5001bc8c68c8; update c2a572d93fc4362838b9a8bafa8245e8291f8d4c; appended update 67a462ce98a26e11f9144fc06e7db914d2675318; this COMPLETE.",
+    "H3: 47069379605 success; 47069412531 created 12s later, stayed pending while the first ran, then started and succeeded.",
+    "Code head 3f2ee16a, run 47069337858 (completed 09:11:21Z): engine success; engine-windows success at 09:11:20Z; restart setup success; mobile failure pre-existing at 3768a747; overall red only on mobile.",
+    "Final docs-only head d7498c2321bfb87efc8ad8976d7158f98ae0b041, run 47077508314: engine success; engine-windows success at 2026-12-03T09:55:14Z; overall red only on the pre-existing mobile job.",
+    "Engine data_health at 078316fe: generated 2026-12-03T08:26:27Z; 86 sources; OK 34, FAILING 37, BLOCKED 6, DEGRADED 3, STALE 6; execution_authorized=false; sha256 2de406f7...",
+    "Engine manifest: 55 sources; sha256 82c6649b...; schema icarus-data-ingestion-manifest-v1.",
+    "NEXUS: icarus_engine/native_subsystems/_divine/nexus/{__init__,contracts,source_health}.py, wired into subsystem_connections; focused tests 20 passed, 1 skipped, 21 collected.",
+    "AION 60954aa2: immutable gap-history triggers exist, but gap history is outside the hash chain and verify_chain; F-006 persists.",
+    "DAEDALUS b40ac86c: holdout_exposures remains source_sha256-keyed; no lineage module/test; F-007 persists.",
+    "ARGUS/ATHENA/ORACLE: no canonical .py module on Icarus or Engine main; code-atlas/MCP evidence only."
+  ],
+  "limitations": [
+    "The final docs-only head's Windows result is scoped in the evidence line; do not extend the code-head Windows proof to a docs-only head unless that run actually passed.",
+    "The overall tests runs remain red because the mobile job fails on pre-existing Expo patch drift; engine and Windows passed.",
+    "NEXUS presence is not ownership or admission-contract verification.",
+    "Engine health counts are an observation, not provider entitlement or proof of collection.",
+    "No merge, deployment, provider collection, live broker arming, or execution-authority change.",
+    "The 12:00Z-14:00Z staged outbox events were drafts on an incorrect clock; they are archived and marked superseded. The bus records use actual timestamps."
+  ],
+  "next_action": "None in this session; retain the evidence and the execution/authority boundaries.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
