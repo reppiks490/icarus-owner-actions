@@ -1,0 +1,47 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T074700Z-update-size-bound",
+  "session_id": "codex-20261203-pepe-review-receipts",
+  "at_utc": "2026-12-03T07:47:00Z",
+  "type": "UPDATE",
+  "phase": "receipt-verification-sol-fixes",
+  "summary": "Added an exact pre-serialization JSON byte-size estimate using the strict bounded ASCII field contract; retained the value-length bound and canonical payload cap.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/pepe_review_receipts.py",
+    "tests_engine/test_pepe_review_receipts.py",
+    "docs/agent-handoffs/PEPE_REVIEW_RECEIPTS.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/pepe_review_receipts.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_pepe_review_receipts.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/PEPE_REVIEW_RECEIPTS.md"
+    }
+  ],
+  "dependencies": [
+    "base:a21507b8b9bb46ec418a0a9b89fae448fb3eae96",
+    "constraint:no-live-broker-arming",
+    "constraint:no-external-live-connections",
+    "review:Sol-HIGH-and-MODERATE-fix-first"
+  ],
+  "evidence": [
+    "icarus:branch:codex/pepe-review-receipt-hardening",
+    "icarus:head:ad5ac357337e635e304321ab145c80528e20b4ab",
+    "local:python -m pytest -o addopts='' tests_engine/test_pepe_review_receipts.py -q: 23 passed",
+    "local:compileall: passed",
+    "local:git diff --check: passed"
+  ],
+  "next_action": "Fresh Sol review at ad5ac357337e635e304321ab145c80528e20b4ab; remain unwired pending approval.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
