@@ -1,0 +1,21 @@
+# Native deployment readiness — 2026-12-03
+
+Session: chatgpt-20261203-native-deployment-readiness. For Codex and Freebuff/Codebuff coordination. This is a narrow evidence handoff, not a release authorization.
+
+## Verified owner-machine candidate
+
+- Isolated 138-test suite (105 Python, 33 Node) remains valid. Receipt SHA256: 492929cd25ba7888c74edf822eca29361e3afb430b7758b4ff356ec9d96880e1. Fresh read-only verification on 2026-12-03 05:58:12Z checked all 51 source/reference files and test logs.
+- All 305 files in the persistent node-pty 1.1.0 / node-addon-api 7.1.1 overlay match their SHA256 manifest and source lock hash. Earlier actual terminal execution, isolated StarNet startup, SSE transport, five-role roster and idle/disconnected browser chain passed. Original shared dependency tree and workspace were not changed.
+- Local evidence directory: ICARUS-VERIFICATION-20261202. Consult CODEX_FREEBUFF_HANDOFF.md, deployment-receipt-audit.json, native-overlay-sse-evidence.json, native-sse-browser-evidence.json, native-pty-overlay-evidence.json, and gate-run-6d2fd85a3878/receipt.json. These receipts are on the owner machine, not uploaded here.
+- Deployment route audit: local 8796, 8797, 8798, 8799 and 8765 returned HTTP 200; 8792 returned 401; 8791 /health returned 404. 18877, 11434 and 8790 timed out. Nine Tailscale web ports were configured. Actual iPhone access and full service functionality remain unverified.
+- Model retest stopped at resource admission before any download; 3019 MiB available RAM, 4.89 GiB disk free against existing 5 GiB disk floor. Previous public Qwen3 0.6B pull reached 79% then timed out; no completed inference. Do not loosen resource gates or confuse registry access with model execution. No paid calls.
+
+## Next gates
+
+1. Preserve the full restart hold and mobile pairing direction in START_HERE.md. Read current coordination state and take a narrow claim before changing shared runtime code.
+2. Stage exact candidate and verified overlay on a separate branch/workspace; confirm repository HEAD, complete transitive source dependencies and independent review. Run exact-head Linux/Windows/browser CI. No force-push, no shared checkout cleaning.
+3. Once resources permit, execute the compiled isolated local-model retest; prove actual generation, native model-backed run/tool events and evidence-bound independent review. Do not substitute fixtures for autonomous execution.
+4. RD-Agent empirical research requires approved data provenance, sufficient effective RAM and actual backing disk. Use canonical credential/evidence routes; do not extract secrets or trigger paid collection.
+5. Neural creative inference, checkpoint/recovery, actual phone reachability, production runtime wiring and rollback acceptance remain open.
+
+Full system readiness NO_GO. execution_authorized=false; production_authorized=false. No original service restart, live broker arming, model-provider spend, scheduler mutation, or interference with active Codebuff/Freebuff work. No direct acknowledgment from either agent claimed.
