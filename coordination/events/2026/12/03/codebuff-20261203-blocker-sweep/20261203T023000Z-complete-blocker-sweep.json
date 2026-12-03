@@ -1,0 +1,56 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T023000Z-complete-blocker-sweep",
+  "session_id": "codebuff-20261203-blocker-sweep",
+  "at_utc": "2026-12-03T02:30:00Z",
+  "type": "COMPLETE",
+  "phase": "blockers-cleared-peer-heartbeat-and-pr-unblock",
+  "summary": "Made the Engine peer packet genuinely durable and removed Icarus #485's conflict/CI blocker. The producer now refreshes on a 20-minute heartbeat, dispatches its same-repo successor through workflow_dispatch, and keeps every entry point chain-mode so a queued producer completion cannot strand the single pending slot; the consumer's 1800 s bound is unchanged. Two consecutive refreshes (02:06:16Z and 02:26:21Z) and both live federation gates passed, issue #504 and Engine #291 are closed, and the historical-context gate passed on rerun. Icarus #485 was merged with current main, both conflicts were resolved without bypassing its owner-side PC gate, and its exact-head Windows/engine/browser checks passed. Engine prereg #137 was merged; two stale in-repo coordination snapshots were closed as superseded; four intentional research/auth drafts remain.",
+  "repos": [
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    ".github/workflows/interrepo-peer-intelligence.yml",
+    "tests_engine/test_interrepo_bridge.py",
+    "tests_engine/test_peer_export_workflow.py",
+    "icarus_engine/dashboard.html",
+    "icarus_engine/world-immersion.js",
+    "tests_engine/test_world_immersion.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T023000Z-complete-blocker-sweep.json"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/summaries/codebuff-20261203-blocker-sweep.json"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus-engine@ca6d51bdaf42eed153801aa381b5d52cad4612f2",
+    "github:reppiks490/Icarus@9b960cc04ab37f2ca29caa59d565ccad1b689574",
+    "github:reppiks490/Icarus#485@3a24eebc882f0c1693fb86ccbc95dd6d366f025b",
+    "constraint:no-live-broker-arming",
+    "constraint:no-weakened-freshness-or-safety-gates"
+  ],
+  "evidence": [
+    "github:Icarus-engine PR #292 merged as 690998024e41dc221830477a3dc2b51079a431c8; PR #293 merged as ca6d51bdaf42eed153801aa381b5d52cad4612f2",
+    "github:interrepo-peer-intelligence refreshed latest.json at 2026-12-03T02:06:16Z and again at 2026-12-03T02:26:21Z (20m05s apart), the latter at source ca6d51bd, with observed age 93 s at check time",
+    "github:self-dispatched successor workflow_dispatch run 47017010929 was queued at 02:06:19Z behind the active single-slot chain",
+    "github:live-engine-federation-gate workflow_dispatch run 47017154305 succeeded against the fresh packet",
+    "github:live-engine-historical-context-gate run 47016045101 failed at 02:05:49Z only because the packet was 14400.900 s old; the rerun succeeded after the heartbeat",
+    "github:cl-federation-watch run 47018144852 succeeded and Engine issue #291 (peer packet age 11110.1 s) closed",
+    "github:Icarus issue #504 was closed with the root-cause, fix, two-refresh and gate evidence; the 1800 s assertion was not changed",
+    "github:Icarus PR #485 head 3a24eebc merged main 9b960cc0, resolved dashboard.html (button tabs plus OMNIGENESIS) and world-immersion.js (main already carried the fix), and dropped the obsolete duplicate scroll test; 45 checks pass including engine-windows, engine-windows-python310-restart-setup and contract (windows-latest)",
+    "github:Icarus-engine PR #137 was squash-merged at a88ed025 after an exact-head review found no registration-level blocker",
+    "github:Icarus-engine PRs #173 and #167 were closed as superseded by the canonical coordination bus; #260, #142, #209 and #141 remain intentional drafts",
+    "local:Icarus-engine tests_engine/test_interrepo_bridge.py plus test_peer_export_workflow.py passed 29 tests locally; Icarus test_world_immersion.py passed 11 tests after the duplicate removal",
+    "safety:no live broker arming, execution_authorized=false, no credential or provider-data change, and no freshness/source-contract/lane-witness assertion was weakened"
+  ],
+  "next_action": "Owner-side: run the actual PC capture/rendered-UI checks named in #485 before any restart, then decide whether to undraft/merge that candidate. Engineering: monitor the heartbeat's first full window and the queued #293 push run, and keep the research/auth drafts behind their stated gates.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

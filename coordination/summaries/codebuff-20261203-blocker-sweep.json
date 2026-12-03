@@ -1,0 +1,26 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codebuff-20261203-blocker-sweep",
+  "status": "COMPLETE",
+  "at_utc": "2026-12-03T02:30:00Z",
+  "summary": "Both live blockers were worked through to verified states. Peer freshness is now self-sustaining: Engine PRs #292/#293 replaced the throttled cron with a 20-minute heartbeat that dispatches its own successor, every entry point is chain-mode, and the unchanged 1800 s consumer bound was proven across two consecutive refreshes plus both live federation gates; Icarus #504 and Engine #291 are closed. Icarus #485's two conflicts were resolved against current main without bypassing its owner-side PC gate, and its exact-head Windows, engine and browser checks pass. Engine prereg #137 merged; two stale coordination snapshots closed; four intentional drafts remain.",
+  "evidence": [
+    "github:Engine PR #292 squash 690998024e41dc221830477a3dc2b51079a431c8; PR #293 squash ca6d51bdaf42eed153801aa381b5d52cad4612f2",
+    "github:packet observed_at 2026-12-03T02:06:16Z then 2026-12-03T02:26:21Z (20m05s), second source ca6d51bd, age 93 s at check",
+    "github:successor run 47017010929 queued by workflow_dispatch; federation gate 47017154305 success; historical rerun 47016045101 success; cl-watch 47018144852 success",
+    "github:Icarus #504 closed; Engine #291 closed; Icarus #485 head 3a24eebc has 45 green checks and only the superseded run's timing flake listed red",
+    "github:Engine #137 squash a88ed025; #173/#167 closed as superseded; #260/#142/#209/#141 remain drafts",
+    "local:Engine peer suites 29 passed; Icarus test_world_immersion.py 11 passed",
+    "safety:no live broker arming, no credentials, no freshness or safety gate weakened"
+  ],
+  "limitations": [
+    "Icarus #485 remains a draft and unmerged solely because its own body requires actual PC capture/rendered-UI checks before restarting; that owner-side gate cannot be executed from CI, and the superseded merge-commit run still displays an old 516 ms vs 500 ms timing failure while the current head's engine-windows job passed.",
+    "Durability is proven across two consecutive 20-minute intervals plus both federation gates, not across a full day; the heartbeat relies on GitHub honoring same-repo workflow_dispatch from GITHUB_TOKEN and on the 6-hour job ceiling, with the 4x-daily schedule as restart insurance and cl-federation-watch as the external monitor.",
+    "The chain that produced the two proofs was started by the pre-#293 workflow; the queued #293 push run takes over when the active window ends, so the no-skip invariant is merged but has not yet completed its own window.",
+    "Engine #260 (auth hardening, companion to #485), #142/#209 (FR-1 code and repair, stacked drafts) and #141 (Atlas advisory draft) remain open behind their stated gates; #260 should land with or after the #485 PC verification.",
+    "No browser click-through of the #485 dashboard changes was performed here; the browser contract jobs passed, but the actual rendered-UI/PC capture remains the owner gate."
+  ],
+  "next_action": "Observe the first full heartbeat window and the queued #293 push run; then have the owner execute the #485 PC capture/rendered-UI gate before any restart or merge. Keep the research/auth drafts behind their documented gates.",
+  "completed_at_utc": "2026-12-03T02:30:00Z",
+  "result": "complete"
+}
