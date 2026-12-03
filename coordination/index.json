@@ -320,7 +320,9 @@
       "coordination_mode": "independent",
       "declared_paths": [
         "icarus_futures/risk.py",
-        "tests_engine/test_risk_numeric_adversarial.py"
+        "tests_engine/test_risk_numeric_adversarial.py",
+        "tools/data_sentinel.py",
+        "tests/test_dormant_feed_health.py"
       ],
       "declared_targets": [
         {
@@ -330,26 +332,35 @@
         {
           "path": "tests_engine/test_risk_numeric_adversarial.py",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/data_sentinel.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_dormant_feed_health.py",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#509@a375333c4bd4e78e2c2f38ff825ad29ca7ea044c",
-        "ci:47099662055",
-        "constraint:no-live-broker-arming",
-        "constraint:no-runtime-restart"
+        "pr:reppiks490/Icarus#509",
+        "constraint:no-provider-spend",
+        "constraint:no-live-broker-arming"
       ],
       "goal": "Trading-only offline verification and risk-governor numeric fail-closed hardening. Preserve running engine, Codex, main worktree and no live execution.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-03T11:51:27Z",
-      "latest_summary": "Published draft Icarus PR #509, exact head a375333c4bd4e78e2c2f38ff825ad29ca7ea044c, two files only. Main-equivalent local candidate 61 passed, RED 32 failures reproduced. Source blobs verified byte-for-byte. Exact-head CI and independent review pending; preserve no merge/restart/live arming. Separate RAM-dependent baseline regression batches 428 passed/8 skipped, 173 passed/8 platform skips, 233 passed/1 fail/1 skip (missing SDK). SDK installation then found PyArrow/NumPy ABI mismatch; isolated repair underway.",
-      "latest_type": "HANDOFF",
+      "last_event_at_utc": "2026-12-03T12:00:07Z",
+      "latest_summary": "Additional narrow Engine sentinel candidate fixes intentionally excluded Databento roots being mislabeled collection failures, while preserving old caches as STALE (not OK/live) and preserving spend guards. Existing cross-platform evidence path test repaired by POSIX serialization. 31 local tests passed; actual 54-entry canonical manifest replay changed 34 FAILING to 34 STALE, retained 20 OK, zero requests. Draft branch only; risk PR #509 remains under review.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "draft-pr-review",
+      "phase": "offline-sentinel-qualification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
         "icarus_futures/risk.py",
-        "tests_engine/test_risk_numeric_adversarial.py"
+        "tests_engine/test_risk_numeric_adversarial.py",
+        "tools/data_sentinel.py",
+        "tests/test_dormant_feed_health.py"
       ],
       "reserved_targets": [
         {
@@ -359,6 +370,14 @@
         {
           "path": "tests_engine/test_risk_numeric_adversarial.py",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/data_sentinel.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_dormant_feed_health.py",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "session_id": "chatgpt-20261203-trading-risk-numeric-qualification",
@@ -2333,7 +2352,7 @@
     "stale": 34,
     "terminal": 33
   },
-  "generated_at_utc": "2026-12-03T11:52:40.360978Z",
+  "generated_at_utc": "2026-12-03T12:00:53.814092Z",
   "owner_status": {
     "claude": {
       "active": false,
