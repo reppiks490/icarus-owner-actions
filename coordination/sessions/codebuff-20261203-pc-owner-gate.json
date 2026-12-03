@@ -3,10 +3,9 @@
   "session_id": "codebuff-20261203-pc-owner-gate",
   "actor": "Codebuff",
   "model_family": "codebuff",
-  "goal": "Verify Freebuff's connection to the owner's PC and execute the non-destructive PR #485 owner-PC checks without stopping, replacing, or restarting the running engine.",
-  "home_repo": "reppiks490/Icarus",
+  "goal": "Verify Freebuff's connection to the owner's PC and record the non-destructive PR #485 owner-PC checks from the owner-actions verification session, without stopping, replacing, or restarting the running engine.",
+  "home_repo": "reppiks490/icarus-owner-actions",
   "branch": "codebuff/pc-owner-gate",
-  "pr": 485,
   "started_at_utc": "2026-12-03T08:33:00Z",
   "stale_after_minutes": 180,
   "capabilities": [
