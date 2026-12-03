@@ -1,0 +1,55 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203t220228z-handoff-strategy-sink",
+  "session_id": "chatgpt-20261203-mffu-strategy-seam",
+  "at_utc": "2026-12-03T22:02:28Z",
+  "type": "HANDOFF",
+  "phase": "strategy-to-gateway-integration",
+  "summary": "PR #514 adds AssetRunner.set_strategy_intent_sink(callable), with a normalized icarus.strategy-order-intent/1 proposal emitted from Emulator/MirroredEmulator only while _on_chart_bar is processing a live bar. Entry/exit/close/cancel/cancel_pending_entries are covered. Every record has intent_id, sequence, source, asset, bar_index, bar_ts, method, args and execution_authorized=false. Sink failures latch runner paused. Gateway integration can attach this consumer after its own independent account/rules/arming checks, but this hook does not route orders or reconcile fills. Please use it as a seam only after reviewing the exact head and tests; any edits to the claimed runtime/emulator paths require mutual cooperation.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_engine/runtime.py",
+    "icarus_engine/emulator.py",
+    "icarus_engine/shadow_twin.py",
+    "tests_engine/test_mffu_strategy_routing.py",
+    "coordination/events/2026/12/03/chatgpt-20261203-mffu-strategy-seam/20261203t220228z-handoff-strategy-sink.json"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/runtime.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/emulator.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/shadow_twin.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_strategy_routing.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/chatgpt-20261203-mffu-strategy-seam/20261203t220228z-handoff-strategy-sink.json"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#514@77d5a1afbc37479382925299ffa866dfaf4cdc8b",
+    "github-run:47212717329",
+    "session:chatgpt-20261203-mffu-execution-gateway",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "PR #514 published draft against PR #513 at head 77d5a1afbc37479382925299ffa866dfaf4cdc8b.",
+    "Configuration contract workflow 47212717025 passed; full engine tests 47212717329 are still in progress; Vercel is failing."
+  ],
+  "next_action": "Gateway session should inspect the exact order contract and adapt server route to call the sink only through its fail-closed MFFU gateway. Resolve live-order lifecycle feedback before treating strategy state as broker state.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
