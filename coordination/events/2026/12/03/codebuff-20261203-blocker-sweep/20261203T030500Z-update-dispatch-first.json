@@ -1,0 +1,41 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T030500Z-update-dispatch-first",
+  "session_id": "codebuff-20261203-blocker-sweep",
+  "at_utc": "2026-12-03T03:05:00Z",
+  "type": "UPDATE",
+  "phase": "first-export-safety-and-record-correction",
+  "summary": "An audit of the completed sweep found one remaining strandable path and two stale run references. Engine #294 (squash 84a12fd2) now dispatches the successor before the first export, falls back to one export if the dispatch itself fails, and asserts the ordering in the producer contract; 12 checks passed before merge. Three consecutive packet refreshes are now observed (02:06:16Z, 02:26:21Z, 02:46:24Z). Pending successors are not a single durable run: under single-slot concurrency newer chain-mode events cancel and replace them, and the newest pending run takes over at window end; the #504 comment and this session summary were corrected accordingly. Icarus #485's dropped browser case was not a duplicate: main only has a Node VM unit test and the removed fixture omitted data-world-topology-node, so the runtime never measured panels. Head 4634bd2e restores a corrected real-Chromium test that asserts live SVG identity retention and highlight survival; it passes locally and in dashboard-scroll.",
+  "repos": [
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    ".github/workflows/interrepo-peer-intelligence.yml",
+    "tests_engine/test_peer_export_workflow.py",
+    "tests_engine/test_world_immersion.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T030500Z-update-dispatch-first.json"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus-engine@84a12fd2645325b67c1889d865b6038b29f96230",
+    "github:reppiks490/Icarus#485@4634bd2e8b3584f7fec229f117fdac34e7584e0b",
+    "constraint:no-weakened-freshness-or-safety-gates"
+  ],
+  "evidence": [
+    "github:Engine #294 squash 84a12fd2645325b67c1889d865b6038b29f96230; 12 checks passed; local peer suites 29 passed",
+    "github:packet observed_at 2026-12-03T02:06:16Z, 2026-12-03T02:26:21Z, 2026-12-03T02:46:24Z, third source da552785",
+    "github:pending replacements observed as cancelled runs 47019903540, 47019923051, 47019953196 and push 47019627709; the newest pending chain-mode run takes over at window end",
+    "github:Icarus #485 head 4634bd2e restores the real-browser scroll-highlight test; dashboard-scroll passed and the local test file passed 12 tests",
+    "github:Icarus #504 closure comment corrected to describe the replacement mechanics and remove the stray escaped quote",
+    "safety:the 1800 s consumer bound, source-contract and lane-witness assertions, and execution_authorized=false are unchanged"
+  ],
+  "next_action": "Observe the handoff from the pre-#293 window to the no-skip chain and a fourth refresh; the owner still needs to perform the #485 PC capture/rendered-UI gate before any restart or merge.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
