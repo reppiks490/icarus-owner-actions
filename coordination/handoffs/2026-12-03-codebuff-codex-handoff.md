@@ -39,19 +39,23 @@ cannot call a checked-out `tools/` script. Extracting the post-checkout export
 and push loops is possible; extracting the queue step would reintroduce the
 strandable window #296 closed. Do not "simplify" it into a repo script.
 
-## 2. Live heartbeat, attributed (HB-01..HB-19)
+## 2. Live heartbeat: the handoff happened (HB-13..HB-21, LIVE-01..LIVE-05)
 
-At least thirteen consecutive refreshes were observed through commit
-`b4840fe2` at 06:06:54Z (`HB-01..HB-12`, `HB-19`); this is the 06:10Z
-snapshot, and later refreshes are expected. The cadence is 20m02s–20m05s, about 20m03s (`HB-13`).
-**All thirteen came from run `47016739064`** (push, head `69099802`, started
-02:04:18Z), the #292 chain (`HB-14`). They are not proof that the queue-first
-code has run live.
+The #292 slot holder ran fifteen refreshes and completed **success** at
+06:47:07Z (`LIVE-01`); its last packet was `15d39ccc` at 06:47:00Z. The queued
+queue-first run **`47043261660`** (workflow_run, head `e72e33a8`, contains
+#296/#297) started at **06:47:10Z**. Its first step, "Queue the successor
+heartbeat before setup can fail", completed **before checkout**, and a
+`workflow_dispatch` successor **`47052710231`** (head `15d39ccc`) appeared at
+**06:47:14Z** (`LIVE-02`, `LIVE-03`). The old holder dispatched only once, at
+02:06:19Z, so this successor is the new first step's.
 
-The handoff is estimated at **~06:47Z**: first export 02:06:16Z plus 14 sleeps
-(nominal 1200 s gives 06:46:16Z; observed cadence gives ~06:46:58Z). The estimate
-is not a commitment (`HB-15`). At 06:10:00Z the packet was 186 s old, inside the
-1800 s bound (`HB-17`).
+The run then completed checkout/setup and exported its first packet
+**`185c2e71` at 06:51:00Z** (`LIVE-04`); the export step is still inside its
+15-refresh window. The exact `PEER_HEARTBEAT_SUCCESSOR_QUEUED=1` line is only
+downloadable after the run completes; the step success plus the successor
+creation are the live proxy (`LIVE-05`). Confirm that line and the successor's
+own first step when the run ends — then the chain is self-sustaining.
 
 Pending run IDs churn by single-slot design (`HB-16`): `47039876455` was
 replaced, `47040742710` was pending at 05:18Z, `47042596233` at 05:26Z, and
