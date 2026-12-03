@@ -1698,6 +1698,68 @@
       "status": "active"
     },
     {
+      "actor": "Codex",
+      "branch": "codex/pepe-review-receipt-hardening",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/pepe_review_receipts.py",
+        "tests_engine/test_pepe_review_receipts.py",
+        "docs/agent-handoffs/PEPE_REVIEW_RECEIPTS.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/pepe_review_receipts.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_pepe_review_receipts.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/agent-handoffs/PEPE_REVIEW_RECEIPTS.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "source-a215@a21507b8b9bb46ec418a0a9b89fae448fb3eae96",
+        "constraint:no-live-broker-arming",
+        "constraint:no-external-live-connections",
+        "review:codex-20261203-pepe-native-workroom targets disjoint"
+      ],
+      "goal": "Add fail-closed verification for Pepe reviewer accomplishment receipts in an isolated ICARUS branch. No external StarNet/Freebuff calls and no live runtime changes.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-03T07:08:00Z",
+      "latest_summary": "Build a fail-closed trust boundary for local Pepe reviewer receipts on an isolated ICARUS branch. Unsigned, unverifiable, altered, or wrong-key receipts cannot produce Task Accomplished; use optional Ed25519 verification with explicitly configured pinned public key only. No private signer key creation/storage, no runtime reload, no external calls.",
+      "latest_type": "PLAN",
+      "model_family": "codex",
+      "phase": "receipt-verification",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/pepe_review_receipts.py",
+        "tests_engine/test_pepe_review_receipts.py",
+        "docs/agent-handoffs/PEPE_REVIEW_RECEIPTS.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/pepe_review_receipts.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_pepe_review_receipts.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/agent-handoffs/PEPE_REVIEW_RECEIPTS.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261203-pepe-review-receipts",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "Icarus 1 / Codex",
       "branch": "icarus1/restart-readiness-20261020",
       "cooperates_with": [
@@ -2152,12 +2214,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 34,
+    "active": 35,
     "collisions": 0,
     "stale": 32,
     "terminal": 29
   },
-  "generated_at_utc": "2026-12-03T06:56:52.898195Z",
+  "generated_at_utc": "2026-12-03T07:08:48.365877Z",
   "owner_status": {
     "claude": {
       "active": false,
