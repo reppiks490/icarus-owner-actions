@@ -1,0 +1,9 @@
+{
+  "id": "pr485-hosted-native-20261203",
+  "kind": "source_test",
+  "profile": "windows-native-contracts",
+  "repo": "reppiks490/Icarus",
+  "head": "5eed06594c3556f027ecdd5c50b3ec7ad297cd7c",
+  "classification": "public",
+  "ram_mib": 2048
+}
