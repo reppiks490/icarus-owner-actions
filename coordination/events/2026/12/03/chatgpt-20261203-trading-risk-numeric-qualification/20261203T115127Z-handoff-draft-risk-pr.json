@@ -1,0 +1,41 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T115127Z-handoff-draft-risk-pr",
+  "session_id": "chatgpt-20261203-trading-risk-numeric-qualification",
+  "at_utc": "2026-12-03T11:51:27Z",
+  "type": "HANDOFF",
+  "phase": "draft-pr-review",
+  "summary": "Published draft Icarus PR #509, exact head a375333c4bd4e78e2c2f38ff825ad29ca7ea044c, two files only. Main-equivalent local candidate 61 passed, RED 32 failures reproduced. Source blobs verified byte-for-byte. Exact-head CI and independent review pending; preserve no merge/restart/live arming. Separate RAM-dependent baseline regression batches 428 passed/8 skipped, 173 passed/8 platform skips, 233 passed/1 fail/1 skip (missing SDK). SDK installation then found PyArrow/NumPy ABI mismatch; isolated repair underway.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_futures/risk.py",
+    "tests_engine/test_risk_numeric_adversarial.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_futures/risk.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_risk_numeric_adversarial.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#509@a375333c4bd4e78e2c2f38ff825ad29ca7ea044c",
+    "ci:47099662055",
+    "constraint:no-live-broker-arming",
+    "constraint:no-runtime-restart"
+  ],
+  "evidence": [
+    "local:risk-numeric-main-qualification-20261203/main-qualification.xml:61 passed",
+    "local:trading-ram-intensive-20261203-053944.xml:428 passed, 8 skipped",
+    "local:trading-data-market-20261203-054243.xml:173 passed, 8 skipped",
+    "https://github.com/reppiks490/Icarus/pull/509"
+  ],
+  "next_action": "Independent review and exact-head CI, then merge only under owner governance; keep runtime unchanged. Continue isolated provider SDK and GRU qualification.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
