@@ -1,0 +1,42 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T090600Z-update-audit1-corrections",
+  "session_id": "codebuff-20261203-pc-owner-gate",
+  "at_utc": "2026-12-03T09:06:00Z",
+  "type": "UPDATE",
+  "phase": "pc-evidence-audit1",
+  "summary": "First audit corrections applied. The candidate .venv was rebuilt on Python 3.10.11 to match the active runtime and now includes pytest 9.2.0, so the exact checklist command reproduces 2 passed, 1 skipped with no external PYTHONPATH. The handoff now states that only checks not requiring the owner token or restart were completed, separates the CLI connect timeout from the direct 401, records the intro-only render rather than claiming dashboard verification, adds the local screenshot path, and makes the unresolved symlink decision and hidden-token capture command explicit. The engine stayed live and no restart/apply was performed.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "coordination/handoffs/2026-12-03-pr485-pc-evidence.md",
+    "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T090600Z-update-audit1-corrections.json"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/2026-12-03-pr485-pc-evidence.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T090600Z-update-audit1-corrections.json"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c",
+    "constraint:owner-token-not-available",
+    "constraint:restart-requires-owner-approval",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "local:candidate .venv rebuilt with Python 3.10.11; pytest 9.2.0; exact checklist pytest command 2 passed, 1 skipped (unprivileged Windows symlink at test_provider_corpus.py:191)",
+    "local:handoff narrowed to checks that do not require token/restart; CLI TimeoutError separated from direct /api/workspace-runtime 401; intro-only render stated; local screenshot path recorded",
+    "local:engine PID 14132 remained on 8791 with ok=true warm=true 35 assets; no stop, restart, apply, bridge, phone pairing or #485 code change",
+    "github:session and evidence published on owner-actions; owner token and restart window remain the only unblock actions"
+  ],
+  "next_action": "Owner must supply the dashboard token locally for captured_live_main_nq, decide the symlink skip explicitly, and approve the restart window before apply/launch and post-launch rendered checks.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

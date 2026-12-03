@@ -1,136 +1,146 @@
 # PR #485 owner-PC verification evidence — 2026-12-03
 
-Session: `codebuff-20261203-pc-owner-gate` (Codebuff). Written
-2026-12-03T08:55Z. Candidate: `reppiks490/Icarus#485`, branch
-`codex/icarus-cloud-readiness-20261026`, head
-**`5eed06594c3556f027ecdd5c50b3ec7ad297cd7c`**.
+Session: `codebuff-20261203-pc-owner-gate` (Codebuff). Candidate:
+`reppiks490/Icarus#485`, head
+**`5eed06594c3556f027ecdd5c50b3ec7ad297cd7c`**. Procedure:
+[`2026-12-03-pr485-owner-checklist.md`](2026-12-03-pr485-owner-checklist.md).
 
-**Verdict: Freebuff reached the PC and completed the non-destructive checks.
-The gate is not signed off.** The live NQ capture needs the running dashboard
-token, and the apply/launch steps need an owner-approved restart window. The
-engine was **not** stopped, replaced, or restarted. `execution_authorized=false`
-and live broker arming remains disabled.
+**Verdict:** Freebuff reached the PC and completed every check that does not
+require the owner token or a restart. **The gate is not signed off.** The live
+NQ capture needs the running dashboard token, and apply/launch need an
+owner-approved restart window. The engine was not stopped, replaced, or
+restarted. `execution_authorized=false`; live broker arming remains disabled.
 
-## Connection and host inventory
+## Host and candidate
 
-- Host `NQMoney_Machine`, user `tripl`; local filesystem, Git and loopback HTTP
-  all worked from Freebuff.
-- Running engine: `source-a215`, PID `14132`, `127.0.0.1:8791`, started
-  2026-12-03 01:35 local. `/healthz` returned `ok=true`, `warm=true`, 35 assets
-  at 08:55Z. It remained the only engine on 8791.
-- Active checkout `C:\Users\tripl\Icarus-as-is`: detached HEAD `8929c966`,
-  clean. It was not reset, cleaned, stashed, pulled into, or detached by this
-  session.
-- Candidate worktree created at the checklist path
-  `C:\Users\tripl\Icarus-cloud-5eed06594c35`, detached at `5eed0659`, clean.
-  Candidate `.venv` created by `scripts/start-as-is.sh --setup --help`;
-  setup exited `0`; interpreter is Python 3.13.17 (project requires >=3.10).
-- The Desktop browser panel did not attach (it reported that it was not
-  rendered). Local headless Chromium reached the same live pages, so this is a
-  panel-attachment limitation, not a PC or loopback failure.
-
-## Current Main NQ values (live, unauthenticated read)
-
-`GET /api/inputs/NQ` returned the current Main NQ record:
-
-| Field | Observed |
+| Item | Observed |
 |---|---|
-| asset / session / preset | `NQ` / `rth` / `NQ-20m-ultracoded` |
-| chart type | `heikin_ashi` |
-| timeframe | `5` |
-| fill source / security source | `chart` / `chart` |
-| quantity | `4` contracts |
-| `use_session` | `true` |
+| Host / user | `NQMoney_Machine` / `tripl`; filesystem, Git and loopback worked |
+| Running engine | `source-a215`, PID `14132`, `127.0.0.1:8791`, started 01:35 local |
+| Health at 08:55Z | `ok=true`, `warm=true`, 35 assets; the only engine on 8791 |
+| Active checkout | `C:\Users\tripl\Icarus-as-is`, detached `8929c966`, clean, untouched |
+| Candidate worktree | `C:\Users\tripl\Icarus-cloud-5eed06594c35`, detached `5eed0659`, clean |
+| Candidate runtime | `.venv` Python **3.10.11** (matches the active runtime), pytest 9.2.0 |
 
-This is the actual current chart (5-minute), not the 20-minute preset name.
-The owner should confirm it is the intended Main NQ setup before any restart.
+`scripts/start-as-is.sh --setup --help` completed with exit `0`. The candidate
+`.venv` was then rebuilt on the active Python 3.10 interpreter so the restart
+environment matches the runtime and the exact checklist commands are
+reproducible.
 
 ## Native Windows contracts
 
-Run with the candidate worktree and the candidate `.venv` interpreter:
+Exact command, run from the candidate worktree with its `.venv`:
 
-```text
-tests_engine/test_windows_background.py::test_real_background_child_has_no_console_window
-tests_engine/test_bridge_background.py::BridgeBackgroundTests::test_real_windows_tunnel_children_have_no_console
-tests_engine/test_provider_corpus.py::test_windows_regular_file_and_final_reparse_point
+```bash
+./.venv/Scripts/python.exe -m pytest -q -rs -p no:cacheprovider \
+  tests_engine/test_windows_background.py::test_real_background_child_has_no_console_window \
+  tests_engine/test_bridge_background.py::BridgeBackgroundTests::test_real_windows_tunnel_children_have_no_console \
+  tests_engine/test_provider_corpus.py::test_windows_regular_file_and_final_reparse_point
 ```
 
 Observed: **2 passed, 1 skipped**, exit `0`.
 
 | Contract | Result | Evidence |
 |---|---|---|
-| background child has no console window | **PASS** | candidate run, `..s` |
-| bridge tunnel children have no console | **PASS** | candidate run, `..s` |
+| background child has no console window | **PASS** | candidate run |
+| bridge tunnel children have no console | **PASS** | candidate run |
 | regular file and final reparse point | **SKIP** | `Runner cannot create an unprivileged Windows file symlink` (`test_provider_corpus.py:191`) |
 
-The skip is **not** a pass. It is the same unprivileged-symlink limitation the
-checklist says must be recorded; this host cannot create the test symlink
-without elevation. A hosted pass cannot replace it.
+The skip is **not** a pass. It remains an unresolved gate: enable the Windows
+symlink privilege/Developer Mode and rerun, or have the owner explicitly accept
+the recorded skip. The native contracts alone do not sign off #485.
 
-## Capture is currently invalid
+## Current Main NQ values (live public read)
 
-`C:\Users\tripl\Icarus\current-nq-restart-capture.json` exists but is not usable:
+`GET /api/inputs/NQ` returned:
 
-- `schema_version`: `icarus-current-nq-capture-v1`
+| Field | Observed |
+|---|---|
+| asset / session / preset | `NQ` / `rth` / `NQ-20m-ultracoded` |
+| chart type | `heikin_ashi` |
+| timeframe | `5` |
+| fill / security source | `chart` / `chart` |
+| quantity | `4` contracts |
+| `use_session` | `true` |
+
+The preset name says 20 minutes, but the actual chart is 5 minutes. The owner
+should confirm this is the intended Main NQ setup before applying restart
+defaults.
+
+## Capture state
+
+`C:\Users\tripl\Icarus\current-nq-restart-capture.json` is unusable:
+
 - `baseline.basis`: **`saved_main_nq_resolution`**
 - `prepared_at_ns`: `1793160761297017100` = **2026-10-28T04:12:41Z**
 - `execution_authorized`: `false`
 
-The engine was live when this file was inspected, so the checklist says reject
-this basis and diagnose. The file predates this session by five weeks and its
-`overview` is absent; it must not be used for apply or sign-off.
+The engine was live when this was inspected, so the checklist requires
+rejecting this basis. The file predates this session and has no usable overview.
 
-A fresh authenticated capture was attempted with the former placeholder token.
-The capture endpoint correctly rejected it:
+Two distinct failures occurred when trying to replace it:
 
-- `GET /api/workspace-runtime` with `Bearer icarus` → **HTTP 401**
-  `{"detail": "authentication required"}`.
-- No fresh capture file was written by the failed attempt (the CLI also hit a
-  transient connect timeout while the old server was busy; no fallback was
-  accepted).
+1. The CLI `--prepare` attempt ended in `TimeoutError` during its initial
+   connect probe while the old server was busy; it did not reach the capture
+   endpoint and wrote no file.
+2. A direct `GET /api/workspace-runtime` with the former placeholder token
+   returned **HTTP 401** `{"detail": "authentication required"}`.
 
-**The running dashboard token is not available to this process and was not
-read from the launcher's memory, environment, registry, browser storage, or
-logs.** It must be supplied by the owner through a local secret file or entered
-in a hidden local prompt. Do not paste it into chat, this repository, or a log.
+The owner dashboard token is not available to this process. It was **not** read
+from launcher memory, environment, registry, browser storage, or logs. The
+token must be entered locally; do not put it in chat, a commit, or a log.
 
-## Rendered baseline of the running PC
+Owner-only hidden-token capture (Git Bash; writes a separate file):
+
+```bash
+cd /c/Users/tripl/Icarus-cloud-5eed06594c35
+read -r -s -p 'Running dashboard token: ' ICARUS_CAPTURE_TOKEN; printf '\n'
+export ICARUS_CAPTURE_TOKEN
+./.venv/Scripts/python.exe -m icarus_engine.restart_defaults \
+  --root 'C:/Users/tripl/Icarus' --prepare \
+  --capture-output 'C:/Users/tripl/Icarus/current-nq-restart-capture-pc.json' \
+  --port 8791
+unset ICARUS_CAPTURE_TOKEN
+```
+
+Require `status=PREPARED`, `basis=captured_live_main_nq`, a 64-hex
+`baseline_sha256`, and the expected overview. Do not apply a saved-settings
+capture while the engine is live.
+
+## Rendered PC baseline
 
 Read-only headless Chromium at 1440x1000 against the live engine:
 
-- `GET /` → **200**, title `DIVINE PROVIDENCE: THE HEART OF ICARUS`.
-- The first paint is the cinematic intro (`SKIP INTRO`); four chart canvases
-  and 24 controls are present behind it.
-- `innerWidth == scrollWidth == 1440` — no horizontal overflow.
-- Two console errors, both expected **401** resource errors because the page was
-  rendered without the owner token.
-- The page is readable and renders; API-backed values cannot be judged without
-  authentication.
-- `GET /dashboards/connections` → **200**.
-- `GET /status/public` → **401** without a token.
-- `GET /dashboards/cc1` exceeded an 8-second curl timeout while the engine was
-  busy. This is the old `source-a215` behavior the candidate's bounded/cached
-  workspace reads are intended to address; it is **not** candidate evidence.
+- `/` returned **200**; the cinematic intro rendered.
+- Four chart canvases and 24 controls exist behind the intro, but the dashboard
+  content itself was **not** visually verified without the owner token.
+- `innerWidth == scrollWidth == 1440`; no horizontal overflow.
+- Two console errors, both expected **401** resource errors without a token.
+- `/dashboards/connections` returned **200**.
+- `/status/public` returned **401** unauthenticated.
+- `/dashboards/cc1` exceeded an 8-second curl timeout while the old engine was
+  busy. This is old `source-a215` behavior, not candidate evidence.
 
-Because #485 is not running, these are baseline observations only. They do not
-satisfy the post-launch rendered-UI table and are not a readiness certificate.
+Local, uncommitted screenshot: `C:\tmp\live-main-pw.png` (downscaled copy
+`C:\Users\tripl\AppData\Local\Temp\live-main-small.jpg`). The Desktop browser
+panel did not attach; headless Chromium was used for the same local pages, so
+this is a panel limitation, not a loopback failure.
 
-## Remaining owner-gated steps
+This is a baseline only. It does not satisfy the post-launch rendered-UI table
+and is not a readiness certificate.
 
-1. **Live capture** — owner supplies the dashboard token locally (or runs the
-   hidden-token capture command). Re-run `restart_defaults --prepare` and require
-   `status=PREPARED`, `basis=captured_live_main_nq`, a 64-hex
-   `baseline_sha256`, and the overview matching the intended Main NQ.
-2. **Restart window** — explicit owner approval. Stop the owning launcher with
-   Ctrl+C once, confirm 8791 is free, back up `C:\Users\tripl\Icarus`, then apply
-   and verify the capture with the candidate interpreter.
-3. **Candidate launch and rendered checks** — launch the paper candidate, require
-   warm health with the launched assets, then check Main, `/status/public`,
-   CC1-CC4 and Connections over HTTP and in the PC browser, including freshness,
-   scroll-highlight and workspace isolation.
-4. Only then complete the checklist sign-off and consider un-drafting #485.
-   Do not merge it before every line is observed.
+## Remaining gate
 
-The three native contracts are not enough by themselves, and a skip is not a
-pass. The engine remains live, no bridge or phone pairing was started, no live
-arming was touched, and #485 remains a draft.
+1. Owner supplies the running dashboard token locally and obtains
+   `captured_live_main_nq` for the current values above.
+2. Resolve the symlink contract explicitly: enable the privilege and rerun, or
+   record an owner-accepted skip.
+3. Explicitly approve the restart window. Follow checklist steps 6–14: stop the
+   owning launcher once, confirm 8791 is free, back up `C:\Users\tripl\Icarus`,
+   apply, verify, launch the candidate, and check warm health.
+4. Render Main, `/status/public`, CC1–CC4 and Connections on the PC and record
+   freshness, scroll-highlight and workspace isolation. Only then sign off and
+   consider un-drafting #485.
+
+No bridge, phone pairing, live arming, apply, restart, or #485 code change was
+performed. The engine remains live.
