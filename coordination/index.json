@@ -314,6 +314,46 @@
       "status": "active"
     },
     {
+      "actor": "ChatGPT",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "coordination/handoffs/2026-12-03-native-deployment-readiness.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "coordination/handoffs/2026-12-03-native-deployment-readiness.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
+      "dependencies": [
+        "constraint:full-restart-held",
+        "constraint:live-broker-arming-disabled"
+      ],
+      "goal": "Preserve verified native recovery evidence and identify remaining deployment gates without altering the production engine or Codebuff work.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-03T05:56:51Z",
+      "latest_summary": "Document isolated native runtime, dependency overlay, current resource blockers and phone-route evidence. No runtime restart, repository code change, workflow dispatch or overlap with Codebuff.",
+      "latest_type": "PLAN",
+      "model_family": "gpt-6.2",
+      "phase": "deployment-readiness-handoff",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "coordination/handoffs/2026-12-03-native-deployment-readiness.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "coordination/handoffs/2026-12-03-native-deployment-readiness.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
+      "session_id": "chatgpt-20261203-native-deployment-readiness",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "Codebuff",
       "branch": "codebuff/peer-heartbeat-20261203",
       "cooperates_with": [],
@@ -2071,12 +2111,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 33,
+    "active": 34,
     "collisions": 0,
     "stale": 32,
     "terminal": 28
   },
-  "generated_at_utc": "2026-12-03T05:55:02.743054Z",
+  "generated_at_utc": "2026-12-03T05:57:52.704146Z",
   "owner_status": {
     "claude": {
       "active": false,
