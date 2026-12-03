@@ -1,0 +1,28 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T155729Z-heartbeat-worker-feed-audit",
+  "session_id": "codex-20261203-starnet-env-export-test",
+  "at_utc": "2026-12-03T15:57:29Z",
+  "type": "HEARTBEAT",
+  "phase": "worker-feed-source-audit",
+  "summary": "Source audit confirms Workroom explicitly reports no authenticated worker queue or StarNet run feed; role cards are static and no achievements show without authenticated independent-review receipts. Its only fetch is GET /api/starnet-layout; GET /api/agent is recipe/paste-pack data, not running-agent telemetry. No FreeBuff-specific tool/connector is exposed in this session. Saved full campus file remains unchanged at 81,860 bytes with SHA-256 d81fc1d77b78529b60b6af5c16b8cebb92b607c55dfd03b07816fb99f18a59f2.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "tests_engine/test_starnet_layout.py"
+  ],
+  "dependencies": [
+    "candidate-head:bcc7c48e61ba8f53224bbc1f5a8f6d946bd6a8d8",
+    "authentic-worker-event-provider-required",
+    "live-runtime-remains-untouched"
+  ],
+  "evidence": [
+    "icarus_engine/pepe-workroom-ui.js:activity-truth-copy-and-layout-only-fetch",
+    "icarus_engine/server.py:GET-/api/agent-is-recipes-only",
+    "C:\\Users\\tripl\\ICARUS ARSENAL\\ICARUS-VERIFICATION-20261202\\starnet-live-panel-20261203\\omega-ascension.starnet-build.json:81860-bytes"
+  ],
+  "next_action": "Implement authenticated worker-event integration only when a verified FreeBuff or Icarus run-event source is accessible; configure full campus export durably within an authorized launch path; run browser scroll acceptance when free RAM reaches at least 4096 MiB.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
