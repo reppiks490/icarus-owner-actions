@@ -12,8 +12,7 @@
   ],
   "paths": [
     "icarus_engine/intelligence-command.css",
-    "icarus_engine/intelligence-command.html",
-    "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md"
+    "icarus_engine/intelligence-command.html"
   ],
   "targets": [
     {
@@ -23,10 +22,6 @@
     {
       "repo": "reppiks490/Icarus",
       "path": "icarus_engine/intelligence-command.html"
-    },
-    {
-      "repo": "reppiks490/icarus-owner-actions",
-      "path": "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md"
     },
     {
       "repo": "reppiks490/icarus-owner-actions",
