@@ -359,7 +359,7 @@
       "coordination_mode": "independent",
       "declared_paths": [
         "coordination/handoffs/2026-12-03-pr485-pc-evidence.md",
-        "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T090600Z-update-audit1-corrections.json"
+        "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T091300Z-update-audit2-evidence.json"
       ],
       "declared_targets": [
         {
@@ -367,7 +367,7 @@
           "repo": "reppiks490/icarus-owner-actions"
         },
         {
-          "path": "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T090600Z-update-audit1-corrections.json",
+          "path": "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T091300Z-update-audit2-evidence.json",
           "repo": "reppiks490/icarus-owner-actions"
         }
       ],
@@ -379,16 +379,16 @@
       ],
       "goal": "Verify Freebuff's connection to the owner's PC and record the non-destructive PR #485 owner-PC checks from the owner-actions verification session, without stopping, replacing, or restarting the running engine.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-03T09:06:00Z",
-      "latest_summary": "First audit corrections applied. The candidate .venv was rebuilt on Python 3.10.11 to match the active runtime and now includes pytest 9.2.0, so the exact checklist command reproduces 2 passed, 1 skipped with no external PYTHONPATH. The handoff now states that only checks not requiring the owner token or restart were completed, separates the CLI connect timeout from the direct 401, records the intro-only render rather than claiming dashboard verification, adds the local screenshot path, and makes the unresolved symlink decision and hidden-token capture command explicit. The engine stayed live and no restart/apply was performed.",
+      "last_event_at_utc": "2026-12-03T09:13:00Z",
+      "latest_summary": "Second audit corrections applied. A fresh CLI retry with the placeholder token now returns HTTP 401 in four seconds and writes no capture, so authentication is confirmed as the blocker; the earlier TimeoutError is recorded as failing before a capture without claiming its exact stage. The handoff uses one distinct capture path and matching apply/verify commands, links the restart procedure instead of duplicating it, and annotates the earlier WAITING record as superseded. The unresolved symlink skip and the token, restart, and symlink owner decisions are explicit. The engine stayed live with no stop, apply, restart, bridge, pairing, or #485 change.",
       "latest_type": "UPDATE",
       "model_family": "codebuff",
-      "phase": "pc-evidence-audit1",
+      "phase": "pc-evidence-audit2",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
         "coordination/handoffs/2026-12-03-pr485-pc-evidence.md",
-        "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T090600Z-update-audit1-corrections.json"
+        "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T091300Z-update-audit2-evidence.json"
       ],
       "reserved_targets": [
         {
@@ -396,7 +396,7 @@
           "repo": "reppiks490/icarus-owner-actions"
         },
         {
-          "path": "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T090600Z-update-audit1-corrections.json",
+          "path": "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T091300Z-update-audit2-evidence.json",
           "repo": "reppiks490/icarus-owner-actions"
         }
       ],
@@ -2287,7 +2287,7 @@
     "stale": 33,
     "terminal": 32
   },
-  "generated_at_utc": "2026-12-03T09:07:11.430069Z",
+  "generated_at_utc": "2026-12-03T09:11:54.969527Z",
   "owner_status": {
     "claude": {
       "active": false,
