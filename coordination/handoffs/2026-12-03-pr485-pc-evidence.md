@@ -1,5 +1,7 @@
 # PR #485 owner-PC verification evidence — 2026-12-03
 
+Canonical source: this handoff. Event records are chronological history.
+
 Session: `codebuff-20261203-pc-owner-gate` (Codebuff). Candidate:
 `reppiks490/Icarus#485`, head
 **`5eed06594c3556f027ecdd5c50b3ec7ad297cd7c`**. Procedure:
@@ -27,9 +29,10 @@ replaced, or restarted. `execution_authorized=false`; live arming remains off.
 
 `scripts/start-as-is.sh --setup --help` exited `0`. The candidate `.venv` was
 then rebuilt with the active Python 3.10 interpreter so the exact checklist
-commands are reproducible. The Desktop browser panel did not attach; headless
-Chromium reached the same local pages, so this is a panel limitation, not a
-loopback failure.
+commands are reproducible. The setup was rerun after the rebuild (exit `0`) and
+the exact contracts passed again. The Desktop browser panel did not attach;
+headless Chromium reached the same local pages, so this is a panel limitation,
+not a loopback failure.
 
 ## Native Windows contracts
 
@@ -66,7 +69,9 @@ the owner should confirm this is the intended Main NQ setup.
 `C:\Users\tripl\Icarus\current-nq-restart-capture.json` is unusable:
 `baseline.basis=saved_main_nq_resolution`, prepared **2026-10-28T04:12:41Z**,
 `execution_authorized=false`. The engine was live when inspected, so the
-checklist requires rejecting this basis.
+checklist requires rejecting this basis. **Checklist steps 8 and 14 still name
+that stale canonical file; replace their `CAPTURE` path with
+`current-nq-restart-capture-pc.json` (the commands below do).**
 
 Observed failure facts:
 
