@@ -62,19 +62,18 @@ replaced, `47040742710` was pending at 05:18Z, `47042596233` at 05:26Z, and
 `47043261660` at 05:31Z. The newest pending run wins. Do not anchor on an ID,
 and do not dispatch duplicates to "unstick" one.
 
-What still needs live proof after ~06:47Z (`HB-18`):
+What remains (`HB-18`, `LIVE-05`):
 
-1. The first run on the queue-first version exports its first packet.
-2. Its first step queues the successor before checkout. `gh workflow run` prints
-   no run ID; the step log says `PEER_HEARTBEAT_SUCCESSOR_QUEUED=1`, and the
-   successor appears as a `workflow_dispatch` run created after the handoff.
-3. The export step runs (`PEER_HEARTBEAT_REFRESH=<n>` lines, no dispatch-failure
-   message). `DISPATCHED=1` is written to `$GITHUB_ENV`, **not printed**.
-4. The successor takes over and starts its own 20-minute cadence.
-5. To exercise the failure path, do **not** induce it in this repository while
-   the chain is live: the step dispatches `--ref main` into the same global
-   concurrency group, so a failing test can replace the real pending successor.
-   Use a fork or a renamed copy with its own concurrency group.
+1. The exact `PEER_HEARTBEAT_SUCCESSOR_QUEUED=1` line in the first step log,
+   downloadable only after run `47043261660` completes its 15-refresh window.
+   The step's success and the 06:47:14Z successor are the live proof already
+   observed; do not claim the line itself was seen.
+2. The successor `47052710231` starts when that run ends and dispatches its own
+   successor. Until then, do not call the whole chain recursively proven.
+3. The export path is running (`PEER_HEARTBEAT_REFRESH` lines; `DISPATCHED` is in
+   `$GITHUB_ENV`, not printed). A dispatch-retry failure has not been induced and
+   must not be induced in this repository while live: the step dispatches
+   `--ref main` into the same concurrency group. Use a fork.
 
 To find the current state instead of guessing IDs:
 

@@ -219,10 +219,10 @@
     },
     {
       "claim_id": "HB-16",
-      "statement": "Pending run IDs churn by single-slot design: 47039876455 was replaced, 47040742710 pending at 05:18Z, 47042596233 at 05:26Z, 47043261660 at 05:31Z. Newest pending wins; do not anchor on an ID.",
+      "statement": "Pending run IDs churn by single-slot design: 47039876455 replaced, 47040742710 at 05:18Z, 47042596233 at 05:26Z, 47043261660 at 05:31Z (which became the queue-first run at 06:47:10Z), and its successor 47052710231 created at 06:47:14Z. Newest pending wins; do not anchor on an ID.",
       "repo": "reppiks490/Icarus-engine",
       "ref": "concurrency group interrepo-peer-intelligence; cancel-in-progress=false",
-      "observed_at": "2026-12-03T05:41:00Z",
+      "observed_at": "2026-12-03T06:55:00Z",
       "source": "github",
       "snapshot": true
     },
@@ -237,10 +237,10 @@
     },
     {
       "claim_id": "HB-18",
-      "statement": "Merged queue-first behavior is still live-unverified: the first post-~06:47Z run must export, print PEER_HEARTBEAT_SUCCESSOR_QUEUED=1, queue a workflow_dispatch successor before checkout, and run its export path (PEER_HEARTBEAT_REFRESH lines; DISPATCHED is in GITHUB_ENV, not printed).",
+      "statement": "Queue-first behavior is verified live for dispatch and first export: the first step completed before checkout, the successor 47052710231 was created at 06:47:14Z, and 185c2e71 exported at 06:51:00Z. Still pending: the exact PEER_HEARTBEAT_SUCCESSOR_QUEUED=1 log line (withheld until run 47043261660 completes) and the successor starting and dispatching its own.",
       "repo": "reppiks490/Icarus-engine",
-      "ref": "workflow first step; GATE-07; run 47016739064 still in progress",
-      "observed_at": "2026-12-03T05:43:13Z",
+      "ref": "LIVE-02..LIVE-05; run 47043261660 logs pending completion",
+      "observed_at": "2026-12-03T06:55:00Z",
       "source": "github",
       "snapshot": true
     },
@@ -498,7 +498,7 @@
     },
     {
       "claim_id": "LIVE-04",
-      "statement": "The queue-first run exported its first packet 185c2e71 at 06:51:00Z (observed_at 06:50:59Z), with all checkout/setup steps completed and the 15-refresh export step in progress; the packet was 74 s old at 06:52:14Z.",
+      "statement": "The queue-first run exported its first packet 185c2e71 at 06:51:00Z (observed_at 06:50:59Z), with all checkout/setup steps completed and the 15-refresh export step in progress; the packet was 75 s old at 06:52:14Z.",
       "repo": "reppiks490/Icarus-engine",
       "ref": "commit 185c2e71; run 47043261660",
       "observed_at": "2026-12-03T06:52:14Z",
