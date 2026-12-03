@@ -1,0 +1,39 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T071800Z-claim-orbital-command-design",
+  "session_id": "codebuff-20261203-orbital-command-design",
+  "at_utc": "2026-12-03T07:18:00Z",
+  "type": "CLAIM",
+  "phase": "local-design-verified",
+  "summary": "The command console keeps its DOM and JavaScript contract but gets a new visual system: void/cyan/amber orbital deck with a scan sweep, star grid, orbit dial, telemetry rail, hex section indices, beveled instrument panels, a custom checkbox and a sticky mobile section rail. Local Chromium review at desktop and phone widths shows no console errors, no horizontal overflow, all controls visible, and the empty status toast hidden. This claim is published before push and PR so the shared UI path is reserved rather than silently overwritten.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/intelligence-command.css",
+    "icarus_engine/intelligence-command.html"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/intelligence-command.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/intelligence-command.html"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-execution-authority",
+    "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c owner-gated, not modified"
+  ],
+  "evidence": [
+    "local:all HTML ids and form names unchanged versus 463f5d31; intelligence-command.js unchanged; 0 inline styles; CSS braces 139/139 balanced",
+    "local:Chromium renders at 1440/1100/390/320; 0 console errors; scrollWidth equals innerWidth at 320 and 390; mobile nav computed sticky at top 0; custom checkbox toggles",
+    "local:only the CSS and HTML files are modified; preview and screenshot scaffolding was removed before commit"
+  ],
+  "next_action": "Push codebuff/orbital-command-design, open a PR that states the DOM/JS contract is unchanged, run its hosted checks, and merge only on exact-head success. Leave #485 untouched.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
