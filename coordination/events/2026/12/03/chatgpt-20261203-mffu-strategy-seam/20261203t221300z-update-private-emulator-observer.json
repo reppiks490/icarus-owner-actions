@@ -1,0 +1,54 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203t221300z-update-private-emulator-observer",
+  "session_id": "chatgpt-20261203-mffu-strategy-seam",
+  "at_utc": "2026-12-03T22:13:00Z",
+  "type": "UPDATE",
+  "phase": "exact-head-regression-repair",
+  "summary": "Exact-head CI on PR #514 found the existing MirroredEmulator mutator-inventory assertion rejects a new public setter. Renamed the observer setter to a private API on Emulator and MirroredEmulator, updated AssetRunner and tests; new exact-head CI is now running.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_engine/emulator.py",
+    "icarus_engine/shadow_twin.py",
+    "icarus_engine/runtime.py",
+    "tests_engine/test_mffu_strategy_routing.py",
+    "coordination/events/2026/12/03/chatgpt-20261203-mffu-strategy-seam/20261203t221300z-update-private-emulator-observer.json"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/emulator.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/shadow_twin.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/runtime.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_strategy_routing.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/chatgpt-20261203-mffu-strategy-seam/20261203t221300z-update-private-emulator-observer.json"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#514@f805e85122f61788c120b104c9dc43dd33615c87",
+    "github-run:47214869238",
+    "github-run:47214870478"
+  ],
+  "evidence": [
+    "Prior exact-head tests run 47212717329 failed only tests_engine/test_shadow_twin.py::test_unmatched_closed_episodes_are_counted_and_mutator_inventory_is_explicit because set_intent_observer changed the public mutator inventory.",
+    "Private rename is pushed; new exact-head run 47214869238 and config-job run 47214870478 are in progress."
+  ],
+  "next_action": "Inspect new exact-head Linux/Windows results; fix any failures without altering live-execution boundaries.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
