@@ -33,3 +33,18 @@ jobs:
         shell: bash
         run: |
           python -c 'import json,os,platform; print(json.dumps(dict(head_sha=os.environ["GITHUB_SHA"],run_id=os.environ["GITHUB_RUN_ID"],runner_os=platform.system(),profile="router-unit",status="tests_passed",production_authorized=False)))'
+
+  windows-native-contracts:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout exact public dispatcher without credentials
+        shell: bash
+        run: |
+          git init .
+          git -c protocol.version=2 fetch --depth=1 https://github.com/reppiks490/icarus-owner-actions.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Execute fixed PR485 Windows contracts
+        shell: bash
+        run: python -B -m external_compute.run_native
