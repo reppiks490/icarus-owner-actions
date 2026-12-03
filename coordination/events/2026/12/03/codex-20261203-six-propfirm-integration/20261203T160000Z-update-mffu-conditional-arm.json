@@ -1,0 +1,38 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T160000Z-update-mffu-conditional-arm",
+  "session_id": "codex-20261203-six-propfirm-integration",
+  "at_utc": "2026-12-03T16:00:00Z",
+  "type": "UPDATE",
+  "phase": "mffu-native-bridge-and-account-policy",
+  "summary": "Owner reprioritized MFFU as the first of the six-firm effort and conditionally authorized broker arming only after MFFU is fully integrated, accessible, and verified. Scope is narrowed to MFFU first: supported owner-device credential onboarding through MFFU's supported trading platform, fresh connection/account/position status, exact program-specific rules and size-aware risk controls, dashboard identity/status, and a fail-closed order path that cannot arm until all runtime/account/policy gates pass. Do not collect a friend's credentials in the owner's session or trade an account operated by a different person.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_engine/account_connections.py",
+    "icarus_engine/connections-ui.js",
+    "icarus_engine/propfirm-dashboard-status.js",
+    "icarus_engine/propfirm-rules.json",
+    "icarus_engine/server.py",
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "integration/mffu-ninjatrader-addon",
+    "docs/integrations/MFFU.md",
+    "coordination/owner_status.json"
+  ],
+  "dependencies": [
+    "external:friend-owned-MFFU-account-and-platform-credentials",
+    "external:platform-account-specific-current-rules",
+    "external:live-account-owner-explicit-arm-confirmation"
+  ],
+  "evidence": [
+    "Official MFFU help: NinjaTrader desktop login uses MFFU dashboard credentials and account type Simulation.",
+    "Official MFFU policy allows own-setting automated strategies subject to no HFT and no simulated-fill exploitation; live automated trading must comply with CME guidelines.",
+    "Official MFFU policy prohibits shared device use/account operation on behalf of another person (verified in prior source record).",
+    "Existing direct Tradovate REST connector supports read-only access only and uses a LIVE Tradovate API entitlement that does not fit standard MFFU simulated evaluation accounts."
+  ],
+  "next_action": "Inspect current backend and UI integration points; build a supported local NinjaTrader companion bridge and MFFU account-rule-aware connection state. Keep order submission inaccessible until exact MFFU account/program rules and runtime safety gates have been verified by a connected account.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
