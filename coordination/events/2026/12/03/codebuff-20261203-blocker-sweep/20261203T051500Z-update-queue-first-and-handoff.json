@@ -1,0 +1,50 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T051500Z-update-queue-first-and-handoff",
+  "session_id": "codebuff-20261203-blocker-sweep",
+  "at_utc": "2026-12-03T05:15:00Z",
+  "type": "UPDATE",
+  "phase": "queue-first-hardening-and-final-handoff",
+  "summary": "Two audit findings were fixed rather than documented around. Engine #296 (squash ee02ac13, 12 checks passed) moves the successor dispatch to the first job step, before checkout/setup/pip install, so a setup failure can no longer end a window with nothing queued; the export step still refreshes once and fails visibly if all three dispatch attempts fail. Its contract test now scopes the retry assertion to the queue step, because the old 'for attempt in 1 2 3' substring also matched the push loop's '1 2 3 4 5' and would not have failed if the retry were deleted; mutation-confirmed. Nine consecutive refreshes are now observed (02:06:16Z to 04:46:41Z); the correct handoff for the 15th export at +14 sleeps is ~06:47Z, not the previously stated 07:04Z, and the 04:26:38Z/04:46:41Z commits are added. Icarus #485 at 5eed0659 has 39 pass, 1 skip and only engine-windows pending; the hosted browser job passed after the DOM-churn geometry retry (745d5e97) and the workspace retryable busy-409 fix (5eed0659). The Codex handoff is published at coordination/handoffs/2026-12-03-codebuff-codex-handoff.md.",
+  "repos": [
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    ".github/workflows/interrepo-peer-intelligence.yml",
+    "tests_engine/test_peer_export_workflow.py",
+    "tests_engine/test_interrepo_bridge.py",
+    "tests_engine/test_world_immersion.py",
+    "tests_engine/browser_depth.cjs",
+    "tests_engine/test_workspace_dashboard_browser.py",
+    "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T050500Z-update-queue-first-and-handoff.json"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus-engine#296@c337444925728509e84bb73738b1d6b6e2ab9f0a",
+    "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c",
+    "constraint:no-weakened-freshness-or-safety-gates"
+  ],
+  "evidence": [
+    "github:Engine #296 merged ee02ac133b249220ddf2c39bb919b3e3baabf16f at 05:04:16Z after 12 passing checks; its queue step precedes uses: actions/checkout@v4 and uses gh workflow run --repo \"$GITHUB_REPOSITORY\"; local peer suites 29 passed; mutating the queue retry to one attempt fails the contract and restoring passes; yaml.safe_load confirms the step order",
+    "github:nine packet commits f99e2d2d 02:06:16Z, b033e7b7 02:26:21Z, 8c9f1e27 02:46:24Z, 725fcd3f 03:06:27Z, e0446bbb 03:26:30Z, f284079f 03:46:33Z, 79cd754e 04:06:35Z, 882c6d2e 04:26:38Z, b32fb256 04:46:41Z; observed_at 04:46:41Z and age 772 s at 04:59Z",
+    "github:the nine refreshes belong to run 47016739064 (head 69099802, #292 chain); first export 02:06:16Z plus 14 sleeps of 1200 s gives the ~06:47Z handoff; the merged workflow is now queued as run 47039876455 (head ee02ac13); it replaced 47028005627 by single-slot design and takes over at the ~06:47Z handoff",
+    "github:Icarus #485 head 5eed0659: 39 pass, 1 skipped, engine-windows pending; hosted browser job passed; 745d5e97 fixed the DOM-churn fixture that failed at 94440d1a; 5eed0659 fixed the busy-409 setup race (3/5 local failures before, 5/5 after)",
+    "local:Icarus test_world_immersion.py 12 passed with mutation evidence; two workspace cases 5/5 green; a full serial run's single failure was test_common_controls_csv_and_ledger_navigation_keep_identity (receipt None after the injected busy 409); it passed 2/2 in isolation and the hosted browser job passed",
+    "docs:coordination/handoffs/2026-12-03-codebuff-codex-handoff.md records the verified state, the owner PC gate, the four Engine draft gates and the exact reproduction commands",
+    "safety:execution_authorized=false, no live broker arming, no credentials or spend, 1800 s freshness and source/lane gates unchanged"
+  ],
+  "next_action": "Verify the ~06:47Z handoff on the new version (successor queued before checkout, DISPATCHED=1, successor cadence). The owner still must perform the #485 native Windows and PC capture/rendered-UI checks before any restart or merge; the four Engine drafts stay behind their gates.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
