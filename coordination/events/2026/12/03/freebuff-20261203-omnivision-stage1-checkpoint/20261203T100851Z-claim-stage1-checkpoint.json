@@ -1,0 +1,65 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T100851Z-claim-stage1-checkpoint",
+  "session_id": "freebuff-20261203-omnivision-stage1-checkpoint",
+  "at_utc": "2026-12-03T10:08:51Z",
+  "type": "CLAIM",
+  "phase": "omnivision-stage1-checkpoint",
+  "summary": "Claim the remaining repo-addressable Task 9 scope: add synthetic Stage 1 capability-profile tests, audit all 18 trust lanes and execution boundaries, run full local verification and the Python 3.10-3.13 matrix, record measured performance guard data, produce the Stage 1 audit/checkpoint, and update the control-plane status only to the verdict the evidence supports. No provider collection, code-path mutation for execution, merge, deployment, or execution-authority change.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "dependencies": [
+    "policy:live-execution-disabled",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "Task 9 requires docs/audits/2026-09-24-omnivision-v2-stage1-trust-substrate-audit.md and .icarus_loop/state.json.",
+    "Current branch head d7498c23; final-head run 47077508314 passed engine and engine-windows, overall red only on pre-existing mobile Expo drift.",
+    "Local Stage 1 focused suite previously passed 101 tests; full OMNIVISION suite 148.",
+    ".icarus_loop/state.json is absent in this worktree.",
+    "HANDOFF_STATE lists 'OMNIVISION Stage 1 audit/checkpoint after the plan-code reconciliation' as an open proof obligation."
+  ],
+  "next_action": "Publish the claim, add the capability-profile audit test, run local and matrix verification, then write the checkpoint and verdict.",
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/audits/2026-09-24-omnivision-v2-stage1-trust-substrate-audit.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".icarus_loop/state.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_omnivision_stage1_capability_profiles.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus-control-plane/GAP_AND_GOAL_REGISTRY.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus-control-plane/GAP_AND_GOAL_REGISTRY.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus-control-plane/HANDOFF_STATE.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus-control-plane/INTEGRATION_MANIFEST.json"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/sessions/freebuff-20261203-omnivision-stage1-checkpoint.json"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/freebuff-20261203-omnivision-stage1-checkpoint"
+    }
+  ]
+}
