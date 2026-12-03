@@ -1,0 +1,52 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T150000Z-update-topstep-first",
+  "session_id": "codex-20261203-six-propfirm-integration",
+  "at_utc": "2026-12-03T15:00:00Z",
+  "type": "UPDATE",
+  "phase": "topstep-first-credential-and-verified-readback",
+  "summary": "Owner reprioritized the integration to Topstep first. Implement the in-panel ProjectX API key, Topstep platform username and account selector; make credential storage usable through machine-user protected encryption; verify only read-only account discovery; project verified firm/status into the main dashboard. Preserve overall six-firm scope, fail-closed policy, and no live order authority.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "dependencies": [
+    "policy:live-execution-disabled",
+    "constraint:no-live-broker-arming",
+    "external:existing-TopstepX-API-entitlement",
+    "external:local-runtime-and-test-verification"
+  ],
+  "evidence": [
+    "Topstep connection code already contains fixed authentication and active account-search calls but UI disables the platform and owner credential entry is unavailable without an externally provisioned key.",
+    "Topstep account readback currently returns no dashboard-safe status projection; firm policy remains UNVERIFIED and new intents blocked."
+  ],
+  "next_action": "Implement Topstep-first in the isolated branch; add only sanitized verified account status to main dashboard and validate tests.",
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/account_connections.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/propfirm-dashboard-status.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_account_connections.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_command_center_routes.py"
+    }
+  ]
+}
