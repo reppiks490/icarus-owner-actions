@@ -1,0 +1,48 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203t214659z-plan-mffu-strategy-routing",
+  "session_id": "chatgpt-20261203-mffu-strategy-seam",
+  "at_utc": "2026-12-03T21:46:59Z",
+  "type": "PLAN",
+  "phase": "strategy-to-gateway-intent-boundary",
+  "summary": "Claim the unreserved ICARUS strategy/runtime seam: inspect PulseStrategy and runtime event flow, add an explicit bounded order-intent callback/interface that can later feed the separately claimed MFFU NinjaTrader gateway, and add focused paper-only regressions. No bridge/server/order-gateway files, live arming, or external order calls.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_engine/runtime.py",
+    "icarus_engine/strategy/pulse.py",
+    "tests_engine/test_mffu_strategy_routing.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/runtime.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/strategy/pulse.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_strategy_routing.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/chatgpt-20261203-mffu-strategy-seam/20261203t214659z-plan-mffu-strategy-routing.json"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#513",
+    "session:chatgpt-20261203-mffu-execution-gateway",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "Canonical latest coordination commit read: 7b9f129a40b1ebfcdceba0888bb27261b24565c0.",
+    "Active gateway session reserves MFFU bridge/server files; runtime.py and strategy/pulse.py are unreserved in its PLAN."
+  ],
+  "next_action": "Inspect the current strategy/emulator boundary and gateway contract expectations before code changes; preserve current paper execution.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
