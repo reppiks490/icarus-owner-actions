@@ -314,6 +314,33 @@
       "status": "active"
     },
     {
+      "actor": "ChatGPT",
+      "branch": "chatgpt/trading-risk-numeric-20261203",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "constraint:no-live-broker-arming",
+        "constraint:no-runtime-restart",
+        "constraint:no-provider-spend"
+      ],
+      "goal": "Trading-only offline verification and risk-governor numeric fail-closed hardening. Preserve running engine, Codex, main worktree and no live execution.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-03T11:48:02Z",
+      "latest_summary": "Trading-only offline verification and risk-governor numeric fail-closed hardening. Preserve running engine, Codex, main worktree and no live execution.",
+      "latest_type": "REGISTERED",
+      "model_family": "openai",
+      "phase": "registered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "chatgpt-20261203-trading-risk-numeric-qualification",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "Codebuff",
       "branch": "codebuff/peer-heartbeat-20261203",
       "cooperates_with": [],
@@ -1694,28 +1721,11 @@
       "model_family": "codex",
       "phase": "receipt-verification-sol-fixes",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/pepe_review_receipts.py",
-        "tests_engine/test_pepe_review_receipts.py",
-        "docs/agent-handoffs/PEPE_REVIEW_RECEIPTS.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/pepe_review_receipts.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_pepe_review_receipts.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/agent-handoffs/PEPE_REVIEW_RECEIPTS.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261203-pepe-review-receipts",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2293,12 +2303,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 36,
+    "active": 37,
     "collisions": 0,
-    "stale": 33,
+    "stale": 34,
     "terminal": 33
   },
-  "generated_at_utc": "2026-12-03T10:09:13.659884Z",
+  "generated_at_utc": "2026-12-03T11:48:30.372051Z",
   "owner_status": {
     "claude": {
       "active": false,
