@@ -2,7 +2,7 @@
   "schema_version": "icarus-coordination-summary-v2",
   "session_id": "codebuff-20261203-blocker-sweep",
   "status": "COMPLETE",
-  "at_utc": "2026-12-03T05:48:00Z",
+  "at_utc": "2026-12-03T06:20:00Z",
   "summary": "The federation blocker sweep is complete on its own terms. Engine peer freshness is self-sustaining: #292-#295 replaced the throttled cron with a chain-mode 20-minute heartbeat, #296 moved the successor dispatch ahead of every checkout/install step, and #297 made the ordering gates structural and mutation-checked. Twelve consecutive refreshes were observed through 05:46:51Z (20m02s-20m05s apart), with the packet 32 s old at 05:47:23Z; the series continues about every 20m03s. Icarus issue #504 and Engine issue #291 are closed. Icarus #485's conflicts were resolved without bypassing its owner PC gate, its dropped browser case was restored as a true regression, and two further test races were reproduced and fixed; its final hosted state at head 5eed0659 is 41 pass, 1 skip, 0 pending or failed, but it remains draft behind the owner's native Windows and PC capture/rendered-UI gate. Engine #137 merged; #173/#167 closed; four intentional drafts remain.",
   "evidence": [
     "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#GATE-01..GATE-08",
@@ -21,7 +21,7 @@
     "The heartbeat workflow remains ~200 lines of inline bash. The queue step runs before checkout, so it must stay inline; only the post-checkout export/push loops could be extracted. Deferred to avoid churn during a live window.",
     "Engine #260 (auth companion), #142/#209 (stacked FR-1) and #141 (Atlas advisory) remain open behind their stated gates; #260 predates the heartbeat change and needs a rebase plus a body correction."
   ],
-  "next_action": "After ~06:47Z, verify the queue-first run exports a first packet, queues its successor before checkout, proceeds with DISPATCHED=1, and starts its own cadence; the handoff now lists the exact gh run list/view commands and says not to induce a dispatch failure in-repo while live. Keep cl-federation-watch green. Then have the owner execute the #485 native Windows and PC capture/rendered-UI gate before any restart or merge. Keep the four Engine drafts behind their gates, and fetch the pending run ID rather than reusing the one named here.",
-  "completed_at_utc": "2026-12-03T05:48:00Z",
+  "next_action": "After ~06:47Z, verify the queue-first run exports a first packet, queues its successor before checkout, runs its export path (PEER_HEARTBEAT_REFRESH lines; DISPATCHED is not printed), and starts its own cadence; the handoff now lists the exact gh run list/view commands and says not to induce a dispatch failure in-repo while live. Keep cl-federation-watch green. Then have the owner execute the #485 native Windows and PC capture/rendered-UI gate before any restart or merge. Keep the four Engine drafts behind their gates, and fetch the pending run ID rather than reusing the one named here.",
+  "completed_at_utc": "2026-12-03T06:20:00Z",
   "result": "complete"
 }

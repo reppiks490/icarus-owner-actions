@@ -22,14 +22,11 @@ refetched before acting.
 
 ## 1. Engine peer-freshness heartbeat (GATE-01..GATE-08)
 
-| PR | What changed |
-|---|---|
-| #292 | Replaced the throttled cron with a 20-minute chain heartbeat: 15 refreshes, `HEARTBEAT_SECONDS=1200`, `timeout-minutes: 350`, same-repo `workflow_dispatch` successor. |
-| #293 | Every entry point (`workflow_run`, `push`, `schedule`, `workflow_dispatch`) is chain-mode; removed the job-level `workflow_run` skip that could occupy the queue without replacing itself. |
-| #294 | Dispatched the successor before the first export, with a one-export-then-fail fallback. |
-| #295 | Added three bounded retries with increasing backoff around the dispatch. |
-| #296 | Moved the dispatch to the **first job step**, before checkout/setup/pip install, using `--repo "$GITHUB_REPOSITORY"`; records `DISPATCHED` for the export step. |
-| #297 | Test-only: asserts the queue step is the **first** step, the `DISPATCHED` guard precedes the first export, and no job-level `if:` can skip the export job. |
+Merged `#292`–`#297`: a 20-minute chain heartbeat, every entry point chain-mode,
+the successor dispatched before the first export with three bounded retries, the
+dispatch moved to the **first job step** before checkout (`#296`), and structural
+ordering gates that fail if the queue step stops being first or the `DISPATCHED`
+guard moves after the export (`#297`).
 
 Merged SHAs, merge times and the 12 passing checks per PR: `GATE-01..GATE-06`.
 The three structural assertions are mutation-checked (`GATE-07`): a dummy setup
@@ -41,11 +38,6 @@ the first export each fail the contract; restoring passes. Local contract:
 cannot call a checked-out `tools/` script. Extracting the post-checkout export
 and push loops is possible; extracting the queue step would reintroduce the
 strandable window #296 closed. Do not "simplify" it into a repo script.
-
-```bash
-cd <engine-worktree>
-PYTHONPATH=. python -m pytest tests_engine/test_peer_export_workflow.py tests_engine/test_interrepo_bridge.py -q
-```
 
 ## 2. Live heartbeat, attributed (HB-01..HB-18)
 
@@ -115,14 +107,9 @@ Hosted state: **41 checks pass, 1 skipped, 0 pending or failed** (`PR485-08`),
 including `engine-windows`, both Windows contract jobs, `dashboard-scroll` and
 the browser job.
 
-The commit history is in the ledger (`PR485-02..PR485-07`). In order:
-`9c8d227e58` merged main `9b960cc0` and resolved the two conflicts;
-`3a24eebc` **dropped the obsolete duplicate** scroll-highlight case (it is a
-child of the merge, not the merge); `4634bd2e` restored real-browser coverage;
-`94440d1a` made it a true regression (removing `updateScrollFocus(true)` times
-out after 30 s; restoring gives 12 passed); `745d5e97` fixed the DOM-churn
-fixture; `5eed0659` fixed the retryable busy-409 setup race. Do not repeat the
-older claim that `3a24eebc` merged main.
+Commit history and parentage: `PR485-02..PR485-07` (`9c8d227e` is the merge;
+`3a24eebc` and `4634bd2e` are its children; then `94440d1a`, `745d5e97`,
+`5eed0659`). The ledger is the only place that lists them.
 
 **Remaining gate (`PR485-09`, owner-side):** the PR body requires executing the
 three native Windows contracts and the actual PC capture / rendered-UI checks
@@ -144,14 +131,11 @@ Closed/merged (`CLOSE-01..CLOSE-04`): Icarus issue #504 (peer freshness) at
 merged `a88ed025`; Engine #173/#167 closed as superseded coordination snapshots.
 These are issues, not pull requests; use `gh issue view` for #504/#291.
 
-Open drafts stay behind their gates (`DRAFT-01..DRAFT-04`):
-
-| PR | Gate |
-|---|---|
-| `Icarus-engine#260` | Auth hardening companion to #485; land with or after the #485 PC verification. Its body predates #292 and still claims the scheduled-only export contract is unchanged; rebase and correct that sentence before review. |
-| `Icarus-engine#142` | FR-1 code. The #137 gate is satisfied, but #209 is stacked on it, and it still needs the second leakage/null/cost/fill/ledger review. |
-| `Icarus-engine#209` | FR-1 repair; review was clear at `54edacb0`, but ambiguous unversioned explorer overlap and stale frozen historical snapshots remain explicitly blocked. |
-| `Icarus-engine#141` | Atlas advisory; prospective-evidence gate and owner-review-only handoff hashes. |
+Open drafts stay behind their gates (`DRAFT-01..DRAFT-04`). Per-PR head, base,
+checks, gate and blocker are in
+`coordination/handoffs/2026-12-03-engine-draft-triage.md`; do not force them.
+One body correction is worth making: #260 still says the scheduled-only export
+contract is unchanged, which predates #292.
 
 ## 5. Residual risk
 
@@ -171,31 +155,14 @@ Open drafts stay behind their gates (`DRAFT-01..DRAFT-04`):
   irreducible because of the pre-checkout queue step; the post-checkout loops
   are the realistic extraction target.
 
-## 6. Verification commands
+## 6. Verification
 
-```bash
-# Engine contract (expect 29 passed)
-cd <engine-worktree>
-PYTHONPATH=. python -m pytest tests_engine/test_peer_export_workflow.py tests_engine/test_interrepo_bridge.py -q
-
-# Optional: prove the ordering gates bite
-# insert a dummy step before the queue step, add "if: false" at four-space
-# indentation under the export job, or move the DISPATCHED guard after the
-# first export; each must fail the contract above.
-
-# World immersion + real-browser regression (expect 12 passed)
-cd <icarus-worktree>
-ICARUS_REQUIRE_WORKSPACE_BROWSER=1 python -m pytest tests_engine/test_world_immersion.py -q
-
-# Workspace admission race (expect 2 passed, repeatedly)
-ICARUS_REQUIRE_WORKSPACE_BROWSER=1 python -m pytest tests_engine/test_workspace_dashboard_browser.py -q \
-  -k "unrelated_config_completion or input_draft_conflict"
-
-# Coordination records
-cd <owner-actions-worktree>
-python -m coordination_fabric validate
-python -m coordination_fabric compile
-```
+Heartbeat discovery, step-log markers, failure modes and the mutation checks are
+in `Icarus-engine:docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md` (`DOC-01`), not
+repeated here. Locally reproduced evidence: Engine contract **29 passed**; world
+immersion **12 passed**; the two workspace admission cases **2/2**. Coordination
+records: `python -m coordination_fabric validate` (now also validates the
+evidence ledger and summary ranges).
 
 ## 7. Do not
 

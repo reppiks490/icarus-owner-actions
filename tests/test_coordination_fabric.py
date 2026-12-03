@@ -429,6 +429,61 @@ class CoordinationFabricContractTests(unittest.TestCase):
             # Compilation must remain deterministic at this scale.
             self.assertEqual(state, compile_state(root, now=now))
 
+    def test_evidence_ledger_validates_ids_fields_and_summary_ranges(self):
+        _, _, _, validate_tree = self._api()
+
+        def claim(cid):
+            return {
+                "claim_id": cid,
+                "statement": f"claim {cid}",
+                "repo": "reppiks490/Icarus-engine",
+                "ref": "abc123",
+                "observed_at": "2026-12-03T05:00:00Z",
+                "source": "github",
+                "snapshot": False,
+            }
+
+        def summary(evidence):
+            return {
+                "schema_version": "icarus-coordination-summary-v2",
+                "session_id": "chat-a",
+                "status": "COMPLETE",
+                "at_utc": "2026-12-03T05:10:00Z",
+                "completed_at_utc": "2026-12-03T05:10:00Z",
+                "result": "complete",
+                "evidence": evidence,
+            }
+
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            _session(root, "chat-a")
+            _write(root, "coordination/summaries/chat-a.json", summary([
+                "ledger:coordination/evidence/ledger.json#GATE-01..GATE-02",
+                "ledger:coordination/evidence/ledger.json#DOC-01",
+            ]))
+            _write(root, "coordination/evidence/ledger.json", {
+                "schema_version": "icarus-evidence-ledger-v1",
+                "claims": [claim("GATE-01"), claim("GATE-02"), claim("DOC-01")],
+            })
+            tree = validate_tree(root)
+            self.assertEqual(sorted(tree["evidence"]), ["DOC-01", "GATE-01", "GATE-02"])
+
+            # A range with a missing claim must fail.
+            _write(root, "coordination/summaries/chat-a.json", summary([
+                "ledger:coordination/evidence/ledger.json#GATE-01..GATE-03",
+            ]))
+            with self.assertRaisesRegex(ValueError, "unknown claim: GATE-03"):
+                validate_tree(root)
+
+            # Duplicate IDs must fail, even across files.
+            _write(root, "coordination/summaries/chat-a.json", summary([]))
+            _write(root, "coordination/evidence/other.json", {
+                "schema_version": "icarus-evidence-ledger-v1",
+                "claims": [claim("GATE-01")],
+            })
+            with self.assertRaisesRegex(ValueError, "duplicate claim_id: GATE-01"):
+                validate_tree(root)
+
 
 if __name__ == "__main__":
     unittest.main()

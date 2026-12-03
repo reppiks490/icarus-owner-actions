@@ -2,7 +2,7 @@
   "schema_version": "icarus-evidence-ledger-v1",
   "ledger_id": "codebuff-20261203-blocker-sweep",
   "session_id": "codebuff-20261203-blocker-sweep",
-  "generated_at": "2026-12-03T05:52:00Z",
+  "generated_at": "2026-12-03T06:20:00Z",
   "semantics": {
     "role": "Canonical current-state evidence index. The handoff and summary reference claim IDs instead of restating evidence, so a correction happens once.",
     "event_history": "Files under coordination/events/ are immutable point-in-time history. This ledger is the current index and may be regenerated; events are never rewritten to match it.",
@@ -195,7 +195,7 @@
       "statement": "Twelve observed refreshes through 05:46:51Z; cadence 20m02s-20m05s, about 20m03s; the count is not terminal.",
       "repo": "reppiks490/Icarus-engine",
       "ref": "HB-01..HB-12 deltas",
-      "observed_at": "2026-12-03T05:43:13Z",
+      "observed_at": "2026-12-03T05:48:00Z",
       "source": "github",
       "snapshot": true
     },
@@ -381,7 +381,7 @@
     },
     {
       "claim_id": "DRAFT-02",
-      "statement": "#142 is OPEN/draft at dfb18e96; the original #137 gate is satisfied, but it is stacked behind #209 and still needs the second leakage/null/cost/fill/ledger review.",
+      "statement": "#142 is OPEN/draft at dfb18e96; the original #137 gate is satisfied, but #209 is stacked on it and it still needs the second leakage/null/cost/fill/ledger review.",
       "repo": "reppiks490/Icarus-engine",
       "ref": "PR#142 head dfb18e96; updated 2026-10-11T19:19:53Z",
       "observed_at": "2026-12-03T05:41:00Z",
@@ -419,7 +419,7 @@
       "claim_id": "SAFE-02",
       "statement": "The consumer's 1800 s peer-packet bound is unchanged and enforced in Icarus main icarus_engine/brain_sync.py (contract max_age_seconds must equal 1800; age > 1800 raises stale).",
       "repo": "reppiks490/Icarus",
-      "ref": "icarus_engine/brain_sync.py lines 743, 1511, 2279 on main",
+      "ref": "icarus_engine/brain_sync.py lines 743, 878, 1511, 2288, 2298 on main",
       "observed_at": "2026-12-03T05:41:00Z",
       "source": "github",
       "snapshot": false
@@ -437,10 +437,10 @@
       "claim_id": "DOC-01",
       "statement": "Engine docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md is the operational reference (PR #298): chain semantics, the inline-before-checkout queue-step constraint, exact verification commands, failure modes and recovery, the structural gates and their mutations, and the do-not list. Coordination records hold status and evidence IDs, not duplicated mechanics.",
       "repo": "reppiks490/Icarus-engine",
-      "ref": "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md; PR#298 head 1835cb45",
+      "ref": "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md; PR#298 open at head 1835cb45 (not yet on main)",
       "observed_at": "2026-12-03T05:55:00Z",
       "source": "github",
-      "snapshot": false
+      "snapshot": true
     }
   ],
   "verification_note": "Merge SHAs/states, check counts, packet commits/flags, #485 head/checks/commit parents, issue states, draft heads/bodies and the 1800 s bound were re-read via gh/API in this pass. Code behavior descriptions come from the merged PR bodies/events and were not re-diffed here."
