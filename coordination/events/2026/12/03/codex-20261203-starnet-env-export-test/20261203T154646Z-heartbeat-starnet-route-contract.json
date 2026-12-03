@@ -1,0 +1,28 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T154646Z-heartbeat-starnet-route-contract",
+  "session_id": "codex-20261203-starnet-env-export-test",
+  "at_utc": "2026-12-03 15:46:46 UTC",
+  "type": "HEARTBEAT",
+  "phase": "test-gap-qualification",
+  "summary": "Configured StarNet export is now covered through the isolated native GET route: generated temporary export returned 19 rooms, 851 props, 630 belts, SAVED_EXPORT_NOT_LIVE, exact SHA-256, and no path/private fields. Full layout module passed (6 tests); independent Sol review said ship. The actual saved campus export separately parsed to the same counts/hash. This remains candidate-only; the original 8791 dashboard is not wired or deployed.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "tests_engine/test_starnet_layout.py"
+  ],
+  "dependencies": [
+    "candidate-head:78d1368995afef338585552b4f77f761bde0c55b",
+    "live-runtime-remains-untouched"
+  ],
+  "evidence": [
+    "C:\\Users\\tripl\\ICARUS ARSENAL\\ICARUS-VERIFICATION-20261202\\starnet-live-panel-20261203\\configured-route-contract-test-codex.log",
+    "C:\\Users\\tripl\\ICARUS ARSENAL\\ICARUS-VERIFICATION-20261202\\starnet-live-panel-20261203\\starnet-layout-module-codex.log",
+    "actual-sanitized-export-sha256:d81fc1d77b78529b60b6af5c16b8cebb92b607c55dfd03b07816fb99f18a59f2",
+    "independent-review:sol_review_native_starnet_export:ship"
+  ],
+  "next_action": "Continue read-only inspection of candidate startup source selection and authentic worker-event providers; implement only a safe persistent configuration in the isolated candidate, preserving no-restart/no-deploy boundaries.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
