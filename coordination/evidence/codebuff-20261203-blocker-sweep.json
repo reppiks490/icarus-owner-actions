@@ -2,7 +2,7 @@
   "schema_version": "icarus-evidence-ledger-v1",
   "ledger_id": "codebuff-20261203-blocker-sweep",
   "session_id": "codebuff-20261203-blocker-sweep",
-  "generated_at": "2026-12-03T06:42:00Z",
+  "generated_at": "2026-12-03T06:53:00Z",
   "semantics": {
     "role": "Canonical current-state evidence index. The handoff and summary reference claim IDs instead of restating evidence, so a correction happens once.",
     "event_history": "Files under coordination/events/ are immutable point-in-time history. This ledger is the current index and may be regenerated; events are never rewritten to match it.",
@@ -192,18 +192,18 @@
     },
     {
       "claim_id": "HB-13",
-      "statement": "At least thirteen observed refreshes through 06:06:54Z; cadence 20m02s-20m05s, about 20m03s; the count is not terminal.",
+      "statement": "Fifteen refreshes came from the #292 chain through 06:47:00Z; cadence 20m02s-20m05s, about 20m03s. The chain then handed off (LIVE-01..LIVE-05).",
       "repo": "reppiks490/Icarus-engine",
-      "ref": "HB-01..HB-12, HB-19 deltas",
-      "observed_at": "2026-12-03T06:10:00Z",
+      "ref": "HB-01..HB-12, HB-19..HB-21 deltas",
+      "observed_at": "2026-12-03T06:48:00Z",
       "source": "github",
       "snapshot": true
     },
     {
       "claim_id": "HB-14",
-      "statement": "All thirteen observed refreshes belong to run 47016739064 (push, head 69099802, started 02:04:18Z), the #292 chain; they are not proof that the queue-first code has run live.",
+      "statement": "All fifteen pre-handoff refreshes belong to run 47016739064 (push, head 69099802, started 02:04:18Z), the #292 chain; the sixteenth (185c2e71) is the queue-first run's first export (LIVE-04).",
       "repo": "reppiks490/Icarus-engine",
-      "ref": "run 47016739064; head 69099802; HB-01..HB-12, HB-19",
+      "ref": "run 47016739064; head 69099802; HB-01..HB-12, HB-19..HB-21; LIVE-04",
       "observed_at": "2026-12-03T05:41:00Z",
       "source": "github",
       "snapshot": false
@@ -450,6 +450,69 @@
       "observed_at": "2026-12-03T06:42:00Z",
       "source": "github",
       "snapshot": false
+    },
+    {
+      "claim_id": "HB-20",
+      "statement": "Observed packet refresh 14: 4a80e4d4 at 06:26:57Z, +20m03s, from the #292 slot holder. Snapshot.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json@4a80e4d4",
+      "observed_at": "2026-12-03T06:30:00Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "HB-21",
+      "statement": "Observed packet refresh 15: 15d39ccc at 06:47:00Z, +20m03s, the slot holder's last packet before it completed success at 06:47:07Z. Snapshot.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json@15d39ccc",
+      "observed_at": "2026-12-03T06:48:00Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "LIVE-01",
+      "statement": "The #292 slot holder 47016739064 completed success at 06:47:07Z after its fifteenth refresh (15d39ccc, 06:47:00Z), ending the old chain cleanly.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "run 47016739064 completed success 2026-12-03T06:47:07Z",
+      "observed_at": "2026-12-03T06:48:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "LIVE-02",
+      "statement": "The queued queue-first run 47043261660 (workflow_run, head e72e33a8, includes #296/#297) started at 06:47:10Z; its first step \"Queue the successor heartbeat before setup can fail\" completed success before any checkout.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "run 47043261660 job steps; started 2026-12-03T06:47:10Z",
+      "observed_at": "2026-12-03T06:48:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "LIVE-03",
+      "statement": "A workflow_dispatch successor 47052710231 (head 15d39ccc) was created at 06:47:14Z, four seconds after the run started and before checkout. The old holder dispatched only once, at 02:06:19Z (47017010929), so this successor is the new first step's dispatch. It is pending behind the running export.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "run 47052710231 event=workflow_dispatch head=15d39ccc created=06:47:14Z",
+      "observed_at": "2026-12-03T06:48:00Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "LIVE-04",
+      "statement": "The queue-first run exported its first packet 185c2e71 at 06:51:00Z (observed_at 06:50:59Z), with all checkout/setup steps completed and the 15-refresh export step in progress; the packet was 74 s old at 06:52:14Z.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "commit 185c2e71; run 47043261660",
+      "observed_at": "2026-12-03T06:52:14Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "LIVE-05",
+      "statement": "The exact PEER_HEARTBEAT_SUCCESSOR_QUEUED=1 line is withheld until run 47043261660 completes (its 15-refresh window is hours long). The live dispatch proof is the first-step success plus the 06:47:14Z successor; verify the line and the successor's own first step after completion.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "run 47043261660 logs pending completion",
+      "observed_at": "2026-12-03T06:52:30Z",
+      "source": "github",
+      "snapshot": true
     }
   ],
   "verification_note": "Merge SHAs/states, check counts, packet commits/flags, #485 head/checks/commit parents, issue states, draft heads/bodies and the 1800 s bound were re-read via gh/API in this pass. Code behavior descriptions come from the merged PR bodies/events and were not re-diffed here."

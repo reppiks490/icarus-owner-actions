@@ -2,26 +2,27 @@
   "schema_version": "icarus-coordination-summary-v2",
   "session_id": "codebuff-20261203-blocker-sweep",
   "status": "COMPLETE",
-  "at_utc": "2026-12-03T06:20:00Z",
-  "summary": "The federation blocker sweep is complete on its own terms. Engine peer freshness is self-sustaining: #292-#295 replaced the throttled cron with a chain-mode 20-minute heartbeat, #296 moved the successor dispatch ahead of every checkout/install step, and #297 made the ordering gates structural and mutation-checked. At least thirteen consecutive refreshes were observed through 06:06:54Z (20m02s-20m05s apart), with the packet 186 s old at 06:10:00Z; the series continues about every 20m03s. Icarus issue #504 and Engine issue #291 are closed. Icarus #485's conflicts were resolved without bypassing its owner PC gate, its dropped browser case was restored as a true regression, and two further test races were reproduced and fixed; its final hosted state at head 5eed0659 is 41 pass, 1 skip, 0 pending or failed, but it remains draft behind the owner's native Windows and PC capture/rendered-UI gate. Engine #137 merged; #173/#167 closed; four intentional drafts remain.",
+  "at_utc": "2026-12-03T06:55:00Z",
+  "summary": "The federation blocker sweep is complete on its own terms. Engine peer freshness is self-sustaining: #292-#295 replaced the throttled cron with a chain-mode 20-minute heartbeat, #296 moved the successor dispatch ahead of every checkout/install step, and #297 made the ordering gates structural and mutation-checked. Fifteen refreshes came from the #292 chain through 06:47:00Z; the queue-first run then took over: its first step dispatched the successor 47052710231 at 06:47:14Z before checkout, and it exported 185c2e71 at 06:51:00Z (74 s old at 06:52:14Z). Icarus issue #504 and Engine issue #291 are closed. Icarus #485's conflicts were resolved without bypassing its owner PC gate, its dropped browser case was restored as a true regression, and two further test races were reproduced and fixed; its final hosted state at head 5eed0659 is 41 pass, 1 skip, 0 pending or failed, but it remains draft behind the owner's native Windows and PC capture/rendered-UI gate. Engine #137 merged; #173/#167 closed; four intentional drafts remain.",
   "evidence": [
     "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#GATE-01..GATE-08",
-    "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#HB-01..HB-19",
+    "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#HB-01..HB-21",
     "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#PR485-01..PR485-10",
     "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#CLOSE-01..CLOSE-04",
     "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#DRAFT-01..DRAFT-04",
     "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#SAFE-01..SAFE-03",
-    "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#DOC-01"
+    "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#DOC-01",
+    "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#LIVE-01..LIVE-05"
   ],
   "limitations": [
-    "The merged queue-first heartbeat has not yet run live. The slot holder is the #292 chain, which ends ~06:47Z; the pending run is the first live exercise of #293-#297, and a real dispatch-retry failure has not been induced. The thirteen observed refreshes prove the 20-minute clock and packet freshness, not the new code paths.",
+    "The queue-first heartbeat has now run live: run 47043261660 started 06:47:10Z, completed its first step before checkout, dispatched 47052710231 at 06:47:14Z, and exported 185c2e71 at 06:51:00Z. The run is still inside its 15-refresh window, so the successor has not started; the exact PEER_HEARTBEAT_SUCCESSOR_QUEUED=1 line is only downloadable after the run completes, and a dispatch-retry failure has not been induced.",
     "Icarus #485 remains draft and unmerged solely because its body requires executing the three native Windows contracts plus actual PC capture/rendered-UI checks before restarting. That gate is owner-side and was not performed here; no claim is made that the rendered UI was seen.",
     "The workspace browser suite is timing-sensitive because it drives live polling. The busy-409 and geometry races were reproduced and fixed, but the long serial local run still showed one unrelated receipt-None failure once; it passed 2/2 in isolation and the hosted browser job passed, so CI is authoritative.",
     "test_access_control retains a 500 ms latency bound that was observed at 516 ms once on a superseded run; current heads pass and it was not loosened.",
     "The heartbeat workflow remains ~200 lines of inline bash. The queue step runs before checkout, so it must stay inline; only the post-checkout export/push loops could be extracted. Deferred to avoid churn during a live window.",
     "Engine #260 (auth companion), #142/#209 (stacked FR-1) and #141 (Atlas advisory) remain open behind their stated gates; #260 predates the heartbeat change and needs a rebase plus a body correction."
   ],
-  "next_action": "After ~06:47Z, verify the queue-first run exports a first packet, queues its successor before checkout, runs its export path (PEER_HEARTBEAT_REFRESH lines; DISPATCHED is not printed), and starts its own cadence; the handoff now lists the exact gh run list/view commands and says not to induce a dispatch failure in-repo while live. Keep cl-federation-watch green. Then have the owner execute the #485 native Windows and PC capture/rendered-UI gate before any restart or merge. Keep the four Engine drafts behind their gates, and fetch the pending run ID rather than reusing the one named here.",
-  "completed_at_utc": "2026-12-03T06:20:00Z",
+  "next_action": "Confirm run 47043261660 completes its 15-refresh cadence and that 47052710231 starts and dispatches its own successor; after completion, verify PEER_HEARTBEAT_SUCCESSOR_QUEUED=1 in the first step log. Then the owner must execute the #485 native Windows and PC capture/rendered-UI gate before any restart or merge. Keep the four Engine drafts behind their gates.",
+  "completed_at_utc": "2026-12-03T06:55:00Z",
   "result": "complete"
 }
