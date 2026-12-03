@@ -5,11 +5,14 @@ Session: `codebuff-20261203-pc-owner-gate` (Codebuff). Candidate:
 **`5eed06594c3556f027ecdd5c50b3ec7ad297cd7c`**. Procedure:
 [`2026-12-03-pr485-owner-checklist.md`](2026-12-03-pr485-owner-checklist.md).
 
-**Verdict:** Freebuff reached the PC and completed every check that does not
-require the owner token or a restart. **The gate is not signed off.** The live
-NQ capture needs the running dashboard token, and apply/launch need an
-owner-approved restart window. The engine was not stopped, replaced, or
-restarted. `execution_authorized=false`; live broker arming remains disabled.
+**Verdict:** Freebuff reached the PC and completed the checks that do not
+require the owner token or a restart. **The gate is not signed off.** Live
+capture needs the running dashboard token; apply/launch need an owner-approved
+restart window and a decision on the symlink skip. The engine was not stopped,
+replaced, or restarted. `execution_authorized=false`; live arming remains off.
+
+> The earlier `WAITING` event records the initial 3.13 setup and a broad
+> "completed checks" phrase; this handoff and the 09:06Z UPDATE supersede it.
 
 ## Host and candidate
 
@@ -20,16 +23,17 @@ restarted. `execution_authorized=false`; live broker arming remains disabled.
 | Health at 08:55Z | `ok=true`, `warm=true`, 35 assets; the only engine on 8791 |
 | Active checkout | `C:\Users\tripl\Icarus-as-is`, detached `8929c966`, clean, untouched |
 | Candidate worktree | `C:\Users\tripl\Icarus-cloud-5eed06594c35`, detached `5eed0659`, clean |
-| Candidate runtime | `.venv` Python **3.10.11** (matches the active runtime), pytest 9.2.0 |
+| Candidate runtime | `.venv` Python **3.10.11**, pytest 9.2.0 (rebuilt to match the runtime) |
 
-`scripts/start-as-is.sh --setup --help` completed with exit `0`. The candidate
-`.venv` was then rebuilt on the active Python 3.10 interpreter so the restart
-environment matches the runtime and the exact checklist commands are
-reproducible.
+`scripts/start-as-is.sh --setup --help` exited `0`. The candidate `.venv` was
+then rebuilt with the active Python 3.10 interpreter so the exact checklist
+commands are reproducible. The Desktop browser panel did not attach; headless
+Chromium reached the same local pages, so this is a panel limitation, not a
+loopback failure.
 
 ## Native Windows contracts
 
-Exact command, run from the candidate worktree with its `.venv`:
+Exact command from the candidate worktree:
 
 ```bash
 ./.venv/Scripts/python.exe -m pytest -q -rs -p no:cacheprovider \
@@ -38,7 +42,7 @@ Exact command, run from the candidate worktree with its `.venv`:
   tests_engine/test_provider_corpus.py::test_windows_regular_file_and_final_reparse_point
 ```
 
-Observed: **2 passed, 1 skipped**, exit `0`.
+Observed **2 passed, 1 skipped**, exit `0`.
 
 | Contract | Result | Evidence |
 |---|---|---|
@@ -46,51 +50,39 @@ Observed: **2 passed, 1 skipped**, exit `0`.
 | bridge tunnel children have no console | **PASS** | candidate run |
 | regular file and final reparse point | **SKIP** | `Runner cannot create an unprivileged Windows file symlink` (`test_provider_corpus.py:191`) |
 
-The skip is **not** a pass. It remains an unresolved gate: enable the Windows
-symlink privilege/Developer Mode and rerun, or have the owner explicitly accept
-the recorded skip. The native contracts alone do not sign off #485.
+A skip is not a pass. This remains unresolved until the owner enables the
+Windows symlink privilege/Developer Mode and reruns, or explicitly accepts the
+recorded skip.
 
-## Current Main NQ values (live public read)
+## Current Main NQ values
 
-`GET /api/inputs/NQ` returned:
-
-| Field | Observed |
-|---|---|
-| asset / session / preset | `NQ` / `rth` / `NQ-20m-ultracoded` |
-| chart type | `heikin_ashi` |
-| timeframe | `5` |
-| fill / security source | `chart` / `chart` |
-| quantity | `4` contracts |
-| `use_session` | `true` |
-
-The preset name says 20 minutes, but the actual chart is 5 minutes. The owner
-should confirm this is the intended Main NQ setup before applying restart
-defaults.
+`GET /api/inputs/NQ` returned `NQ` / `rth` / preset `NQ-20m-ultracoded`, chart
+`heikin_ashi`, timeframe **5**, fill/security `chart`/`chart`, quantity **4**,
+`use_session=true`. The preset name says 20 minutes but the actual chart is 5;
+the owner should confirm this is the intended Main NQ setup.
 
 ## Capture state
 
 `C:\Users\tripl\Icarus\current-nq-restart-capture.json` is unusable:
+`baseline.basis=saved_main_nq_resolution`, prepared **2026-10-28T04:12:41Z**,
+`execution_authorized=false`. The engine was live when inspected, so the
+checklist requires rejecting this basis.
 
-- `baseline.basis`: **`saved_main_nq_resolution`**
-- `prepared_at_ns`: `1793160761297017100` = **2026-10-28T04:12:41Z**
-- `execution_authorized`: `false`
+Observed failure facts:
 
-The engine was live when this was inspected, so the checklist requires
-rejecting this basis. The file predates this session and has no usable overview.
+- An earlier `--prepare` run exited `1` with `TimeoutError` and wrote no
+  capture. The exact request stage was not recorded; do not claim it reached
+  the endpoint.
+- A fresh `--prepare` retry with the placeholder token `icarus` returned
+  `HTTPError: HTTP Error 401: Unauthorized` after 4 seconds and wrote no file.
+  Authentication is the current blocker.
 
-Two distinct failures occurred when trying to replace it:
+The owner dashboard token is not available to this process and was **not** read
+from launcher memory, environment, registry, browser storage, or logs. Enter it
+locally; never put it in chat, a commit, or a log.
 
-1. The CLI `--prepare` attempt ended in `TimeoutError` during its initial
-   connect probe while the old server was busy; it did not reach the capture
-   endpoint and wrote no file.
-2. A direct `GET /api/workspace-runtime` with the former placeholder token
-   returned **HTTP 401** `{"detail": "authentication required"}`.
-
-The owner dashboard token is not available to this process. It was **not** read
-from launcher memory, environment, registry, browser storage, or logs. The
-token must be entered locally; do not put it in chat, a commit, or a log.
-
-Owner-only hidden-token capture (Git Bash; writes a separate file):
+Owner-only capture (Git Bash, hidden input; distinct path to avoid the stale
+file):
 
 ```bash
 cd /c/Users/tripl/Icarus-cloud-5eed06594c35
@@ -104,43 +96,41 @@ unset ICARUS_CAPTURE_TOKEN
 ```
 
 Require `status=PREPARED`, `basis=captured_live_main_nq`, a 64-hex
-`baseline_sha256`, and the expected overview. Do not apply a saved-settings
-capture while the engine is live.
+`baseline_sha256`, and the expected overview. After checklist steps 6–7 stop the
+launcher and back up the root, use the **same** path for apply and verify:
+
+```bash
+CAPTURE='C:/Users/tripl/Icarus/current-nq-restart-capture-pc.json'
+./.venv/Scripts/python.exe -m icarus_engine.restart_defaults \
+  --root 'C:/Users/tripl/Icarus' --capture-file "$CAPTURE" --apply
+./.venv/Scripts/python.exe -m icarus_engine.restart_defaults \
+  --root 'C:/Users/tripl/Icarus' --capture-file "$CAPTURE" --verify
+```
 
 ## Rendered PC baseline
 
 Read-only headless Chromium at 1440x1000 against the live engine:
 
-- `/` returned **200**; the cinematic intro rendered.
-- Four chart canvases and 24 controls exist behind the intro, but the dashboard
-  content itself was **not** visually verified without the owner token.
+- `/` returned **200** and the cinematic intro rendered.
+- Four canvases and 24 controls exist behind the intro; dashboard content was
+  **not** visually verified without the token.
 - `innerWidth == scrollWidth == 1440`; no horizontal overflow.
 - Two console errors, both expected **401** resource errors without a token.
-- `/dashboards/connections` returned **200**.
-- `/status/public` returned **401** unauthenticated.
-- `/dashboards/cc1` exceeded an 8-second curl timeout while the old engine was
-  busy. This is old `source-a215` behavior, not candidate evidence.
+- `/dashboards/connections` **200**; `/status/public` **401** unauthenticated;
+  `/dashboards/cc1` exceeded an 8-second curl timeout on the busy old engine.
+- Local uncommitted screenshot: `C:\tmp\live-main-pw.png`.
 
-Local, uncommitted screenshot: `C:\tmp\live-main-pw.png` (downscaled copy
-`C:\Users\tripl\AppData\Local\Temp\live-main-small.jpg`). The Desktop browser
-panel did not attach; headless Chromium was used for the same local pages, so
-this is a panel limitation, not a loopback failure.
+This is a baseline only, not candidate evidence and not a readiness certificate.
 
-This is a baseline only. It does not satisfy the post-launch rendered-UI table
-and is not a readiness certificate.
+## Remaining owner decisions
 
-## Remaining gate
+1. **Token:** supply it locally and obtain `captured_live_main_nq`.
+2. **Symlink:** enable the privilege and rerun, or explicitly accept the skip.
+3. **Restart:** approve the window, then follow checklist steps 6–14, launch the
+   candidate, require warm health, and render Main, `/status/public`, CC1–CC4
+   and Connections with freshness, scroll-highlight and workspace-isolation
+   checks.
+4. Only then sign off and consider un-drafting #485.
 
-1. Owner supplies the running dashboard token locally and obtains
-   `captured_live_main_nq` for the current values above.
-2. Resolve the symlink contract explicitly: enable the privilege and rerun, or
-   record an owner-accepted skip.
-3. Explicitly approve the restart window. Follow checklist steps 6–14: stop the
-   owning launcher once, confirm 8791 is free, back up `C:\Users\tripl\Icarus`,
-   apply, verify, launch the candidate, and check warm health.
-4. Render Main, `/status/public`, CC1–CC4 and Connections on the PC and record
-   freshness, scroll-highlight and workspace isolation. Only then sign off and
-   consider un-drafting #485.
-
-No bridge, phone pairing, live arming, apply, restart, or #485 code change was
+No bridge, phone pairing, live arming, apply, restart or #485 code change was
 performed. The engine remains live.
