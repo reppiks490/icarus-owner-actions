@@ -1,0 +1,52 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203t220159z-plan-mffu-strategy-routing",
+  "session_id": "chatgpt-20261203-mffu-strategy-seam",
+  "at_utc": "2026-12-03T22:01:59Z",
+  "type": "PLAN",
+  "phase": "strategy-to-gateway-intent-boundary",
+  "summary": "Claim the unreserved strategy/runtime seam to expose PulseStrategy's effective entry, bracket, close, cancel and pause-cancellation mutations to the MFFU gateway through an explicit proposal-only observer. Keep warm-up/replay excluded, execution_authorized=false, and default paper behavior unchanged.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_engine/runtime.py",
+    "icarus_engine/emulator.py",
+    "icarus_engine/shadow_twin.py",
+    "tests_engine/test_mffu_strategy_routing.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/runtime.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/emulator.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/shadow_twin.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_strategy_routing.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/chatgpt-20261203-mffu-strategy-seam/20261203t220159z-plan-mffu-strategy-routing.json"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#513",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "Read-only source inspection showed PulseStrategy writes through Emulator or MirroredEmulator and the runtime had no MFFU signal sink.",
+    "Gateway workstream's declared target files are bridge/server/tests; these runtime/emulator targets are separate."
+  ],
+  "next_action": "Implement the observer and focused tests, publish a handoff API contract to the gateway workstream, and continue exact-head CI/review.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
