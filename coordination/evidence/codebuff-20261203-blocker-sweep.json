@@ -1,0 +1,447 @@
+{
+  "schema_version": "icarus-evidence-ledger-v1",
+  "ledger_id": "codebuff-20261203-blocker-sweep",
+  "session_id": "codebuff-20261203-blocker-sweep",
+  "generated_at": "2026-12-03T05:52:00Z",
+  "semantics": {
+    "role": "Canonical current-state evidence index. The handoff and summary reference claim IDs instead of restating evidence, so a correction happens once.",
+    "event_history": "Files under coordination/events/ are immutable point-in-time history. This ledger is the current index and may be regenerated; events are never rewritten to match it.",
+    "snapshot": "snapshot=true means a point-in-time value that will drift (counts, ages, pending run IDs, estimates); refetch before acting. false means pinned by a SHA, merge, or closed-state record.",
+    "source": "github = authenticated gh/API read (including PR bodies); local = reproduced in a worktree."
+  },
+  "claims": [
+    {
+      "claim_id": "GATE-01",
+      "statement": "Engine #292 merged and replaced the throttled cron with a 20-minute chain heartbeat (15 refreshes, HEARTBEAT_SECONDS=1200, timeout-minutes 350, same-repo workflow_dispatch successor). 12 checks passed.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "PR#292 squash 690998024e41dc221830477a3dc2b51079a431c8 merged 2026-12-03T02:04:15Z",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "GATE-02",
+      "statement": "Engine #293 merged and made every entry point chain-mode, removing the job-level workflow_run skip that could occupy the queue without replacing itself. 12 checks passed.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "PR#293 squash ca6d51bdaf42eed153801aa381b5d52cad4612f2 merged 2026-12-03T02:25:51Z",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "GATE-03",
+      "statement": "Engine #294 merged and dispatched the successor before the first export, with a one-export-then-fail fallback. 12 checks passed.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "PR#294 squash 84a12fd2645325b67c1889d865b6038b29f96230 merged 2026-12-03T03:00:48Z",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "GATE-04",
+      "statement": "Engine #295 merged and added three bounded retries with increasing backoff around the successor dispatch. 12 checks passed.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "PR#295 squash d70f83ac45b637104c71050547b3dfb7a8b4fa53 merged 2026-12-03T03:20:09Z",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "GATE-05",
+      "statement": "Engine #296 merged and moved the successor dispatch to the first job step, before checkout/setup/pip install, using gh workflow run --repo $GITHUB_REPOSITORY; it records DISPATCHED for the export step and keeps the one-export-then-fail fallback. 12 checks passed.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "PR#296 squash ee02ac133b249220ddf2c39bb919b3e3baabf16f merged 2026-12-03T05:04:16Z",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "GATE-06",
+      "statement": "Engine #297 merged as a test-only change asserting the queue step is first, the DISPATCHED guard precedes the first refresh_packet 1, and no job-level if: can skip the export job. 12 checks passed.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "PR#297 squash 584c683e1ff67b40c59572130e00ab83f7133df1 merged 2026-12-03T05:24:24Z",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "GATE-07",
+      "statement": "Each structural ordering assertion is mutation-checked: a dummy setup step before the queue step, a job-level if: false, or the DISPATCHED guard after the first export each fails the contract; restoring passes.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "tests_engine/test_peer_export_workflow.py; mutations A/B/C; restore 29 passed",
+      "observed_at": "2026-12-03T05:20:00Z",
+      "source": "local",
+      "snapshot": false
+    },
+    {
+      "claim_id": "GATE-08",
+      "statement": "Local producer contract suites (test_peer_export_workflow.py + test_interrepo_bridge.py) pass 29 tests after restoring the workflow.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "PYTHONPATH=. python -m pytest tests_engine/test_peer_export_workflow.py tests_engine/test_interrepo_bridge.py -q",
+      "observed_at": "2026-12-03T05:20:00Z",
+      "source": "local",
+      "snapshot": false
+    },
+    {
+      "claim_id": "HB-01",
+      "statement": "First observed packet refresh: commit f99e2d2d at 02:06:16Z, the baseline for the chain.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json@f99e2d2d",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "HB-02",
+      "statement": "Observed packet refresh 2: b033e7b7 at 02:26:21Z, +20m05s.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json@b033e7b7",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "HB-03",
+      "statement": "Observed packet refresh 3: 8c9f1e27 at 02:46:24Z, +20m03s.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json@8c9f1e27",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "HB-04",
+      "statement": "Observed packet refresh 4: 725fcd3f at 03:06:27Z, +20m03s.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json@725fcd3f",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "HB-05",
+      "statement": "Observed packet refresh 5: e0446bbb at 03:26:30Z, +20m03s.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json@e0446bbb",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "HB-06",
+      "statement": "Observed packet refresh 6: f284079f at 03:46:33Z, +20m03s.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json@f284079f",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "HB-07",
+      "statement": "Observed packet refresh 7: 79cd754e at 04:06:35Z, +20m02s.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json@79cd754e",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "HB-08",
+      "statement": "Observed packet refresh 8: 882c6d2e at 04:26:38Z, +20m03s.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json@882c6d2e",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "HB-09",
+      "statement": "Observed packet refresh 9: b32fb256 at 04:46:41Z, +20m03s.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json@b32fb256",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "HB-10",
+      "statement": "Observed packet refresh 10: 252ef7bb at 05:06:45Z, +20m04s.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json@252ef7bb",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "HB-11",
+      "statement": "Observed packet refresh 11: 15cc7ae8 at 05:26:48Z, +20m03s. Snapshot; later refreshes are expected.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json@15cc7ae8",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "HB-12",
+      "statement": "Observed packet refresh 12: a33570c7 at 05:46:51Z, +20m03s. Snapshot; later refreshes are expected.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json@a33570c7",
+      "observed_at": "2026-12-03T05:47:23Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "HB-13",
+      "statement": "Twelve observed refreshes through 05:46:51Z; cadence 20m02s-20m05s, about 20m03s; the count is not terminal.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "HB-01..HB-12 deltas",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "HB-14",
+      "statement": "All twelve observed refreshes belong to run 47016739064 (push, head 69099802, started 02:04:18Z), the #292 chain; they are not proof that the queue-first code has run live.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "run 47016739064; head 69099802; HB-01..HB-12",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "HB-15",
+      "statement": "Handoff estimated at ~06:47Z: first export 02:06:16Z plus 14 sleeps (nominal 1200 s gives 06:46:16Z; observed cadence gives ~06:46:58Z). Not a commitment.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "run 47016739064; HB-01; 15 refreshes = 14 intervals",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "HB-16",
+      "statement": "Pending run IDs churn by single-slot design: 47039876455 was replaced, 47040742710 pending at 05:18Z, 47042596233 at 05:26Z, 47043261660 at 05:31Z. Newest pending wins; do not anchor on an ID.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "concurrency group interrepo-peer-intelligence; cancel-in-progress=false",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "HB-17",
+      "statement": "Packet observed_at was 2026-12-03T05:46:51Z and 32 s old at 05:47:23Z, inside the unchanged 1800 s bound.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json observed_at",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "HB-18",
+      "statement": "Merged queue-first behavior is still live-unverified: the first post-~06:47Z run must export, print PEER_HEARTBEAT_SUCCESSOR_QUEUED=1, queue a workflow_dispatch successor before checkout, and run its export path (PEER_HEARTBEAT_REFRESH lines; DISPATCHED is in GITHUB_ENV, not printed).",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "workflow first step; GATE-07; run 47016739064 still in progress",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "PR485-01",
+      "statement": "Icarus #485 is OPEN, draft, MERGEABLE at head 5eed06594c3556f027ecdd5c50b3ec7ad297cd7c.",
+      "repo": "reppiks490/Icarus",
+      "ref": "PR#485 head 5eed06594c35",
+      "observed_at": "2026-12-03T05:42:00Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "PR485-02",
+      "statement": "Commit 9c8d227e58 merged main 9b960cc04a into candidate 900c52ff2c and resolved the two textual conflicts (dashboard.html and world-immersion.js). 3a24eebc is a child commit, not the merge commit.",
+      "repo": "reppiks490/Icarus",
+      "ref": "commit 9c8d227e58 parents 900c52ff2c, 9b960cc04a",
+      "observed_at": "2026-12-03T05:42:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "PR485-03",
+      "statement": "Commit 3a24eebc dropped the candidate's obsolete duplicate scroll-highlight browser case because main already carried the equivalent coverage.",
+      "repo": "reppiks490/Icarus",
+      "ref": "commit 3a24eebc88 parent 9c8d227e58",
+      "observed_at": "2026-12-03T05:42:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "PR485-04",
+      "statement": "Commit 4634bd2e restored real-browser scroll-highlight coverage in tests_engine/test_world_immersion.py.",
+      "repo": "reppiks490/Icarus",
+      "ref": "commit 4634bd2e8b 2026-12-03T02:57:43Z",
+      "observed_at": "2026-12-03T05:42:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "PR485-05",
+      "statement": "Commit 94440d1a made the restored case a true regression: removing updateScrollFocus(true) from rebuildTopology makes it time out after 30 s; restoring gives 12 passed.",
+      "repo": "reppiks490/Icarus",
+      "ref": "commit 94440d1aa9 2026-12-03T03:17:04Z; tests_engine/test_world_immersion.py",
+      "observed_at": "2026-12-03T05:20:00Z",
+      "source": "local",
+      "snapshot": false
+    },
+    {
+      "claim_id": "PR485-06",
+      "statement": "Commit 745d5e97 makes the browser_depth.cjs DOM-churn fixture retry from fresh geometry when dashboard polling reorders panels; both reconciliation assertions are unchanged.",
+      "repo": "reppiks490/Icarus",
+      "ref": "commit 745d5e9715 2026-12-03T04:14:24Z; tests_engine/browser_depth.cjs",
+      "observed_at": "2026-12-03T05:42:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "PR485-07",
+      "statement": "Commit 5eed0659 retries only the documented retryable busy-409 (not a revision conflict), bounded at 10 s; the setup race reproduced 3 failures in 5 local runs before and 5/5 passed after.",
+      "repo": "reppiks490/Icarus",
+      "ref": "commit 5eed06594c 2026-12-03T04:43:13Z; tests_engine/test_workspace_dashboard_browser.py",
+      "observed_at": "2026-12-03T05:42:00Z",
+      "source": "local",
+      "snapshot": false
+    },
+    {
+      "claim_id": "PR485-08",
+      "statement": "Hosted state at 5eed0659 is 41 checks pass, 1 skipped, 0 pending or failed, including engine-windows, both Windows contract jobs, dashboard-scroll and the browser job.",
+      "repo": "reppiks490/Icarus",
+      "ref": "PR#485 checks at head 5eed06594c35",
+      "observed_at": "2026-12-03T05:42:00Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "PR485-09",
+      "statement": "The owner gate is explicit in the PR body: execute the three native Windows contracts and actual PC capture/rendered-UI checks before restarting; CI cannot satisfy it.",
+      "repo": "reppiks490/Icarus",
+      "ref": "PR#485 body, Review gates paragraph",
+      "observed_at": "2026-12-03T05:42:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "PR485-10",
+      "statement": "Local evidence: test_world_immersion.py 12 passed; the two workspace browser cases 5/5 green; the full 96-test serial file returned a None receipt once after an injected busy 409, passed 2/2 in isolation, and the hosted browser job passed. CI is authoritative.",
+      "repo": "reppiks490/Icarus",
+      "ref": "tests_engine/test_world_immersion.py; test_workspace_dashboard_browser.py; test_common_controls_csv_and_ledger_navigation_keep_identity",
+      "observed_at": "2026-12-03T05:00:00Z",
+      "source": "local",
+      "snapshot": true
+    },
+    {
+      "claim_id": "CLOSE-01",
+      "statement": "Icarus issue #504 (peer-packet freshness) is CLOSED at 2026-12-03T02:28:46Z.",
+      "repo": "reppiks490/Icarus",
+      "ref": "issue #504",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "CLOSE-02",
+      "statement": "Engine issue #291 ([CL] Federation health) is CLOSED at 2026-12-03T02:11:34Z.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "issue #291",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "CLOSE-03",
+      "statement": "Engine #137 merged as a88ed025 at 2026-12-03T02:02:45Z.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "PR#137 merge a88ed025",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "CLOSE-04",
+      "statement": "Engine #173 and #167 are CLOSED as superseded coordination snapshots (02:10:01Z and 02:10:04Z).",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "issues #173, #167",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "DRAFT-01",
+      "statement": "#260 is OPEN/draft at 0f49b38e; its gate is to land with or after the #485 PC verification. Its body predates #292 and still says the scheduled-only peer export contract is unchanged, so it needs a rebase and that sentence corrected.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "PR#260 head 0f49b38e; updated 2026-10-26T21:51:26Z",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "DRAFT-02",
+      "statement": "#142 is OPEN/draft at dfb18e96; the original #137 gate is satisfied, but it is stacked behind #209 and still needs the second leakage/null/cost/fill/ledger review.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "PR#142 head dfb18e96; updated 2026-10-11T19:19:53Z",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "DRAFT-03",
+      "statement": "#209 is OPEN/draft at 15401aac; independent review was clear at 54edacb0, but ambiguous unversioned explorer overlap and stale frozen historical snapshots remain explicitly blocked.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "PR#209 head 15401aac; updated 2026-10-25T16:18:15Z",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "DRAFT-04",
+      "statement": "#141 is OPEN/draft at ba05a182 behind its prospective-evidence gate and owner-review-only handoff hashes.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "PR#141 head ba05a182; updated 2026-10-25T15:24:28Z",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "SAFE-01",
+      "statement": "The live packet reports execution_authorized=false, production_decision_authorized=false and peer_write_authorized=false.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "automation_intelligence/interrepo/latest.json flags at 05:43:13Z",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "github",
+      "snapshot": true
+    },
+    {
+      "claim_id": "SAFE-02",
+      "statement": "The consumer's 1800 s peer-packet bound is unchanged and enforced in Icarus main icarus_engine/brain_sync.py (contract max_age_seconds must equal 1800; age > 1800 raises stale).",
+      "repo": "reppiks490/Icarus",
+      "ref": "icarus_engine/brain_sync.py lines 743, 1511, 2279 on main",
+      "observed_at": "2026-12-03T05:41:00Z",
+      "source": "github",
+      "snapshot": false
+    },
+    {
+      "claim_id": "SAFE-03",
+      "statement": "No credentials, provider spend, live orders, or scheduler authority was added; no live broker arming and no gate was weakened.",
+      "repo": "reppiks490/Icarus",
+      "ref": "session scope; SAFE-01; SAFE-02; PR485-09",
+      "observed_at": "2026-12-03T05:43:13Z",
+      "source": "local",
+      "snapshot": false
+    },
+    {
+      "claim_id": "DOC-01",
+      "statement": "Engine docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md is the operational reference (PR #298): chain semantics, the inline-before-checkout queue-step constraint, exact verification commands, failure modes and recovery, the structural gates and their mutations, and the do-not list. Coordination records hold status and evidence IDs, not duplicated mechanics.",
+      "repo": "reppiks490/Icarus-engine",
+      "ref": "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md; PR#298 head 1835cb45",
+      "observed_at": "2026-12-03T05:55:00Z",
+      "source": "github",
+      "snapshot": false
+    }
+  ],
+  "verification_note": "Merge SHAs/states, check counts, packet commits/flags, #485 head/checks/commit parents, issue states, draft heads/bodies and the 1800 s bound were re-read via gh/API in this pass. Code behavior descriptions come from the merged PR bodies/events and were not re-diffed here."
+}

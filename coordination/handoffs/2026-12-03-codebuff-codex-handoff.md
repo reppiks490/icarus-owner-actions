@@ -1,97 +1,84 @@
 # Codex handoff — ICARUS federation blocker sweep (2026-12-03)
 
-Session: `codebuff-20261203-blocker-sweep` (Codebuff). This is the durable
-handoff for the next worker: what changed, what was observed, what remains
-owner-side, and the commands that reproduce each check. It grants no live
+Session: `codebuff-20261203-blocker-sweep` (Codebuff). This grants no live
 execution authority.
 
-## 0. Invariants that still hold
+**Evidence ledger:** `coordination/evidence/codebuff-20261203-blocker-sweep.json`.
+Claim IDs below (`GATE-*`, `HB-*`, `PR485-*`, `CLOSE-*`, `DRAFT-*`, `SAFE-*`)
+resolve there to a statement, repo, pinned ref, observation time, source and
+snapshot flag. Events under `coordination/events/` are immutable history; the
+ledger is the current index. Claims marked `snapshot:true` drift and must be
+refetched before acting.
 
-- `execution_authorized = false`; live broker arming remains disabled.
-- The peer-packet freshness bound is still **1800 s**; no gate was weakened.
+## 0. Invariants (SAFE-01..SAFE-03)
+
+- `execution_authorized=false`; live broker arming remains disabled.
+- The peer-packet freshness bound is still **1800 s** (`SAFE-02`).
 - The live packet reports `execution_authorized`, `production_decision_authorized`
-  and `peer_write_authorized` all false.
+  and `peer_write_authorized` all false (`SAFE-01`).
 - No credentials, provider spend, live orders, or scheduler authority was added.
 - `reppiks490/Icarus` and `reppiks490/Icarus-engine` remain one source-qualified
   federation; coordination records live in `reppiks490/icarus-owner-actions`.
 
-## 1. Engine peer-freshness heartbeat (merged through #297)
+## 1. Engine peer-freshness heartbeat (GATE-01..GATE-08)
 
-| PR | Squash | Merged (UTC) | What it does |
-|---|---|---|---|
-| #292 | `690998024e41` | 02:04:15 | Replaces the throttled cron with a 20-minute heartbeat: 15 refreshes, `HEARTBEAT_SECONDS=1200`, `timeout-minutes: 350`, and a same-repo `workflow_dispatch` successor. |
-| #293 | `ca6d51bdaf42` | 02:25:51 | Every entry point (`workflow_run`, `push`, `schedule`, `workflow_dispatch`) is chain-mode; removes the job-level `workflow_run` skip that could occupy the queue without replacing itself. |
-| #294 | `84a12fd26453` | 03:00:48 | Dispatches the successor before the first export, with a one-export-then-fail fallback. |
-| #295 | `d70f83ac45b6` | 03:20:09 | Three bounded retries with increasing backoff around the successor dispatch. |
-| #296 | `ee02ac133b24` | 05:04:16 | Moves the dispatch to the **first job step**, before checkout/setup/pip install, using `--repo "$GITHUB_REPOSITORY"`; records `DISPATCHED` for the export step; keeps the one-export-then-fail fallback. 12 checks passed. |
-| #297 | `584c683e1ff6` | 05:24:24 | Test-only: asserts the queue step is the **first** step, the `DISPATCHED` guard precedes the first export, and no job-level `if:` can skip the export job. All three mutation-checked. 12 checks passed. |
+| PR | What changed |
+|---|---|
+| #292 | Replaced the throttled cron with a 20-minute chain heartbeat: 15 refreshes, `HEARTBEAT_SECONDS=1200`, `timeout-minutes: 350`, same-repo `workflow_dispatch` successor. |
+| #293 | Every entry point (`workflow_run`, `push`, `schedule`, `workflow_dispatch`) is chain-mode; removed the job-level `workflow_run` skip that could occupy the queue without replacing itself. |
+| #294 | Dispatched the successor before the first export, with a one-export-then-fail fallback. |
+| #295 | Added three bounded retries with increasing backoff around the dispatch. |
+| #296 | Moved the dispatch to the **first job step**, before checkout/setup/pip install, using `--repo "$GITHUB_REPOSITORY"`; records `DISPATCHED` for the export step. |
+| #297 | Test-only: asserts the queue step is the **first** step, the `DISPATCHED` guard precedes the first export, and no job-level `if:` can skip the export job. |
 
-Files: `.github/workflows/interrepo-peer-intelligence.yml`,
-`tests_engine/test_peer_export_workflow.py`,
-`tests_engine/test_interrepo_bridge.py`.
+Merged SHAs, merge times and the 12 passing checks per PR: `GATE-01..GATE-06`.
+The three structural assertions are mutation-checked (`GATE-07`): a dummy setup
+step before the queue step, a job-level `if: false`, or moving the guard after
+the first export each fail the contract; restoring passes. Local contract:
+**29 passed** (`GATE-08`).
 
-Producer contract tests: **29 passed** locally. The structural assertions were
-each proven by mutation: inserting a dummy setup step before the queue step,
-adding a job-level `if: false`, or moving the `DISPATCHED` guard after the first
-export each makes the contract fail; restoring the workflow passes. This matters
-because the earlier `for attempt in 1 2 3` substring also matched the push
-loop's `for attempt in 1 2 3 4 5`, so deleting the retry would not have failed.
+**Why the queue step is still inline.** It runs before `actions/checkout`, so it
+cannot call a checked-out `tools/` script. Extracting the post-checkout export
+and push loops is possible; extracting the queue step would reintroduce the
+strandable window #296 closed. Do not "simplify" it into a repo script.
 
 ```bash
 cd <engine-worktree>
 PYTHONPATH=. python -m pytest tests_engine/test_peer_export_workflow.py tests_engine/test_interrepo_bridge.py -q
 ```
 
-## 2. Live heartbeat evidence and attribution
+## 2. Live heartbeat, attributed (HB-01..HB-18)
 
-Eleven consecutive packet commits were observed through 05:26:48Z (a snapshot,
-not a terminal count; the series advances about every 20m03s) in
-`automation_intelligence/interrepo/latest.json`:
+Twelve consecutive refreshes were observed through commit `a33570c7` at
+05:46:51Z (`HB-01..HB-12`); this is the 05:47Z snapshot, and later
+refreshes are expected. The cadence is 20m02s–20m05s, about 20m03s (`HB-13`).
+**All twelve came from run `47016739064`** (push, head `69099802`, started
+02:04:18Z), the #292 chain (`HB-14`). They are not proof that the queue-first
+code has run live.
 
-| Commit | Committed (UTC) | Delta |
-|---|---|---|
-| `f99e2d2d` | 02:06:16 | — |
-| `b033e7b7` | 02:26:21 | 20m05s |
-| `8c9f1e27` | 02:46:24 | 20m03s |
-| `725fcd3f` | 03:06:27 | 20m03s |
-| `e0446bbb` | 03:26:30 | 20m03s |
-| `f284079f` | 03:46:33 | 20m03s |
-| `79cd754e` | 04:06:35 | 20m02s |
-| `882c6d2e` | 04:26:38 | 20m03s |
-| `b32fb256` | 04:46:41 | 20m03s |
-| `252ef7bb` | 05:06:45 | 20m04s |
-| `15cc7ae8` | 05:26:48 | 20m03s |
+The handoff is estimated at **~06:47Z**: first export 02:06:16Z plus 14 sleeps
+(nominal 1200 s gives 06:46:16Z; observed cadence gives ~06:46:58Z). The estimate
+is not a commitment (`HB-15`). At 05:47:23Z the packet was 32 s old, inside the
+1800 s bound (`HB-17`).
 
-At 05:29Z the packet's `observed_at` was `2026-12-03T05:26:47Z`, **12 s** old —
-inside the 1800 s bound.
+Pending run IDs churn by single-slot design (`HB-16`): `47039876455` was
+replaced, `47040742710` was pending at 05:18Z, `47042596233` at 05:26Z, and
+`47043261660` at 05:31Z. The newest pending run wins. Do not anchor on an ID,
+and do not dispatch duplicates to "unstick" one.
 
-**Attribution.** These refreshes were produced by run **`47016739064`**
-(head `69099802`, the #292 chain, started 02:04:18Z). They are *not* proof that
-#293–#297 have run live. Its first export was 02:06:16Z and 15 refreshes require
-14 sleeps of 1200 s, so the handoff is **~06:47Z** (02:06:16 + 4h40m).
-
-The merged queue-first version waits in the single pending slot. **The run ID
-churns** every time a new event enters the group: it was `47040742710`
-(head `874d9d49`) at 05:18Z, then three `workflow_run` attempts on `afa360cf`
-were created at 05:26:12/20/29 and replaced, leaving `47042596233` pending.
-Any such number is a snapshot. Do not anchor on it; the mechanism is "one
-running export plus one pending run, newest pending wins". Pending and
-replaced-pending runs are not broken chains; do not dispatch duplicates to
-"unstick" one.
-
-What still needs live proof after ~06:47Z:
+What still needs live proof after ~06:47Z (`HB-18`):
 
 1. The first run on the queue-first version exports its first packet.
 2. Its first step queues the successor before checkout. `gh workflow run` prints
    no run ID; the step log says `PEER_HEARTBEAT_SUCCESSOR_QUEUED=1`, and the
    successor appears as a `workflow_dispatch` run created after the handoff.
-3. The export step proceeds with `DISPATCHED=1`.
+3. The export step runs (`PEER_HEARTBEAT_REFRESH=<n>` lines, no dispatch-failure
+   message). `DISPATCHED=1` is written to `$GITHUB_ENV`, **not printed**.
 4. The successor takes over and starts its own 20-minute cadence.
 5. To exercise the failure path, do **not** induce it in this repository while
    the chain is live: the step dispatches `--ref main` into the same global
    concurrency group, so a failing test can replace the real pending successor.
-   Use a fork or a renamed copy with its own concurrency group. The fallback
-   exports once and fails visibly when it does occur.
+   Use a fork or a renamed copy with its own concurrency group.
 
 To find the current state instead of guessing IDs:
 
@@ -109,107 +96,82 @@ gh run view <run-id> --log | grep -E "PEER_HEARTBEAT_SUCCESSOR_QUEUED|Successor 
 gh run list --workflow=interrepo-peer-intelligence.yml --event workflow_dispatch \
   --limit 5 --json databaseId,status,headSha,createdAt
 
-# The export step's DISPATCHED value
-gh run view <run-id> --log | grep -E "DISPATCHED|refresh_packet"
+# The export step's export path (DISPATCHED is not printed)
+gh run view <run-id> --log | grep -E "PEER_HEARTBEAT_REFRESH|refresh_packet|Successor dispatch failed"
 ```
 
-Do not wait on a fixed ID: pending entries are replaced by later pushes and
-`workflow_run` events by design.
-
-`cl-federation-watch` remains the external monitor; the 4×-daily schedule remains
+`cl-federation-watch` remains the external monitor; the 4×-daily schedule is
 restart insurance, not the clock.
 
-## 3. Icarus #485 (still draft, owner gate)
+Operational reference (mechanics, failure modes, gates):
+`reppiks490/Icarus-engine:docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md`
+(Engine #298, `DOC-01`).
 
-PR: `reppiks490/Icarus#485`, branch `codex/icarus-cloud-readiness-20261026`,
-head **`5eed06594c3556f027ecdd5c50b3ec7ad297cd7c`**, `MERGEABLE`, draft.
-Final hosted state at this writing: **41 checks pass, 1 skipped, 0 pending or
-failed**, including `engine-windows`, `engine-windows-python310-restart-setup`,
-both Windows contract jobs, `dashboard-scroll` and `ui-visual-contract`.
+## 3. Icarus #485 (PR485-01..PR485-10)
 
-History in this sweep, in order:
+PR `reppiks490/Icarus#485`, branch `codex/icarus-cloud-readiness-20261026`,
+head **`5eed06594c3556f027ecdd5c50b3ec7ad297cd7c`**, draft and `MERGEABLE`.
+Hosted state: **41 checks pass, 1 skipped, 0 pending or failed** (`PR485-08`),
+including `engine-windows`, both Windows contract jobs, `dashboard-scroll` and
+the browser job.
 
-- `3a24eebc` — merged main (`9b960cc0`) and resolved two conflicts:
-  `dashboard.html` keeps the candidate's accessible button tabs plus main's
-  OMNIGENESIS tab/styles/view; `world-immersion.js` takes main's file (main
-  already had the forced reconciliation; the conflict was CRLF churn).
-- `94440d1a` — replaces the dropped browser case with a real-Chromium regression.
-  Mutation evidence: removing `updateScrollFocus(true)` from `rebuildTopology`
-  makes it time out after 30 s; restoring gives **12 passed** in
-  `tests_engine/test_world_immersion.py`. The main test in that file is only a
-  Node VM unit test, and the removed fixture lacked
-  `data-world-topology-node`, so the old case never measured panels.
-- `94440d1a` also failed the pre-existing `browser_depth.cjs` DOM-churn fixture
-  (`line 259 DOM-churn fixture must keep the real pointer over a topology
-  panel`) because dashboard polling can reorder panels between sampling and the
-  one-frame re-check. `745d5e97` makes that fixture retry from fresh geometry;
-  both reconciliation assertions are unchanged. The failure was **not** caused by
-  the PR's product code.
-- `745d5e97` then surfaced a different race in the candidate's workspace suite:
-  a setup config write with `expected_revision: 0` returned
-  `409 "selected workspace is busy; retry after its current operation"`.
-  `WorkspaceAPI.mutation_lock` is non-blocking and startup power/job transitions
-  can hold `configuration_lock` just after dashboard load; the revision was 0 on
-  both sides, so this was admission, not lost data. `5eed0659` retries only that
-  documented busy detail (a revision conflict also returns 409 and must not be
-  retried), bounded at 10 s. Reproduced **3 failures in 5 local runs** before;
-  **5/5 pass** after. The hosted browser job then passed.
+The commit history is in the ledger (`PR485-02..PR485-07`). In order:
+`9c8d227e58` merged main `9b960cc0` and resolved the two conflicts;
+`3a24eebc` **dropped the obsolete duplicate** scroll-highlight case (it is a
+child of the merge, not the merge); `4634bd2e` restored real-browser coverage;
+`94440d1a` made it a true regression (removing `updateScrollFocus(true)` times
+out after 30 s; restoring gives 12 passed); `745d5e97` fixed the DOM-churn
+fixture; `5eed0659` fixed the retryable busy-409 setup race. Do not repeat the
+older claim that `3a24eebc` merged main.
 
-Local evidence: `test_world_immersion.py` 12 passed; the two workspace browser
-cases 5/5 green. The full 96-test workspace browser serial run is not
-deterministic under load: `test_common_controls_csv_and_ledger_navigation_keep_identity`
-failed once because the injected busy 409 consumed the client's three retries
-while the real startup lock was still held, so the receipt was `None`; it passed
-**2/2 in isolation** and the hosted job passed. Treat the hosted job as
-authoritative, and do not call the whole file locally green from a partial run.
-If it recurs, wait for the lock to be free before injecting the artificial busy
-rather than raising the client's retry count.
-
-**Remaining gate (cannot be done from CI):** the PR body requires executing the
+**Remaining gate (`PR485-09`, owner-side):** the PR body requires executing the
 three native Windows contracts and the actual PC capture / rendered-UI checks
-before restarting. Until the owner performs them, the PR stays draft and unmerged
-even though every hosted check is green. The same applies to Engine `#260`.
+before restarting. Until the owner performs them, the PR stays draft and
+unmerged even though every hosted check is green. The same applies to Engine
+`#260`. No claim is made here that the rendered UI was seen.
 
-## 4. Closed / merged elsewhere
+Local evidence (`PR485-10`): `test_world_immersion.py` 12 passed; the two
+workspace browser cases 5/5 green. The full 96-test workspace browser serial run
+is not deterministic under load: `test_common_controls_csv_and_ledger_navigation_keep_identity`
+returned a `None` receipt once after the injected busy 409, then passed 2/2 in
+isolation; the hosted browser job passed. Treat the hosted job as authoritative;
+do not call the whole file locally green from a partial run.
 
-- `reppiks490/Icarus` **issue #504** (peer-packet freshness) — CLOSED
-  2026-12-03T02:28:46Z with evidence and the concurrency correction.
-- `reppiks490/Icarus-engine` **issue #291** (`[CL] Federation health`) — CLOSED
-  2026-12-03T02:11:34Z.
-- `Icarus-engine#137` (FR-1 pre-registration) — MERGED `a88ed025`.
-- `Icarus-engine#173` and `#167` — CLOSED as superseded coordination snapshots.
+## 4. Closed elsewhere and intentional drafts
 
-These are **issues**, not pull requests; `gh pr view 504` / `291` will fail. Use
-`gh issue view`.
+Closed/merged (`CLOSE-01..CLOSE-04`): Icarus issue #504 (peer freshness) at
+02:28:46Z; Engine issue #291 ([CL] Federation health) at 02:11:34Z; Engine #137
+merged `a88ed025`; Engine #173/#167 closed as superseded coordination snapshots.
+These are issues, not pull requests; use `gh issue view` for #504/#291.
 
-## 5. Intentional open drafts (do not force)
+Open drafts stay behind their gates (`DRAFT-01..DRAFT-04`):
 
 | PR | Gate |
 |---|---|
-| `Icarus-engine#260` | Auth hardening companion to #485; land with or after the #485 PC verification. Its body still says the scheduled-only peer export contract is unchanged, which predates #292; it needs a rebase and that sentence corrected before review against current main. |
-| `Icarus-engine#142` | FR-1 code. Its original "do not merge until #137" gate is satisfied (#137 merged `a88ed025`), but it is stacked behind #209 and still needs the second leakage/null/cost/fill/ledger review named in its body. |
-| `Icarus-engine#209` | FR-1 repair; independent review was clear at `54edacb0`, but ambiguous unversioned explorer overlap and stale frozen historical snapshots remain explicitly blocked. |
+| `Icarus-engine#260` | Auth hardening companion to #485; land with or after the #485 PC verification. Its body predates #292 and still claims the scheduled-only export contract is unchanged; rebase and correct that sentence before review. |
+| `Icarus-engine#142` | FR-1 code. The #137 gate is satisfied, but #209 is stacked on it, and it still needs the second leakage/null/cost/fill/ledger review. |
+| `Icarus-engine#209` | FR-1 repair; review was clear at `54edacb0`, but ambiguous unversioned explorer overlap and stale frozen historical snapshots remain explicitly blocked. |
 | `Icarus-engine#141` | Atlas advisory; prospective-evidence gate and owner-review-only handoff hashes. |
 
-## 6. Residual risk and known cleanup
+## 5. Residual risk
 
-- The heartbeat workflow is still ~200 lines of inline bash with three retry
-  loops (push 5×, queue 3×, rebase). Extracting `tools/peer_heartbeat.sh` and
-  unit-testing it would cut roughly 30–40% and give one testable owner; it was
-  not done in this sweep to avoid churn during a live window.
-- `test_access_control` has a 500 ms latency bound that was observed at 516 ms
-  once on a superseded run. Current heads pass. Do not raise it without evidence;
-  remove the timing sensitivity properly if it recurs.
+- The queue step must stay inline before checkout (section 1). Only the
+  post-checkout export/push loops are safe to extract; the queue step is not.
+- `test_access_control` retains a 500 ms latency bound observed at 516 ms once
+  on a superseded run. Current heads pass; do not raise it without evidence.
 - The chain depends on GitHub honoring same-repo `workflow_dispatch` from
-  `GITHUB_TOKEN` and on the 6-hour job ceiling. After #296/#297, the only
+  `GITHUB_TOKEN` and on the 6-hour job ceiling. After #296/#297, the remaining
   unqueued-successor paths are the runner never starting the job or all three
   dispatch attempts failing; the latter exports once, fails visibly, and leaves
   the schedule/watch as recovery.
-- `browser_depth.cjs` and the workspace browser suite remain timing-sensitive by
+- `browser_depth.cjs` and the workspace browser suite stay timing-sensitive by
   nature (live polling, Chromium). The identified races are fixed; the suites are
   not immune to machine load.
+- The heartbeat workflow remains ~200 lines of inline bash. That is partly
+  irreducible because of the pre-checkout queue step; the post-checkout loops
+  are the realistic extraction target.
 
-## 7. Verification commands
+## 6. Verification commands
 
 ```bash
 # Engine contract (expect 29 passed)
@@ -217,7 +179,7 @@ cd <engine-worktree>
 PYTHONPATH=. python -m pytest tests_engine/test_peer_export_workflow.py tests_engine/test_interrepo_bridge.py -q
 
 # Optional: prove the ordering gates bite
-# insert a dummy step before the queue step, or add "if: false" at 4-space
+# insert a dummy step before the queue step, add "if: false" at four-space
 # indentation under the export job, or move the DISPATCHED guard after the
 # first export; each must fail the contract above.
 
@@ -235,7 +197,7 @@ python -m coordination_fabric validate
 python -m coordination_fabric compile
 ```
 
-## 8. Do not
+## 7. Do not
 
 - Do not arm live broker execution or reinterpret paper connectivity as live.
 - Do not lower the 1800 s freshness bound, the source-contract assertions, or the
