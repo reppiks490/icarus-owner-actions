@@ -1,0 +1,58 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T074806Z-complete-native-pepe-workroom",
+  "session_id": "codex-20261203-pepe-native-workroom",
+  "at_utc": "2026-12-03T07:48:06Z",
+  "type": "COMPLETE",
+  "phase": "native-workroom-checkpoint",
+  "summary": "Completed and committed the scoped native, read-only ICARUS Workroom view on the isolated codex/pepe-native-workroom branch. Five connected-room schematics, annexes and leisure spaces render; all five room cards select their matching role inspector with synchronized ARIA state; inspectors expose distinct read-only dashboard routes and explicit limits. Status is fail-closed for missing/mismatched workspace identity and stale data. Unsigned/missing achievement receipts remain untrusted and no activity is invented. No runtime, external service, or trade mutation occurred. This completes the implementation checkpoint only; independent re-review remains required before merge or deployment.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/dashboard.html",
+    "icarus_engine/server.py",
+    "icarus_engine/pepe-workroom-ui.js",
+    "icarus_engine/pepe-workroom-ui.css",
+    "tests_engine/test_pepe_workroom_native.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/pepe-workroom-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/pepe-workroom-ui.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_pepe_workroom_native.py"
+    }
+  ],
+  "dependencies": [
+    "source-a215@a21507b8b9bb46ec418a0a9b89fae448fb3eae96",
+    "constraint:no-live-broker-arming",
+    "constraint:no-external-live-connections",
+    "review:independent-re-review-required-before-merge"
+  ],
+  "evidence": [
+    "local: branch codex/pepe-native-workroom HEAD eff76aa2003981decb2073953ed9eea2384e44e1",
+    "local: node --check icarus_engine/pepe-workroom-ui.js passed",
+    "local: python -m py_compile icarus_engine/server.py tests_engine/test_pepe_workroom_native.py passed",
+    "local: git diff --check passed",
+    "local: python -m pytest -q tests_engine/test_pepe_workroom_native.py passed six browser cases covering room selection, route actions/no POSTs, explicit workspace identity, stale/missing data, and desktop/narrow scrolling",
+    "local: .serena/ remains untracked and excluded from commit"
+  ],
+  "next_action": "Request independent review of local HEAD eff76aa2003981decb2073953ed9eea2384e44e1. Do not merge or deploy until that review and parent integration decision are complete.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
