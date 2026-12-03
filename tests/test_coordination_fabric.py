@@ -484,6 +484,67 @@ class CoordinationFabricContractTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "duplicate claim_id: GATE-01"):
                 validate_tree(root)
 
+    def test_evidence_ledger_rejects_bad_fields_and_ranges(self):
+        _, _, _, validate_tree = self._api()
+
+        def claim(cid, **overrides):
+            value = {
+                "claim_id": cid,
+                "statement": f"claim {cid}",
+                "repo": "reppiks490/Icarus-engine",
+                "ref": "abc123",
+                "observed_at": "2026-12-03T05:00:00Z",
+                "source": "github",
+                "snapshot": False,
+            }
+            value.update(overrides)
+            return value
+
+        def summary(ref):
+            return {
+                "schema_version": "icarus-coordination-summary-v2",
+                "session_id": "chat-a",
+                "status": "COMPLETE",
+                "completed_at_utc": "2026-12-03T05:10:00Z",
+                "result": "complete",
+                "evidence": [ref],
+            }
+
+        def ledger(claims, schema="icarus-evidence-ledger-v1"):
+            return {"schema_version": schema, "claims": claims}
+
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            _session(root, "chat-a")
+            _write(root, "coordination/summaries/chat-a.json", summary(
+                "ledger:coordination/evidence/ledger.json#GATE-01"))
+            _write(root, "coordination/evidence/ledger.json", ledger([claim("GATE-01")]))
+            validate_tree(root)
+
+            cases = [
+                (ledger([claim("GATE-01")], schema="bad"), "unsupported evidence schema"),
+                (ledger([claim("GATE-01", statement="")]), "missing statement"),
+                (ledger([claim("GATE-01", observed_at="not-a-time")]), "invalid timestamp"),
+                (ledger([claim("GATE-01", snapshot="yes")]), "snapshot must be boolean"),
+                (ledger([claim("GATE-01", source="email")]), "source must be github or local"),
+            ]
+            for value, pattern in cases:
+                _write(root, "coordination/evidence/ledger.json", value)
+                with self.assertRaisesRegex(ValueError, pattern):
+                    validate_tree(root)
+
+            _write(root, "coordination/evidence/ledger.json", ledger([
+                claim("GATE-01"), claim("GATE-02"), claim("DOC-01"),
+            ]))
+            for ref, pattern in [
+                ("ledger:coordination/evidence/missing.json#GATE-01", "missing evidence file"),
+                ("ledger:coordination/evidence/ledger.json#GATE-02..GATE-01", "reversed evidence range"),
+                ("ledger:coordination/evidence/ledger.json#GATE-01..DOC-01", "mixed evidence range"),
+            ]:
+                _write(root, "coordination/summaries/chat-a.json", summary(ref))
+                with self.assertRaisesRegex(ValueError, pattern):
+                    validate_tree(root)
+
 
 if __name__ == "__main__":
     unittest.main()
