@@ -1,0 +1,26 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T151700Z-claim-starnet-env-export-test",
+  "session_id": "codex-20261203-starnet-env-export-test",
+  "at_utc": "2026-12-03T15:17:00Z",
+  "type": "CLAIM",
+  "phase": "test-gap-qualification",
+  "summary": "Claim only tests_engine/test_starnet_layout.py in the isolated codex/pepe-native-workroom candidate. Add a privacy-safe regression for ICARUS_STARNET_BUILD_EXPORT selecting the sanitized 19-room/851-prop/630-belt export; do not alter pinned source, original dashboard, runtime, visuals, or deployment.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "tests_engine/test_starnet_layout.py"
+  ],
+  "dependencies": [
+    "candidate-head:78d1368995afef338585552b4f77f761bde0c55b",
+    "current-owner-bus-claim-check"
+  ],
+  "evidence": [
+    "C:\\Users\\tripl\\ICARUS ARSENAL\\ICARUS-VERIFICATION-20261202\\CODEX_MASTER_HANDOFF_20261203.md",
+    "isolated candidate configured_export_path() honors ICARUS_STARNET_BUILD_EXPORT"
+  ],
+  "next_action": "Re-read ACTIVE.md and collisions.json, inspect candidate state, then implement and run only the focused test if resource-safe.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
