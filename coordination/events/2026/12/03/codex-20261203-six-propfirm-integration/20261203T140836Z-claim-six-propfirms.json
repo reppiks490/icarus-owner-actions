@@ -1,0 +1,57 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T140836Z-claim-six-propfirms",
+  "session_id": "codex-20261203-six-propfirm-integration",
+  "at_utc": "2026-12-03T14:08:36Z",
+  "type": "CLAIM",
+  "phase": "six-propfirm-contract-and-implementation",
+  "summary": "Claim the selected Apex, Topstep, Tradeify, MyFundedFutures, Bulenox, and Take Profit Trader integration scope: inspect and implement secure account-read adapters and firm-specific eligibility/rule status, margin-aware account asset limits, and a main-dashboard status projection only after verified readback. Preserve firm restrictions and execution_authorized=false; do not create live order authority.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "dependencies": [
+    "policy:live-execution-disabled",
+    "constraint:no-live-broker-arming",
+    "external:firm-platform-api-and-account-entitlements",
+    "external:local-runtime-and-test-verification"
+  ],
+  "evidence": [
+    "Canonical integration contract says policy profiles and API/platform adapters must be separate; current rules catalog has eight firms but catalogs are not remote connections.",
+    "Current account manager supports only Alpaca paper and read-only ProjectX Topstep; Rithmic and Tradovate are UNSUPPORTED. Main dashboard status must be derived from verified account readback, not selected firm metadata.",
+    "Current official firm sources prohibit automated trading at Apex and Take Profit Trader PRO; TopstepX remote servers cannot transmit orders and its API is not available for live funded accounts. Tradeify requires bot sole ownership and exclusive use within Tradeify."
+  ],
+  "next_action": "Audit current platform/API and dashboard contracts, then implement only the verified-read and rule-compliant capabilities on the isolated branch; retain explicit blockers for unavailable entitlements and unsupported firms/programs.",
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/account_connections.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/propfirm-rules.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/runtime.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/command-centers-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_account_connections.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_command_center_routes.py"
+    }
+  ]
+}
