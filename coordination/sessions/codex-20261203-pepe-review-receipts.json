@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261203-pepe-review-receipts",
+  "actor": "Codex",
+  "model_family": "codex",
+  "goal": "Add fail-closed verification for Pepe reviewer accomplishment receipts in an isolated ICARUS branch. No external StarNet/Freebuff calls and no live runtime changes.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/pepe-review-receipt-hardening",
+  "started_at_utc": "2026-12-03T07:08:00Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "local-tests"
+  ],
+  "initial_dependencies": [
+    "source-a215@a21507b8b9bb46ec418a0a9b89fae448fb3eae96",
+    "constraint:no-live-broker-arming",
+    "constraint:no-external-live-connections"
+  ]
+}
