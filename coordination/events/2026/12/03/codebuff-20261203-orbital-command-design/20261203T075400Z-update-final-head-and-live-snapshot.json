@@ -1,0 +1,54 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T075400Z-update-final-head-and-live-snapshot",
+  "session_id": "codebuff-20261203-orbital-command-design",
+  "at_utc": "2026-12-03T07:54:00Z",
+  "type": "UPDATE",
+  "phase": "ci-pending",
+  "summary": "The command-deck PR is at final head 15a798cc with exact-head checks pending. Audit fixes after the claim: keyboard focus uses an inset ring inside the clipped buttons; field borders and placeholders now measure 3.51:1 and 6.41:1; 16px controls and 12px actions extend through tablet widths; empty output/status regions are visually collapsed to 1x1 while keeping aria-live and role=status; section indices align 00-07; desktop action buttons share rows. This supersedes the claim's 139/139 CSS brace evidence with the current 157/157. The live-chain snapshot is also corrected: the 06:47:14Z successor 47052710231 was cancelled by 07:16:48Z and replaced by pending 47056634823 (8188ba24); 47043261660 holds the slot in progress, so no dispatched successor has started or dispatched its own successor. Engine PR bodies #260/#142/#209 were corrected against #137's actual merge a88ed02543.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_engine/intelligence-command.css",
+    "icarus_engine/intelligence-command.html",
+    "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/intelligence-command.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/intelligence-command.html"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/codebuff-20261203-orbital-command-design/20261203T075400Z-update-final-head-and-live-snapshot.json"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus#508@15a798cc1158c0f49d67649db568cf8a89aba6a3",
+    "github:reppiks490/Icarus-engine#137@a88ed02543",
+    "github:reppiks490/Icarus#485 owner-gated, not touched",
+    "constraint:no-live-broker-arming",
+    "constraint:no-execution-authority"
+  ],
+  "evidence": [
+    "local:final head 15a798cc; HTML ids and form names unchanged; intelligence-command.js unchanged; 0 inline styles; CSS braces 157/157; no dead token check failures",
+    "local:Chromium at 320/390/768/820/1100/1440; 0 console errors; no horizontal overflow; controls 16px through 900px; work-thread title one line at 320; empty live regions 1x1 clipped with aria-live/role intact; populated regions return to normal flow; inset focus ring visible",
+    "local:field border 3.51:1, placeholder 6.41:1, labels 11.81:1; custom checkbox toggles; section indices render 00-07",
+    "github:Icarus PR #508 is open at 15a798cc; exact-head engine/mobile checks were pending at 07:53Z; coordination claim #102 merged as 1bbe879",
+    "github:47043261660 in progress, 47052710231 cancelled, 47056634823 pending on 8188ba24 at 07:16:48Z; no completed successor takeover",
+    "github:#137 merged a88ed02543 at 02:02:45Z; #260/#142/#209 bodies re-applied through the GitHub JSON API and verified byte-equal to their clean UTF-8 source"
+  ],
+  "next_action": "Wait for #508's exact-head engine and Windows checks, merge only on success, then publish COMPLETE and release the claim. Do not merge #485 before the owner's native Windows and rendered-UI gate.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

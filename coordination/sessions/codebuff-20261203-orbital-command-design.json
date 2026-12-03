@@ -6,7 +6,7 @@
   "goal": "Redesign the intelligence command console as a distinct orbital command deck without changing its DOM or JavaScript contract, execution authority, or the owner-gated #485 work.",
   "home_repo": "reppiks490/Icarus",
   "branch": "codebuff/orbital-command-design",
-  "pr": null,
+  "pr": 508,
   "started_at_utc": "2026-12-03T07:14:00Z",
   "stale_after_minutes": 180,
   "capabilities": [
