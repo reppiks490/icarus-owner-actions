@@ -314,80 +314,6 @@
       "status": "active"
     },
     {
-      "actor": "Codebuff",
-      "branch": "codebuff/peer-heartbeat-20261203",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
-        ".github/workflows/interrepo-peer-intelligence.yml",
-        "tests_engine/test_peer_intelligence_workflow.py",
-        "icarus_engine/dashboard.html",
-        "icarus_engine/world-immersion.js"
-      ],
-      "declared_targets": [
-        {
-          "path": ".github/workflows/interrepo-peer-intelligence.yml",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests_engine/test_peer_intelligence_workflow.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "icarus_engine/dashboard.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/world-immersion.js",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
-      "dependencies": [
-        "github:reppiks490/Icarus-engine@3abe9f08fa330453a69f77dcac828926f5967d19",
-        "github:reppiks490/Icarus@9b960cc04ab37f2ca29caa59d565ccad1b689574",
-        "blocker:PR-485-conflicts-with-main",
-        "blocker:peer-packet-stale-issue-504",
-        "constraint:no-live-broker-arming",
-        "constraint:no-weakened-freshness-or-safety-gates"
-      ],
-      "goal": "Make Engine peer-packet freshness durable without weakening the 1800 s gate, clear the Icarus #485 conflict and CI blocker, and triage the remaining Engine PR queue.",
-      "home_repo": "reppiks490/Icarus-engine",
-      "last_event_at_utc": "2026-12-03T01:36:00Z",
-      "latest_summary": "Resolve the two live blockers rather than weakening either gate. First, replace the peer packet producer's unreliable GitHub cron with a self-sustaining heartbeat chain: each export dispatches its same-repo successor through workflow_dispatch (the documented GITHUB_TOKEN exception), refreshes every 20 minutes (inside the unchanged 1800 s consumer bound), and leaves the schedule as restart insurance only. Second, merge current main into Icarus #485 to clear its two textual conflicts, run its exact-head checks, and record the remaining owner-PC gates if they cannot be executed here. Third, triage the Engine PR queue and merge only genuinely green, intended, non-superseded changes.",
-      "latest_type": "PLAN",
-      "model_family": "codebuff",
-      "phase": "peer-heartbeat-and-pr-unblock",
-      "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        ".github/workflows/interrepo-peer-intelligence.yml",
-        "tests_engine/test_peer_intelligence_workflow.py",
-        "icarus_engine/dashboard.html",
-        "icarus_engine/world-immersion.js"
-      ],
-      "reserved_targets": [
-        {
-          "path": ".github/workflows/interrepo-peer-intelligence.yml",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests_engine/test_peer_intelligence_workflow.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "icarus_engine/dashboard.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/world-immersion.js",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
-      "session_id": "codebuff-20261203-blocker-sweep",
-      "stale": false,
-      "status": "active"
-    },
-    {
       "actor": "ChatGPT / Codex",
       "branch": "codex/a200-probe-provider-scope-20261016",
       "cooperates_with": [],
@@ -2094,12 +2020,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 33,
+    "active": 32,
     "collisions": 0,
     "stale": 32,
-    "terminal": 28
+    "terminal": 29
   },
-  "generated_at_utc": "2026-12-03T01:37:55.133619Z",
+  "generated_at_utc": "2026-12-03T02:29:30.177500Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -2454,6 +2380,35 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codebuff-20261202-pr-merge-train",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "Codebuff",
+      "branch": "codebuff/peer-heartbeat-20261203",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "github:reppiks490/Icarus-engine@ca6d51bdaf42eed153801aa381b5d52cad4612f2",
+        "github:reppiks490/Icarus@9b960cc04ab37f2ca29caa59d565ccad1b689574",
+        "github:reppiks490/Icarus#485@3a24eebc882f0c1693fb86ccbc95dd6d366f025b",
+        "constraint:no-live-broker-arming",
+        "constraint:no-weakened-freshness-or-safety-gates"
+      ],
+      "goal": "Make Engine peer-packet freshness durable without weakening the 1800 s gate, clear the Icarus #485 conflict and CI blocker, and triage the remaining Engine PR queue.",
+      "home_repo": "reppiks490/Icarus-engine",
+      "last_event_at_utc": "2026-12-03T02:30:00Z",
+      "latest_summary": "Made the Engine peer packet genuinely durable and removed Icarus #485's conflict/CI blocker. The producer now refreshes on a 20-minute heartbeat, dispatches its same-repo successor through workflow_dispatch, and keeps every entry point chain-mode so a queued producer completion cannot strand the single pending slot; the consumer's 1800 s bound is unchanged. Two consecutive refreshes (02:06:16Z and 02:26:21Z) and both live federation gates passed, issue #504 and Engine #291 are closed, and the historical-context gate passed on rerun. Icarus #485 was merged with current main, both conflicts were resolved without bypassing its owner-side PC gate, and its exact-head Windows/engine/browser checks passed. Engine prereg #137 was merged; two stale in-repo coordination snapshots were closed as superseded; four intentional research/auth drafts remain.",
+      "latest_type": "COMPLETE",
+      "model_family": "codebuff",
+      "phase": "blockers-cleared-peer-heartbeat-and-pr-unblock",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codebuff-20261203-blocker-sweep",
       "stale": false,
       "status": "complete"
     },
