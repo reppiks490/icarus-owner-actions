@@ -3,10 +3,10 @@
   "session_id": "codebuff-20261203-blocker-sweep",
   "status": "COMPLETE",
   "at_utc": "2026-12-03T06:20:00Z",
-  "summary": "The federation blocker sweep is complete on its own terms. Engine peer freshness is self-sustaining: #292-#295 replaced the throttled cron with a chain-mode 20-minute heartbeat, #296 moved the successor dispatch ahead of every checkout/install step, and #297 made the ordering gates structural and mutation-checked. Twelve consecutive refreshes were observed through 05:46:51Z (20m02s-20m05s apart), with the packet 32 s old at 05:47:23Z; the series continues about every 20m03s. Icarus issue #504 and Engine issue #291 are closed. Icarus #485's conflicts were resolved without bypassing its owner PC gate, its dropped browser case was restored as a true regression, and two further test races were reproduced and fixed; its final hosted state at head 5eed0659 is 41 pass, 1 skip, 0 pending or failed, but it remains draft behind the owner's native Windows and PC capture/rendered-UI gate. Engine #137 merged; #173/#167 closed; four intentional drafts remain.",
+  "summary": "The federation blocker sweep is complete on its own terms. Engine peer freshness is self-sustaining: #292-#295 replaced the throttled cron with a chain-mode 20-minute heartbeat, #296 moved the successor dispatch ahead of every checkout/install step, and #297 made the ordering gates structural and mutation-checked. At least thirteen consecutive refreshes were observed through 06:06:54Z (20m02s-20m05s apart), with the packet 186 s old at 06:10:00Z; the series continues about every 20m03s. Icarus issue #504 and Engine issue #291 are closed. Icarus #485's conflicts were resolved without bypassing its owner PC gate, its dropped browser case was restored as a true regression, and two further test races were reproduced and fixed; its final hosted state at head 5eed0659 is 41 pass, 1 skip, 0 pending or failed, but it remains draft behind the owner's native Windows and PC capture/rendered-UI gate. Engine #137 merged; #173/#167 closed; four intentional drafts remain.",
   "evidence": [
     "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#GATE-01..GATE-08",
-    "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#HB-01..HB-18",
+    "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#HB-01..HB-19",
     "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#PR485-01..PR485-10",
     "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#CLOSE-01..CLOSE-04",
     "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#DRAFT-01..DRAFT-04",
@@ -14,7 +14,7 @@
     "ledger:coordination/evidence/codebuff-20261203-blocker-sweep.json#DOC-01"
   ],
   "limitations": [
-    "The merged queue-first heartbeat has not yet run live. The slot holder is the #292 chain, which ends ~06:47Z; the pending run is the first live exercise of #293-#297, and a real dispatch-retry failure has not been induced. The twelve observed refreshes prove the 20-minute clock and packet freshness, not the new code paths.",
+    "The merged queue-first heartbeat has not yet run live. The slot holder is the #292 chain, which ends ~06:47Z; the pending run is the first live exercise of #293-#297, and a real dispatch-retry failure has not been induced. The thirteen observed refreshes prove the 20-minute clock and packet freshness, not the new code paths.",
     "Icarus #485 remains draft and unmerged solely because its body requires executing the three native Windows contracts plus actual PC capture/rendered-UI checks before restarting. That gate is owner-side and was not performed here; no claim is made that the rendered UI was seen.",
     "The workspace browser suite is timing-sensitive because it drives live polling. The busy-409 and geometry races were reproduced and fixed, but the long serial local run still showed one unrelated receipt-None failure once; it passed 2/2 in isolation and the hosted browser job passed, so CI is authoritative.",
     "test_access_control retains a 500 ms latency bound that was observed at 516 ms once on a superseded run; current heads pass and it was not loosened.",

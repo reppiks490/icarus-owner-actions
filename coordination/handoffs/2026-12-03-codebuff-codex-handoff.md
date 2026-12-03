@@ -39,18 +39,18 @@ cannot call a checked-out `tools/` script. Extracting the post-checkout export
 and push loops is possible; extracting the queue step would reintroduce the
 strandable window #296 closed. Do not "simplify" it into a repo script.
 
-## 2. Live heartbeat, attributed (HB-01..HB-18)
+## 2. Live heartbeat, attributed (HB-01..HB-19)
 
-Twelve consecutive refreshes were observed through commit `a33570c7` at
-05:46:51Z (`HB-01..HB-12`); this is the 05:47Z snapshot, and later
-refreshes are expected. The cadence is 20m02s–20m05s, about 20m03s (`HB-13`).
-**All twelve came from run `47016739064`** (push, head `69099802`, started
+At least thirteen consecutive refreshes were observed through commit
+`b4840fe2` at 06:06:54Z (`HB-01..HB-12`, `HB-19`); this is the 06:10Z
+snapshot, and later refreshes are expected. The cadence is 20m02s–20m05s, about 20m03s (`HB-13`).
+**All thirteen came from run `47016739064`** (push, head `69099802`, started
 02:04:18Z), the #292 chain (`HB-14`). They are not proof that the queue-first
 code has run live.
 
 The handoff is estimated at **~06:47Z**: first export 02:06:16Z plus 14 sleeps
 (nominal 1200 s gives 06:46:16Z; observed cadence gives ~06:46:58Z). The estimate
-is not a commitment (`HB-15`). At 05:47:23Z the packet was 32 s old, inside the
+is not a commitment (`HB-15`). At 06:10:00Z the packet was 186 s old, inside the
 1800 s bound (`HB-17`).
 
 Pending run IDs churn by single-slot design (`HB-16`): `47039876455` was
@@ -97,7 +97,7 @@ restart insurance, not the clock.
 
 Operational reference (mechanics, failure modes, gates):
 `reppiks490/Icarus-engine:docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md`
-(Engine #298, `DOC-01`).
+(Engine #298, `DOC-01`; pending merge).
 
 ## 3. Icarus #485 (PR485-01..PR485-10)
 
