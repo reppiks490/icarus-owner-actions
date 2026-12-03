@@ -1,0 +1,46 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T085600Z-waiting-pc-evidence",
+  "session_id": "codebuff-20261203-pc-owner-gate",
+  "at_utc": "2026-12-03T08:56:00Z",
+  "type": "WAITING",
+  "phase": "pc-evidence",
+  "summary": "Freebuff reached NQMoney_Machine as tripl and completed the non-destructive PR #485 owner-PC checks without stopping the engine. The official candidate worktree was created at 5eed0659 and its venv setup exited 0; the candidate interpreter reproduced the native contracts at 2 passed, 1 skipped (unprivileged Windows symlink, reason recorded). The live engine remained PID 14132 on 127.0.0.1:8791 with ok=true, warm=true and 35 assets. The existing capture is invalid (saved_main_nq_resolution, prepared 2026-10-28 while the engine is live) and a fresh authenticated capture cannot proceed because the running dashboard token is not available; the placeholder token is correctly rejected with HTTP 401. The live Main page rendered at 1440px with four canvases and no horizontal overflow, but its API calls were unauthenticated. The remaining gate is owner-supplied live capture plus an owner-approved restart window; #485 stays draft and no restart or apply was performed.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "coordination/handoffs/2026-12-03-pr485-pc-evidence.md",
+    "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T085600Z-waiting-pc-evidence.json"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/2026-12-03-pr485-pc-evidence.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T085600Z-waiting-pc-evidence.json"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c",
+    "constraint:owner-token-not-available",
+    "constraint:restart-requires-owner-approval",
+    "constraint:no-live-broker-arming",
+    "constraint:execution-authorized-false"
+  ],
+  "evidence": [
+    "local:host NQMoney_Machine, user tripl; filesystem, git and loopback commands succeeded; active checkout Icarus-as-is stayed detached at 8929c966 and clean",
+    "local:candidate C:/Users/tripl/Icarus-cloud-5eed06594c35 detached at 5eed06594c3556f027ecdd5c50b3ec7ad297cd7c, clean; scripts/start-as-is.sh --setup --help exited 0; venv Python 3.13.17",
+    "local:candidate pytest native contracts 2 passed, 1 skipped; skip is test_provider_corpus.py:191 Runner cannot create an unprivileged Windows file symlink",
+    "local:live engine PID 14132 on 127.0.0.1:8791, /healthz ok=true warm=true 35 assets; current NQ inputs 5-minute heikin_ashi, session rth, qty 4, fill/security chart",
+    "local:existing capture basis=saved_main_nq_resolution prepared 2026-10-28T04:12:41Z, invalid while engine is live; /api/workspace-runtime with placeholder token returned 401; no new capture written",
+    "local:live Main rendered at 1440px, scrollWidth 1440, 4 canvases, 24 buttons, intro overlay, 2 console 401s; /dashboards/connections 200; /dashboards/cc1 timed out at 8s; browser panel did not attach",
+    "safety:no engine stop, restart, apply, bridge, phone pairing, live arming, credential extraction or #485 modification"
+  ],
+  "next_action": "Owner must supply the running dashboard token locally (not in chat) for a fresh captured_live_main_nq capture, then explicitly approve the restart window for stop, backup, apply, verify and candidate launch. Until then #485 remains draft and the PC gate is open.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
