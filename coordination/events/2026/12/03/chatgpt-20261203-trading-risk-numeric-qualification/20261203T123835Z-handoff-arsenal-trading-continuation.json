@@ -1,0 +1,35 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T123835Z-handoff-arsenal-trading-continuation",
+  "session_id": "chatgpt-20261203-trading-risk-numeric-qualification",
+  "at_utc": "2026-12-03T12:38:35Z",
+  "type": "HANDOFF",
+  "phase": "arsenal-trading-ci-and-review",
+  "summary": "Owner requests whole relevant ICARUS Arsenal routing for all continuing trading engineering. Used verified registry/query, Superpowers, local isolated ML/test runtime and Remote Desktop Commander, GitHub native source/CI, coordination bus, and two bounded public synthetic free Nemotron calls (reported cost 0; first truncated). Completed 247 federation tests, 38 subtests, 4 skips; published three new isolated drafts: journal integrity #510 (23 tests), shadow chronology #511 (43 tests), causal-router Windows fixture #12 (50 full tests). Prior two PRs #509 and Engine #299 passed all 10 reported hosted jobs. New exact-head CI running; independent reviews outstanding. No live execution, spending, engine restart, creative work, or merge.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine",
+    "reppiks490/icarus-causal-router"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#510@e7cfba770d8958828425af88a18a51d474f8a6d3",
+    "pr:reppiks490/Icarus#511@b34cf015cc14225201f2d021232eaa9028b1869f",
+    "pr:reppiks490/icarus-causal-router#12@9108fe29f974d598cbc8c4a03ed924ca22ba2657",
+    "constraint:no-live-broker-arming",
+    "constraint:no-runtime-restart",
+    "constraint:no-provider-spend"
+  ],
+  "evidence": [
+    "local:ICARUS-VERIFICATION-20261202/TRADING_ARSENAL_EXECUTION_POLICY_20261203.md",
+    "local:trading-federation-evidence-20261203-062605.xml",
+    "local:journal-torn-tail-candidate-20261203/main-integration.xml",
+    "local:shadow-temporal-candidate-20261203/green.xml",
+    "local:causal-router-windows-green-20261203.xml",
+    "local:live-chart-timestamp-audit-20261203-0628.json"
+  ],
+  "next_action": "Use full relevant verified Arsenal routing and sequential RAM guard. Review exact-head CI and independent reviews; preserve currently running engine and other workers; continue authorized nonconflicting research, session-aware data freshness and real-price parity. Do not infer live quote freshness from cached bars or arm execution.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
