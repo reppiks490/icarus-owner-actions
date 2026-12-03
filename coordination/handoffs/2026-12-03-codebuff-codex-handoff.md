@@ -59,17 +59,22 @@ own first step when the run ends — then the chain is self-sustaining.
 
 Pending run IDs churn by single-slot design (`HB-16`): `47039876455` was
 replaced, `47040742710` was pending at 05:18Z, `47042596233` at 05:26Z, and
-`47043261660` at 05:31Z. The newest pending run wins. Do not anchor on an ID,
-and do not dispatch duplicates to "unstick" one.
+`47043261660` at 05:31Z. Current snapshot (07:16Z): `47043261660` holds the slot
+in progress, `47052710231` is cancelled, and `47056634823` (`8188ba24`) is the
+newest pending run. The newest pending run wins. Do not anchor on an ID, and do
+not dispatch duplicates to "unstick" one.
 
 What remains (`HB-18`, `LIVE-05`):
 
 1. The exact `PEER_HEARTBEAT_SUCCESSOR_QUEUED=1` line in the first step log,
    downloadable only after run `47043261660` completes its 15-refresh window.
-   The step's success and the 06:47:14Z successor are the live proof already
-   observed; do not claim the line itself was seen.
-2. The successor `47052710231` starts when that run ends and dispatches its own
-   successor. Until then, do not call the whole chain recursively proven.
+   The step's success and the 06:47:14Z successor creation are the live proof
+   already observed; do not claim the line itself was seen.
+2. The 06:47:14Z successor `47052710231` was cancelled by 07:16:48Z and replaced
+   by pending `47056634823` (`8188ba24`), so it will never start. No dispatched
+   successor has started or dispatched its own successor; until one does, do not
+   call the chain recursively proven. Other workflow_run triggers can replace a
+   queued successor, so always re-read the newest pending run before acting.
 3. The export path is running (`PEER_HEARTBEAT_REFRESH` lines; `DISPATCHED` is in
    `$GITHUB_ENV`, not printed). A dispatch-retry failure has not been induced and
    must not be induced in this repository while live: the step dispatches
@@ -167,7 +172,17 @@ immersion **12 passed**; the two workspace admission cases **2/2**. Coordination
 records: `python -m coordination_fabric validate` (now also validates the
 evidence ledger and summary ranges).
 
-## 7. Do not
+## 7. Parallel UI work (separate session)
+
+`reppiks490/Icarus#508` is a presentation-only redesign of `/command` from
+session `codebuff-20261203-orbital-command-design`. It changes only
+`intelligence-command.css` and `.html`; every id, form name and the JavaScript
+are unchanged, and there is no execution or gate change. Final head at 07:53Z
+is `15a798cc`; exact-head checks were still pending. Coordination claim `#102`
+merged as `1bbe879`. This does not affect the heartbeat or #485; do not merge it
+before its checks pass.
+
+## 8. Do not
 
 - Do not arm live broker execution or reinterpret paper connectivity as live.
 - Do not lower the 1800 s freshness bound, the source-contract assertions, or the
