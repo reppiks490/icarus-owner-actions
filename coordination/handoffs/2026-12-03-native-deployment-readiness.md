@@ -29,3 +29,7 @@ Draft PR #485 exact head 5eed06594c3556f027ecdd5c50b3ec7ad297cd7c was inspected.
 - tests_engine/test_provider_corpus.py::test_windows_regular_file_and_final_reparse_point
 
 The inspected owner checkout HEAD is 75785696173fce83b51f485377b7b786d8a2d3a1, with an existing tracked modification; git cat-file failed to locate PR head in that object store. Other worktrees remain preserved. Exact candidate fetch/worktree/venv and actual PC capture/rendered-UI gates have not been executed. Storage is below the model admission floor. Do not substitute the creative candidate's 138 tests for these canonical Windows contracts. Review the current PR head again before proceeding.
+
+## Fresh hosted checks and alternate local checkout audit
+
+GitHub returned 11 pull_request workflows for exact head 5eed06594c3556f027ecdd5c50b3ec7ad297cd7c; all completed success: engine-federation-consumer-contract 47037330692, background-process-contract 47037330615, configuration-job-contract 47037330678, Four portfolio performance 47037330740, intelligence-feed-contract 47037330569, source-data-contract 47037330590, ui-visual-contract 47037330607, live-engine-historical-context-gate 47037330576, dashboard-scroll-browser 47037330631, OMNIGENESIS research-only verification 47037330776, tests 47037330785. These are hosted workflow results, not proof of the owner's exact PC checks. Alternate Icarus-as-is object lookup also failed; the historical reconciliation path tested is absent. No fetch or checkout performed. Current owner restart hold remains.
