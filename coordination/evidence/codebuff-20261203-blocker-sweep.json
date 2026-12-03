@@ -2,7 +2,7 @@
   "schema_version": "icarus-evidence-ledger-v1",
   "ledger_id": "codebuff-20261203-blocker-sweep",
   "session_id": "codebuff-20261203-blocker-sweep",
-  "generated_at": "2026-12-03T06:18:00Z",
+  "generated_at": "2026-12-03T06:42:00Z",
   "semantics": {
     "role": "Canonical current-state evidence index. The handoff and summary reference claim IDs instead of restating evidence, so a correction happens once.",
     "event_history": "Files under coordination/events/ are immutable point-in-time history. This ledger is the current index and may be regenerated; events are never rewritten to match it.",
@@ -444,12 +444,12 @@
     },
     {
       "claim_id": "DOC-01",
-      "statement": "Engine docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md is the operational reference (PR #298): chain semantics, the inline-before-checkout queue-step constraint, exact verification commands, failure modes and recovery, the structural gates and their mutations, and the do-not list. Coordination records hold status and evidence IDs, not duplicated mechanics.",
+      "statement": "Engine docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md is the operational reference (PR #298, merge a0a96004): chain semantics, the inline-before-checkout queue-step constraint, exact verification commands, failure modes and recovery, the structural gates and their mutations, and the do-not list. Coordination records hold status and evidence IDs, not duplicated mechanics.",
       "repo": "reppiks490/Icarus-engine",
-      "ref": "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md; PR#298 open at head 1835cb45 (not yet on main)",
-      "observed_at": "2026-12-03T05:55:00Z",
+      "ref": "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md@main; PR#298 merged a0a96004f60b 06:41:37Z",
+      "observed_at": "2026-12-03T06:42:00Z",
       "source": "github",
-      "snapshot": true
+      "snapshot": false
     }
   ],
   "verification_note": "Merge SHAs/states, check counts, packet commits/flags, #485 head/checks/commit parents, issue states, draft heads/bodies and the 1800 s bound were re-read via gh/API in this pass. Code behavior descriptions come from the merged PR bodies/events and were not re-diffed here."

@@ -97,7 +97,7 @@ restart insurance, not the clock.
 
 Operational reference (mechanics, failure modes, gates):
 `reppiks490/Icarus-engine:docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md`
-(Engine #298, `DOC-01`; pending merge).
+(Engine #298, `DOC-01`).
 
 ## 3. Icarus #485 (PR485-01..PR485-10)
 
