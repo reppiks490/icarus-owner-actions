@@ -359,7 +359,7 @@
       "coordination_mode": "independent",
       "declared_paths": [
         "coordination/handoffs/2026-12-03-pr485-pc-evidence.md",
-        "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T085600Z-waiting-pc-evidence.json"
+        "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T090600Z-update-audit1-corrections.json"
       ],
       "declared_targets": [
         {
@@ -367,7 +367,7 @@
           "repo": "reppiks490/icarus-owner-actions"
         },
         {
-          "path": "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T085600Z-waiting-pc-evidence.json",
+          "path": "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T090600Z-update-audit1-corrections.json",
           "repo": "reppiks490/icarus-owner-actions"
         }
       ],
@@ -375,21 +375,20 @@
         "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c",
         "constraint:owner-token-not-available",
         "constraint:restart-requires-owner-approval",
-        "constraint:no-live-broker-arming",
-        "constraint:execution-authorized-false"
+        "constraint:no-live-broker-arming"
       ],
-      "goal": "Verify Freebuff's connection to the owner's PC and execute the non-destructive PR #485 owner-PC checks without stopping, replacing, or restarting the running engine.",
-      "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-03T08:56:00Z",
-      "latest_summary": "Freebuff reached NQMoney_Machine as tripl and completed the non-destructive PR #485 owner-PC checks without stopping the engine. The official candidate worktree was created at 5eed0659 and its venv setup exited 0; the candidate interpreter reproduced the native contracts at 2 passed, 1 skipped (unprivileged Windows symlink, reason recorded). The live engine remained PID 14132 on 127.0.0.1:8791 with ok=true, warm=true and 35 assets. The existing capture is invalid (saved_main_nq_resolution, prepared 2026-10-28 while the engine is live) and a fresh authenticated capture cannot proceed because the running dashboard token is not available; the placeholder token is correctly rejected with HTTP 401. The live Main page rendered at 1440px with four canvases and no horizontal overflow, but its API calls were unauthenticated. The remaining gate is owner-supplied live capture plus an owner-approved restart window; #485 stays draft and no restart or apply was performed.",
-      "latest_type": "WAITING",
+      "goal": "Verify Freebuff's connection to the owner's PC and record the non-destructive PR #485 owner-PC checks from the owner-actions verification session, without stopping, replacing, or restarting the running engine.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-03T09:06:00Z",
+      "latest_summary": "First audit corrections applied. The candidate .venv was rebuilt on Python 3.10.11 to match the active runtime and now includes pytest 9.2.0, so the exact checklist command reproduces 2 passed, 1 skipped with no external PYTHONPATH. The handoff now states that only checks not requiring the owner token or restart were completed, separates the CLI connect timeout from the direct 401, records the intro-only render rather than claiming dashboard verification, adds the local screenshot path, and makes the unresolved symlink decision and hidden-token capture command explicit. The engine stayed live and no restart/apply was performed.",
+      "latest_type": "UPDATE",
       "model_family": "codebuff",
-      "phase": "pc-evidence",
-      "pr": 485,
+      "phase": "pc-evidence-audit1",
+      "pr": null,
       "reclaimable": false,
       "reserved_paths": [
         "coordination/handoffs/2026-12-03-pr485-pc-evidence.md",
-        "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T085600Z-waiting-pc-evidence.json"
+        "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T090600Z-update-audit1-corrections.json"
       ],
       "reserved_targets": [
         {
@@ -397,7 +396,7 @@
           "repo": "reppiks490/icarus-owner-actions"
         },
         {
-          "path": "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T085600Z-waiting-pc-evidence.json",
+          "path": "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T090600Z-update-audit1-corrections.json",
           "repo": "reppiks490/icarus-owner-actions"
         }
       ],
@@ -2288,7 +2287,7 @@
     "stale": 33,
     "terminal": 32
   },
-  "generated_at_utc": "2026-12-03T09:04:03.258884Z",
+  "generated_at_utc": "2026-12-03T09:07:11.430069Z",
   "owner_status": {
     "claude": {
       "active": false,
