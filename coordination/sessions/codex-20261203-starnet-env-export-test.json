@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261203-starnet-env-export-test",
+  "actor": "Codex",
+  "model_family": "openai",
+  "goal": "Add focused contract coverage for selecting the sanitized full StarNet export through ICARUS_STARNET_BUILD_EXPORT in the isolated native workroom candidate.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/pepe-native-workroom",
+  "pr": null,
+  "started_at_utc": "2026-12-03T15:17:00Z",
+  "stale_after_minutes": 120,
+  "capabilities": [
+    "github",
+    "remote-desktop-commander",
+    "local-test"
+  ],
+  "initial_dependencies": [
+    "candidate-head:78d1368995afef338585552b4f77f761bde0c55b",
+    "live-runtime-remains-untouched"
+  ]
+}
