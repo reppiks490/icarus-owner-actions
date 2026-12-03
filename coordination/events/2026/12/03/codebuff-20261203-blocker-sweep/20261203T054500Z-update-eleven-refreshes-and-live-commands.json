@@ -1,0 +1,43 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T054500Z-update-eleven-refreshes-and-live-commands",
+  "session_id": "codebuff-20261203-blocker-sweep",
+  "at_utc": "2026-12-03T05:45:00Z",
+  "type": "UPDATE",
+  "phase": "eleven-refreshes-and-live-commands",
+  "summary": "Corrects the 05:35 event, which said the observed run 'is ten refreshes' — an eleventh packet commit (15cc7ae8) landed at 05:26:48Z, before that event's own timestamp. The pattern is now described as a snapshot that advances about every 20m03s rather than a fixed count. The pending-run example was also stale: three workflow_run attempts on afa360cf were replaced at 05:26:12/20/29, leaving 47042596233 pending, and the handoff now labels every ID as a snapshot and tells the next worker to fetch the current one. The live-verification checklist gained the exact commands to find the slot holder, the queued run, the successor, and the step-log markers, because gh workflow run prints no run ID. The unsafe 'induce a failure on a scratch branch' advice was replaced: the step dispatches --ref main into the same global concurrency group, so failure injection in this repository can replace the real pending successor; use a fork or a renamed copy with its own group. No code or workflow behavior changed in this correction.",
+  "repos": [
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md",
+    "coordination/summaries/codebuff-20261203-blocker-sweep.json"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T054500Z-update-eleven-refreshes-and-live-commands.json"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus-engine#297@584c683e1ff67b40c59572130e00ab83f7133df1",
+    "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c",
+    "constraint:no-weakened-freshness-or-safety-gates"
+  ],
+  "evidence": [
+    "github:eleventh packet commit 15cc7ae8 at 05:26:48Z, delta 20m03s from 252ef7bb; observed_at 05:26:47Z and age 12 s at 05:29Z",
+    "github:still produced by the #292 chain slot holder 47016739064 (head 69099802, started 02:04:18Z); three workflow_run attempts on afa360cf (05:26:12/20/29) were queued and replaced, leaving 47042596233 pending; the queue-first code has still not run",
+    "github:the queue step prints PEER_HEARTBEAT_SUCCESSOR_QUEUED=1 and dispatches with --ref main and -f mode=chain; gh workflow run prints no run ID, so the successor is found with gh run list --event workflow_dispatch",
+    "local:handoff rewritten with eleven-refresh table, snapshot language for pending IDs, exact gh run list/view commands, and the in-repo failure-injection prohibition; summary at_utc 05:40 with the same corrections",
+    "safety:execution_authorized=false, production_decision_authorized=false, peer_write_authorized=false; 1800 s freshness and source/lane gates unchanged; no credentials or spend"
+  ],
+  "next_action": "Verify the ~06:47Z handoff live with the commands in the handoff: find the in-progress run, confirm PEER_HEARTBEAT_SUCCESSOR_QUEUED=1 in its first step, find the workflow_dispatch successor created after it, confirm DISPATCHED=1 in the export step, and check the first post-handoff packet. Do not induce a dispatch failure in-repo while live. The owner still must execute the #485 native Windows and PC capture/rendered-UI gate before any restart or merge.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
