@@ -177,10 +177,11 @@ evidence ledger and summary ranges).
 `reppiks490/Icarus#508` is a presentation-only redesign of `/command` from
 session `codebuff-20261203-orbital-command-design`. It changes only
 `intelligence-command.css` and `.html`; every id, form name and the JavaScript
-are unchanged, and there is no execution or gate change. Final head at 07:53Z
-is `15a798cc`; exact-head checks were still pending. Coordination claim `#102`
-merged as `1bbe879`. This does not affect the heartbeat or #485; do not merge it
-before its checks pass.
+are unchanged, and there is no execution or gate change. Final head `8e4e6817`
+passed every exact-head engine, Windows and mobile check and merged as
+`fce20348` at 08:30:13Z. Coordination claim `#102` merged as `1bbe879`; the
+correcting UPDATE `#103` merged as `72954d8`. This does not affect the
+heartbeat or #485.
 
 ## 8. Do not
 
