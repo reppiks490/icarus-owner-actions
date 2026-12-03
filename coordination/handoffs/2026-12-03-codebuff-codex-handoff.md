@@ -44,7 +44,8 @@ PYTHONPATH=. python -m pytest tests_engine/test_peer_export_workflow.py tests_en
 
 ## 2. Live heartbeat evidence and attribution
 
-Ten consecutive packet commits are observed in
+Eleven consecutive packet commits were observed through 05:26:48Z (a snapshot,
+not a terminal count; the series advances about every 20m03s) in
 `automation_intelligence/interrepo/latest.json`:
 
 | Commit | Committed (UTC) | Delta |
@@ -59,8 +60,9 @@ Ten consecutive packet commits are observed in
 | `882c6d2e` | 04:26:38 | 20m03s |
 | `b32fb256` | 04:46:41 | 20m03s |
 | `252ef7bb` | 05:06:45 | 20m04s |
+| `15cc7ae8` | 05:26:48 | 20m03s |
 
-At 05:18Z the packet's `observed_at` was `2026-12-03T05:06:44Z`, **678 s** old —
+At 05:29Z the packet's `observed_at` was `2026-12-03T05:26:47Z`, **12 s** old —
 inside the 1800 s bound.
 
 **Attribution.** These refreshes were produced by run **`47016739064`**
@@ -69,22 +71,50 @@ inside the 1800 s bound.
 14 sleeps of 1200 s, so the handoff is **~06:47Z** (02:06:16 + 4h40m).
 
 The merged queue-first version waits in the single pending slot. **The run ID
-churns** every time a new event enters the group: at 05:18Z it was
-`47040742710` (head `874d9d49`, which contains #296), but a later push or
-`workflow_run` will replace it. Do not anchor on the number; the mechanism is
-"one running export plus one pending run, newest pending wins". Pending and
+churns** every time a new event enters the group: it was `47040742710`
+(head `874d9d49`) at 05:18Z, then three `workflow_run` attempts on `afa360cf`
+were created at 05:26:12/20/29 and replaced, leaving `47042596233` pending.
+Any such number is a snapshot. Do not anchor on it; the mechanism is "one
+running export plus one pending run, newest pending wins". Pending and
 replaced-pending runs are not broken chains; do not dispatch duplicates to
 "unstick" one.
 
 What still needs live proof after ~06:47Z:
 
 1. The first run on the queue-first version exports its first packet.
-2. Its first step queues the successor before checkout; check the step log and
-   the dispatched run id.
+2. Its first step queues the successor before checkout. `gh workflow run` prints
+   no run ID; the step log says `PEER_HEARTBEAT_SUCCESSOR_QUEUED=1`, and the
+   successor appears as a `workflow_dispatch` run created after the handoff.
 3. The export step proceeds with `DISPATCHED=1`.
 4. The successor takes over and starts its own 20-minute cadence.
-5. If a dispatch failure is induced, do it on a scratch branch, never on main
-   during a live window; the fallback exports once and fails visibly.
+5. To exercise the failure path, do **not** induce it in this repository while
+   the chain is live: the step dispatches `--ref main` into the same global
+   concurrency group, so a failing test can replace the real pending successor.
+   Use a fork or a renamed copy with its own concurrency group. The fallback
+   exports once and fails visibly when it does occur.
+
+To find the current state instead of guessing IDs:
+
+```bash
+# Who holds the slot, and what is queued behind it
+gh run list --workflow=interrepo-peer-intelligence.yml --status in_progress \
+  --json databaseId,headSha,startedAt,event
+gh run list --workflow=interrepo-peer-intelligence.yml --status pending \
+  --json databaseId,headSha,createdAt,event
+
+# The first step's proof on the post-handoff run
+gh run view <run-id> --log | grep -E "PEER_HEARTBEAT_SUCCESSOR_QUEUED|Successor dispatch"
+
+# The successor it queued (created after the run's startedAt)
+gh run list --workflow=interrepo-peer-intelligence.yml --event workflow_dispatch \
+  --limit 5 --json databaseId,status,headSha,createdAt
+
+# The export step's DISPATCHED value
+gh run view <run-id> --log | grep -E "DISPATCHED|refresh_packet"
+```
+
+Do not wait on a fixed ID: pending entries are replaced by later pushes and
+`workflow_run` events by design.
 
 `cl-federation-watch` remains the external monitor; the 4×-daily schedule remains
 restart insurance, not the clock.
@@ -216,3 +246,5 @@ python -m coordination_fabric compile
   check; do not claim that check was performed here.
 - Do not treat pending heartbeat runs as failures, and do not anchor on a pending
   run ID — it churns by design.
+- Do not induce a dispatch failure in this repository while the chain is live;
+  it dispatches into the same group and can replace the real successor.
