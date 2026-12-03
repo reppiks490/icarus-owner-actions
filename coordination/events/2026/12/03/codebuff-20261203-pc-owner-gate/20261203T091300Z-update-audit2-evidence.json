@@ -1,0 +1,44 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T091300Z-update-audit2-evidence",
+  "session_id": "codebuff-20261203-pc-owner-gate",
+  "at_utc": "2026-12-03T09:13:00Z",
+  "type": "UPDATE",
+  "phase": "pc-evidence-audit2",
+  "summary": "Second audit corrections applied. A fresh CLI retry with the placeholder token now returns HTTP 401 in four seconds and writes no capture, so authentication is confirmed as the blocker; the earlier TimeoutError is recorded as failing before a capture without claiming its exact stage. The handoff uses one distinct capture path and matching apply/verify commands, links the restart procedure instead of duplicating it, and annotates the earlier WAITING record as superseded. The unresolved symlink skip and the token, restart, and symlink owner decisions are explicit. The engine stayed live with no stop, apply, restart, bridge, pairing, or #485 change.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "coordination/handoffs/2026-12-03-pr485-pc-evidence.md",
+    "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T091300Z-update-audit2-evidence.json"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/2026-12-03-pr485-pc-evidence.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T091300Z-update-audit2-evidence.json"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c",
+    "constraint:owner-token-not-available",
+    "constraint:restart-requires-owner-approval",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "local:fresh prepare retry with placeholder token exited 1 in 4s with HTTPError 401 Unauthorized and wrote no capture file",
+    "local:earlier TimeoutError recorded as failing before a capture; exact stage unknown",
+    "local:handoff uses C:/Users/tripl/Icarus/current-nq-restart-capture-pc.json for capture, apply and verify; earlier WAITING record annotated with superseded_by",
+    "local:candidate .venv Python 3.10.11, pytest 9.2.0; exact native contract command 2 passed, 1 skipped (unprivileged symlink)",
+    "local:engine PID 14132 on 8791 remained ok=true warm=true 35 assets; no stop/restart/apply/bridge/pairing/#485 code change",
+    "github:handoff and events published via the owner-actions bus"
+  ],
+  "next_action": "Owner must provide the running dashboard token locally, decide the symlink skip explicitly, and approve the restart window before apply, launch and post-launch rendered checks.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
