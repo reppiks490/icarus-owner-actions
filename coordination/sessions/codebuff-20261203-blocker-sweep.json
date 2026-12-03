@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codebuff-20261203-blocker-sweep",
+  "actor": "Codebuff",
+  "model_family": "codebuff",
+  "goal": "Make Engine peer-packet freshness durable without weakening the 1800 s gate, clear the Icarus #485 conflict and CI blocker, and triage the remaining Engine PR queue.",
+  "home_repo": "reppiks490/Icarus-engine",
+  "branch": "codebuff/peer-heartbeat-20261203",
+  "started_at_utc": "2026-12-03T01:36:00Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "local-tests"
+  ],
+  "initial_dependencies": [
+    "reppiks490/Icarus issue #504",
+    "reppiks490/Icarus PR #485",
+    "reppiks490/Icarus-engine pull request queue"
+  ]
+}

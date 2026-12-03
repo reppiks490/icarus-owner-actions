@@ -1,0 +1,56 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T013600Z-plan-blocker-sweep",
+  "session_id": "codebuff-20261203-blocker-sweep",
+  "at_utc": "2026-12-03T01:36:00Z",
+  "type": "PLAN",
+  "phase": "peer-heartbeat-and-pr-unblock",
+  "summary": "Resolve the two live blockers rather than weakening either gate. First, replace the peer packet producer's unreliable GitHub cron with a self-sustaining heartbeat chain: each export dispatches its same-repo successor through workflow_dispatch (the documented GITHUB_TOKEN exception), refreshes every 20 minutes (inside the unchanged 1800 s consumer bound), and leaves the schedule as restart insurance only. Second, merge current main into Icarus #485 to clear its two textual conflicts, run its exact-head checks, and record the remaining owner-PC gates if they cannot be executed here. Third, triage the Engine PR queue and merge only genuinely green, intended, non-superseded changes.",
+  "repos": [
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    ".github/workflows/interrepo-peer-intelligence.yml",
+    "tests_engine/test_peer_intelligence_workflow.py",
+    "icarus_engine/dashboard.html",
+    "icarus_engine/world-immersion.js"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/interrepo-peer-intelligence.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_engine/test_peer_intelligence_workflow.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/world-immersion.js"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus-engine@3abe9f08fa330453a69f77dcac828926f5967d19",
+    "github:reppiks490/Icarus@9b960cc04ab37f2ca29caa59d565ccad1b689574",
+    "blocker:PR-485-conflicts-with-main",
+    "blocker:peer-packet-stale-issue-504",
+    "constraint:no-live-broker-arming",
+    "constraint:no-weakened-freshness-or-safety-gates"
+  ],
+  "evidence": [
+    "github:Engine issue #291 recorded peer packet age 11110.1 s at 2026-12-03T01:10:14Z against the unchanged 1800 s bound",
+    "github:interrepo-peer-intelligence scheduled runs were 2026-11-30T23:17:59Z, 2026-12-01T11:56:57Z and 2026-12-02T10:40:42Z only; the */10 cron is not a usable freshness clock",
+    "github:packet latest.json observed_at was 2026-12-02T22:05:04Z at inspection on 2026-12-03T01:25Z",
+    "github:Icarus #485 is CONFLICTING/DIRTY against main at 9b960cc0 and has exactly two textual conflict files, icarus_engine/dashboard.html and icarus_engine/world-immersion.js",
+    "safety:live broker arming remains disabled; this work changes CI freshness plumbing, conflict resolution and PR state only"
+  ],
+  "next_action": "Publish the Engine heartbeat PR, verify it locally and on exact-head CI, merge it, dispatch the chain, and prove two consecutive fresh packet intervals before closing issue #504. Then merge main into #485 and run exact-head CI.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
