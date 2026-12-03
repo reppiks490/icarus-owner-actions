@@ -1,0 +1,40 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T123411Z-claim-shadow-temporal-admission",
+  "session_id": "chatgpt-20261203-trading-risk-numeric-qualification",
+  "at_utc": "2026-12-03T12:34:11Z",
+  "type": "CLAIM",
+  "phase": "shadow-temporal-admission",
+  "summary": "Trading-only shadow evidence chronology hardening. Five RED failures from duplicate/regressed index, regressed timestamp and fractional/string timestamp coercion. 43 GREEN tests in isolated candidate, main blobs verified for shadow/emulator/timeframe and existing tests. Preserve multiple tick bars in same epoch second, strictly advancing bar index, and primary lane processing. Prior journal PR #510 pending CI; federation batch 247 pass/4 skip/38 subtests. No runtime changes.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/shadow_twin.py",
+    "tests_engine/test_shadow_temporal_admission.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/shadow_twin.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_shadow_temporal_admission.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#510",
+    "constraint:no-live-broker-arming",
+    "constraint:no-runtime-restart"
+  ],
+  "evidence": [
+    "local:shadow-temporal-candidate-20261203/red.xml:5 failed",
+    "local:shadow-temporal-candidate-20261203/green.xml:43 passed",
+    "local:trading-federation-evidence-20261203-062605.xml:247 passed",
+    "source:main shadow baseline bc42c73cff51ea0e107e3d4d25d624df0b52eca5"
+  ],
+  "next_action": "Recheck path reservations, publish draft with exact hash-matched code and tests, monitor hosted CI and preserve all existing production processes.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
