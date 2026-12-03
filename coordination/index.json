@@ -1621,8 +1621,35 @@
       "branch": "codex/pepe-native-workroom",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "icarus_engine/dashboard.html",
+        "icarus_engine/server.py",
+        "icarus_engine/pepe-workroom-ui.js",
+        "icarus_engine/pepe-workroom-ui.css",
+        "tests_engine/test_pepe_workroom_native.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/pepe-workroom-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/pepe-workroom-ui.css",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_pepe_workroom_native.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
         "source-a215@a21507b8b9bb46ec418a0a9b89fae448fb3eae96",
         "constraint:no-live-broker-arming",
@@ -1630,15 +1657,42 @@
       ],
       "goal": "Implement a native ICARUS Workroom dashboard view for the five Pepe roles, connecting rooms, annexes and leisure spaces using existing read-only contracts. Keep agent/provider live connections out of scope and preserve paper-only boundaries.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-03T06:51:51Z",
-      "latest_summary": "Implement a native ICARUS Workroom dashboard view for the five Pepe roles, connecting rooms, annexes and leisure spaces using existing read-only contracts. Keep agent/provider live connections out of scope and preserve paper-only boundaries.",
-      "latest_type": "REGISTERED",
+      "last_event_at_utc": "2026-12-03T06:52:00Z",
+      "latest_summary": "Implement a native, read-only dashboard Workroom view in an isolated branch from source-a215. Keep external StarNet/Freebuff live connections out of scope; show disconnected, stale, missing, and unverified states truthfully. No trade, runtime, or provider mutation.",
+      "latest_type": "PLAN",
       "model_family": "codex",
-      "phase": "registered",
+      "phase": "native-workroom-integration",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "icarus_engine/dashboard.html",
+        "icarus_engine/server.py",
+        "icarus_engine/pepe-workroom-ui.js",
+        "icarus_engine/pepe-workroom-ui.css",
+        "tests_engine/test_pepe_workroom_native.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/pepe-workroom-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/pepe-workroom-ui.css",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_pepe_workroom_native.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261203-pepe-native-workroom",
       "stale": false,
       "status": "active"
@@ -2103,7 +2157,7 @@
     "stale": 32,
     "terminal": 29
   },
-  "generated_at_utc": "2026-12-03T06:52:22.519853Z",
+  "generated_at_utc": "2026-12-03T06:52:49.719312Z",
   "owner_status": {
     "claude": {
       "active": false,
