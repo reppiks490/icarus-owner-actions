@@ -1,0 +1,34 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T151545Z-plan-six-firms-no-topstep",
+  "session_id": "codex-20261203-six-propfirm-integration",
+  "at_utc": "2026-12-03T15:15:45Z",
+  "type": "PLAN",
+  "phase": "six-firm-scope",
+  "summary": "Owner reprioritized from Topstep to six new prop-firm integrations because ProjectX is ending. Target the six firm cards currently selected from the existing catalog: Apex, Lucid Trading, My Funded Futures, GOAT, Tradeify, and Take Profit Trader. Keep account connection and policy verification distinct; never claim order readiness where the firm's current rules or platform/API entitlement does not support it.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/account_connections.py",
+    "icarus_engine/connections-ui.js",
+    "icarus_engine/propfirm-dashboard-status.js",
+    "icarus_engine/propfirm-rules.json",
+    "icarus_engine/server.py",
+    "tests_engine/test_account_connections.py",
+    "tests_engine/test_command_center_routes.py"
+  ],
+  "dependencies": [
+    "policy:live-broker-arming-disabled",
+    "external:firm-platform-API-and-account-entitlement",
+    "external:account-specific-firm-rules"
+  ],
+  "evidence": [
+    "Owner explicitly stopped Topstep-first and requested six new integrated prop firms.",
+    "Current catalog exposes eight firm records and existing account panel is read-only.",
+    "Official current rule pages found bot restrictions or conditional rules that require per-firm policy gating."
+  ],
+  "next_action": "Audit the six candidate firms and shared broker platforms, then implement only actually supportable credential, account-discovery, rule-profile, status, and risk/margin interfaces. Preserve the existing Topstep draft in its separate branch as paused WIP; do not merge or promote it.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
