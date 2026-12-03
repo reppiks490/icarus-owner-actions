@@ -1,0 +1,35 @@
+name: External compute candidate verification
+on:
+  push:
+    branches: [chatgpt/external-compute-router-20261203]
+    paths:
+      - 'external_compute/**'
+      - '.github/workflows/external-compute-candidate.yml'
+permissions:
+  contents: read
+concurrency:
+  group: external-compute-candidate
+  cancel-in-progress: false
+jobs:
+  router-unit:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact public candidate without credentials
+        shell: bash
+        run: |
+          git init .
+          git -c protocol.version=2 fetch --depth=1 https://github.com/reppiks490/icarus-owner-actions.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Execute dependency-free routing contracts
+        shell: bash
+        run: python -B -m unittest external_compute.test_router -v
+      - name: Record hosted execution evidence
+        shell: bash
+        run: |
+          python -c 'import json,os,platform; print(json.dumps(dict(head_sha=os.environ["GITHUB_SHA"],run_id=os.environ["GITHUB_RUN_ID"],runner_os=platform.system(),profile="router-unit",status="tests_passed",production_authorized=False)))'
