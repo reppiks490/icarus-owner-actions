@@ -1,0 +1,37 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T123835Z-claim-router-fixture-portability",
+  "session_id": "chatgpt-20261203-trading-risk-numeric-qualification",
+  "at_utc": "2026-12-03T12:38:35Z",
+  "type": "CLAIM",
+  "phase": "causal-router-platform-qualification",
+  "summary": "Arsenal cross-repo qualification of canonical causal-router main 3239192f. Six Windows cleanup failures due to raw SQLite connection context manager not closing handles; preserve transaction and assertions, explicitly close test-only connections. Full 50/50 pass in isolated clone. Original dirty local router checkout untouched.",
+  "repos": [
+    "reppiks490/icarus-causal-router"
+  ],
+  "paths": [
+    "tests/test_journal.py",
+    "tests/test_journal_acceptance.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-causal-router",
+      "path": "tests/test_journal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-causal-router",
+      "path": "tests/test_journal_acceptance.py"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:preserve-existing-checkouts"
+  ],
+  "evidence": [
+    "local:causal-router-main-20261203.xml:44 passed,6 failed",
+    "local:causal-router-windows-green-20261203.xml:50 passed"
+  ],
+  "next_action": "Publish isolated test-only candidate, request CI and independent review. Preserve original local work.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
