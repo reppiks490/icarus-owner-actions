@@ -1772,8 +1772,8 @@
       ],
       "goal": "Close repo-addressable ICARUS reliability/control-plane gaps and verify them through the restored desktop/GitHub connection: H2/H3/F-001, OMNIVISION Stage 1 plan reconciliation, canonical bus publication, and Engine data-evidence refresh.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-03T09:01:33Z",
-      "latest_summary": "Connection-dependent work advanced. The session and CLAIM were published to the canonical bus at aafe18d after validation; the Icarus branch was fast-forwarded 3768a747..3f2ee16a; the federation gate was dispatched twice and demonstrated queueing instead of cancellation (47069379605 success, 47069412531 queued then success); tests run 47069337858 passed the Linux engine job, the Windows job was still in progress at this update, and the mobile job failed on pre-existing Expo patch drift. Engine data-health at 078316fe was observed (86 sources; OK 34 / FAILING 37 / BLOCKED 6 / DEGRADED 3 / STALE 6; execution_authorized=false). NEXUS was found in-repo and is wired into subsystem_connections; ARGUS/ATHENA/ORACLE still lack canonical code trees.",
+      "last_event_at_utc": "2026-12-03T09:27:00Z",
+      "latest_summary": "Corrected and appended final evidence for the connection phase. The NEXUS focused-test count is 20 passed, 1 skipped, 21 collected. The tested code head 3f2ee16a passed both engine and Windows in run 47069337858; the docs-only head 00a5cfdb passed engine in run 47073905345, with Windows still in progress at this update. The H3 queue behavior, Engine data-health snapshot, AION/DAEDALUS defect persistence, and NEXUS presence are recorded. This event is appended after the 09:01 event rather than rewriting it; no merge, deployment, provider collection, or execution authority.",
       "latest_type": "UPDATE",
       "model_family": "codebuff",
       "phase": "connection-enabled-verification",
@@ -2287,7 +2287,7 @@
     "stale": 33,
     "terminal": 32
   },
-  "generated_at_utc": "2026-12-03T09:16:39.900564Z",
+  "generated_at_utc": "2026-12-03T09:27:47.357170Z",
   "owner_status": {
     "claude": {
       "active": false,
