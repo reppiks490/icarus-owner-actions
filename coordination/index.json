@@ -319,12 +319,12 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T053500Z-update-final-counts-and-structural-gates.json",
+        "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T054500Z-update-eleven-refreshes-and-live-commands.json",
         "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md"
       ],
       "declared_targets": [
         {
-          "path": "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T053500Z-update-final-counts-and-structural-gates.json",
+          "path": "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T054500Z-update-eleven-refreshes-and-live-commands.json",
           "repo": "reppiks490/icarus-owner-actions"
         },
         {
@@ -339,20 +339,20 @@
       ],
       "goal": "Make Engine peer-packet freshness durable without weakening the 1800 s gate, clear the Icarus #485 conflict and CI blocker, and triage the remaining Engine PR queue.",
       "home_repo": "reppiks490/Icarus-engine",
-      "last_event_at_utc": "2026-12-03T05:35:00Z",
-      "latest_summary": "This corrects the 05:15 UPDATE, whose numbers were true only at its timestamp and are now superseded. A tenth refresh (252ef7bb, 05:06:45Z) exists, so the observed run is ten refreshes, not nine; the packet was 678 s old at 05:18Z. Icarus #485 finished at 41 pass, 1 skip, 0 pending or failed at head 5eed0659, not 39 with engine-windows pending. The pending queue-first run named in the previous event (47039876455) was replaced; at 05:18Z the pending run was 47040742710 (head 874d9d49, contains #296), and the ID will keep churning by single-slot design, so the handoff now names the mechanism instead of anchoring on a number. Engine #297 (squash 584c683e, 12 checks) makes the ordering gates structural: the queue step must be the first step, the DISPATCHED guard must precede the first export, and no job-level if: may skip the export job; all three mutations fail the contract. The durable handoff was rewritten with these corrections, the ten-refresh table, the final #485 counts, and the note that the 96-test workspace browser file is not deterministic under load.",
+      "last_event_at_utc": "2026-12-03T05:45:00Z",
+      "latest_summary": "Corrects the 05:35 event, which said the observed run 'is ten refreshes' \u2014 an eleventh packet commit (15cc7ae8) landed at 05:26:48Z, before that event's own timestamp. The pattern is now described as a snapshot that advances about every 20m03s rather than a fixed count. The pending-run example was also stale: three workflow_run attempts on afa360cf were replaced at 05:26:12/20/29, leaving 47042596233 pending, and the handoff now labels every ID as a snapshot and tells the next worker to fetch the current one. The live-verification checklist gained the exact commands to find the slot holder, the queued run, the successor, and the step-log markers, because gh workflow run prints no run ID. The unsafe 'induce a failure on a scratch branch' advice was replaced: the step dispatches --ref main into the same global concurrency group, so failure injection in this repository can replace the real pending successor; use a fork or a renamed copy with its own group. No code or workflow behavior changed in this correction.",
       "latest_type": "UPDATE",
       "model_family": "codebuff",
-      "phase": "final-counts-and-structural-gates",
+      "phase": "eleven-refreshes-and-live-commands",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T053500Z-update-final-counts-and-structural-gates.json",
+        "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T054500Z-update-eleven-refreshes-and-live-commands.json",
         "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md"
       ],
       "reserved_targets": [
         {
-          "path": "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T053500Z-update-final-counts-and-structural-gates.json",
+          "path": "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T054500Z-update-eleven-refreshes-and-live-commands.json",
           "repo": "reppiks490/icarus-owner-actions"
         },
         {
@@ -2076,7 +2076,7 @@
     "stale": 32,
     "terminal": 28
   },
-  "generated_at_utc": "2026-12-03T05:26:49.925680Z",
+  "generated_at_utc": "2026-12-03T05:31:58.695780Z",
   "owner_status": {
     "claude": {
       "active": false,
