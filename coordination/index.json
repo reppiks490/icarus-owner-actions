@@ -345,22 +345,63 @@
       "model_family": "codebuff",
       "phase": "eleven-refreshes-and-live-commands",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T054500Z-update-eleven-refreshes-and-live-commands.json",
-        "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md"
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codebuff-20261203-blocker-sweep",
+      "stale": true,
+      "status": "active"
+    },
+    {
+      "actor": "Codebuff",
+      "branch": "codebuff/pc-owner-gate",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "coordination/handoffs/2026-12-03-pr485-pc-evidence.md",
+        "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T085600Z-waiting-pc-evidence.json"
       ],
-      "reserved_targets": [
+      "declared_targets": [
         {
-          "path": "coordination/events/2026/12/03/codebuff-20261203-blocker-sweep/20261203T054500Z-update-eleven-refreshes-and-live-commands.json",
+          "path": "coordination/handoffs/2026-12-03-pr485-pc-evidence.md",
           "repo": "reppiks490/icarus-owner-actions"
         },
         {
-          "path": "coordination/handoffs/2026-12-03-codebuff-codex-handoff.md",
+          "path": "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T085600Z-waiting-pc-evidence.json",
           "repo": "reppiks490/icarus-owner-actions"
         }
       ],
-      "session_id": "codebuff-20261203-blocker-sweep",
+      "dependencies": [
+        "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c",
+        "constraint:owner-token-not-available",
+        "constraint:restart-requires-owner-approval",
+        "constraint:no-live-broker-arming",
+        "constraint:execution-authorized-false"
+      ],
+      "goal": "Verify Freebuff's connection to the owner's PC and execute the non-destructive PR #485 owner-PC checks without stopping, replacing, or restarting the running engine.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-03T08:56:00Z",
+      "latest_summary": "Freebuff reached NQMoney_Machine as tripl and completed the non-destructive PR #485 owner-PC checks without stopping the engine. The official candidate worktree was created at 5eed0659 and its venv setup exited 0; the candidate interpreter reproduced the native contracts at 2 passed, 1 skipped (unprivileged Windows symlink, reason recorded). The live engine remained PID 14132 on 127.0.0.1:8791 with ok=true, warm=true and 35 assets. The existing capture is invalid (saved_main_nq_resolution, prepared 2026-10-28 while the engine is live) and a fresh authenticated capture cannot proceed because the running dashboard token is not available; the placeholder token is correctly rejected with HTTP 401. The live Main page rendered at 1440px with four canvases and no horizontal overflow, but its API calls were unauthenticated. The remaining gate is owner-supplied live capture plus an owner-approved restart window; #485 stays draft and no restart or apply was performed.",
+      "latest_type": "WAITING",
+      "model_family": "codebuff",
+      "phase": "pc-evidence",
+      "pr": 485,
+      "reclaimable": false,
+      "reserved_paths": [
+        "coordination/handoffs/2026-12-03-pr485-pc-evidence.md",
+        "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T085600Z-waiting-pc-evidence.json"
+      ],
+      "reserved_targets": [
+        {
+          "path": "coordination/handoffs/2026-12-03-pr485-pc-evidence.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/events/2026/12/03/codebuff-20261203-pc-owner-gate/20261203T085600Z-waiting-pc-evidence.json",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
+      "session_id": "codebuff-20261203-pc-owner-gate",
       "stale": false,
       "status": "active"
     },
@@ -2262,12 +2303,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 35,
+    "active": 36,
     "collisions": 0,
-    "stale": 32,
+    "stale": 33,
     "terminal": 32
   },
-  "generated_at_utc": "2026-12-03T08:44:35.337181Z",
+  "generated_at_utc": "2026-12-03T08:56:34.696104Z",
   "owner_status": {
     "claude": {
       "active": false,
