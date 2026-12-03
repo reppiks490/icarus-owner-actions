@@ -1,0 +1,24 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codebuff-20261203-orbital-command-design",
+  "status": "COMPLETE",
+  "at_utc": "2026-12-03T08:31:00Z",
+  "summary": "The /command page was rebuilt as a distinct orbital command deck and merged as fce20348 at 08:30:13Z. The presentation-only change keeps every HTML id, form name and the entire JavaScript contract, adds no inline style or script, and leaves live-arming, execution authority and #485 untouched. Exact-head checks on 8e4e6817 passed for engine (9m06s and 10m03s), Windows (20m28s and 23m00s), restart setup and mobile. Three independent audits drove fixes for clipped keyboard focus, low-contrast field boundaries, iOS focus zoom on phones and landscape tablets, hidden empty live regions, empty output frames, mixed section numbering and desktop action density; all fixes were re-verified in Chromium from 320px through 1440px, including coarse-pointer widths. The merged claim #102 and correcting UPDATE #103 record the scope and final 161/161 CSS brace state.",
+  "evidence": [
+    "github:PR #508 head 8e4e68176281be4a74a7e720e74d3275deabf7fe merged as fce203485a176895a22dc5084a5b1fda9a739696 at 2026-12-03T08:30:13Z; engine 9m06s/10m03s, Windows 20m28s/23m00s, setup and mobile all passed",
+    "local:HTML ids and form names unchanged; intelligence-command.js unchanged; 0 inline styles; final CSS 161/161 braces",
+    "local:Chromium 320/390/768/820/1100/1440 and coarse-pointer 1024/1100/1440; 0 console errors; 0 horizontal overflow; 16px controls on small/coarse viewports; work-thread title one line at 320",
+    "local:inset focus ring visible; field border 3.51:1; placeholder 6.41:1; empty live regions 1x1 clipped with aria semantics; populated regions normal; checkbox and reduced-motion behavior verified",
+    "github:owner-actions claim #102 merged 1bbe879; correcting UPDATE #103 merged 72954d8; coordination valid with 0 collisions",
+    "safety:execution_authorized=false; no live broker arming, credentials, spend or production decision authority; #485 owner gate untouched"
+  ],
+  "limitations": [
+    "Chromium only; Firefox and WebKit were not run, and the custom checkbox was not verified there.",
+    "The page was exercised with mocked identity/work API calls, not a live gateway, and a real iPad was not available; the coarse-pointer check used Playwright device emulation.",
+    "Only the /command surface was redesigned. connections and workspace-dashboard remain on the earlier visual system; a second surface should extract shared tokens instead of copying this stylesheet.",
+    "The live peer-heartbeat successor takeover is still unproven: 47052710231 was cancelled and 47056634823 was pending while 47043261660 remained in progress. #485 remains behind the owner's native Windows and rendered-UI gate."
+  ],
+  "next_action": "None for this UI task. Keep #485 behind the owner gate; if another surface is approved, build it from shared console tokens rather than duplicating this page's 525-line stylesheet.",
+  "completed_at_utc": "2026-12-03T08:31:00Z",
+  "result": "complete"
+}

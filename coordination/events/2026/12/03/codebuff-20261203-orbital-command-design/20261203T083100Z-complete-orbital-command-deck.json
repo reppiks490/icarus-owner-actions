@@ -1,0 +1,51 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T083100Z-complete-orbital-command-deck",
+  "session_id": "codebuff-20261203-orbital-command-design",
+  "at_utc": "2026-12-03T08:31:00Z",
+  "type": "COMPLETE",
+  "phase": "merged",
+  "summary": "The /command page is now a distinct orbital command deck and merged as fce20348 at 08:30:13Z after every exact-head check passed on 8e4e6817: engine 9m06s and 10m03s, Windows 20m28s and 23m00s, restart setup, and mobile. The final stylesheet is 161/161 braces and 525 lines. Every HTML id and form name, and the entire JavaScript contract, are unchanged; there are no inline styles, scripts, execution-authority changes, or safety-gate changes. Audit findings were fixed and re-verified: clipped button focus replaced with an inset ring, field border contrast raised to 3.51:1, 16px controls extended to every coarse-pointer tablet width, empty live regions collapsed to 1x1 while retaining aria-live/role=status, empty output frames hidden, section indices aligned 00-07, and desktop actions made to share rows. Claim #102 merged as 1bbe879 and the correcting UPDATE #103 merged as 72954d8.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_engine/intelligence-command.css",
+    "icarus_engine/intelligence-command.html"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/intelligence-command.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/intelligence-command.html"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/codebuff-20261203-orbital-command-design/20261203T083100Z-complete-orbital-command-deck.json"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus#508@8e4e68176281be4a74a7e720e74d3275deabf7fe",
+    "merged:reppiks490/Icarus@fce203485a176895a22dc5084a5b1fda9a739696",
+    "github:reppiks490/icarus-owner-actions#102@1bbe879",
+    "github:reppiks490/icarus-owner-actions#103@72954d8",
+    "github:reppiks490/Icarus#485 owner-gated, not touched",
+    "constraint:no-live-broker-arming",
+    "constraint:no-execution-authority"
+  ],
+  "evidence": [
+    "github:Icarus PR #508 merged as fce203485a176895a22dc5084a5b1fda9a739696 at 2026-12-03T08:30:13Z; head 8e4e68176281be4a74a7e720e74d3275deabf7fe passed engine 9m06s/10m03s, engine-windows 20m28s/23m00s, engine-windows-python310-restart-setup, and mobile",
+    "local:final CSS 161/161 braces and 525 lines; HTML 169 lines; every id and form name unchanged versus 463f5d31; intelligence-command.js unchanged; 0 inline styles",
+    "local:Chromium 320/390/768/820/1100/1440 plus coarse-pointer 1024/1100/1440; 0 console errors; no horizontal overflow; controls 16px and actions 12px on small/coarse viewports; work-thread title one line at 320",
+    "local:inset focus ring visible; field border 3.51:1; placeholder 6.41:1; labels 11.81:1; empty pre/#notice 1x1 clipped with aria-live/role=status and populated regions return to normal flow; checkbox toggles; reduced motion suppresses scan/rings",
+    "github:coordination claim #102 merged 1bbe879 and correcting UPDATE #103 merged 72954d8; both validate with 0 collisions",
+    "safety:no live broker arming, no execution/production authority, no credentials or spend; #485 owner PC/native-UI gate untouched"
+  ],
+  "next_action": "No further action for this UI task. A second surface (connections or workspace-dashboard) would need shared tokens instead of copying this page stylesheet. Do not merge #485 before the owner's native Windows and rendered-UI gate.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
