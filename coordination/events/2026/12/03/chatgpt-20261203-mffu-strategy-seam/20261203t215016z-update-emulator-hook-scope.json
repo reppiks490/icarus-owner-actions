@@ -1,0 +1,53 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203t215016z-update-emulator-hook-scope",
+  "session_id": "chatgpt-20261203-mffu-strategy-seam",
+  "at_utc": "2026-12-03T21:50:16Z",
+  "type": "UPDATE",
+  "phase": "strategy-to-gateway-intent-boundary",
+  "summary": "The paper strategy writes directly through Emulator.entry/exit/close/cancel, with an alternate MirroredEmulator wrapper. Extend the claim to add an optional intent observer at both emulator mutation facades, attached by AssetRunner only for genuine live bars and disabled during warmup/replay; preserve primary paper behavior and authorization=false.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_engine/runtime.py",
+    "icarus_engine/emulator.py",
+    "icarus_engine/shadow_twin.py",
+    "tests_engine/test_mffu_strategy_routing.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/runtime.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/emulator.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/shadow_twin.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_strategy_routing.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/03/chatgpt-20261203-mffu-strategy-seam/20261203t215016z-update-emulator-hook-scope.json"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#513",
+    "session:chatgpt-20261203-mffu-execution-gateway",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "Read-only inspection confirms PulseStrategy submits through emulator mutators; AssetRunner creates either Emulator or MirroredEmulator.",
+    "No active claim reserves these runtime/emulator paths."
+  ],
+  "next_action": "Implement the optional live-bar strategy intent observer as a transport-neutral hook; confirm it cannot mutate paper results or authorize orders.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
