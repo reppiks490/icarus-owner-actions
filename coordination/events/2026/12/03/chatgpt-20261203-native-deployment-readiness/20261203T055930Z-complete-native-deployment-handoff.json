@@ -1,0 +1,28 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T055930Z-complete-native-deployment-handoff",
+  "session_id": "chatgpt-20261203-native-deployment-readiness",
+  "at_utc": "2026-12-03T05:59:30Z",
+  "type": "COMPLETE",
+  "phase": "handoff-complete-deployment-blocked",
+  "summary": "Narrow documentation and read-only audit scope completed; release documentation claim. Full deployment is not complete or authorized.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "coordination/handoffs/2026-12-03-native-deployment-readiness.md"
+  ],
+  "targets": [],
+  "dependencies": [
+    "constraint:full-restart-held",
+    "constraint:live-broker-arming-disabled"
+  ],
+  "evidence": [
+    "github:handoff blob fab1c90aaef38aacb5eb9afc3075606922bebe6e",
+    "github:PR485 exact-head 11 hosted workflow successes",
+    "local:138-test receipt and 51 source hashes and 305 overlay hashes revalidated"
+  ],
+  "next_action": "Independent owner-PC candidate preparation and native Windows acceptance with adequate disk; keep restart held.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
