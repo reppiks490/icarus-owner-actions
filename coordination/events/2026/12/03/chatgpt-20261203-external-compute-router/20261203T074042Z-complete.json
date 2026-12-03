@@ -1,0 +1,31 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T074042Z-complete",
+  "session_id": "chatgpt-20261203-external-compute-router",
+  "at_utc": "2026-12-03T07:40:42Z",
+  "type": "COMPLETE",
+  "phase": "external-compute-candidate-verified",
+  "summary": "Isolated external source-CI lane implemented and verified: 22 Linux +22 Windows routing contracts and three real hosted Windows PR485 contracts, zero skips; exact lightweight local candidate installed. Release candidate scope; no production activation or system-wide migration.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "coordination/handoffs/2026-12-03-external-compute.md"
+  ],
+  "targets": [],
+  "dependencies": [
+    "constraint:full-restart-held",
+    "constraint:live-broker-arming-disabled",
+    "constraint:no-unapproved-spend"
+  ],
+  "evidence": [
+    "github:workflow run 47059519795 completed 3/3 jobs successfully",
+    "github:exact candidate a7f493e25f1c33f0808b78a5d92a2178f6222329",
+    "github:handoff blob 72621de18608a51f7d18f5a9a9e923ff1e0782f6",
+    "local:source-verification.log 4/4 exact blobs",
+    "local:routing-live-observation.log"
+  ],
+  "next_action": "Review and add approved real source CI profiles; independently qualify hosted model/GPU lanes and persistent dispatch without activating production or interrupting existing workloads.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
