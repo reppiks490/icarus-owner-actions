@@ -8,7 +8,8 @@ import re
 
 TASK_KEYS = frozenset(("id","kind","profile","repo","head","classification","ram_mib"))
 REPOS = frozenset(("reppiks490/icarus-owner-actions","reppiks490/Icarus","reppiks490/Icarus-engine"))
-PROFILES = frozenset(("router-unit","public-source-unit","public-source-build"))
+PROFILES = frozenset(("router-unit","windows-native-contracts"))
+NATIVE_HEAD = "5eed06594c3556f027ecdd5c50b3ec7ad297cd7c"
 SHA = re.compile(r"[0-9a-f]{40}", re.ASCII)
 ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,79}", re.ASCII)
 
@@ -30,6 +31,11 @@ def valid_task(task):
             and task["classification"] in ("public","private","local")
             and integer(task["ram_mib"],1,65536))
 
+def profile_supported(task):
+    return task["kind"]=="source_test" and (
+        (task["profile"]=="router-unit" and task["repo"]=="reppiks490/icarus-owner-actions")
+        or (task["profile"]=="windows-native-contracts" and task["repo"]=="reppiks490/Icarus" and task["head"]==NATIVE_HEAD))
+
 def plan(task, provider, local):
     if not valid_task(task):
         return decision("blocked","invalid task schema")
@@ -48,7 +54,7 @@ def plan(task, provider, local):
         return decision("local-ready","resource eligibility only; owner gate still required")
     if kind not in ("source_test","source_build"):
         return decision("blocked","no verified execution adapter for task kind")
-    if task["classification"]!="public" or task["profile"] not in PROFILES:
+    if task["classification"]!="public" or not profile_supported(task):
         return decision("blocked","unapproved export or job profile")
     if not isinstance(provider,dict):
         return decision("blocked","missing verified provider policy")
@@ -67,8 +73,7 @@ def plan(task, provider, local):
 def verify_run(task, record):
     """Identity/status predicate for trusted API records, not evidence of deployment."""
     return bool(valid_task(task) and task["classification"]=="public"
-                and task["kind"] in ("source_test","source_build")
-                and task["profile"] in PROFILES
+                and profile_supported(task)
                 and isinstance(record,dict)
                 and record.get("head_sha")==task["head"]
                 and record.get("repository")==task["repo"]
