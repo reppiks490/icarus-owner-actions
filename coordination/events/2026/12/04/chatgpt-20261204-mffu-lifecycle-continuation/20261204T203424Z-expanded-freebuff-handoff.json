@@ -1,0 +1,40 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T203424Z-expanded-freebuff-handoff",
+  "session_id": "chatgpt-20261204-mffu-lifecycle-continuation",
+  "at_utc": "2026-12-04T20:34:24.488Z",
+  "type": "HANDOFF",
+  "phase": "http-policy-browser-freebuff-handoff",
+  "summary": "89 tests per OS passed at policy/HTTP checkpoint; latest source adds owner browser comparison and regression. Reproduced and fixed two actual HTTP defects; validated concurrent receipts and product session preview. Updated master handoff, exact heads, official source conflicts, further tasks and limitations. No live arming, owner device edits or merge.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/server.py",
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "icarus_engine/mffu_policy.py",
+    "icarus_engine/connections-ui.js",
+    "tests_engine/test_mffu_http.py",
+    "tests_engine/test_mffu_readback_journal.py",
+    "tests_engine/test_mffu_ninjatrader_bridge.py",
+    "tests_engine/test_mffu_policy.py",
+    "tests_engine/test_connections_layout_browser.py",
+    ".github/workflows/mffu-durable-readback.yml"
+  ],
+  "targets": [],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "external:exact-account-agreement-and-margin",
+    "external:owner-device-NinjaTrader-SDK-and-Simulation-E2E"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#530@466c8b7645200317e5807d372bb6f71eb1634e68",
+    "github-run:47419483153",
+    "github-run:47419651295",
+    "github-job:145341508468",
+    "https://github.com/reppiks490/icarus-owner-actions/blob/7200c2ad04940a47ebdd3e35c32e6e16cfd937da/coordination/handoffs/2026-12-04-MFFU-FREEBUFF.md"
+  ],
+  "next_action": "Review newest five-job run, fix any browser or regression failures, continue offline complete-fill reconciliation and authorized SDK/owner readback verification. Freebuff should continue with separate branch, preserve existing work.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
