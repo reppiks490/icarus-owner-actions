@@ -1,0 +1,36 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T182400Z-full-source-distribution",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T18:24:00Z",
+  "type": "HANDOFF",
+  "phase": "independent-paper-source-distribution",
+  "summary": "Published full original-source archive branch distribution/independent-windows-paper-20261204 exact head 332c261801b9edb5f4088f17fb4b1c60a9aa6690 based on documented paper runtime a21507b8b9bb46ec418a0a9b89fae448fb3eae96. Compare shows only 8 added installer/test/readme/workflow files, no existing original code modified. Local owner token grants existing input/chart/preset editing. Fresh private workspace; no broker bridge, MFFU integration, credentials or private journals transferred. Initial 6 assets with 35 option. Windows contract CI 47396989467 and existing tests 47396989219 started; no actual recipient install or visual comparison yet. Full source archive via exact GitHub commit; Python dependency wheels fetched on install. No PC changes.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "Install-ICARUS.cmd",
+    "Start-ICARUS.cmd",
+    "Start-All-35.cmd",
+    "Verify-ICARUS.cmd",
+    "independent-windows/setup.py",
+    "independent-windows/test_setup.py",
+    "README-INDEPENDENT-WINDOWS.txt",
+    ".github/workflows/independent-windows-distribution.yml"
+  ],
+  "targets": [],
+  "dependencies": [
+    "constraint:no-mffu",
+    "constraint:no-live-broker-arming",
+    "github-run:47396989467",
+    "github-run:47396989219"
+  ],
+  "evidence": [
+    "Compare a21507b8b9bb46ec418a0a9b89fae448fb3eae96 to 332c261801b9edb5f4088f17fb4b1c60a9aa6690: 8 added files only",
+    "Original AccessRegistry owner-token role; /admin/inputs and /api/inputs/<asset> preserved"
+  ],
+  "next_action": "Verify exact Windows CI, clean recipient install and dashboard input edit/save/restart persistence; optionally export authorized sanitized settings separately. MFFU deferred.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
