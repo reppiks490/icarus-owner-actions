@@ -499,17 +499,18 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#529",
+        "pr:reppiks490/Icarus#529@03efddae2782661ade63a325bb0144403ef52137",
+        "github-run:47373240738",
         "constraint:no-runtime-restart",
         "constraint:no-live-broker-arming"
       ],
       "goal": "Repair Vercel deployment independently of MFFU work with a credential-free preview portal and tests",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T16:11:40Z",
-      "latest_summary": "Strengthen stacked PR #529 with persisted observer device scope and route-level denial of native upstream/backtest/notification operations, preserving compatibility for previously paired native devices. Browser pairing uses dedicated route and same existing pairing secret; do not claim secret itself is scoped. Add integration regression tests before implementation.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-04T16:14:30Z",
+      "latest_summary": "PR #528 all four hosted CI jobs passed and merged normally to main as 140d08b694b990dddaf7d9227c77ccb182479afa. #527 general CI also all four successful. #529 retargeted to main, mergeable true, latest head 03efddae2782661ade63a325bb0144403ef52137 adds persisted observer device scope, dedicated pairing route, server-enforced cached GET/event/revoke permissions, preservation through session renewal, legacy native compatibility. Shared pairing secret itself not scoped. Two additional integration tests authored before changes; latest full CI 47373240738 mobile passed, other 3 jobs running. No claim of latest scope tests passing yet. Render original manual deployment still live. RDC safety check timed out for read-only status probe and explicitly refused execution; no new PC measurement or cleanup confirmed, no bypass attempted. Last measured PC disk 0.98GB RAM 0.77GB and HTTP probes timed out. No runtime restart, live trading authority, public exposure or credential transfer.",
+      "latest_type": "HANDOFF",
       "model_family": "chatgpt",
-      "phase": "private-observer-server-enforced-scope",
+      "phase": "verified-backoff-scoped-observer",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2727,7 +2728,7 @@
     "stale": 44,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T16:11:50.894666Z",
+  "generated_at_utc": "2026-12-04T16:15:44.341363Z",
   "owner_status": {
     "claude": {
       "active": false,
