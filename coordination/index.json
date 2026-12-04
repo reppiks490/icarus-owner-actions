@@ -2056,27 +2056,110 @@
       "branch": "codex/mffu-device-lifecycle-20261204",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "icarus_engine/mffu_ninjatrader_bridge.py",
+        "icarus_engine/server.py",
+        "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
+        "tests_engine/test_mffu_ninjatrader_bridge.py",
+        "tests_engine/test_mffu_order_lifecycle.py",
+        "docs/integrations/MFFU.md",
+        "AGENTS.md",
+        "docs/agent-handoffs/ICARUS_CHAT_RECONCILIATION_BACKLOG.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/mffu_ninjatrader_bridge.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mffu_order_lifecycle.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/MFFU.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "AGENTS.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/agent-handoffs/ICARUS_CHAT_RECONCILIATION_BACKLOG.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
         "pr:reppiks490/Icarus#513@b852ed32234118f5f4080670132260b87871da06",
         "pr:reppiks490/Icarus#514@3dd13eca18987844d4ecd494979fa4c2c1fffeb5",
-        "session:chatgpt-20261203-mffu-execution-gateway",
-        "session:chatgpt-20261203-mffu-strategy-seam",
-        "constraint:no-live-broker-arming",
-        "external:account-owner-owned-device-ninjatrader-sdk-account-e2e"
+        "policy:no-live-broker-arming",
+        "external:account-owner-device-NinjaTrader-SDK-and-account-E2E",
+        "external:exact-account-program-agreement-and-margin-qualification"
       ],
       "goal": "Complete the owner-operated MFFU/NinjaTrader order-lifecycle integration for a later credential setup on the account owner's own dedicated device. Implement order intent submission, cancel/change/flatten lifecycle, acknowledgements and fill reconciliation with fail-closed policy gates. Keep live broker arming disabled until exact plan/rules/margin qualification, NinjaTrader SDK and account-owner end-to-end verification, and explicit owner authorization. Do not receive or store MFFU credentials or facilitate a shared-device/account operation.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T02:38:27Z",
-      "latest_summary": "Complete the owner-operated MFFU/NinjaTrader order-lifecycle integration for a later credential setup on the account owner's own dedicated device. Implement order intent submission, cancel/change/flatten lifecycle, acknowledgements and fill reconciliation with fail-closed policy gates. Keep live broker arming disabled until exact plan/rules/margin qualification, NinjaTrader SDK and account-owner end-to-end verification, and explicit owner authorization. Do not receive or store MFFU credentials or facilitate a shared-device/account operation.",
-      "latest_type": "REGISTERED",
+      "last_event_at_utc": "2026-12-04T02:40:27Z",
+      "latest_summary": "Take over the stale/reclaimable MFFU integration objective after reading the original signed-in Prop Firm Integration chat, current repo instructions, coordination state, and the latest #513/#514 heads. Build the device-side order lifecycle and strategy-intent gateway for the account owner operating their own dedicated device. Keep all execution unauthorized and arming false until exact plan/rule/margin qualification, NinjaTrader SDK/account E2E, and explicit owner authorization are proven. Cross-chat history reliability and the future all-chat ICARUS reconciliation mandate will be added to durable project instructions.",
+      "latest_type": "PLAN",
       "model_family": "gpt-6.2",
-      "phase": "registered",
+      "phase": "mffu-order-lifecycle-integration",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "icarus_engine/mffu_ninjatrader_bridge.py",
+        "icarus_engine/server.py",
+        "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
+        "tests_engine/test_mffu_ninjatrader_bridge.py",
+        "tests_engine/test_mffu_order_lifecycle.py",
+        "docs/integrations/MFFU.md",
+        "AGENTS.md",
+        "docs/agent-handoffs/ICARUS_CHAT_RECONCILIATION_BACKLOG.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/mffu_ninjatrader_bridge.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mffu_order_lifecycle.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/MFFU.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "AGENTS.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/agent-handoffs/ICARUS_CHAT_RECONCILIATION_BACKLOG.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261204-mffu-device-lifecycle",
       "stale": false,
       "status": "active"
@@ -2725,7 +2808,7 @@
     "stale": 41,
     "terminal": 33
   },
-  "generated_at_utc": "2026-12-04T02:40:13.651739Z",
+  "generated_at_utc": "2026-12-04T02:40:57.526629Z",
   "owner_status": {
     "claude": {
       "active": false,
