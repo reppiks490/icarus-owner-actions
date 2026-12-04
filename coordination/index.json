@@ -632,15 +632,17 @@
         }
       ],
       "dependencies": [
+        "github:reppiks490/Icarus#523@0fee846b",
         "github:reppiks490/Icarus#522",
+        "github:reppiks490/icarus-owner-actions#121",
         "constraint:no-live-broker-arming",
         "constraint:execution_authorized_false"
       ],
       "goal": "Make the realization of all 52 ICARUS brain subsystems explicit and evidence-backed, and enforce the contract in CI without changing execution authority.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T06:00:00Z",
-      "latest_summary": "Add a deterministic, CI-enforced realization contract for every one of the 52 brain subsystems. A scan found 7 ids with no local module or test evidence; apex-omega and capability-orchestrator resolve to the apex package and ascendancy capabilities module, leaving 5 registry-only declarations (athena, helios-prime, janus, prometheus, supermesh-x). The change adds subsystem_realization.py, a pinned baseline, tests, docs, brain row realization status, and one CI check step. No execution or production authority changes. New files plus one merge in brain.py and one step in test.yml; avoids #522's federation_index.py.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-04T06:36:20Z",
+      "latest_summary": "The whole-fabric realization contract is implemented on Icarus PR #523 (head 0fee846b) and awaiting review. origin/main registers 53 subsystems, not 52: omnigenesis was added by another merge. The pinned baseline and token scan were replaced by one reviewed EVIDENCE manifest plus REGISTRY_ONLY_REASONS: 47 referenced (46 with test evidence, psi without), 6 registry-only (aegis, ascension, helios-prime, infrastructure, janus, prometheus), 0 unexplained. athena/argus/daedalus and supermesh-x were repointed to their real modules after audit; pantheon faculties now point at pantheon/faculties.py. Brain rows, brain UI and summary counts derive from the same audit; CI runs subsystem_realization --check before the engine suite; malformed manifests are drift, not tracebacks. Focused tests pass locally; engine checks were pending at publish time and Vercel is rate-limited by the known 24-hour quota.",
+      "latest_type": "UPDATE",
       "model_family": "codebuff",
       "phase": "fabric-realization",
       "pr": null,
@@ -2204,58 +2206,11 @@
       "model_family": "gpt-6.2",
       "phase": "mffu-order-lifecycle-integration",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/runtime.py",
-        "icarus_engine/emulator.py",
-        "icarus_engine/mffu_ninjatrader_bridge.py",
-        "icarus_engine/server.py",
-        "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
-        "tests_engine/test_mffu_ninjatrader_bridge.py",
-        "tests_engine/test_mffu_order_lifecycle.py",
-        "tests_engine/test_mffu_strategy_routing.py",
-        "docs/integrations/MFFU.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/runtime.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/emulator.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/mffu_ninjatrader_bridge.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_order_lifecycle.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_strategy_routing.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/integrations/MFFU.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261204-mffu-device-lifecycle",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2784,10 +2739,10 @@
   "counts": {
     "active": 45,
     "collisions": 0,
-    "stale": 41,
+    "stale": 42,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T05:50:38.174425Z",
+  "generated_at_utc": "2026-12-04T06:37:04.131136Z",
   "owner_status": {
     "claude": {
       "active": false,
