@@ -1,0 +1,43 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T044100Z-claim-edge-hardening",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T04:41:00Z",
+  "type": "CLAIM",
+  "phase": "edge-hardening-resource-recovery",
+  "summary": "PR #520 merged after all applicable checks green. Vercel production verified exact main. Existing Freebuff edge claim now stale/reclaimable; reserve narrowly scoped cloud security changes. PC supervisor logged deliberate stop at 22:37 CT; do not override. Recover only regenerable caches and avoid active workers or pagefile changes.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "app.py",
+    "tests_engine/test_vercel_edge.py",
+    "docs/VERCEL.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "app.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_vercel_edge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/VERCEL.md"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-runtime-restart"
+  ],
+  "evidence": [
+    "main 721c51f24e65; Vercel READY",
+    "coordination ACTIVE shows Freebuff stale and zero collisions",
+    "PC supervisor stopped by user; disk 2.54GB after npm cleanup"
+  ],
+  "next_action": "Test cloud relay preview isolation, TLS, nonfinite JSON and read-only permission projection. Use conservative cache reclamation.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
