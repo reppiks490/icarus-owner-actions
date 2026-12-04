@@ -1,0 +1,26 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T025951Z-release-broader-audit-targets",
+  "session_id": "codex-20261204-mffu-device-lifecycle",
+  "at_utc": "2026-12-04T02:59:51.563Z",
+  "type": "RELEASE",
+  "phase": "mffu-only",
+  "summary": "Owner narrowed the current phase to MFFU only. Release the global AGENTS.md and all-Icarus reconciliation-backlog paths from this implementation claim; retain the future all-chat hallucination/context-compaction audit requirement as a deferred note inside the MFFU integration documentation.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "AGENTS.md",
+    "docs/agent-handoffs/ICARUS_CHAT_RECONCILIATION_BACKLOG.md"
+  ],
+  "dependencies": [
+    "policy:mffu-first",
+    "external:account-owner-device-NinjaTrader-SDK-and-account-E2E"
+  ],
+  "evidence": [
+    "Owner explicitly instructed: focus on MFFU right now."
+  ],
+  "next_action": "Continue only MFFU integration source, tests, and MFFU documentation.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
