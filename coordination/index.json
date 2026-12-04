@@ -733,6 +733,237 @@
       "status": "active"
     },
     {
+      "actor": "Codebuff",
+      "branch": "codebuff/utf8-io-20261204",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/source_text_io.py",
+        "tests_engine/test_source_text_encoding.py",
+        "icarus_bridge/cli.py",
+        "icarus_engine/account_connections.py",
+        "icarus_engine/ascendancy/native_validation.py",
+        "icarus_engine/audit/run.py",
+        "icarus_engine/code_provenance.py",
+        "icarus_engine/engine_evidence_catalog.py",
+        "icarus_engine/external_rd_agent_preflight.py",
+        "icarus_engine/external_research.py",
+        "icarus_engine/failure/losers.py",
+        "icarus_engine/process_identity.py",
+        "icarus_engine/trainers/artifact.py",
+        "icarus_engine/trainers/run.py",
+        "icarus_engine/trainers/xgb_slot.py",
+        "icarus_engine/umbra_lab/agent_lab.py",
+        "icarus_plant/cli.py",
+        "icarus_plant/supervisor.py",
+        "tools/build_provider_catalog.py",
+        "tools/provider_exhaustive_collection.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/source_text_io.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_source_text_encoding.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_bridge/cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/account_connections.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/native_validation.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/audit/run.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/code_provenance.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/engine_evidence_catalog.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/external_rd_agent_preflight.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/external_research.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/failure/losers.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/process_identity.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/trainers/artifact.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/trainers/run.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/trainers/xgb_slot.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/umbra_lab/agent_lab.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_plant/cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_plant/supervisor.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/build_provider_catalog.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/provider_exhaustive_collection.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus#524@274dd8beb30adc5ec7d56ffe7173adcb2da8fba9",
+        "constraint:execution_authorized_false",
+        "constraint:no-live-broker-arming"
+      ],
+      "goal": "Eliminate locale-dependent text I/O across every non-reserved production package and enforce the invariant with a fail-closed AST test.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-04T06:58:14Z",
+      "latest_summary": "Corrected the 18-site count to 19 and made the gate semantic rather than presence-only. The reusable icarus_engine/source_text_io.py scanner now requires literal UTF-8, covers builtin open/io.open/pathlib.open/os.fdopen/TextIOWrapper, and scans app.py, tools, and every production package instead of nine roots. It found 17 more operational sites, which are fixed: provider catalog and collection generation, plant feed/PID files, RD-agent preflight, and trainer artifact readability. Total is 36 text-I/O sites across 19 production files plus the scanner and test (20 files). Only two call-scoped reserved exemptions remain: server.py propfirm-rules read_text and brain.py os.fdopen with **options. No file-wide skips.",
+      "latest_type": "UPDATE",
+      "model_family": "codebuff",
+      "phase": "semantic-gate-and-operational-scope",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/source_text_io.py",
+        "tests_engine/test_source_text_encoding.py",
+        "icarus_bridge/cli.py",
+        "icarus_engine/account_connections.py",
+        "icarus_engine/ascendancy/native_validation.py",
+        "icarus_engine/audit/run.py",
+        "icarus_engine/code_provenance.py",
+        "icarus_engine/engine_evidence_catalog.py",
+        "icarus_engine/external_rd_agent_preflight.py",
+        "icarus_engine/external_research.py",
+        "icarus_engine/failure/losers.py",
+        "icarus_engine/process_identity.py",
+        "icarus_engine/trainers/artifact.py",
+        "icarus_engine/trainers/run.py",
+        "icarus_engine/trainers/xgb_slot.py",
+        "icarus_engine/umbra_lab/agent_lab.py",
+        "icarus_plant/cli.py",
+        "icarus_plant/supervisor.py",
+        "tools/build_provider_catalog.py",
+        "tools/provider_exhaustive_collection.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/source_text_io.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_source_text_encoding.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_bridge/cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/account_connections.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/native_validation.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/audit/run.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/code_provenance.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/engine_evidence_catalog.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/external_rd_agent_preflight.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/external_research.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/failure/losers.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/process_identity.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/trainers/artifact.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/trainers/run.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/trainers/xgb_slot.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/umbra_lab/agent_lab.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_plant/cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_plant/supervisor.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/build_provider_catalog.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/provider_exhaustive_collection.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codebuff-20261204-utf8-io",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "ChatGPT / Codex",
       "branch": "codex/a200-probe-provider-scope-20261016",
       "cooperates_with": [],
@@ -2737,12 +2968,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 45,
+    "active": 46,
     "collisions": 0,
     "stale": 42,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T06:37:04.131136Z",
+  "generated_at_utc": "2026-12-04T06:58:31.074609Z",
   "owner_status": {
     "claude": {
       "active": false,
