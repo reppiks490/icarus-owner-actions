@@ -1,0 +1,36 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T202232Z-freebuff-handoff",
+  "session_id": "chatgpt-20261204-mffu-lifecycle-continuation",
+  "at_utc": "2026-12-04T20:22:32.228Z",
+  "type": "HANDOFF",
+  "phase": "mffu-freebuff-continuation",
+  "summary": "Published complete source and verification handoff for Freebuff; exact latest focused suite 75 tests passed on each OS. Added synthetic lifecycle/replay, synthetic risk checks, actual readback comparison, session invalidation and prerequisite inventory. Preserved original Codex worktree; two uncommitted port docs corrections are already represented in downstream source. Full suite, actual SDK and owner Simulation remain unverified. No live execution or deployed changes.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/mffu_simulation_lifecycle.py",
+    "icarus_engine/mffu_risk_evidence.py",
+    "icarus_engine/mffu_readback_reconciliation.py",
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "integration/mffu-ninjatrader/Test-IcarusMffuPrerequisites.ps1"
+  ],
+  "targets": [],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "external:exact-account-agreement-and-margin",
+    "external:owner-device-SDK-and-Simulation-E2E"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#530@ab071f82f5a5d47f84b8e58b8f0b5c144271a91b",
+    "github-run:47417377959",
+    "github-job:145336587316",
+    "github-job:145336587714",
+    "handoff:reppiks490/icarus-owner-actions@ec7e1b16e4f2c2058b9019f9855e418f42cbab9b/coordination/handoffs/2026-12-04-MFFU-FREEBUFF.md",
+    "issue:reppiks490/Icarus#515-comment-7423200106"
+  ],
+  "next_action": "Freebuff independently fetches current PR stack, claims own paths, reviews exact head full CI and continues simulation-only engineering and genuine SDK/account-owner verification gates; do not deploy or arm.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
