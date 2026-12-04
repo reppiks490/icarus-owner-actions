@@ -1,0 +1,41 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204155100UZ-handoff-codex-mffu-preview-fallback-current-head",
+  "session_id": "codex-20261204-mffu-preview-fallback",
+  "at_utc": "2026-12-04T15:51:00 UTC",
+  "type": "HANDOFF",
+  "phase": "current-head-fallback-verified",
+  "summary": "PR #517 advanced to 8098c558, whose test fixture now supplies publicly_tradeable_instruments. The isolated current-head patch deliberately removes that optional preview field in its test fixture and verifies graceful rendering as 'not supplied'; the UI uses Array.isArray and filters empty/non-string values. The test does not claim the PR's prior CI failure was a product bug; the original fixture omission was the immediate trigger. Original MFFU owner worktree remains untouched.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/connections-ui.js",
+    "tests_engine/test_connections_layout_browser.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_connections_layout_browser.py"
+    }
+  ],
+  "dependencies": [
+    "PR #517@8098c55826fa116ca7bd39eee27ed2f4b7785fcb",
+    "constraint:no-live-broker-arming",
+    "MFFU order route remains absent"
+  ],
+  "evidence": [
+    "isolated commit 4a553504354bce700af159b0aab6b5691980bed3 on codex/mffu-preview-fallback-latest-20261204",
+    "focused MFFU browser regression passed on latest-head worktree with omitted list",
+    "full tests_engine/test_connections_layout_browser.py passed",
+    "git diff --check passed",
+    "original owner worktree still has only pre-existing installer and README modifications"
+  ],
+  "next_action": "Review/cherry-pick isolated fallback if desired; keep release blocked on actual order lifecycle and account-owner NinjaTrader E2E qualification.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
