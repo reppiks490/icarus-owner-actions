@@ -733,6 +733,66 @@
       "status": "active"
     },
     {
+      "actor": "Codebuff",
+      "branch": "codebuff/utf8-io-20261204",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "tests_engine/test_external_execution_archive_audit.py",
+        "tests_engine/test_source_text_encoding.py",
+        "icarus_engine/source_text_io.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "tests_engine/test_external_execution_archive_audit.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_source_text_encoding.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/source_text_io.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus#524@db993034",
+        "constraint:execution_authorized_false"
+      ],
+      "goal": "Eliminate locale-dependent text I/O across every non-reserved production package and enforce the invariant with a fail-closed AST test.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-04T07:17:19Z",
+      "latest_summary": "PR #524 advanced to db993034. The standard-library-only raw-data admission matrix was failing before any tests ran because test_external_execution_archive_audit.py imported pytest at module scope. Replaced that import with a local raises helper; the module now imports under unittest discovery, and all four raw-data admission jobs (3.10-3.13) pass. The pytest-style tests keep their behavior and assertions.",
+      "latest_type": "UPDATE",
+      "model_family": "codebuff",
+      "phase": "ci-unblock",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "tests_engine/test_external_execution_archive_audit.py",
+        "tests_engine/test_source_text_encoding.py",
+        "icarus_engine/source_text_io.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "tests_engine/test_external_execution_archive_audit.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_source_text_encoding.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/source_text_io.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codebuff-20261204-utf8-io",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "ChatGPT / Codex",
       "branch": "codex/a200-probe-provider-scope-20261016",
       "cooperates_with": [],
@@ -2737,12 +2797,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 45,
+    "active": 46,
     "collisions": 0,
     "stale": 42,
-    "terminal": 35
+    "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T07:14:16.908604Z",
+  "generated_at_utc": "2026-12-04T07:17:23.133615Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -3181,33 +3241,6 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codebuff-20261203-orbital-command-design",
-      "stale": false,
-      "status": "complete"
-    },
-    {
-      "actor": "Codebuff",
-      "branch": "codebuff/utf8-io-20261204",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
-      "dependencies": [
-        "pr:reppiks490/Icarus#524@66d6b5bf796266ef7cbf0f18588cc1002f1373e7",
-        "constraint:execution_authorized_false",
-        "constraint:no-live-broker-arming"
-      ],
-      "goal": "Eliminate locale-dependent text I/O across every non-reserved production package and enforce the invariant with a fail-closed AST test.",
-      "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T07:14:06Z",
-      "latest_summary": "Published Icarus PR #524: deterministic text I/O across every operational root. 36 production text-I/O sites across 19 production files now pin literal UTF-8, and icarus_engine/source_text_io.py provides a reusable, scope-aware scanner covering builtin open, io.open, codecs.open, pathlib.open, os.fdopen, TextIOWrapper, read_text/write_text, and text-mode subprocess calls. The scanner resolves import aliases, Path provenance through resolve/assignment chains, annotated parameters, and dict-backed kwargs; it flags non-UTF-8 partial bindings and ignores locally defined open functions. Only two call-scoped exemptions remain, both reserved and context-bound. Icarus only; satellite repositories were not checked out or modified.",
-      "latest_type": "COMPLETE",
-      "model_family": "codebuff",
-      "phase": "verified-text-io-determinism",
-      "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
-      "session_id": "codebuff-20261204-utf8-io",
       "stale": false,
       "status": "complete"
     },
