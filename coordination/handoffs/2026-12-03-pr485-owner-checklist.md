@@ -211,11 +211,11 @@ CAPTURE="$HOME/Icarus/current-nq-restart-capture-pc.json"
 Expected:
 
 - `--apply`: `status` `APPLIED` (or `UNCHANGED` if nothing differs),
-- the capture must still be current: re-capture with the engine listening instead
-  of reusing an aged file (the follow-up utility enforces a 24-hour limit).
   `baseline_sha256`, `changed_files`, `backup_directory` (present when
   `APPLIED`) under `Icarus/audit/restart-defaults/`,
   `execution_authorized: false`.
+- the capture must still be current: re-capture with the engine listening instead
+  of reusing an aged file (the follow-up utility enforces a 24-hour limit).
 - `--verify`: `status` `VERIFIED` with `changed_files: []`. If it reports
   changed files or exits nonzero, stop; do not launch.
 
