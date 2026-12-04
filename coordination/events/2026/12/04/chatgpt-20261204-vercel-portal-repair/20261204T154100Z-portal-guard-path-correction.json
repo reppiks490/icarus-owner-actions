@@ -1,0 +1,41 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T154100Z-portal-guard-path-correction",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T15:41:00Z",
+  "type": "CLAIM",
+  "phase": "provider-neutral-release-verification",
+  "summary": "Correct previous planned Python paths to actual Node standard-library .mjs implementation (no installed dependencies). Candidate tested in isolated JS environment: all 14 cases pass. No competing changes.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "tools/portal_release_verify.mjs",
+    "tests_engine/test_portal_release_verify.mjs",
+    ".github/workflows/portal-release-verify.yml"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/portal_release_verify.mjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_portal_release_verify.mjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/portal-release-verify.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#526"
+  ],
+  "evidence": [
+    "candidate 341e75cd44fb4497b375b922344eea350930c92b",
+    "14 isolated tests, actual portal release 2026-12-04.1"
+  ],
+  "next_action": "Open stacked verification PR; run GitHub Node tests; preserve release branch and avoid extra Render deploy.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
