@@ -469,77 +469,23 @@
       "branch": "chatgpt/vercel-portal-repair-20261204",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [
-        "app.py",
-        "pyproject.toml",
-        ".vercelignore",
-        "tests_engine/test_vercel_portal.py",
-        "docs/VERCEL_DEPLOYMENT.md"
-      ],
-      "declared_targets": [
-        {
-          "path": "app.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "pyproject.toml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".vercelignore",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_vercel_portal.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/VERCEL_DEPLOYMENT.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "declared_paths": [],
+      "declared_targets": [],
       "dependencies": [
-        "constraint:no-live-broker-arming",
-        "constraint:no-runtime-restart"
+        "session:freebuff-20261203-connectivity-parallel",
+        "constraint:no-live-broker-arming"
       ],
       "goal": "Repair Vercel deployment independently of MFFU work with a credential-free preview portal and tests",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T03:12:00Z",
-      "latest_summary": "Create explicit FastAPI cloud portal entrypoint and dependency, safe deployment packaging, test coverage and setup documentation on an isolated branch; no live engine or MFFU changes.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-04T03:14:30Z",
+      "latest_summary": "Release every planned code reservation immediately: current bus now shows Freebuff has already published overlapping edge work. No ICARUS source files were modified by this session. Exact-head Vercel combined status is success at bbf26e3402f34b57d22b7691483b3528025e0a51; independently review branch, deployment and integration without writing its files.",
+      "latest_type": "RELEASE",
       "model_family": "chatgpt",
-      "phase": "deployment-repair",
+      "phase": "existing-branch-verification",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [
-        "app.py",
-        "pyproject.toml",
-        ".vercelignore",
-        "tests_engine/test_vercel_portal.py",
-        "docs/VERCEL_DEPLOYMENT.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "app.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "pyproject.toml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".vercelignore",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_vercel_portal.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/VERCEL_DEPLOYMENT.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261204-vercel-portal-repair",
       "stale": false,
       "status": "active"
@@ -2818,43 +2764,14 @@
       "status": "active"
     }
   ],
-  "collisions": [
-    {
-      "path_pairs": [
-        [
-          ".vercelignore",
-          ".vercelignore"
-        ],
-        [
-          "app.py",
-          "app.py"
-        ]
-      ],
-      "repo": "reppiks490/Icarus",
-      "sessions": [
-        "chatgpt-20261204-vercel-portal-repair",
-        "freebuff-20261203-connectivity-parallel"
-      ],
-      "severity": "collision",
-      "target_pairs": [
-        [
-          ".vercelignore",
-          ".vercelignore"
-        ],
-        [
-          "app.py",
-          "app.py"
-        ]
-      ]
-    }
-  ],
+  "collisions": [],
   "counts": {
     "active": 44,
-    "collisions": 1,
+    "collisions": 0,
     "stale": 40,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T03:13:52.886529Z",
+  "generated_at_utc": "2026-12-04T03:14:48.253390Z",
   "owner_status": {
     "claude": {
       "active": false,
