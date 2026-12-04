@@ -612,7 +612,8 @@
       "coordination_mode": "independent",
       "declared_paths": [
         "docs/agent-handoffs/2026-12-04-restart-safety-hardening.md",
-        "coordination/handoffs/2026-12-04-restart-safety-codex-handoff.md"
+        "icarus_engine/restart_defaults.py",
+        "icarus_engine/workspace_tools.py"
       ],
       "declared_targets": [
         {
@@ -620,8 +621,12 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "coordination/handoffs/2026-12-04-restart-safety-codex-handoff.md",
-          "repo": "reppiks490/icarus-owner-actions"
+          "path": "icarus_engine/restart_defaults.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/workspace_tools.py",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
@@ -632,8 +637,8 @@
       ],
       "goal": "Document and publish the restart-safety hardening for the PR #485 owner gate so Codex and other workers can review, reproduce and continue it.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T04:22:00Z",
-      "latest_summary": "Vercel failure on Icarus PR #516 is environmental: main has no ASGI entrypoint (no app.py/requirements.txt/vercel.json; icarus_engine/server.py is ThreadingHTTPServer), so Vercel's Python build cannot start. The fix is open PR #518, whose PR body reports a successful preview; reviewed PRs whose trees lack app.py (#512/#513/#514/#516) fail, while #520 has app.py and passes. The latest #516 attempt is rate-limited. Recorded in the handoff at head c748357e. Checklist PR #112 merged as 1a8d58e6.",
+      "last_event_at_utc": "2026-12-04T04:58:00Z",
+      "latest_summary": "Icarus PR #516 is un-drafted and ready for review at head c748357e after the full GitHub Actions matrix passed (engine, engine-windows, engine-windows-python310-restart-setup, browser, contracts Ubuntu/Windows, mobile). The only red status is Vercel, recorded as environmental: main has no ASGI entrypoint, open PR #518 supplies it, and the latest attempt is rate-limited for 24 hours. Checklist PR #112 is merged as 1a8d58e6. No merge, restart, capture or live arming was performed.",
       "latest_type": "UPDATE",
       "model_family": "codebuff",
       "phase": "restart-safety-hardening",
@@ -641,7 +646,8 @@
       "reclaimable": false,
       "reserved_paths": [
         "docs/agent-handoffs/2026-12-04-restart-safety-hardening.md",
-        "coordination/handoffs/2026-12-04-restart-safety-codex-handoff.md"
+        "icarus_engine/restart_defaults.py",
+        "icarus_engine/workspace_tools.py"
       ],
       "reserved_targets": [
         {
@@ -649,8 +655,12 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "coordination/handoffs/2026-12-04-restart-safety-codex-handoff.md",
-          "repo": "reppiks490/icarus-owner-actions"
+          "path": "icarus_engine/restart_defaults.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/workspace_tools.py",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "session_id": "codebuff-20261204-restart-safety-hardening",
@@ -2714,7 +2724,7 @@
     "stale": 41,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T04:50:58.900842Z",
+  "generated_at_utc": "2026-12-04T04:59:24.250345Z",
   "owner_status": {
     "claude": {
       "active": false,
