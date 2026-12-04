@@ -1,0 +1,37 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T152800Z-render-cutover",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T15:28:00Z",
+  "type": "HANDOFF",
+  "phase": "render-cutover-verified",
+  "summary": "Owner directed immediate Vercel removal/replacement. Render static access portal srv-dc9dn0jrjlhs73c1ptgg live, manual deployment dep-dc9dn0rrjlhs73c1pu8g from 7bc18f1a; root, release.json, healthz.json HTTP 200 verified on PC. AutoDeploy no, preview off. Vercel preview disable/ignore exit 0 submitted, project paused, old production health now HTTP 503. Deletion requires owner confirmation in Vercel; no deletion claimed. Closed obsolete PR #521 retaining branch. PR #526 adds portal, docs, README, and repository-level Vercel git.deploymentEnabled=false, mergeable true, CI queued. Engine initially health 200 warm true; private gateway initially 200 upstream true. Later engine probe timed out; no restart or mutation performed. Legacy browser relay 502; Render is static access portal, not live dashboard or telemetry. No credentials or private hostnames in public artifact; no live authority or paid compute provisioned.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "portal/index.html",
+    "portal/healthz.json",
+    "portal/release.json",
+    "docs/HOSTING.md",
+    "README.md",
+    "vercel.json"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#526@2cc356791d88d9cf12c1015900fcf2b0f1e6e8a6",
+    "github-run:47365019606",
+    "constraint:no-live-broker-arming",
+    "constraint:no-runtime-restart"
+  ],
+  "evidence": [
+    "https://icarus-access-portal.onrender.com HTTP 200",
+    "https://icarus-access-portal.onrender.com/release.json HTTP 200",
+    "https://icarus-access-portal.onrender.com/healthz.json HTTP 200",
+    "Render manual deploy dep-dc9dn0rrjlhs73c1pu8g live",
+    "Vercel old health HTTP 503 after pause"
+  ],
+  "next_action": "Merge #526 after CI green; owner can confirm project deletion; maintain Render manual-release-only configuration. Independently verify private runtime liveness and gateway, no engine restart or public exposure. No Vercel reactivation.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
