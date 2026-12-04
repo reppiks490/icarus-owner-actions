@@ -1,0 +1,61 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T201211Z-durable-readback-handoff",
+  "session_id": "chatgpt-20261204-mffu-lifecycle-continuation",
+  "at_utc": "2026-12-04T20:12:11.051Z",
+  "type": "HANDOFF",
+  "phase": "durable-readback-verification",
+  "summary": "Recovered actual Codex PR517 baseline; six workflows green. Published draft stacked PR530 adding bounded durable account-scoped SQLite lifecycle receipts, idempotent replay across restart and window eviction, conflict rejection and failure 503. Existing local worktree and two modified files unchanged. No live order route or credentials. Dedicated exact-head Windows/Linux and broader tests started; not yet qualified.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/mffu_readback_journal.py",
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "icarus_engine/server.py",
+    "tests_engine/test_mffu_readback_journal.py",
+    "docs/integrations/MFFU.md",
+    ".github/workflows/mffu-durable-readback.yml"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_readback_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_readback_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/MFFU.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/mffu-durable-readback.yml"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "external:owner-device-NinjaTrader-SDK-and-Simulation-E2E",
+    "external:exact-agreement-rules-and-margin"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#530@0a9a65e320cf12e7cdfa050924a7d2069bd3dfb2",
+    "github-run:47416073026",
+    "github-run:47416083479",
+    "pr:reppiks490/Icarus#517@b934264500c0144b74b25d253487ad7ed0a488cc",
+    "NQMONEY_MACHINE read-only inspection confirmed original branch and two modified files, NinjaTrader DLL absent"
+  ],
+  "next_action": "Inspect exact-head CI, resolve failures, then continue evidence coverage and simulated reconciliation without live order authorization. Complete SDK and owner Simulation gates before qualification. Keep receipt archive separate from paper strategy ledger.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
