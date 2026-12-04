@@ -1,0 +1,32 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T182200Z-independent-distribution",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T18:22:00Z",
+  "type": "CLAIM",
+  "phase": "independent-paper-distribution",
+  "summary": "Owner requests full independent Windows source package with editable local owner controls, no MFFU. Isolated distribution branch from documented runtime pin a21507b8b9bb46ec418a0a9b89fae448fb3eae96; no main changes, no PC resource consumption. Preserve private state and licensing; include source archive install and local owner-access/inputs verification.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "Install-ICARUS.cmd",
+    "Start-ICARUS.cmd",
+    "Start-All-35.cmd",
+    "Verify-ICARUS.cmd",
+    "independent-windows/setup.py",
+    "independent-windows/test_setup.py",
+    "README-INDEPENDENT-WINDOWS.txt"
+  ],
+  "targets": [],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-mffu"
+  ],
+  "evidence": [
+    "Pinned engine AccessRegistry creates owner role for supplied token; /admin/inputs validates and persists overrides, /api/inputs/<asset> reports effective configuration"
+  ],
+  "next_action": "Build dedicated distribution branch with setup scripts and checks.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
