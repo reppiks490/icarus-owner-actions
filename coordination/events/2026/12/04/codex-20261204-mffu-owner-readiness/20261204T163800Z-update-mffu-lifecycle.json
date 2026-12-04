@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T163800Z-update-mffu-lifecycle",
+  "session_id": "codex-20261204-mffu-owner-readiness",
+  "at_utc": "2026-12-04T16:38:00Z",
+  "type": "UPDATE",
+  "phase": "bounded-local-implementation",
+  "summary": "Exact-head source audit confirms MFFU events are held in bounded process memory, execution Add/Update/Remove callbacks are merely read back, no order actions exist, and all execution flags remain false. Add a simulation-only lifecycle reconciliation projection with explicit incomplete-history/blocked status and regression coverage; no command delivery or live broker route is enabled.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "tests_engine/test_mffu_order_lifecycle.py",
+    "tests_engine/test_mffu_ninjatrader_bridge.py"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#517@ccc788e6b2057ea1611c2305bb59f9c2c4333cba",
+    "owner_status.live_broker_arming=false"
+  ],
+  "evidence": [
+    "exact-head source: bounded in-memory event window (256) and event-id dedup only",
+    "exact-head AddOn has no Account.CreateOrder/Submit/Cancel/Change/Flatten calls",
+    "exact-head tests explicitly assert readback-only/no-action behavior"
+  ],
+  "next_action": "Implement bounded Add/Update/Remove reconciliation view for received events with stale/gap reset and persistent non-authority labels; validate focused regressions.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
