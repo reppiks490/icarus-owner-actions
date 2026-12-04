@@ -1,0 +1,68 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T021000Z-handoff-restart-safety",
+  "session_id": "codebuff-20261204-restart-safety-hardening",
+  "at_utc": "2026-12-04T02:10:00Z",
+  "type": "HANDOFF",
+  "phase": "restart-safety-hardening",
+  "summary": "Restart-safety hardening for the PR #485 owner gate is published as draft Icarus PR #516 and documented for Codex. Captures now expire after 24 hours, the safe -pc.json filename is the default, an explicit capture is never replaced by an older template, apply re-validates the capture stamp, a stopped-engine prepare refuses to downgrade live evidence without --replace-live-capture, and restart requires an exclusive bind proof instead of treating any OSError as a free port. Focused suite 42 passed, 1 skipped; the real stale 2026-10-28 capture is refused read-only. No restart, capture, merge or live arming was performed.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "docs/agent-handoffs/2026-12-04-restart-safety-hardening.md",
+    "docs/recovery/PRIME_AS_IS_RESTART.md",
+    "icarus_engine/restart_defaults.py",
+    "icarus_engine/workspace_tools.py",
+    "tests_engine/test_restart_defaults.py",
+    "tests_engine/test_workspace_tools.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/2026-12-04-restart-safety-hardening.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/recovery/PRIME_AS_IS_RESTART.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/restart_defaults.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/workspace_tools.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_restart_defaults.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_tools.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/2026-12-04-restart-safety-codex-handoff.md"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus#516@4cf5dcc0c9f7c8e566fc0017c4bf3f96bb33c609",
+    "github:reppiks490/icarus-owner-actions#112@3425c5e0906c92d648cebcf6b06a4582c19cea61",
+    "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c",
+    "constraint:no-live-broker-arming",
+    "constraint:execution_authorized_false"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#516@4cf5dcc0c9f7c8e566fc0017c4bf3f96bb33c609 (draft)",
+    "pr:reppiks490/icarus-owner-actions#112@3425c5e0906c92d648cebcf6b06a4582c19cea61",
+    "local:focused suite 42 passed, 1 skipped (pre-existing unprivileged Windows symlink contract) on clean origin/main plus the branch patch",
+    "local:real C:/Users/tripl/Icarus/current-nq-restart-capture.json refused read-only (885 hours old), no writes",
+    "local:no engine restart, capture, apply, merge or live arming; #485 remains draft at 5eed0659"
+  ],
+  "next_action": "Codex reviews draft Icarus PR #516 and the handoff; the owner gate still needs the dashboard token, an explicit symlink-skip decision, restart approval, then capture/apply/verify with current-nq-restart-capture-pc.json.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
