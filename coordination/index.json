@@ -489,16 +489,18 @@
         }
       ],
       "dependencies": [
+        "pr:reppiks490/Icarus#521@386efd34953f4089a10a264f42f1e64e81e48df4",
+        "github-run:47268857776",
         "constraint:no-live-broker-arming",
         "constraint:no-runtime-restart"
       ],
       "goal": "Repair Vercel deployment independently of MFFU work with a credential-free preview portal and tests",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T04:41:00Z",
-      "latest_summary": "PR #520 merged after all applicable checks green. Vercel production verified exact main. Existing Freebuff edge claim now stale/reclaimable; reserve narrowly scoped cloud security changes. PC supervisor logged deliberate stop at 22:37 CT; do not override. Recover only regenerable caches and avoid active workers or pagefile changes.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-04T04:51:00Z",
+      "latest_summary": "PR #520 merged 721c51f24e65 after 22 successful jobs and one conditional skip; Vercel exact production READY and health 200. PR #521 published cloud hardening, 15 regression failures reproduced then 33 tests passed Windows. CI 47268857776 two jobs success and two running at last check; Vercel combined status rate-limited, not code-build failure. Updated project preview skip command based on last successful SHA, 8 shell assertions passed; API accepted but settings readback omits field, natural deployment validation outstanding. PC disk fell to 0.99 GB then recovered to 3.17 GB after npm cache removal, old unused Puppeteer browser cache 705 MB removed, Delivery Optimization cleanup successful; uv prune/pip purge no further measurable recovery, full uv cache referenced by live process so preserved. RAM 0.62 GB available of 15.75 at last check; active Codex/Freebuff/ChatGPT/ICARUS browser and engine preserved. Supervisor recorded deliberate stop 22:37 CT, another session restarted PID 9880; last supervisor healthy, direct all-asset warmup not verified. No live arming, no private data deletion, no pagefile modification.",
+      "latest_type": "HANDOFF",
       "model_family": "chatgpt",
-      "phase": "edge-hardening-resource-recovery",
+      "phase": "cloud-hardening-resource-recovery",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2712,7 +2714,7 @@
     "stale": 41,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T04:40:40.552508Z",
+  "generated_at_utc": "2026-12-04T04:50:58.900842Z",
   "owner_status": {
     "claude": {
       "active": false,
