@@ -1,0 +1,45 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T201831Z-claim-readback-comparison",
+  "session_id": "chatgpt-20261204-mffu-lifecycle-continuation",
+  "at_utc": "2026-12-04T20:18:31.489Z",
+  "type": "CLAIM",
+  "phase": "bounded-reconciliation-observation",
+  "summary": "Extend fresh bounded MFFU lifecycle readback with conservative order/execution comparisons, unknown baseline and identity conflict indicators; not position or strategy reconciliation, no order path.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/mffu_readback_reconciliation.py",
+    "tests_engine/test_mffu_readback_reconciliation.py",
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    ".github/workflows/mffu-durable-readback.yml"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_readback_reconciliation.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_readback_reconciliation.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/mffu-durable-readback.yml"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "PR530 synthetic lifecycle and risk contract plus freshness hardening head 804332f96c3d851173db9834bf1f5d1b283cf5a4"
+  ],
+  "next_action": "Add tests and report on actual normalized account event window; preserve explicit incomplete-history markers.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
