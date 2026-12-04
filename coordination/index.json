@@ -484,16 +484,19 @@
         }
       ],
       "dependencies": [
+        "pr:reppiks490/Icarus#528@8ff2f67f97af3964619279ab354f64794c4768ba",
+        "github-run:47369316761",
+        "github-run:47367779972",
         "constraint:no-live-broker-arming",
         "constraint:no-runtime-restart"
       ],
       "goal": "Repair Vercel deployment independently of MFFU work with a credential-free preview portal and tests",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T15:49:50Z",
-      "latest_summary": "PC guarded supervisor automatically restarted child after sustained unresponsiveness; no manual restart. Implement narrow snapshot failure backoff and stable sanitized error cursor; maintain normal success cadence, interruptible shutdown and observation permissions. Avoid additional PC workload; test in isolated sandbox and hosted CI.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-04T15:55:00Z",
+      "latest_summary": "Migration PR #526 complete, all 4 hosted CI jobs SUCCESS (47365019606); Render remains one live manual deploy. New PR #528 exact head 8ff2f67f97af3964619279ab354f64794c4768ba adds bounded mobile snapshot backoff, stable sanitized outage cursor, invalid-response recovery, preserves normal cadence. Isolated reproduction of canonical SnapshotCache: 4 failures/1 pass before patch, 5 passed after. Hosted CI 47369316761 mobile/restart green, Linux/Windows running. PC supervisor autonomously stopped unresponsive PID 9880, restarted 40244 at 09:48:52 CT. At 15:51:04Z engine HTTP health OK 35 assets warm=false and gateway upstream_ok=true. At 15:53:37Z supervisor healthy but independent engine and private HTTPS health probes timed out, disk 0.93GB RAM 1.14GB; no sustained runtime claim. Cache scan small or active, browser-test workers recent and active parents, no safe large deletion confirmed. Existing gateway is orphaned older process PID 18740; no replacement performed without approved credential/configuration and device-store preservation. No manual restart, no live broker authority, no active worker termination, no new cloud deployment. Vercel deletion still requires owner confirmation.",
+      "latest_type": "HANDOFF",
       "model_family": "chatgpt",
-      "phase": "private-gateway-pressure-recovery",
+      "phase": "gateway-backoff-resource-blocker",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2696,7 +2699,7 @@
     "stale": 44,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T15:49:37.431195Z",
+  "generated_at_utc": "2026-12-04T15:56:03.187738Z",
   "owner_status": {
     "claude": {
       "active": false,
