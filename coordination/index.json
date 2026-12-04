@@ -2057,6 +2057,8 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
+        "icarus_engine/runtime.py",
+        "icarus_engine/emulator.py",
         "icarus_engine/mffu_ninjatrader_bridge.py",
         "icarus_engine/server.py",
         "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
@@ -2067,6 +2069,14 @@
         "docs/agent-handoffs/ICARUS_CHAT_RECONCILIATION_BACKLOG.md"
       ],
       "declared_targets": [
+        {
+          "path": "icarus_engine/runtime.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/emulator.py",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": "icarus_engine/mffu_ninjatrader_bridge.py",
           "repo": "reppiks490/Icarus"
@@ -2103,20 +2113,22 @@
       "dependencies": [
         "pr:reppiks490/Icarus#513@b852ed32234118f5f4080670132260b87871da06",
         "pr:reppiks490/Icarus#514@3dd13eca18987844d4ecd494979fa4c2c1fffeb5",
-        "policy:no-live-broker-arming",
         "external:account-owner-device-NinjaTrader-SDK-and-account-E2E",
-        "external:exact-account-program-agreement-and-margin-qualification"
+        "external:exact-account-program-agreement-and-margin-qualification",
+        "policy:live-broker-arming-disabled"
       ],
       "goal": "Complete the owner-operated MFFU/NinjaTrader order-lifecycle integration for a later credential setup on the account owner's own dedicated device. Implement order intent submission, cancel/change/flatten lifecycle, acknowledgements and fill reconciliation with fail-closed policy gates. Keep live broker arming disabled until exact plan/rules/margin qualification, NinjaTrader SDK and account-owner end-to-end verification, and explicit owner authorization. Do not receive or store MFFU credentials or facilitate a shared-device/account operation.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T02:40:27Z",
-      "latest_summary": "Take over the stale/reclaimable MFFU integration objective after reading the original signed-in Prop Firm Integration chat, current repo instructions, coordination state, and the latest #513/#514 heads. Build the device-side order lifecycle and strategy-intent gateway for the account owner operating their own dedicated device. Keep all execution unauthorized and arming false until exact plan/rule/margin qualification, NinjaTrader SDK/account E2E, and explicit owner authorization are proven. Cross-chat history reliability and the future all-chat ICARUS reconciliation mandate will be added to durable project instructions.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-04T02:58:05.194Z",
+      "latest_summary": "Expanded the MFFU implementation claim to include Portfolio/AssetRunner and emulator integration so strategy proposals cannot silently diverge from a future broker-authoritative fill ledger; added a durable chat-history reliability and full ICARUS reconciliation backlog. GitHub branch refs are the source of truth: the owner-actions ACTIVE snapshot lists #513 da9110e and #514 f805e851, but the live branch refs and PR metadata still resolve to #513 b852ed32 and #514 3dd13eca. Treat those later ledger hashes as unverified until their refs are found.",
+      "latest_type": "UPDATE",
       "model_family": "gpt-6.2",
       "phase": "mffu-order-lifecycle-integration",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
+        "icarus_engine/runtime.py",
+        "icarus_engine/emulator.py",
         "icarus_engine/mffu_ninjatrader_bridge.py",
         "icarus_engine/server.py",
         "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
@@ -2127,6 +2139,14 @@
         "docs/agent-handoffs/ICARUS_CHAT_RECONCILIATION_BACKLOG.md"
       ],
       "reserved_targets": [
+        {
+          "path": "icarus_engine/runtime.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/emulator.py",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": "icarus_engine/mffu_ninjatrader_bridge.py",
           "repo": "reppiks490/Icarus"
@@ -2735,7 +2755,7 @@
     "stale": 40,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T02:56:59.431257Z",
+  "generated_at_utc": "2026-12-04T02:58:15.275372Z",
   "owner_status": {
     "claude": {
       "active": false,
