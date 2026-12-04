@@ -1,0 +1,44 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T013409Z-update-publication-verified",
+  "session_id": "freebuff-20261203-connectivity-parallel",
+  "at_utc": "2026-12-04T01:34:09Z",
+  "type": "UPDATE",
+  "phase": "publication-verified",
+  "summary": "The requested publication completed. Vercel edge commit bbf26e34 was pushed to origin/freebuff/vercel-edge after explicit staging, a clean secret scan, and 18 passing focused tests. Coordination PR #109 merged at b65acf9. The post-merge bus failure was then repaired in PR #110 at f3d341b by qualifying two cross-repository events and normalizing one invalid UTC timestamp; coordination-fabric runs 47244414577 (Python 3.11/3.12/3.13) and coordination-maintenance 47244414469 both succeeded. Canonical validation is now 477 events, 74 sessions, 32 summaries, valid=true. No Vercel deployment, engine change, live broker arming, or Icarus main merge was performed.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {"repo": "reppiks490/Icarus", "path": "app.py"},
+    {"repo": "reppiks490/Icarus", "path": "requirements.txt"},
+    {"repo": "reppiks490/Icarus", "path": "vercel.json"},
+    {"repo": "reppiks490/Icarus", "path": ".vercelignore"},
+    {"repo": "reppiks490/Icarus", "path": ".python-version"},
+    {"repo": "reppiks490/Icarus", "path": "docs/VERCEL.md"},
+    {"repo": "reppiks490/Icarus", "path": "tests_engine/test_vercel_edge.py"},
+    {"repo": "reppiks490/icarus-owner-actions", "path": "coordination/events/2026/12/03/freebuff-20261203-connectivity-parallel"}
+  ],
+  "commit": "bbf26e3402f34b57d22b7691483b3528025e0a51",
+  "publication_state": "VERCEL_BRANCH_PUSHED; COORDINATION_PR_109_MERGED; BUS_REPAIR_PR_110_MERGED",
+  "evidence": [
+    "Remote ref refs/heads/freebuff/vercel-edge = bbf26e3402f34b57d22b7691483b3528025e0a51.",
+    "Vercel edge focused tests: 18 passed before commit; staged diff check clean; secret scan no matches.",
+    "Coordination PR #109: state MERGED, merge commit b65acf9497355d92f8be0b6127a95580ecbb11ae.",
+    "Coordination repair PR #110: state MERGED, merge commit f3d341be6cfa2be8bed249dcfcfd173e871b09e3.",
+    "Post-merge coordination-fabric run 47244414577: success, contract 3.11/3.12/3.13 all success.",
+    "Post-merge coordination-maintenance run 47244414469: success.",
+    "Canonical validation after merge: 477 events, 74 sessions, 32 summaries, valid=true.",
+    "No Vercel build or deployment was performed."
+  ],
+  "limitations": [
+    "The pushed Vercel branch has no Vercel preview or production deployment; the original platform build failure is not proven fixed.",
+    "The Vercel branch was pushed but not merged into Icarus main; that requires a separate code review/merge decision.",
+    "The engine and mobile gateway were not changed by this publication.",
+    "Live broker arming and execution authority remain disabled."
+  ],
+  "next_action": "Await explicit Vercel project/deployment authorization or a code review of freebuff/vercel-edge; otherwise this publication scope is complete.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
