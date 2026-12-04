@@ -470,46 +470,53 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "icarus_mobile_gateway/proxy.py",
-        "tests_engine/test_mobile_gateway_status_auth.py"
+        "app.py",
+        "tests_engine/test_vercel_edge.py",
+        "docs/VERCEL.md"
       ],
       "declared_targets": [
         {
-          "path": "icarus_mobile_gateway/proxy.py",
+          "path": "app.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_mobile_gateway_status_auth.py",
+          "path": "tests_engine/test_vercel_edge.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/VERCEL.md",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#520@b2e8f537fd61e2eeb210e8782142ed4fe92d8e28",
-        "github-run:47264412566",
-        "github-run:47264412547",
         "constraint:no-live-broker-arming",
-        "session:freebuff-20261203-connectivity-parallel"
+        "constraint:no-runtime-restart"
       ],
       "goal": "Repair Vercel deployment independently of MFFU work with a credential-free preview portal and tests",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T04:10:00Z",
-      "latest_summary": "Existing approved guarded paper supervisor recovered after targeted ENOSPC publication fix; exact installed source SHA 7fe9fa3057a2c9bde7584b4d78897323f695447366cae2dfa465eaa458f5e0a5, backup preserved, 8 regression tests pass on installed copy. Engine PID 74156 listens 8791 HTTP 200; gateway 8792 and private HTTPS gateway upstream_ok=true; anonymous snapshot 401. Identified second defect: /status/public requires auth; gateway omitted credential. PR #520 implements fixed-loopback authenticated read-only status/snapshot with permissions.can_write=false; red 3 failures, green 5 synthetic tests. Actual isolated patched client used existing approved local credential loader without printing or exporting credential and retrieved 35 assets (8 warm), full snapshot sections audit/briefing/cursor/generated_at/status, can_write=false. Existing active Freebuff gateway process not replaced; coordinate its deployment and verify device pairing. PR #519 all four jobs passed and merged bc189e6e64c1; Vercel production READY exact main, HTTP 200. No live broker arming, no settings or state migration, no new public exposure. Remaining constrained disk/RAM and market warmup; Vercel cannot reach private tailnet and has no configured cloud relay.",
-      "latest_type": "HANDOFF",
+      "last_event_at_utc": "2026-12-04T04:41:00Z",
+      "latest_summary": "PR #520 merged after all applicable checks green. Vercel production verified exact main. Existing Freebuff edge claim now stale/reclaimable; reserve narrowly scoped cloud security changes. PC supervisor logged deliberate stop at 22:37 CT; do not override. Recover only regenerable caches and avoid active workers or pagefile changes.",
+      "latest_type": "CLAIM",
       "model_family": "chatgpt",
-      "phase": "local-gateway-recovered-auth-verified",
+      "phase": "edge-hardening-resource-recovery",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "icarus_mobile_gateway/proxy.py",
-        "tests_engine/test_mobile_gateway_status_auth.py"
+        "app.py",
+        "tests_engine/test_vercel_edge.py",
+        "docs/VERCEL.md"
       ],
       "reserved_targets": [
         {
-          "path": "icarus_mobile_gateway/proxy.py",
+          "path": "app.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_mobile_gateway_status_auth.py",
+          "path": "tests_engine/test_vercel_edge.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/VERCEL.md",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -2705,7 +2712,7 @@
     "stale": 41,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T04:37:09.956732Z",
+  "generated_at_utc": "2026-12-04T04:40:40.552508Z",
   "owner_status": {
     "claude": {
       "active": false,
