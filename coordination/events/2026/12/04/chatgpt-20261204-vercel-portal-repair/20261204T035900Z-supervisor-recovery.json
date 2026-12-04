@@ -1,0 +1,28 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T035900Z-supervisor-recovery",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T03:59:00Z",
+  "type": "UPDATE",
+  "phase": "existing-paper-supervisor-recovery",
+  "summary": "Owner requests fix of engine/gateway. PC stopped existing guarded paper supervisor, last log errno 28 at monitor-health-endpoint; stale healthy snapshot, no 8791 listener. Reproduced status write ENOSPC exception on isolated Windows test copy (3 red, unrelated EIO green); targeted fix handles only ENOSPC/Windows disk full as nonfatal observational publication failure, old snapshot preserved, no other I/O policy changed. 8 focused Windows tests pass. Installed exact tested supervisor.py atomically with pre-enospc backup after checking supervisor stopped and port free; source SHA 7fe9fa3057a2c9bde7584b4d78897323f695447366cae2dfa465eaa458f5e0a5. Existing approved paper pin a21507b8 and 35-asset Yahoo supervisor configuration unchanged. Owner instruction permits recovery of stopped paper supervisor only; no candidate migration, capture/apply, live broker or competing restart work. PC 3.57 GB disk, 1.67 GB free RAM, constrained.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "session:codebuff-20261204-restart-safety-hardening",
+    "pr:reppiks490/Icarus#519"
+  ],
+  "evidence": [
+    "PC supervisor log 2026-12-03 17:26:03 errno=28 stage=monitor-health-endpoint",
+    "PC supervisor status not running, stale child 14132 absent",
+    "8 focused tests green; staged Windows Python 3.10.64",
+    "PC exact installed hash 7fe9fa3057a2c9bde7584b4d78897323f695447366cae2dfa465eaa458f5e0a5; backup exists"
+  ],
+  "next_action": "Try only existing guarded paper supervisor repair if resource and port checks pass, verify actual engine and gateway health. Do not change restart candidate or private settings.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
