@@ -16,7 +16,24 @@
     "tools/data_sentinel.py",
     "tests/test_dormant_feed_health.py"
   ],
-  "targets": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_futures/risk.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_risk_numeric_adversarial.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/data_sentinel.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_dormant_feed_health.py"
+    }
+  ],
   "dependencies": [
     "pr:reppiks490/Icarus#509@a375333c4bd4e78e2c2f38ff825ad29ca7ea044c",
     "pr:reppiks490/Icarus-engine#299@f511beee5c36886ee8953bf5ab6f33364a58c1d3",
