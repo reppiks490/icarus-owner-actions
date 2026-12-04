@@ -1,0 +1,22 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261204-mffu-order-submit",
+  "actor": "Codex",
+  "model_family": "openai",
+  "goal": "Implement and verify an MFFU/NinjaTrader order submission lifecycle in a separate branch, keeping all broker arming disabled until owner-account, rule, margin, reconciliation, and end-to-end Simulation gates pass.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/mffu-preview-fallback-latest-20261204",
+  "pr": 517,
+  "started_at_utc": "2026-12-04T16:02:00Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "local-tests",
+    "official-docs"
+  ],
+  "initial_dependencies": [
+    "PR #517 exact head 8098c55826fa116ca7bd39eee27ed2f4b7785fcb",
+    "constraint:live_broker_arming=false",
+    "account owner must use own device and credentials"
+  ]
+}
