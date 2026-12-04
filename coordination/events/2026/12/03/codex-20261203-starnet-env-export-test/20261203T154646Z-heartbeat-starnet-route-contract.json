@@ -2,7 +2,7 @@
   "schema_version": "icarus-coordination-event-v2",
   "event_id": "20261203T154646Z-heartbeat-starnet-route-contract",
   "session_id": "codex-20261203-starnet-env-export-test",
-  "at_utc": "2026-12-03 15:46:46 UTC",
+  "at_utc": "2026-12-03T15:46:46Z",
   "type": "HEARTBEAT",
   "phase": "test-gap-qualification",
   "summary": "Configured StarNet export is now covered through the isolated native GET route: generated temporary export returned 19 rooms, 851 props, 630 belts, SAVED_EXPORT_NOT_LIVE, exact SHA-256, and no path/private fields. Full layout module passed (6 tests); independent Sol review said ship. The actual saved campus export separately parsed to the same counts/hash. This remains candidate-only; the original 8791 dashboard is not wired or deployed.",

@@ -34,5 +34,43 @@
   ],
   "next_action": "Inspect current backend and UI integration points; build a supported local NinjaTrader companion bridge and MFFU account-rule-aware connection state. Keep order submission inaccessible until exact MFFU account/program rules and runtime safety gates have been verified by a connected account.",
   "coordination_mode": "independent",
-  "cooperates_with": []
+  "cooperates_with": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/account_connections.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/propfirm-dashboard-status.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/propfirm-rules.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "integration/mffu-ninjatrader-addon"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/MFFU.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/owner_status.json"
+    }
+  ]
 }
