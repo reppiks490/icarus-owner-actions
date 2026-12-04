@@ -1,0 +1,71 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T201514Z-claim-simulation-qualification",
+  "session_id": "chatgpt-20261204-mffu-lifecycle-continuation",
+  "at_utc": "2026-12-04T20:15:14.237Z",
+  "type": "CLAIM",
+  "phase": "simulation-lifecycle-and-qualification",
+  "summary": "Owner requested substantial remaining MFFU work and Freebuff handoff. Continue PR530 with isolated synthetic order lifecycle/reconciliation, fail-closed risk evidence checks, prerequisite preflight and handoff. No real broker execution, credentials, or local worktree edits. Exact baseline focused Windows and Linux qualification green.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/mffu_simulation_lifecycle.py",
+    "icarus_engine/mffu_risk_evidence.py",
+    "tests_engine/test_mffu_simulation_lifecycle.py",
+    "tests_engine/test_mffu_risk_evidence.py",
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "icarus_engine/mffu_readback_journal.py",
+    ".github/workflows/mffu-durable-readback.yml",
+    "docs/integrations/MFFU_FREEBUFF_HANDOFF.md",
+    "integration/mffu-ninjatrader/Test-IcarusMffuPrerequisites.ps1"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_simulation_lifecycle.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_risk_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_simulation_lifecycle.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_risk_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_readback_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/mffu-durable-readback.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/MFFU_FREEBUFF_HANDOFF.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "integration/mffu-ninjatrader/Test-IcarusMffuPrerequisites.ps1"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#530@0a9a65e320cf12e7cdfa050924a7d2069bd3dfb2",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "github-run:47416073026"
+  ],
+  "next_action": "Implement deterministic simulation-only lifecycle and explicit unqualified risk evidence contract; run focused CI and provide immutable handoff.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
