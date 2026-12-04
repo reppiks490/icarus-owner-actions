@@ -1,0 +1,27 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T163816Z-update-document-simulation-mode-qualification",
+  "session_id": "codex-20261204-mffu-owner-readiness",
+  "at_utc": "2026-12-04T16:38:16Z",
+  "type": "UPDATE",
+  "phase": "owner-setup-documentation",
+  "summary": "After code now derives NinjaTrader platform mode from Connection.Options.Mode and refuses unknown/Live mode, align both MFFU owner guides so the installed-device steps and exact Simulation requirement match the implementation. No SDK compile or real account activity is inferred from source tests.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "docs/integrations/MFFU.md",
+    "integration/mffu-ninjatrader/README.md"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#517@ccc788e6b2057ea1611c2305bb59f9c2c4333cba",
+    "external:owner-ninjatrader-sdk-compilation"
+  ],
+  "evidence": [
+    "NinjaTrader official ConnectOptions documentation describes Mode.Live and Mode.Simulation",
+    "mode-derived AddOn change and source contract test present in isolated worktree"
+  ],
+  "next_action": "Document that only Mode.Simulation is accepted and unknown/live mode is rejected, then include focused test and independent review evidence.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
