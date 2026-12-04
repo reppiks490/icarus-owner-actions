@@ -1,0 +1,37 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T152709Z-plan-codex-mffu-preview-fallback",
+  "session_id": "codex-20261204-mffu-preview-fallback",
+  "at_utc": "2026-12-04T15:27:09Z",
+  "type": "PLAN",
+  "phase": "repair-browser-rendering",
+  "summary": "Reproduce and fix the MFFU account refresh browser failure in an isolated worktree based on PR #517. Make public-list rendering tolerate an omitted optional instrument array and verify the existing Playwright regression. Do not touch the original MFFU worktree, enable broker arming, or claim order readiness.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/connections-ui.js",
+    "tests_engine/test_connections_layout_browser.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_connections_layout_browser.py"
+    }
+  ],
+  "dependencies": [
+    "PR #517@f8a4244f4340aa8c7fd6b3da81e86f31bcf66ccf",
+    "no-live-broker-arming"
+  ],
+  "evidence": [
+    "GitHub Actions run 47361646152: browser test times out awaiting public-limits preview",
+    "fixture omits publicly_tradeable_instruments while refresh handler calls .join()"
+  ],
+  "next_action": "Add a fail-soft list rendering fallback and rerun the focused MFFU browser test.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
