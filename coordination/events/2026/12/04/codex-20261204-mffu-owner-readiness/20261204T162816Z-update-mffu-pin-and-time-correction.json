@@ -1,0 +1,26 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T162816Z-update-mffu-pin-and-time-correction",
+  "session_id": "codex-20261204-mffu-owner-readiness",
+  "at_utc": "2026-12-04T16:28:16Z",
+  "type": "UPDATE",
+  "phase": "ci-regression-repair",
+  "summary": "Correction: prior PLAN and UPDATE records were mistakenly timestamped in the future due to an incorrect clock assumption. This note records the actual observed continuation time. Exact-head CI logs show tests_engine/test_mffu_order_lifecycle.py fails because the UI pins downloads to af3f5c8 but test still expects c4432049. Fix the pinned source and assertion on the exact reviewed source revision.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/connections-ui.js",
+    "tests_engine/test_mffu_order_lifecycle.py"
+  ],
+  "dependencies": [
+    "github-run:47373603211",
+    "github-run:47373591395"
+  ],
+  "evidence": [
+    "check-run logs for jobs 145182817574 and 145182753006; both show the same deterministic outdated pinned-download assertion failure"
+  ],
+  "next_action": "Align the UI's source pin and test with the exact source revision, then verify the focused suite.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
