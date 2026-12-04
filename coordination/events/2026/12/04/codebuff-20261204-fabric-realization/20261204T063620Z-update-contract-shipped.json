@@ -1,0 +1,54 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T063620Z-update-contract-shipped",
+  "session_id": "codebuff-20261204-fabric-realization",
+  "at_utc": "2026-12-04T06:36:20Z",
+  "type": "UPDATE",
+  "phase": "fabric-realization",
+  "summary": "The whole-fabric realization contract is implemented on Icarus PR #523 (head 0fee846b) and awaiting review. origin/main registers 53 subsystems, not 52: omnigenesis was added by another merge. The pinned baseline and token scan were replaced by one reviewed EVIDENCE manifest plus REGISTRY_ONLY_REASONS: 47 referenced (46 with test evidence, psi without), 6 registry-only (aegis, ascension, helios-prime, infrastructure, janus, prometheus), 0 unexplained. athena/argus/daedalus and supermesh-x were repointed to their real modules after audit; pantheon faculties now point at pantheon/faculties.py. Brain rows, brain UI and summary counts derive from the same audit; CI runs subsystem_realization --check before the engine suite; malformed manifests are drift, not tracebacks. Focused tests pass locally; engine checks were pending at publish time and Vercel is rate-limited by the known 24-hour quota.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_engine/subsystem_realization.py",
+    "tests_engine/test_subsystem_realization.py",
+    "docs/ascendancy/FABRIC_REALIZATION.md",
+    "icarus_engine/brain.py",
+    "icarus_engine/brain-ui.js",
+    ".github/workflows/test.yml"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/subsystem_realization.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/brain.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/test.yml"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus#523@0fee846b",
+    "github:reppiks490/Icarus#522",
+    "github:reppiks490/icarus-owner-actions#121",
+    "constraint:no-live-broker-arming",
+    "constraint:execution_authorized_false"
+  ],
+  "evidence": [
+    "local:python -m icarus_engine.subsystem_realization --check -> conformant, 53 registered, 47 referenced, 6 registry-only, 0 unexplained, 0 drift",
+    "local:pytest tests_engine/test_subsystem_realization.py tests_engine/test_brain.py tests_engine/test_dashboard_js.py -q -> exit 0",
+    "github:reppiks490/Icarus#523 open at head 0fee846b; engine checks pending, Vercel rate-limited",
+    "local:baseline file removed; EVIDENCE manifest validates every module/test path on disk and rejects non-Python file evidence",
+    "local:athena->world_state.py, argus->microstructure.py, daedalus->qualification_receipts.py + qualification/, supermesh-x->discovery_registry + external_capability_context.py"
+  ],
+  "next_action": "Review and merge Icarus #523 once engine checks pass; then treat the manifest as the only place to add subsystem evidence. No execution or production authority changes.",
+  "coordination_mode": "independent",
+  "cooperates_with": [
+    "codebuff-20261204-federation-index"
+  ]
+}
