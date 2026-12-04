@@ -1,0 +1,24 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261204-mffu-device-lifecycle",
+  "actor": "Codex",
+  "model_family": "gpt-6.2",
+  "goal": "Complete the owner-operated MFFU/NinjaTrader order-lifecycle integration for a later credential setup on the account owner's own dedicated device. Implement order intent submission, cancel/change/flatten lifecycle, acknowledgements and fill reconciliation with fail-closed policy gates. Keep live broker arming disabled until exact plan/rules/margin qualification, NinjaTrader SDK and account-owner end-to-end verification, and explicit owner authorization. Do not receive or store MFFU credentials or facilitate a shared-device/account operation.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/mffu-device-lifecycle-20261204",
+  "started_at_utc": "2026-12-04T02:38:27Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github-app-read-write",
+    "official-web-search",
+    "signed-in-source-chat"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#513@b852ed32234118f5f4080670132260b87871da06",
+    "pr:reppiks490/Icarus#514@3dd13eca18987844d4ecd494979fa4c2c1fffeb5",
+    "session:chatgpt-20261203-mffu-execution-gateway",
+    "session:chatgpt-20261203-mffu-strategy-seam",
+    "constraint:no-live-broker-arming",
+    "external:account-owner-owned-device-ninjatrader-sdk-account-e2e"
+  ]
+}
