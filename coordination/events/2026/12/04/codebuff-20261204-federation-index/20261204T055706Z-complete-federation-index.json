@@ -1,0 +1,32 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T055706Z-complete-federation-index",
+  "session_id": "codebuff-20261204-federation-index",
+  "at_utc": "2026-12-04T05:57:06Z",
+  "type": "COMPLETE",
+  "phase": "verified-transport-asset-mesh-contract",
+  "summary": "Published the deterministic federation capability index on Icarus PR #522. It composes the 32-root asset graph with six transport surfaces (engine, mobile gateway server, mobile gateway upstream contract, hosted edge, paper bridge, bridge MCP) and the declared six-node/five-lane mesh. Twenty-three fail-closed invariants pin route/tool/repository/ceiling/endpoint inventories, require every protected gateway route to sit after session validation, verify webhook and pairing secrets as AST calls, and reject literal True execution authority or broker imports in transport planes. The main tests workflow now runs the gate.",
+  "repos": ["reppiks490/Icarus"],
+  "paths": [
+    "icarus_engine/federation_index.py",
+    "tests_engine/test_federation_index.py",
+    "docs/FEDERATION_INDEX.md",
+    ".github/workflows/test.yml"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#522@534910903e1ff4d71c150f6f4275fcf833874907",
+    "pr:reppiks490/icarus-owner-actions#120",
+    "policy:no-live-broker-arming",
+    "policy:execution-authorized-false"
+  ],
+  "evidence": [
+    "Icarus head 534910903e1ff4d71c150f6f4275fcf833874907 adds the index, 33 focused contract tests, and one CI step after the pytest suite.",
+    "Focused suite passed 33/33 on Python 3.10, 3.11, and 3.13; adjacent system_index/asset_command_center run passed 46/46 on 3.11.",
+    "python -m icarus_engine.federation_index --check exits 0: 6 surfaces, 387 routes, 85 MCP tools, 23 invariants.",
+    "Drift injections all fail closed: removed gateway route, route moved before the session check, pairing/webhook secrets present only in comments, retargeted gateway mutation, removed MCP tool, removed MCP bearer header, single-quoted execution authority, mesh shrink, raised lane authority, raised node ceiling, retargeted node repository, removed engine route, empty root, tampered digest.",
+    "No reserved path was touched; no deployment, provider call, secret access, runtime restart, or execution authority change occurred."
+  ],
+  "next_action": "Review PR #522. Update EXPECTED_INVENTORY in the same change whenever a transport route/tool, federation node/lane, or asset root changes intentionally; the CI gate fails closed otherwise.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

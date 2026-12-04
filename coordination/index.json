@@ -2785,9 +2785,9 @@
     "active": 45,
     "collisions": 0,
     "stale": 41,
-    "terminal": 34
+    "terminal": 35
   },
-  "generated_at_utc": "2026-12-04T05:50:38.174425Z",
+  "generated_at_utc": "2026-12-04T05:57:55.642083Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -3226,6 +3226,34 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codebuff-20261203-orbital-command-design",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "Freebuff",
+      "branch": "codebuff/federation-index-20261204",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/Icarus#522@534910903e1ff4d71c150f6f4275fcf833874907",
+        "pr:reppiks490/icarus-owner-actions#120",
+        "policy:no-live-broker-arming",
+        "policy:execution-authorized-false"
+      ],
+      "goal": "Implement and verify one deterministic, fail-closed capability index for the entire ICARUS federation: local engine, mobile gateway, hosted edge, paper bridge, 32-root asset graph, and declared satellite mesh. Enforce cross-surface read-only, upstream-parity, authority-monotonicity and import-isolation invariants without touching reserved paths or granting execution authority.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-04T05:57:06Z",
+      "latest_summary": "Published the deterministic federation capability index on Icarus PR #522. It composes the 32-root asset graph with six transport surfaces (engine, mobile gateway server, mobile gateway upstream contract, hosted edge, paper bridge, bridge MCP) and the declared six-node/five-lane mesh. Twenty-three fail-closed invariants pin route/tool/repository/ceiling/endpoint inventories, require every protected gateway route to sit after session validation, verify webhook and pairing secrets as AST calls, and reject literal True execution authority or broker imports in transport planes. The main tests workflow now runs the gate.",
+      "latest_type": "COMPLETE",
+      "model_family": "openai",
+      "phase": "verified-transport-asset-mesh-contract",
+      "pr": "reppiks490/Icarus#522@534910903e1ff4d71c150f6f4275fcf833874907",
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codebuff-20261204-federation-index",
       "stale": false,
       "status": "complete"
     },
