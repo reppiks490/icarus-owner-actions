@@ -1,0 +1,45 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T045800Z-update-ready-for-review",
+  "session_id": "codebuff-20261204-restart-safety-hardening",
+  "at_utc": "2026-12-04T04:58:00Z",
+  "type": "UPDATE",
+  "phase": "restart-safety-hardening",
+  "summary": "Icarus PR #516 is un-drafted and ready for review at head c748357e after the full GitHub Actions matrix passed (engine, engine-windows, engine-windows-python310-restart-setup, browser, contracts Ubuntu/Windows, mobile). The only red status is Vercel, recorded as environmental: main has no ASGI entrypoint, open PR #518 supplies it, and the latest attempt is rate-limited for 24 hours. Checklist PR #112 is merged as 1a8d58e6. No merge, restart, capture or live arming was performed.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "docs/agent-handoffs/2026-12-04-restart-safety-hardening.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/2026-12-04-restart-safety-hardening.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/restart_defaults.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/workspace_tools.py"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus#516@c748357e45d135588915ab49bb338f4c08c92b92",
+    "github:reppiks490/Icarus#518",
+    "github:reppiks490/icarus-owner-actions#112@1a8d58e648546fde9941c0c6eccd1d725d24f6bc",
+    "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c"
+  ],
+  "evidence": [
+    "github:PR #516 isDraft=false at c748357e",
+    "github:12 GitHub Actions jobs passed on c748357e; Vercel status rate-limited (environmental, fix in #518)",
+    "github:PR #112 merged 2026-12-04T04:20:26Z as 1a8d58e6, checklist only (+12/\u22124)",
+    "local:handoff records the Vercel diagnosis, receipts and boundaries"
+  ],
+  "next_action": "Review and merge Icarus #516 when convenient; land #518 (or an equivalent edge entrypoint) to clear Vercel. The PR #485 owner gate is unchanged and still needs the token, a symlink decision and an approved restart window.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
