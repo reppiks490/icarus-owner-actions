@@ -1,0 +1,48 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T160250Z-claim-private-observer",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T16:02:50Z",
+  "type": "CLAIM",
+  "phase": "private-browser-observer",
+  "summary": "Implement same-origin private browser observer stacked on #528, no cloud relay, no engine or broker credential in browser. Use existing device-pairing/session endpoints, memory-only tokens, explicit revoke, snapshot display with stale/error handling, no trading or analysis action UI. Keep public Render static portal independent. No runtime deployment or restart while local headroom <1GB disk.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_mobile_gateway/browser_observer.py",
+    "icarus_mobile_gateway/server.py",
+    "tests_engine/test_mobile_browser_observer.py",
+    "docs/PRIVATE_BROWSER_OBSERVER.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/browser_observer.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mobile_browser_observer.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/PRIVATE_BROWSER_OBSERVER.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#528",
+    "constraint:no-live-broker-arming",
+    "constraint:no-runtime-restart"
+  ],
+  "evidence": [
+    "PC both 8791/8792 listen but HTTP probes timeout, disk 0.98GB RAM 0.77GB",
+    "legacy relay 502; native gateway supports authenticated snapshot and device revocation"
+  ],
+  "next_action": "Add targeted tests and browser assets, verify hosted CI, retain current private network boundary.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
