@@ -1,0 +1,58 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T160200Z-plan-codex-mffu-order-submit",
+  "session_id": "codex-20261204-mffu-order-submit",
+  "at_utc": "2026-12-04T16:02:00Z",
+  "type": "PLAN",
+  "phase": "route-contract-and-gates",
+  "summary": "Add the missing MFFU/NinjaTrader order-submit lifecycle and verified feedback on an isolated branch. Route defaults disarmed and rejects unless account identity, exact plan/rules, eligible instrument, margin/risk checks, idempotency, and fresh account state all pass. Do not enable live broker arming; validate route with mocks and owner-account NinjaTrader Simulation only when available.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "icarus_engine/server.py",
+    "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
+    "tests_engine/test_mffu_order_lifecycle.py",
+    "tests_engine/test_mffu_ninjatrader_bridge.py",
+    "tests_engine/test_mffu_strategy_routing.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "integration/mffu-ninjatrader/IcarusMffuBridge.cs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_order_lifecycle.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_strategy_routing.py"
+    }
+  ],
+  "dependencies": [
+    "PR #517@8098c55826fa116ca7bd39eee27ed2f4b7785fcb",
+    "live_broker_arming=false",
+    "NinjaTrader SDK/account-owner E2E not available"
+  ],
+  "evidence": [
+    "Current lifecycle test explicitly asserts no Account.CreateOrder or account.Submit code",
+    "MFFU policy requires daily_realized_pnl, high_water_equity, available_margin, order/fill reconciliation"
+  ],
+  "next_action": "Review exact current bridge/server/AddOn contracts and implement a fail-closed command, submit, and lifecycle protocol.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
