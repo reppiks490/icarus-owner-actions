@@ -484,16 +484,19 @@
         }
       ],
       "dependencies": [
+        "pr:reppiks490/Icarus#520@b2e8f537fd61e2eeb210e8782142ed4fe92d8e28",
+        "github-run:47264412566",
+        "github-run:47264412547",
         "constraint:no-live-broker-arming",
         "session:freebuff-20261203-connectivity-parallel"
       ],
       "goal": "Repair Vercel deployment independently of MFFU work with a credential-free preview portal and tests",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T04:06:00Z",
-      "latest_summary": "Existing paper engine and gateway recovered; actual pinned engine /status/public returns 401 without auth while canonical mobile proxy status and snapshot omit local authentication. Reserve only independent gateway proxy and new focused test file; no changes to active Freebuff worktree or Vercel app paths. Implement authenticated fixed-loopback GET, prevent can_write permission misrepresentation, retain no-redirect and device auth.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-04T04:10:00Z",
+      "latest_summary": "Existing approved guarded paper supervisor recovered after targeted ENOSPC publication fix; exact installed source SHA 7fe9fa3057a2c9bde7584b4d78897323f695447366cae2dfa465eaa458f5e0a5, backup preserved, 8 regression tests pass on installed copy. Engine PID 74156 listens 8791 HTTP 200; gateway 8792 and private HTTPS gateway upstream_ok=true; anonymous snapshot 401. Identified second defect: /status/public requires auth; gateway omitted credential. PR #520 implements fixed-loopback authenticated read-only status/snapshot with permissions.can_write=false; red 3 failures, green 5 synthetic tests. Actual isolated patched client used existing approved local credential loader without printing or exporting credential and retrieved 35 assets (8 warm), full snapshot sections audit/briefing/cursor/generated_at/status, can_write=false. Existing active Freebuff gateway process not replaced; coordinate its deployment and verify device pairing. PR #519 all four jobs passed and merged bc189e6e64c1; Vercel production READY exact main, HTTP 200. No live broker arming, no settings or state migration, no new public exposure. Remaining constrained disk/RAM and market warmup; Vercel cannot reach private tailnet and has no configured cloud relay.",
+      "latest_type": "HANDOFF",
       "model_family": "chatgpt",
-      "phase": "mobile-status-authentication-repair",
+      "phase": "local-gateway-recovered-auth-verified",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2795,7 +2798,7 @@
     "stale": 40,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T04:06:53.505175Z",
+  "generated_at_utc": "2026-12-04T04:11:59.392938Z",
   "owner_status": {
     "claude": {
       "active": false,
