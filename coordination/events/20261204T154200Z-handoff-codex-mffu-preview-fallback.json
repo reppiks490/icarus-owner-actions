@@ -1,0 +1,41 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T154200Z-handoff-codex-mffu-preview-fallback",
+  "session_id": "codex-20261204-mffu-preview-fallback",
+  "at_utc": "2026-12-04T15:42:00Z",
+  "type": "HANDOFF",
+  "phase": "isolated-patch-verified",
+  "summary": "An isolated patch from PR #517 head f8a4244f fixes the MFFU preview refresh crash when publicly_tradeable_instruments is omitted, displays 'not supplied', and aligns the browser regression assertion with the existing 'Currently restricted products' UI copy. Changes are committed locally only; the original MFFU owner worktree remains untouched.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/connections-ui.js",
+    "tests_engine/test_connections_layout_browser.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_connections_layout_browser.py"
+    }
+  ],
+  "dependencies": [
+    "PR #517 exact base f8a4244f4340aa8c7fd6b3da81e86f31bcf66ccf",
+    "constraint:no-live-broker-arming",
+    "MFFU order route remains absent"
+  ],
+  "evidence": [
+    "isolated branch codex/mffu-preview-fallback-20261205 commit e35ebcc98f2b546bc2973d37506c05df035131c8",
+    "focused browser regression passed",
+    "tests_engine/test_connections_layout_browser.py passed",
+    "git diff --check passed",
+    "original MFFU worktree retains only its two pre-existing modifications"
+  ],
+  "next_action": "Owner may review/cherry-pick the isolated UI/test patch. Continue the buddy release gate only after MFFU order lifecycle, account qualification, and NinjaTrader E2E are implemented and evidenced; maintain disarmed state.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
