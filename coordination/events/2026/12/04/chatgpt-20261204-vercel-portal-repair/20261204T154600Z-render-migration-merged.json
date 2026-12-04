@@ -1,0 +1,31 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T154600Z-render-migration-merged",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T15:46:00Z",
+  "type": "HANDOFF",
+  "phase": "render-migration-merged",
+  "summary": "Owner directed continue. #526 merged normally as 2ecc572782a9423e2e93c956da36966189bb96dd; main vercel.json readback git.deploymentEnabled=false, ignoreCommand=exit 0. #527 merged normally as 45bf17992a89d261c04b733f6f94b0df910432d8, dedicated GitHub run 47367780443 successful (14 regression cases + static artifact verifier). Static replacement artifacts all HTTP 200, exact Git blob hash matches on owner PC. Render service one live manual deployment, autoDeploy no, previews off; keep its dedicated source branch chatgpt/provider-neutral-portal-20261204, do not delete. General integration CI 47365019606 Linux/mobile/restart jobs passed, Windows engine suite still running; normal merge permitted, no branch protection changes. No paid compute provisioned; Render has monthly bandwidth/pipeline quotas and potential overage charges, account plan/spend limit not verified. Vercel paused, deletion still requires owner dashboard confirmation. PC supervisor unresponsive PID 9880, disk 1.08GB and available RAM 0.62GB at 15:44:46Z; pagefile 22645MB allocated 6085MB used. npm cache negligible, no further cleanup performed. No engine restart, live broker authority, public engine exposure, active process termination, or private data changes.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "github-run:47365019606",
+    "github-run:47367779972",
+    "constraint:no-live-broker-arming",
+    "constraint:no-runtime-restart"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#526 merged",
+    "pr:reppiks490/Icarus#527 merged",
+    "main 45bf17992a89d261c04b733f6f94b0df910432d8",
+    "https://github.com/reppiks490/Icarus/actions/runs/47367780443 success",
+    "Render deploy dep-dc9dn0rrjlhs73c1pu8g live, exact public artifact matches 3/3",
+    "PC status unresponsive, resources critically constrained"
+  ],
+  "next_action": "Preserve Render manual-only service, retain dedicated release branch. Review remaining Windows CI. PC recovery needs coordinated resource budget; do not infer cloud failure from PC instability. Gateway deployment/physical device pairing and browser dashboard not verified. No Vercel reactivation.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
