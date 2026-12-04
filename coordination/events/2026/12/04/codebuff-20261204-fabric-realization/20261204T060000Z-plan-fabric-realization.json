@@ -1,0 +1,50 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T060000Z-plan-fabric-realization",
+  "session_id": "codebuff-20261204-fabric-realization",
+  "at_utc": "2026-12-04T06:00:00Z",
+  "type": "PLAN",
+  "phase": "fabric-realization",
+  "summary": "Add a deterministic, CI-enforced realization contract for every one of the 52 brain subsystems. A scan found 7 ids with no local module or test evidence; apex-omega and capability-orchestrator resolve to the apex package and ascendancy capabilities module, leaving 5 registry-only declarations (athena, helios-prime, janus, prometheus, supermesh-x). The change adds subsystem_realization.py, a pinned baseline, tests, docs, brain row realization status, and one CI check step. No execution or production authority changes. New files plus one merge in brain.py and one step in test.yml; avoids #522's federation_index.py.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_engine/subsystem_realization.py",
+    "icarus_engine/subsystem_realization_baseline.json",
+    "tests_engine/test_subsystem_realization.py",
+    "docs/ascendancy/FABRIC_REALIZATION.md",
+    "icarus_engine/brain.py",
+    ".github/workflows/test.yml"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/subsystem_realization.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/brain.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/test.yml"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus#522",
+    "constraint:no-live-broker-arming",
+    "constraint:execution_authorized_false"
+  ],
+  "evidence": [
+    "local:52 SUBSYSTEMS entries; 7 ids have zero literal references outside brain.py/brain_sync.py",
+    "local:apex/kernel.py identifies ICARUS APEX \u03a9; ascendancy/capabilities.py is the capability contract module",
+    "local:tests_engine has test_apex_kernel.py and test_ascendancy_capabilities.py"
+  ],
+  "next_action": "Implement the realization audit, baseline, brain surfacing and tests on a clean branch from origin/main, then open a PR with focused verification.",
+  "coordination_mode": "independent",
+  "cooperates_with": [
+    "codebuff-20261204-federation-index"
+  ]
+}

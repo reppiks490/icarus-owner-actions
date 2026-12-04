@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codebuff-20261204-fabric-realization",
+  "actor": "Codebuff",
+  "model_family": "codebuff",
+  "goal": "Make the realization of all 52 ICARUS brain subsystems explicit and evidence-backed, and enforce the contract in CI without changing execution authority.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codebuff/fabric-realization-20261204",
+  "started_at_utc": "2026-12-04T06:00:00Z",
+  "stale_after_minutes": 240,
+  "capabilities": [
+    "github",
+    "local-tests",
+    "owner-pc"
+  ],
+  "initial_dependencies": [
+    "github:reppiks490/Icarus#522",
+    "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c",
+    "constraint:execution_authorized_false"
+  ]
+}
