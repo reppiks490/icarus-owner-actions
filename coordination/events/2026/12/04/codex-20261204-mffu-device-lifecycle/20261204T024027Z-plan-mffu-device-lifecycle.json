@@ -1,0 +1,38 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T024027Z-plan-mffu-device-lifecycle",
+  "session_id": "codex-20261204-mffu-device-lifecycle",
+  "at_utc": "2026-12-04T02:40:27Z",
+  "type": "PLAN",
+  "phase": "mffu-order-lifecycle-integration",
+  "summary": "Take over the stale/reclaimable MFFU integration objective after reading the original signed-in Prop Firm Integration chat, current repo instructions, coordination state, and the latest #513/#514 heads. Build the device-side order lifecycle and strategy-intent gateway for the account owner operating their own dedicated device. Keep all execution unauthorized and arming false until exact plan/rule/margin qualification, NinjaTrader SDK/account E2E, and explicit owner authorization are proven. Cross-chat history reliability and the future all-chat ICARUS reconciliation mandate will be added to durable project instructions.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "icarus_engine/server.py",
+    "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
+    "tests_engine/test_mffu_ninjatrader_bridge.py",
+    "tests_engine/test_mffu_order_lifecycle.py",
+    "docs/integrations/MFFU.md",
+    "AGENTS.md",
+    "docs/agent-handoffs/ICARUS_CHAT_RECONCILIATION_BACKLOG.md"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#513@b852ed32234118f5f4080670132260b87871da06",
+    "pr:reppiks490/Icarus#514@3dd13eca18987844d4ecd494979fa4c2c1fffeb5",
+    "policy:no-live-broker-arming",
+    "external:account-owner-device-NinjaTrader-SDK-and-account-E2E",
+    "external:exact-account-program-agreement-and-margin-qualification"
+  ],
+  "evidence": [
+    "The original Prop Firm Integration chat was opened in the authenticated Mffu for Icarus project. Its opening scope selected six firms where platform integration works, required verified dashboard status, and elevated MFFU as the first priority for the account owner's own NinjaTrader device.",
+    "The current MFFU bridge returns no order commands and is explicitly readback-only; the strategy observer only emits execution_authorized=false proposals.",
+    "The repo AGENTS.md, owner status, and current owner-actions bus keep live broker arming disabled; no current coordination collisions exist.",
+    "Official MFFU Fair Play policy allows bounded owner-configured automation but prohibits HFT, trading another person's account, and device sharing; official NinjaTrader docs expose Account.CreateOrder/Submit/Cancel/Change/Flatten and ExecutionUpdate/OrderUpdate APIs."
+  ],
+  "next_action": "Inspect exact branch source, server routes, policies and tests; design an idempotent fail-closed command/fill protocol; implement it on a separate branch and run focused tests plus exact-head hosted checks. Do not accept credentials or set live arming true.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
