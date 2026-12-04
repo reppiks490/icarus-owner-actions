@@ -1,0 +1,25 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T163946Z-update-invalidate-session-on-live-mode",
+  "session_id": "codex-20261204-mffu-owner-readiness",
+  "at_utc": "2026-12-04T16:39:46Z",
+  "type": "UPDATE",
+  "phase": "independent-review-fix",
+  "summary": "Independent code review found that a rejected non-Simulation snapshot leaves the last Simulation snapshot/session visible until heartbeat expiry (up to five seconds). Invalidate the session immediately before rejecting a Live/unknown account mode and test clearing of snapshot, token, commands, and lifecycle projection.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "tests_engine/test_mffu_ninjatrader_bridge.py"
+  ],
+  "dependencies": [
+    "review:independent-code-review-20261204-medium"
+  ],
+  "evidence": [
+    "independent reviewer reproduced the stale CONNECTED_SIMULATED status window after mode switch"
+  ],
+  "next_action": "Implement immediate fail-closed account-session invalidation for non-Simulation mode and add a transition regression test.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
