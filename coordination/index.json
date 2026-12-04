@@ -470,54 +470,43 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "tools/vercel_edge_verify.py",
-        "tests_engine/test_vercel_edge_verify.py",
-        "docs/VERCEL_OPERATIONS.md"
+        "icarus_mobile_gateway/proxy.py",
+        "tests_engine/test_mobile_gateway_status_auth.py"
       ],
       "declared_targets": [
         {
-          "path": "tools/vercel_edge_verify.py",
+          "path": "icarus_mobile_gateway/proxy.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_vercel_edge_verify.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/VERCEL_OPERATIONS.md",
+          "path": "tests_engine/test_mobile_gateway_status_auth.py",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
         "constraint:no-live-broker-arming",
-        "session:codebuff-20261204-restart-safety-hardening",
-        "pr:reppiks490/Icarus#519"
+        "session:freebuff-20261203-connectivity-parallel"
       ],
       "goal": "Repair Vercel deployment independently of MFFU work with a credential-free preview portal and tests",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T03:59:00Z",
-      "latest_summary": "Owner requests fix of engine/gateway. PC stopped existing guarded paper supervisor, last log errno 28 at monitor-health-endpoint; stale healthy snapshot, no 8791 listener. Reproduced status write ENOSPC exception on isolated Windows test copy (3 red, unrelated EIO green); targeted fix handles only ENOSPC/Windows disk full as nonfatal observational publication failure, old snapshot preserved, no other I/O policy changed. 8 focused Windows tests pass. Installed exact tested supervisor.py atomically with pre-enospc backup after checking supervisor stopped and port free; source SHA 7fe9fa3057a2c9bde7584b4d78897323f695447366cae2dfa465eaa458f5e0a5. Existing approved paper pin a21507b8 and 35-asset Yahoo supervisor configuration unchanged. Owner instruction permits recovery of stopped paper supervisor only; no candidate migration, capture/apply, live broker or competing restart work. PC 3.57 GB disk, 1.67 GB free RAM, constrained.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-04T04:06:00Z",
+      "latest_summary": "Existing paper engine and gateway recovered; actual pinned engine /status/public returns 401 without auth while canonical mobile proxy status and snapshot omit local authentication. Reserve only independent gateway proxy and new focused test file; no changes to active Freebuff worktree or Vercel app paths. Implement authenticated fixed-loopback GET, prevent can_write permission misrepresentation, retain no-redirect and device auth.",
+      "latest_type": "CLAIM",
       "model_family": "chatgpt",
-      "phase": "existing-paper-supervisor-recovery",
+      "phase": "mobile-status-authentication-repair",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "tools/vercel_edge_verify.py",
-        "tests_engine/test_vercel_edge_verify.py",
-        "docs/VERCEL_OPERATIONS.md"
+        "icarus_mobile_gateway/proxy.py",
+        "tests_engine/test_mobile_gateway_status_auth.py"
       ],
       "reserved_targets": [
         {
-          "path": "tools/vercel_edge_verify.py",
+          "path": "icarus_mobile_gateway/proxy.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_vercel_edge_verify.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/VERCEL_OPERATIONS.md",
+          "path": "tests_engine/test_mobile_gateway_status_auth.py",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -2806,7 +2795,7 @@
     "stale": 40,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T03:57:40.415218Z",
+  "generated_at_utc": "2026-12-04T04:06:53.505175Z",
   "owner_status": {
     "claude": {
       "active": false,
