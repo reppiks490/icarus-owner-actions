@@ -1,0 +1,43 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T203055Z-claim-instrument-sessions",
+  "session_id": "chatgpt-20261204-mffu-lifecycle-continuation",
+  "at_utc": "2026-12-04T20:30:55.740Z",
+  "type": "CLAIM",
+  "phase": "instrument-session-preview",
+  "summary": "Rechecked public MFFU rules; add conservative instrument-specific session blockers for livestock/corn and ambiguous grain-source hours, and reject nonfinite/malformed required risk data. No qualification, orders or account credentials.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/mffu_policy.py",
+    "tests_engine/test_mffu_policy.py",
+    "docs/integrations/MFFU.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_policy.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_policy.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/MFFU.md"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "https://help.myfundedfutures.com/en/articles/9735811-futures-instrument-list",
+    "https://help.myfundedfutures.com/en/articles/8230009-news-trading-policy",
+    "https://help.myfundedfutures.com/en/articles/14290805-builder-plan-50k-a-comprehensive-guide",
+    "https://help.myfundedfutures.com/en/articles/13745661-payout-policy-overview-best-and-fastest-prop-firm-payouts"
+  ],
+  "next_action": "Add fail-closed instrument-session preview tests and source documentation.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
