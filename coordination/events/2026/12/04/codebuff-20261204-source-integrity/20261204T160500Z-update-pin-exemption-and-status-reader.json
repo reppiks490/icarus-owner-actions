@@ -1,0 +1,64 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T160500Z-update-pin-exemption-and-status-reader",
+  "session_id": "codebuff-20261204-source-integrity",
+  "at_utc": "2026-12-04T16:05:00Z",
+  "type": "UPDATE",
+  "phase": "source-integrity",
+  "summary": "Review pass two found a self-inflicted regression and two gaps, all fixed on head d03f3ff5. An earlier commit in PR #525 had added module docstrings to two byte-pinned vendored DIVINE sources (icarus_engine/native_subsystems/_divine/nexus/contracts.py and source_health.py), which violated the pin contract enforced by test_native_subsystem_sources and kept the engine job red; both files are back to origin/main bytes and that test passes. The gate now parses the vendored tree but keeps its findings out of the verdict, printing them as vendored in the human report and as a vendored list plus vendored_findings count in JSON, because a rule that demands an edit the pin forbids is unsatisfiable. The plant's failure record was also inert: `plant status` builds a fresh Plant, so it reported an empty record even when status.json held a failure; cmd_status now merges supervisor.persisted_failures(root) with its live service rows, recomputes degraded, and prints each recorded failure. The gateway record now keeps the exception class (a TimeoutError and a rejected ticket are different problems with the same message). Two review-named test gaps are closed: a counting lock asserts every public fabric method acquires the lock (a timing test passed with the lock replaced by nullcontext), and a fake Expo client proves the alert wiring counts both a raise and a rejected send while the sampler keeps running. The PR body was rewritten ASCII-only because it had been double-encoded through a cp1252 stdout decode. Gate: 0 errors, 98 warnings over 732 files and 194,820 lines, with 2 vendored findings suppressed and reported.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_engine/native_subsystems/_divine/nexus/contracts.py",
+    "icarus_engine/native_subsystems/_divine/nexus/source_health.py",
+    "icarus_engine/source_integrity.py",
+    "icarus_engine/intelligence_fabric.py",
+    "icarus_mobile_gateway/push.py",
+    "icarus_plant/cli.py",
+    "icarus_plant/supervisor.py",
+    "docs/ascendancy/SOURCE_INTEGRITY.md",
+    "tests_engine/test_source_integrity.py",
+    "tests_engine/test_intelligence_fabric.py",
+    "tests_engine/test_mobile_gateway.py",
+    "tests_engine/test_plant.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/source_integrity.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/native_subsystems/_divine/nexus/contracts.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_plant/cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/push.py"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:execution_authorized_false",
+    "constraint:divine-bytes-pinned-to-upstream-blobs"
+  ],
+  "evidence": [
+    "local:python -m pytest tests_engine/test_native_subsystem_sources.py -q passes after both pinned files were restored from origin/main",
+    "local:python -m icarus_engine.source_integrity --check exits 0 on head d03f3ff5 with 0 errors and 98 warnings; human report prints 'vendored (byte-pinned, not editable): 2 findings suppressed'",
+    "local:175 tests pass, 1 skipped, across source integrity, plant, mobile gateway, intelligence fabric, native pins and the command plane",
+    "local:137 tests pass across the five gateway suites, review regressions and mobile gateway status auth",
+    "local:plant status exits 1 and reports degraded ingest_drop with its count and error when status.json holds a recorded failure"
+  ],
+  "next_action": "Owner review and merge of PR #525. The engine job needs a fresh run on head d03f3ff5 now that the pinned bytes are restored.",
+  "coordination_mode": "independent",
+  "cooperates_with": [
+    "codebuff-20261204-fabric-realization",
+    "codebuff-20261204-federation-index",
+    "codebuff-20261204-restart-safety-hardening"
+  ]
+}
