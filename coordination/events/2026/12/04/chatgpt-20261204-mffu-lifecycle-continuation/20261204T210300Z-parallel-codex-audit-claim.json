@@ -1,0 +1,43 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T210300Z-parallel-codex-audit-claim",
+  "session_id": "chatgpt-20261204-mffu-lifecycle-continuation",
+  "at_utc": "2026-12-04T21:03:00.536Z",
+  "type": "CLAIM",
+  "phase": "parallel-codex-receipt-audit",
+  "summary": "Owner requests cooperation with two running Codex sessions. Read-only local inspection found preview-fix worktrees e35ebcc and 4a55350, both unpublished, overlapping UI/AddOn repair. Avoid all their paths; isolated additive offline receipt audit from fully green #530 head. No local mutations, no order transport, no live arming.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/mffu_receipt_audit.py",
+    "tests_engine/test_mffu_receipt_audit.py",
+    ".github/workflows/mffu-receipt-audit.yml"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_receipt_audit.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_receipt_audit.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/mffu-receipt-audit.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#530@d9ee61e08cb11da463654e509b654d72cc95c7ea",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "github-run:47423387218",
+    "local-codex-worktree:e35ebcc98f2b546bc2973d37506c05df035131c8",
+    "local-codex-worktree:4a553504354bce700af159b0aab6b5691980bed3"
+  ],
+  "next_action": "Build offline read-only bounded receipt verifier and tests in isolated branch; post shared coordination issue with exact source.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
