@@ -504,16 +504,18 @@
         }
       ],
       "dependencies": [
+        "pr:reppiks490/Icarus#526@2cc356791d88d9cf12c1015900fcf2b0f1e6e8a6",
+        "github-run:47365019606",
         "constraint:no-live-broker-arming",
         "constraint:no-runtime-restart"
       ],
       "goal": "Repair Vercel deployment independently of MFFU work with a credential-free preview portal and tests",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T15:15:00Z",
-      "latest_summary": "Owner explicitly orders removal and replacement of Vercel. Stop automatic builds immediately. Implement standalone provider-neutral static portal hosted on Render static CDN with manual deploy only and a dedicated release branch; keep existing private mobile observation transport. No public engine exposure, runtime restart, paid plan or trading authorization. Old desktop relay returns 502, native gateway private HTTPS healthy and engine warm.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-04T15:28:00Z",
+      "latest_summary": "Owner directed immediate Vercel removal/replacement. Render static access portal srv-dc9dn0jrjlhs73c1ptgg live, manual deployment dep-dc9dn0rrjlhs73c1pu8g from 7bc18f1a; root, release.json, healthz.json HTTP 200 verified on PC. AutoDeploy no, preview off. Vercel preview disable/ignore exit 0 submitted, project paused, old production health now HTTP 503. Deletion requires owner confirmation in Vercel; no deletion claimed. Closed obsolete PR #521 retaining branch. PR #526 adds portal, docs, README, and repository-level Vercel git.deploymentEnabled=false, mergeable true, CI queued. Engine initially health 200 warm true; private gateway initially 200 upstream true. Later engine probe timed out; no restart or mutation performed. Legacy browser relay 502; Render is static access portal, not live dashboard or telemetry. No credentials or private hostnames in public artifact; no live authority or paid compute provisioned.",
+      "latest_type": "HANDOFF",
       "model_family": "chatgpt",
-      "phase": "retire-vercel-release-only-portal",
+      "phase": "render-cutover-verified",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2736,7 +2738,7 @@
     "stale": 44,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T15:13:36.617432Z",
+  "generated_at_utc": "2026-12-04T15:30:11.255680Z",
   "owner_status": {
     "claude": {
       "active": false,
