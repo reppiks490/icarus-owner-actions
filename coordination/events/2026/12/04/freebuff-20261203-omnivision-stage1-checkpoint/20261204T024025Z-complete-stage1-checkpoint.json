@@ -1,0 +1,87 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T024025Z-complete-stage1-checkpoint",
+  "session_id": "freebuff-20261203-omnivision-stage1-checkpoint",
+  "at_utc": "2026-12-04T02:40:25Z",
+  "type": "COMPLETE",
+  "phase": "omnivision-stage1-checkpoint",
+  "summary": "Completed the OMNIVISION v2 Stage 1 trust-substrate audit and durable checkpoint with verdict GO_STAGE2_PLAN. Added nine synthetic capability-profile tests and a table-driven ISO-8601 compatibility test module; repaired the CI matrix (declared bridge/ml extras, Python 3.13 exception-type compatibility, Python 3.10 ISO parsing, a single full-suite run with --durations=20 under a 30-minute bound). Audited all 18 trust lanes and execution boundaries, wrote the audit and .icarus_loop/state.json, and pinned the S1-CAP-003 knowledge-time leak with an executable validity-time-only as_of test. Both final matrix runs passed all four Python versions; the last was 47250869927 at 8e75a807. No provider collection, merge, deployment, live broker arming, or execution-authority change.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/audits/2026-09-24-omnivision-v2-stage1-trust-substrate-audit.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".icarus_loop/state.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_omnivision_stage1_capability_profiles.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_omnivision_capabilities.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_iso8601_compat.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/iso8601.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/omnivision-stage0.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/04/freebuff-20261203-omnivision-stage1-checkpoint"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/summaries/freebuff-20261203-omnivision-stage1-checkpoint.json"
+    }
+  ],
+  "dependencies": [
+    "policy:live-execution-disabled",
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-collection",
+    "constraint:no-merge-or-deploy"
+  ],
+  "evidence": [
+    "icarus:branch:freebuff/icarus-reliability-audit-and-claim",
+    "icarus:head:973e382635fb10d6e07fe2a46c35dfeb3d5a8f83",
+    "icarus:stage1-code-head:4e69d1d885d369aecfdba5efa566fd9bba3cf26c",
+    "icarus:last-matrix-verified-head:8e75a80752389fd8346050ec0ca43eeaf80ce593",
+    "github-run:47250869927:python-3.10,3.11,3.12,3.13=success",
+    "github-run:47250869927:jobs:144765945647,144765945211,144765945866,144765945511=success",
+    "github-run:47247889616:python-3.10,3.11,3.12,3.13=success",
+    "local:focused OMNIVISION suite:284 passed",
+    "local:capability module:36 passed (includes validity-time-only as_of contract)",
+    "local:capability profiles:9 passed",
+    "local:ISO-8601 compatibility:5 passed on Python 3.10 and 3.11",
+    "local:boundary tests:3 passed",
+    "local:git diff --check: passed",
+    "artifact:docs/audits/2026-09-24-omnivision-v2-stage1-trust-substrate-audit.md",
+    "artifact:.icarus_loop/state.json",
+    "review:three independent freebuff-auditor passes; no independent human reviewer",
+    "policy:execution_authorized=false"
+  ],
+  "limitations": [
+    "No independent human reviewer ran; the three model audit passes are not human sign-off.",
+    "A local full tests_engine run was invalidated by Windows disk exhaustion (OSError Errno 28); its counts are not evidence. The Linux matrix is the full-suite authority.",
+    "The corpus-intake test skips on POSIX-only paths on Windows; its tightened refusal match was proven in Linux CI.",
+    "Capability classes are synthetic design evidence; no provider was called and no entitlement or freshness is claimed.",
+    "No merge, deployment, runtime restart, provider collection, or live broker arming was performed.",
+    "Stage 2 is not implemented; S1-CAP-003 knowledge time remains a later-stage requirement pinned by a test."
+  ],
+  "next_action": "Write the Stage 2 plan only: define knowledge time separately from validity time before any replay consumer, then decomposed confidence, calibration, staleness/half-life and abstention. Keep execution_authorized=false.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

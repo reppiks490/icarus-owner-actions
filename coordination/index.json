@@ -2276,79 +2276,6 @@
       "status": "active"
     },
     {
-      "actor": "Buffy (Codebuff)",
-      "branch": "freebuff/icarus-reliability-audit-and-claim",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
-        "docs/audits/2026-09-24-omnivision-v2-stage1-trust-substrate-audit.md",
-        ".icarus_loop/state.json",
-        "tests_engine/test_omnivision_stage1_capability_profiles.py",
-        "docs/icarus-control-plane/GAP_AND_GOAL_REGISTRY.md",
-        "docs/icarus-control-plane/GAP_AND_GOAL_REGISTRY.json",
-        "docs/icarus-control-plane/HANDOFF_STATE.json",
-        "docs/icarus-control-plane/INTEGRATION_MANIFEST.json",
-        "coordination/sessions/freebuff-20261203-omnivision-stage1-checkpoint.json",
-        "coordination/events/2026/12/03/freebuff-20261203-omnivision-stage1-checkpoint"
-      ],
-      "declared_targets": [
-        {
-          "path": "docs/audits/2026-09-24-omnivision-v2-stage1-trust-substrate-audit.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".icarus_loop/state.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_omnivision_stage1_capability_profiles.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus-control-plane/GAP_AND_GOAL_REGISTRY.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus-control-plane/GAP_AND_GOAL_REGISTRY.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus-control-plane/HANDOFF_STATE.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus-control-plane/INTEGRATION_MANIFEST.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "coordination/sessions/freebuff-20261203-omnivision-stage1-checkpoint.json",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "coordination/events/2026/12/03/freebuff-20261203-omnivision-stage1-checkpoint",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
-      "dependencies": [
-        "policy:live-execution-disabled",
-        "constraint:no-live-broker-arming"
-      ],
-      "goal": "Execute the OMNIVISION v2 Stage 1 extreme audit and durable checkpoint: synthetic capability profiles, 18 trust lanes, boundary security scan, full local verification, Python 3.10-3.13 matrix, performance guard, independent review, GO/NO-GO verdict, audit document, and .icarus_loop state.",
-      "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-03T10:08:51Z",
-      "latest_summary": "Claim the remaining repo-addressable Task 9 scope: add synthetic Stage 1 capability-profile tests, audit all 18 trust lanes and execution boundaries, run full local verification and the Python 3.10-3.13 matrix, record measured performance guard data, produce the Stage 1 audit/checkpoint, and update the control-plane status only to the verdict the evidence supports. No provider collection, code-path mutation for execution, merge, deployment, or execution-authority change.",
-      "latest_type": "CLAIM",
-      "model_family": "codebuff",
-      "phase": "omnivision-stage1-checkpoint",
-      "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
-      "session_id": "freebuff-20261203-omnivision-stage1-checkpoint",
-      "stale": true,
-      "status": "active"
-    },
-    {
       "actor": "Icarus 1 / Codex",
       "branch": "icarus1/restart-readiness-20261020",
       "cooperates_with": [
@@ -2803,12 +2730,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 44,
+    "active": 43,
     "collisions": 0,
-    "stale": 41,
-    "terminal": 33
+    "stale": 40,
+    "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T02:40:57.526629Z",
+  "generated_at_utc": "2026-12-04T02:41:15.588612Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -3665,6 +3592,34 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261203-pepe-native-workroom",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "Buffy (Codebuff)",
+      "branch": "freebuff/icarus-reliability-audit-and-claim",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "policy:live-execution-disabled",
+        "constraint:no-live-broker-arming",
+        "constraint:no-provider-collection",
+        "constraint:no-merge-or-deploy"
+      ],
+      "goal": "Execute the OMNIVISION v2 Stage 1 extreme audit and durable checkpoint: synthetic capability profiles, 18 trust lanes, boundary security scan, full local verification, Python 3.10-3.13 matrix, performance guard, independent review, GO/NO-GO verdict, audit document, and .icarus_loop state.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-04T02:40:25Z",
+      "latest_summary": "Completed the OMNIVISION v2 Stage 1 trust-substrate audit and durable checkpoint with verdict GO_STAGE2_PLAN. Added nine synthetic capability-profile tests and a table-driven ISO-8601 compatibility test module; repaired the CI matrix (declared bridge/ml extras, Python 3.13 exception-type compatibility, Python 3.10 ISO parsing, a single full-suite run with --durations=20 under a 30-minute bound). Audited all 18 trust lanes and execution boundaries, wrote the audit and .icarus_loop/state.json, and pinned the S1-CAP-003 knowledge-time leak with an executable validity-time-only as_of test. Both final matrix runs passed all four Python versions; the last was 47250869927 at 8e75a807. No provider collection, merge, deployment, live broker arming, or execution-authority change.",
+      "latest_type": "COMPLETE",
+      "model_family": "codebuff",
+      "phase": "omnivision-stage1-checkpoint",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "freebuff-20261203-omnivision-stage1-checkpoint",
       "stale": false,
       "status": "complete"
     },
