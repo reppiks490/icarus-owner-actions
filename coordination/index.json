@@ -2004,17 +2004,59 @@
       ],
       "goal": "Verify Freebuff can reach the owner's computer and continue non-conflicting ICARUS work in parallel: local runtime reachability, Vercel edge completion, existing Freebuff reliability-branch status, and canonical coordination publication.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-03T10:10:04Z",
-      "latest_summary": "Parallel verification completed without code or runtime mutation. Freebuff is executing directly on NQMoney_Machine as tripl. The live engine answered three fresh /healthz probes (HTTP 200 in 0.338s, 0.652s, 0.443s; 35 assets, warm=true); one concurrent subagent probe timed out while the engine was busy, so one transient timeout is recorded but the later three-probe result is healthy. The mobile gateway answered HTTP 200 in about 1.08s with upstream_ok=true and execution_mutations=false; the old relay port 8790 is not listening, which is expected because docs/PHONE_ACCESS.md retires the relay in favor of the gateway. Vercel focused tests passed 18/18, including a fresh isolated Python 3.12 install, and the upload allowlist contains only app.py, requirements.txt, .python-version, vercel.json, .vercelignore, README.md, LICENSE.md; the files remain uncommitted and no Vercel build was attempted. The prior freebuff/icarus-reliability-audit-and-claim branch is at d7498c23, 319 ahead and 61 behind origin/main, has no PR, and its latest CI is red only on pre-existing mobile Expo drift while engine, Windows, and restart setup passed. No live broker arming, provider collection, deployment, or merge.",
+      "last_event_at_utc": "2026-12-04T01:34:09Z",
+      "latest_summary": "The requested publication completed. Vercel edge commit bbf26e34 was pushed to origin/freebuff/vercel-edge after explicit staging, a clean secret scan, and 18 passing focused tests. Coordination PR #109 merged at b65acf9. The post-merge bus failure was then repaired in PR #110 at f3d341b by qualifying two cross-repository events and normalizing one invalid UTC timestamp; coordination-fabric runs 47244414577 (Python 3.11/3.12/3.13) and coordination-maintenance 47244414469 both succeeded. Canonical validation is now 477 events, 74 sessions, 32 summaries, valid=true. No Vercel deployment, engine change, live broker arming, or Icarus main merge was performed.",
       "latest_type": "UPDATE",
       "model_family": "codebuff",
-      "phase": "parallel-verification",
+      "phase": "publication-verified",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "app.py",
+        "requirements.txt",
+        "vercel.json",
+        ".vercelignore",
+        ".python-version",
+        "docs/VERCEL.md",
+        "tests_engine/test_vercel_edge.py",
+        "coordination/events/2026/12/03/freebuff-20261203-connectivity-parallel"
+      ],
+      "reserved_targets": [
+        {
+          "path": "app.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "requirements.txt",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "vercel.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".vercelignore",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".python-version",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/VERCEL.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_vercel_edge.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "coordination/events/2026/12/03/freebuff-20261203-connectivity-parallel",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
       "session_id": "freebuff-20261203-connectivity-parallel",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -2547,10 +2589,10 @@
   "counts": {
     "active": 42,
     "collisions": 0,
-    "stale": 42,
+    "stale": 41,
     "terminal": 33
   },
-  "generated_at_utc": "2026-12-04T01:33:06.689659Z",
+  "generated_at_utc": "2026-12-04T01:34:13.583779Z",
   "owner_status": {
     "claude": {
       "active": false,
