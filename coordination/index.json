@@ -607,6 +607,69 @@
     },
     {
       "actor": "Codebuff",
+      "branch": "codebuff/fabric-realization-20261204",
+      "cooperates_with": [
+        "codebuff-20261204-federation-index"
+      ],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/subsystem_realization.py",
+        "icarus_engine/brain.py",
+        ".github/workflows/test.yml"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/subsystem_realization.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/brain.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/test.yml",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "github:reppiks490/Icarus#522",
+        "constraint:no-live-broker-arming",
+        "constraint:execution_authorized_false"
+      ],
+      "goal": "Make the realization of all 52 ICARUS brain subsystems explicit and evidence-backed, and enforce the contract in CI without changing execution authority.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-04T06:00:00Z",
+      "latest_summary": "Add a deterministic, CI-enforced realization contract for every one of the 52 brain subsystems. A scan found 7 ids with no local module or test evidence; apex-omega and capability-orchestrator resolve to the apex package and ascendancy capabilities module, leaving 5 registry-only declarations (athena, helios-prime, janus, prometheus, supermesh-x). The change adds subsystem_realization.py, a pinned baseline, tests, docs, brain row realization status, and one CI check step. No execution or production authority changes. New files plus one merge in brain.py and one step in test.yml; avoids #522's federation_index.py.",
+      "latest_type": "PLAN",
+      "model_family": "codebuff",
+      "phase": "fabric-realization",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/subsystem_realization.py",
+        "icarus_engine/brain.py",
+        ".github/workflows/test.yml"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/subsystem_realization.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/brain.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/test.yml",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codebuff-20261204-fabric-realization",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "Codebuff",
       "branch": "codebuff/restart-safety-hardening-20261204",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -2719,12 +2782,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 44,
+    "active": 45,
     "collisions": 0,
     "stale": 41,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T05:09:33.450694Z",
+  "generated_at_utc": "2026-12-04T05:50:38.174425Z",
   "owner_status": {
     "claude": {
       "active": false,
