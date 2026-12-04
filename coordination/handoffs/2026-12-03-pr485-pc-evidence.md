@@ -2,6 +2,13 @@
 
 Canonical source: this handoff. Event records are chronological history.
 
+**Extended 2026-12-04:** restart-safety hardening (24-hour capture expiry, safe
+`-pc.json` default, no live-evidence downgrade, bind-proof port check) is published
+as [`reppiks490/Icarus#516`](https://github.com/reppiks490/Icarus/pull/516). Codex
+entry point:
+[`2026-12-04-restart-safety-codex-handoff.md`](2026-12-04-restart-safety-codex-handoff.md).
+Checklist fix: [`#112`](https://github.com/reppiks490/icarus-owner-actions/pull/112).
+
 Session: `codebuff-20261203-pc-owner-gate` (Codebuff). Candidate:
 `reppiks490/Icarus#485`, head
 **`5eed06594c3556f027ecdd5c50b3ec7ad297cd7c`**. Procedure:
