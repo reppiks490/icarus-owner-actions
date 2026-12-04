@@ -469,24 +469,58 @@
       "branch": "chatgpt/vercel-portal-repair-20261204",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "tools/vercel_edge_verify.py",
+        "tests_engine/test_vercel_edge_verify.py",
+        "docs/VERCEL_OPERATIONS.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "tools/vercel_edge_verify.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_vercel_edge_verify.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/VERCEL_OPERATIONS.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
-        "github-run:47257821332",
+        "pr:reppiks490/Icarus#518",
         "constraint:no-live-broker-arming",
         "constraint:no-runtime-restart"
       ],
       "goal": "Repair Vercel deployment independently of MFFU work with a credential-free preview portal and tests",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T03:34:22Z",
-      "latest_summary": "Owner explicitly requested permanent Vercel repair. PR #518 merged normally with expected head bbf26e3402f34b57d22b7691483b3528025e0a51, resulting main commit 4849dda19f59e69dfb0dd61cbb8408154aa2a0cf. Automatic Git production deployment dpl_GHmD5UbdijdEwcNxbYCx6aCf9aZP READY; production domain /api/deployment HTTP 200 reports merged SHA 4849dda19f59 and production; /healthz HTTP 200. GitHub Vercel status success. No repository protections changed, no force push, no runtime restart, no MFFU or core runtime source changed. Original exact-head run 47243702287 all four jobs passed; new integration run 47257821332 three jobs passed, Windows engine job still running at merge and verification; native auto-merge unavailable. Edge-only eight-file scope and no overlap with main changes supported normal merge under owner direction. No cloud engine credential configured; relay stays fail-closed 503; no live authority. Older branches lacking app.py and vercel.json have a configured ignored preview build rule; skip on actual old-branch push still unverified.",
-      "latest_type": "HANDOFF",
+      "last_event_at_utc": "2026-12-04T03:40:00Z",
+      "latest_summary": "Implement independent deployment and telemetry verification utility, tests, and operator runbook on new non-overlapping paths. Verify native ignored-build behavior, diagnose local engine/gateway without restart or exposure; no changes to Freebuff reserved edge source or active MFFU paths.",
+      "latest_type": "CLAIM",
       "model_family": "chatgpt",
-      "phase": "main-production-verified",
+      "phase": "edge-operational-hardening",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "tools/vercel_edge_verify.py",
+        "tests_engine/test_vercel_edge_verify.py",
+        "docs/VERCEL_OPERATIONS.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "tools/vercel_edge_verify.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_vercel_edge_verify.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/VERCEL_OPERATIONS.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "chatgpt-20261204-vercel-portal-repair",
       "stale": false,
       "status": "active"
@@ -2772,7 +2806,7 @@
     "stale": 40,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T03:35:22.595340Z",
+  "generated_at_utc": "2026-12-04T03:40:58.854455Z",
   "owner_status": {
     "claude": {
       "active": false,
