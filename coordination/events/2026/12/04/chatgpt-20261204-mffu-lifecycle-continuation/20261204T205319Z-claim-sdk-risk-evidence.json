@@ -1,0 +1,57 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T205319Z-claim-sdk-risk-evidence",
+  "session_id": "chatgpt-20261204-mffu-lifecycle-continuation",
+  "at_utc": "2026-12-04T20:53:19.216Z",
+  "type": "CLAIM",
+  "phase": "sdk-inventory-and-synthetic-risk-coverage",
+  "summary": "Advance account-owner SDK qualification with read-only assembly/source evidence and negative fixture tests; improve synthetic risk contract for explicit no-DLL, calendar coverage and session boundary. Genuine SDK absent on inspected machine. No installation, credentials, commands, or arming.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "integration/mffu-ninjatrader/Test-IcarusMffuPrerequisites.ps1",
+    "integration/mffu-ninjatrader/README.md",
+    "tests_engine/test_mffu_sdk_preflight.py",
+    "icarus_engine/mffu_risk_evidence.py",
+    "tests_engine/test_mffu_risk_evidence.py",
+    ".github/workflows/mffu-durable-readback.yml"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "integration/mffu-ninjatrader/Test-IcarusMffuPrerequisites.ps1"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "integration/mffu-ninjatrader/README.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_sdk_preflight.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_risk_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_risk_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/mffu-durable-readback.yml"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "NQMONEY_MACHINE Core=false Gui=false DesktopProcess=false FreeMiB=3704",
+    "https://static.ninjatrader.com/support/helpGuides/nt8/compiling.htm",
+    "https://help.myfundedfutures.com/en/articles/8230009-news-trading-policy"
+  ],
+  "next_action": "Verify preflight fails on placeholder DLLs and mismatched source; qualify risk fixtures and preserve blockers.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
