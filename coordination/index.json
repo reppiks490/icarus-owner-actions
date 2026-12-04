@@ -2052,6 +2052,36 @@
       "status": "active"
     },
     {
+      "actor": "Codex",
+      "branch": "codex/mffu-device-lifecycle-20261204",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/Icarus#513@b852ed32234118f5f4080670132260b87871da06",
+        "pr:reppiks490/Icarus#514@3dd13eca18987844d4ecd494979fa4c2c1fffeb5",
+        "session:chatgpt-20261203-mffu-execution-gateway",
+        "session:chatgpt-20261203-mffu-strategy-seam",
+        "constraint:no-live-broker-arming",
+        "external:account-owner-owned-device-ninjatrader-sdk-account-e2e"
+      ],
+      "goal": "Complete the owner-operated MFFU/NinjaTrader order-lifecycle integration for a later credential setup on the account owner's own dedicated device. Implement order intent submission, cancel/change/flatten lifecycle, acknowledgements and fill reconciliation with fail-closed policy gates. Keep live broker arming disabled until exact plan/rules/margin qualification, NinjaTrader SDK and account-owner end-to-end verification, and explicit owner authorization. Do not receive or store MFFU credentials or facilitate a shared-device/account operation.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-04T02:38:27Z",
+      "latest_summary": "Complete the owner-operated MFFU/NinjaTrader order-lifecycle integration for a later credential setup on the account owner's own dedicated device. Implement order intent submission, cancel/change/flatten lifecycle, acknowledgements and fill reconciliation with fail-closed policy gates. Keep live broker arming disabled until exact plan/rules/margin qualification, NinjaTrader SDK and account-owner end-to-end verification, and explicit owner authorization. Do not receive or store MFFU credentials or facilitate a shared-device/account operation.",
+      "latest_type": "REGISTERED",
+      "model_family": "gpt-6.2",
+      "phase": "registered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261204-mffu-device-lifecycle",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "Buffy (Codebuff)",
       "branch": "freebuff/vercel-edge",
       "cooperates_with": [],
@@ -2690,12 +2720,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 43,
+    "active": 44,
     "collisions": 0,
     "stale": 41,
     "terminal": 33
   },
-  "generated_at_utc": "2026-12-04T02:14:04.126431Z",
+  "generated_at_utc": "2026-12-04T02:40:13.651739Z",
   "owner_status": {
     "claude": {
       "active": false,
