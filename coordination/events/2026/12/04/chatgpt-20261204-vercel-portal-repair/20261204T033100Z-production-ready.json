@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T033100Z-production-ready",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T03:31:00Z",
+  "type": "UPDATE",
+  "phase": "production-online-main-integration",
+  "summary": "Vercel connected and production deployed directly from verified Freebuff edge commit bbf26e3402f34b57d22b7691483b3528025e0a51. Deployment READY dpl_6Br6QqHvoc5T6HLKFnSrTMygGy8m; assigned production domain root, /healthz, /api/deployment all HTTP 200, deployment reports production exact commit; status relay 503 access_not_configured (expected, no env variables), both authority flags false. No runtime errors in last hour per Vercel. Project ignored-build command now skips preview branches missing both app.py and vercel.json; actual new production build logs confirm command installed, skip behavior still needs future preview evidence. Latest MFFU failures preceded setting change. PR #518 still awaiting Windows CI, other three jobs green.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#518",
+    "github-run:47257821332",
+    "constraint:no-live-broker-arming",
+    "constraint:no-runtime-restart"
+  ],
+  "evidence": [
+    "https://vercel.com/icarus-aa9f/icarus/6Br6QqHvoc5T6HLKFnSrTMygGy8m",
+    "https://icarus-icarus-aa9f.vercel.app/healthz HTTP 200",
+    "https://icarus-icarus-aa9f.vercel.app/api/deployment HTTP 200 production bbf26e3402f3",
+    "Vercel project ignore command confirmed in deployment log",
+    "Screenshot 59355757e56183d5f4899ef3d4447cdd655ab5f4 old ERROR; no new MFFU deployment since 03:26:32Z as of readback"
+  ],
+  "next_action": "Verify last Windows CI; merge edge PR after all tests pass and confirm main deployment. Do not use production engine/admin credentials or expose loopback engine; use separately scoped secure observation gateway and explicit preview isolation. Confirm skip on subsequent old branch deployment.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
