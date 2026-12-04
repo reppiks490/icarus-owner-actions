@@ -630,15 +630,15 @@
         }
       ],
       "dependencies": [
-        "github:reppiks490/Icarus#516@6027ae6515d653ffa09826ec8264905025c92a0e",
+        "github:reppiks490/Icarus#516@515a3331aaab7fc4149079033a529c35188c0745",
         "github:reppiks490/Icarus#518@4849dda19f59e69dfb0dd61cbb8408154aa2a0cf",
         "github:reppiks490/icarus-owner-actions#112@1a8d58e648546fde9941c0c6eccd1d725d24f6bc",
         "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c"
       ],
       "goal": "Document and publish the restart-safety hardening for the PR #485 owner gate so Codex and other workers can review, reproduce and continue it.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T05:10:00Z",
-      "latest_summary": "Supersedes the factual claims in events 20261204T042200Z and 20261204T045800Z about Icarus #518 and main. #518 merged as 4849dda1 at 03:34:05Z; main now carries app.py, requirements.txt and vercel.json and its Vercel deployment succeeded at 04:35:11Z. Icarus #516 is ready for review; its branch is 7 commits behind main, so its own preview tree still lacks the edge, and the latest Vercel status is a 24-hour build rate limit rather than a build failure. All 12 GitHub Actions checks passed on c748357e; the handoff now records the corrected state at head 6027ae65. Checklist PR #112 merged as 1a8d58e6.",
+      "last_event_at_utc": "2026-12-04T05:04:00Z",
+      "latest_summary": "Supersedes the factual claims in events 20261204T042200Z and 20261204T045800Z about Icarus #518 and main. #518 merged as 4849dda1 at 03:34:05Z; main now carries app.py, requirements.txt and vercel.json and its Vercel deployment succeeded at 04:35:11Z. Icarus #516 is ready for review at head 515a3331; its branch is 7 commits behind main, so its own preview tree still lacks the edge, and the latest Vercel status is a 24-hour build rate limit rather than a build failure. All 12 GitHub Actions checks passed on the code head c748357e; later documentation commits re-run the matrix. Checklist PR #112 merged as 1a8d58e6.",
       "latest_type": "UPDATE",
       "model_family": "codebuff",
       "phase": "restart-safety-hardening",
@@ -2724,7 +2724,7 @@
     "stale": 41,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T05:05:53.245085Z",
+  "generated_at_utc": "2026-12-04T05:09:33.450694Z",
   "owner_status": {
     "claude": {
       "active": false,
