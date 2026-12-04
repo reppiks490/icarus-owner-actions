@@ -470,17 +470,17 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "tools/portal_release_verify.py",
-        "tests_engine/test_portal_release_verify.py",
+        "tools/portal_release_verify.mjs",
+        "tests_engine/test_portal_release_verify.mjs",
         ".github/workflows/portal-release-verify.yml"
       ],
       "declared_targets": [
         {
-          "path": "tools/portal_release_verify.py",
+          "path": "tools/portal_release_verify.mjs",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_portal_release_verify.py",
+          "path": "tests_engine/test_portal_release_verify.mjs",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -489,31 +489,29 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#526",
-        "constraint:no-live-broker-arming",
-        "constraint:no-runtime-restart"
+        "pr:reppiks490/Icarus#526"
       ],
       "goal": "Repair Vercel deployment independently of MFFU work with a credential-free preview portal and tests",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T15:40:00Z",
-      "latest_summary": "Independently implement and test provider-neutral static portal release guard and path-scoped CI. Keep migration PR #526 immutable while full CI runs; use stacked branch and no new Render deploy. Validate static artifact boundary, release identity and hosted exact-byte match. No PC engine restart or new public exposure.",
+      "last_event_at_utc": "2026-12-04T15:41:00Z",
+      "latest_summary": "Correct previous planned Python paths to actual Node standard-library .mjs implementation (no installed dependencies). Candidate tested in isolated JS environment: all 14 cases pass. No competing changes.",
       "latest_type": "CLAIM",
       "model_family": "chatgpt",
       "phase": "provider-neutral-release-verification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "tools/portal_release_verify.py",
-        "tests_engine/test_portal_release_verify.py",
+        "tools/portal_release_verify.mjs",
+        "tests_engine/test_portal_release_verify.mjs",
         ".github/workflows/portal-release-verify.yml"
       ],
       "reserved_targets": [
         {
-          "path": "tools/portal_release_verify.py",
+          "path": "tools/portal_release_verify.mjs",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_portal_release_verify.py",
+          "path": "tests_engine/test_portal_release_verify.mjs",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -2707,7 +2705,7 @@
     "stale": 44,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T15:41:17.022161Z",
+  "generated_at_utc": "2026-12-04T15:42:30.376238Z",
   "owner_status": {
     "claude": {
       "active": false,
