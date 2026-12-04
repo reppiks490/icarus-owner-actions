@@ -470,43 +470,88 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "app.py",
-        "tests_engine/test_vercel_edge.py",
-        "docs/VERCEL.md"
+        "portal/index.html",
+        "portal/healthz.json",
+        "portal/release.json",
+        "docs/HOSTING.md",
+        "README.md",
+        "vercel.json"
       ],
       "declared_targets": [
         {
-          "path": "app.py",
+          "path": "portal/index.html",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_vercel_edge.py",
+          "path": "portal/healthz.json",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "docs/VERCEL.md",
+          "path": "portal/release.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/HOSTING.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "README.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "vercel.json",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#521@386efd34953f4089a10a264f42f1e64e81e48df4",
-        "github-run:47268857776",
         "constraint:no-live-broker-arming",
         "constraint:no-runtime-restart"
       ],
       "goal": "Repair Vercel deployment independently of MFFU work with a credential-free preview portal and tests",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T04:51:00Z",
-      "latest_summary": "PR #520 merged 721c51f24e65 after 22 successful jobs and one conditional skip; Vercel exact production READY and health 200. PR #521 published cloud hardening, 15 regression failures reproduced then 33 tests passed Windows. CI 47268857776 two jobs success and two running at last check; Vercel combined status rate-limited, not code-build failure. Updated project preview skip command based on last successful SHA, 8 shell assertions passed; API accepted but settings readback omits field, natural deployment validation outstanding. PC disk fell to 0.99 GB then recovered to 3.17 GB after npm cache removal, old unused Puppeteer browser cache 705 MB removed, Delivery Optimization cleanup successful; uv prune/pip purge no further measurable recovery, full uv cache referenced by live process so preserved. RAM 0.62 GB available of 15.75 at last check; active Codex/Freebuff/ChatGPT/ICARUS browser and engine preserved. Supervisor recorded deliberate stop 22:37 CT, another session restarted PID 9880; last supervisor healthy, direct all-asset warmup not verified. No live arming, no private data deletion, no pagefile modification.",
-      "latest_type": "HANDOFF",
+      "last_event_at_utc": "2026-12-04T15:15:00Z",
+      "latest_summary": "Owner explicitly orders removal and replacement of Vercel. Stop automatic builds immediately. Implement standalone provider-neutral static portal hosted on Render static CDN with manual deploy only and a dedicated release branch; keep existing private mobile observation transport. No public engine exposure, runtime restart, paid plan or trading authorization. Old desktop relay returns 502, native gateway private HTTPS healthy and engine warm.",
+      "latest_type": "CLAIM",
       "model_family": "chatgpt",
-      "phase": "cloud-hardening-resource-recovery",
+      "phase": "retire-vercel-release-only-portal",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "portal/index.html",
+        "portal/healthz.json",
+        "portal/release.json",
+        "docs/HOSTING.md",
+        "README.md",
+        "vercel.json"
+      ],
+      "reserved_targets": [
+        {
+          "path": "portal/index.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "portal/healthz.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "portal/release.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/HOSTING.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "README.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "vercel.json",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "chatgpt-20261204-vercel-portal-repair",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -629,28 +674,11 @@
       "model_family": "codebuff",
       "phase": "fabric-realization",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/subsystem_realization.py",
-        "icarus_engine/brain.py",
-        ".github/workflows/test.yml"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/subsystem_realization.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/brain.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/test.yml",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codebuff-20261204-fabric-realization",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2708,7 +2736,7 @@
     "stale": 44,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T09:00:40.842044Z",
+  "generated_at_utc": "2026-12-04T15:13:36.617432Z",
   "owner_status": {
     "claude": {
       "active": false,
