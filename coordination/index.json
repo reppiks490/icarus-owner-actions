@@ -472,19 +472,18 @@
       "declared_paths": [],
       "declared_targets": [],
       "dependencies": [
-        "pr:reppiks490/Icarus#518@bbf26e3402f34b57d22b7691483b3528025e0a51",
+        "pr:reppiks490/Icarus#518",
         "github-run:47257821332",
-        "session:freebuff-20261203-connectivity-parallel",
         "constraint:no-live-broker-arming",
         "constraint:no-runtime-restart"
       ],
       "goal": "Repair Vercel deployment independently of MFFU work with a credential-free preview portal and tests",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T03:17:00Z",
-      "latest_summary": "Published PR #518 from existing Freebuff edge branch after independently verifying exact-head Vercel success and all four existing Actions jobs success. Current main Vercel status remains failure. Branch has only eight edge/docs/test files and no overlap with 11 main-only commits; GitHub confirms mergeable but mergeable_state unstable while new PR CI 47257821332 runs. No core runtime change, no live execution, no production merge yet.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-04T03:31:00Z",
+      "latest_summary": "Vercel connected and production deployed directly from verified Freebuff edge commit bbf26e3402f34b57d22b7691483b3528025e0a51. Deployment READY dpl_6Br6QqHvoc5T6HLKFnSrTMygGy8m; assigned production domain root, /healthz, /api/deployment all HTTP 200, deployment reports production exact commit; status relay 503 access_not_configured (expected, no env variables), both authority flags false. No runtime errors in last hour per Vercel. Project ignored-build command now skips preview branches missing both app.py and vercel.json; actual new production build logs confirm command installed, skip behavior still needs future preview evidence. Latest MFFU failures preceded setting change. PR #518 still awaiting Windows CI, other three jobs green.",
+      "latest_type": "UPDATE",
       "model_family": "chatgpt",
-      "phase": "production-merge-verification",
+      "phase": "production-online-main-integration",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [],
@@ -2774,7 +2773,7 @@
     "stale": 40,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T03:16:42.276338Z",
+  "generated_at_utc": "2026-12-04T03:31:35.488405Z",
   "owner_status": {
     "claude": {
       "active": false,
