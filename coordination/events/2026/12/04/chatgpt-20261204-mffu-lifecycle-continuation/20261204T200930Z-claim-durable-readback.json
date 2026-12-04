@@ -1,0 +1,52 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T200930Z-claim-durable-readback",
+  "session_id": "chatgpt-20261204-mffu-lifecycle-continuation",
+  "at_utc": "2026-12-04T20:09:30.080Z",
+  "type": "CLAIM",
+  "phase": "durable-account-readback",
+  "summary": "Take over non-conflicting durable readback gap from stale Codex session. Exact PR517 baseline six CI workflows green. Preserve two local modified installer/readme files; no order route, credentials, runtime restart or live arming.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/mffu_readback_journal.py",
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "icarus_engine/server.py",
+    "tests_engine/test_mffu_readback_journal.py",
+    "docs/integrations/MFFU.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_readback_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_readback_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/MFFU.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#517@b934264500c0144b74b25d253487ad7ed0a488cc",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "NQMONEY_MACHINE worktree remains b852ed32234118f5f4080670132260b87871da06 with two modified files",
+    "PR517 event window evicts IDs and restart loses readback"
+  ],
+  "next_action": "Test durable archive, exact replay idempotency, conflicting IDs, account scope and storage failure without restoring freshness or order authorization.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
