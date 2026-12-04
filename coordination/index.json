@@ -489,20 +489,17 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#519@6a3b80f778c95d05868a47857d41f8ded58e9e95",
-        "github-run:47261335416",
-        "github-run:47260166336",
-        "session:freebuff-20261203-connectivity-parallel",
         "constraint:no-live-broker-arming",
-        "constraint:no-runtime-restart"
+        "session:codebuff-20261204-restart-safety-hardening",
+        "pr:reppiks490/Icarus#519"
       ],
       "goal": "Repair Vercel deployment independently of MFFU work with a credential-free preview portal and tests",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T03:44:20Z",
-      "latest_summary": "Two actual old MFFU branch pushes afb4bab and b02de11 were intentionally skipped by the Vercel Ignored Build Step (exit 0); production remains HTTP 200. PR #518 integration CI 47257821332 now all four jobs SUCCESS. New independent PR #519 adds read-only release verifier and operator runbook; 19 focused tests pass, exact Git blobs match tested local files, mergeable true, CI run 47261335416 pending. PC read-only probe confirms 127.0.0.1:8792 gateway listening, health upstream_ok=false, and no 8791 listener; no runtime restart or change. Gateway auth/route contract differs from current edge /status/public. Freebuff still reserves app.py and related edge paths; request coordinated release/handoff before editing them. Main build 47260166336 running. No secrets, live authority, broker or PC changes.",
-      "latest_type": "HANDOFF",
+      "last_event_at_utc": "2026-12-04T03:59:00Z",
+      "latest_summary": "Owner requests fix of engine/gateway. PC stopped existing guarded paper supervisor, last log errno 28 at monitor-health-endpoint; stale healthy snapshot, no 8791 listener. Reproduced status write ENOSPC exception on isolated Windows test copy (3 red, unrelated EIO green); targeted fix handles only ENOSPC/Windows disk full as nonfatal observational publication failure, old snapshot preserved, no other I/O policy changed. 8 focused Windows tests pass. Installed exact tested supervisor.py atomically with pre-enospc backup after checking supervisor stopped and port free; source SHA 7fe9fa3057a2c9bde7584b4d78897323f695447366cae2dfa465eaa458f5e0a5. Existing approved paper pin a21507b8 and 35-asset Yahoo supervisor configuration unchanged. Owner instruction permits recovery of stopped paper supervisor only; no candidate migration, capture/apply, live broker or competing restart work. PC 3.57 GB disk, 1.67 GB free RAM, constrained.",
+      "latest_type": "UPDATE",
       "model_family": "chatgpt",
-      "phase": "cloud-ops-verification",
+      "phase": "existing-paper-supervisor-recovery",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2809,7 +2806,7 @@
     "stale": 40,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T03:44:54.743153Z",
+  "generated_at_utc": "2026-12-04T03:57:40.415218Z",
   "owner_status": {
     "claude": {
       "active": false,
