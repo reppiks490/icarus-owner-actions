@@ -1,0 +1,37 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T161430Z-verified-backoff-scoped-observer",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T16:14:30Z",
+  "type": "HANDOFF",
+  "phase": "verified-backoff-scoped-observer",
+  "summary": "PR #528 all four hosted CI jobs passed and merged normally to main as 140d08b694b990dddaf7d9227c77ccb182479afa. #527 general CI also all four successful. #529 retargeted to main, mergeable true, latest head 03efddae2782661ade63a325bb0144403ef52137 adds persisted observer device scope, dedicated pairing route, server-enforced cached GET/event/revoke permissions, preservation through session renewal, legacy native compatibility. Shared pairing secret itself not scoped. Two additional integration tests authored before changes; latest full CI 47373240738 mobile passed, other 3 jobs running. No claim of latest scope tests passing yet. Render original manual deployment still live. RDC safety check timed out for read-only status probe and explicitly refused execution; no new PC measurement or cleanup confirmed, no bypass attempted. Last measured PC disk 0.98GB RAM 0.77GB and HTTP probes timed out. No runtime restart, live trading authority, public exposure or credential transfer.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_mobile_gateway/store.py",
+    "icarus_mobile_gateway/server.py",
+    "icarus_mobile_gateway/browser_observer.py",
+    "tests_engine/test_mobile_browser_observer.py",
+    "docs/PRIVATE_BROWSER_OBSERVER.md"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#529@03efddae2782661ade63a325bb0144403ef52137",
+    "github-run:47373240738",
+    "constraint:no-runtime-restart",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "github-run:47369316761 all four jobs success",
+    "PR #528 merged 140d08b694b990dddaf7d9227c77ccb182479afa",
+    "github-run:47367779972 all four jobs success",
+    "PR #529 latest head mergeable true, scope tests published",
+    "RDC call f5e3ae50-426f-48d0-a63d-3490964460f6 explicitly rejected PowerShell safety preflight timeout; nothing run",
+    "Render deploy dep-dc9dn0rrjlhs73c1pu8g live"
+  ],
+  "next_action": "Check #529 exact latest CI and fix any failures, merge only after verified. Resume PC resource diagnostics only once RDC safety check works; coordinate deployment of canonical gateway preserving configuration and device state. Browser physical reachability and full dashboard remain unverified.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
