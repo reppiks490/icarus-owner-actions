@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T202913Z-claim-invalid-callback-regression",
+  "session_id": "chatgpt-20261204-mffu-lifecycle-continuation",
+  "at_utc": "2026-12-04T20:29:13.880Z",
+  "type": "CLAIM",
+  "phase": "invalid-callback-regression",
+  "summary": "New fail-closed behavior invalidates fresh snapshot after malformed authenticated event. Existing invalid-field sequence must establish fresh snapshot per case and assert rejection of subsequent callback until re-established.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "tests_engine/test_mffu_ninjatrader_bridge.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_ninjatrader_bridge.py"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "github-job:145341765655"
+  ],
+  "next_action": "Retain all previous invalid-input cases and assert stricter invalidation contract.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
