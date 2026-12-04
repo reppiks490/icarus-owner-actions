@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codebuff-20261204-source-integrity",
+  "actor": "Codebuff",
+  "model_family": "codebuff",
+  "goal": "Make the soundness of every ICARUS source line explicit, evidence-backed and CI-enforced across all seven packages, the tooling and both test suites, without changing execution authority.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codebuff/source-integrity-20261204",
+  "pr": null,
+  "started_at_utc": "2026-12-04T07:39:23Z",
+  "stale_after_minutes": 240,
+  "capabilities": [
+    "github",
+    "local-tests",
+    "owner-pc"
+  ],
+  "initial_dependencies": [
+    "constraint:execution_authorized_false",
+    "constraint:no-live-broker-arming"
+  ]
+}
