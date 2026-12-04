@@ -1,0 +1,37 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T155000Z-update-codex-mffu-preview-fallback",
+  "session_id": "codex-20261204-mffu-preview-fallback",
+  "at_utc": "2026-12-04T15:50:00Z",
+  "type": "UPDATE",
+  "phase": "rebase-on-current-head",
+  "summary": "PR #517 advanced from f8a4244 to 8098c55 and fixed the stale restricted-product wording assertion, but the latest connections UI still calls .join() on missing publicly_tradeable_instruments. A second isolated worktree now targets 8098c55 so the optional-list fallback and browser regression can be verified against the current head.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/connections-ui.js",
+    "tests_engine/test_connections_layout_browser.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_connections_layout_browser.py"
+    }
+  ],
+  "dependencies": [
+    "PR #517@8098c55826fa116ca7bd39eee27ed2f4b7785fcb",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "PR #517 latest UI still uses limits.publicly_tradeable_instruments.join(', ') without Array.isArray guard",
+    "owner's 8098c55 commit aligns test label only"
+  ],
+  "next_action": "Apply and run the fallback regression against 8098c55; retain separate worktrees.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
