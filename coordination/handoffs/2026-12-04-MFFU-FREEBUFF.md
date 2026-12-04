@@ -8,12 +8,13 @@ The owner authorized continuation of the MFFU integration in ICARUS, with no liv
 
 - Repository: https://github.com/reppiks490/Icarus
 - Latest integrated development branch: `chatgpt/mffu-durable-readback-20261204`
-- Exact source checkpoint: `ab071f82f5a5d47f84b8e58b8f0b5c144271a91b`
-- Source tree: https://github.com/reppiks490/Icarus/tree/ab071f82f5a5d47f84b8e58b8f0b5c144271a91b
-- Complete source archive: https://github.com/reppiks490/Icarus/archive/ab071f82f5a5d47f84b8e58b8f0b5c144271a91b.zip
+- Exact source checkpoint: `466c8b7645200317e5807d372bb6f71eb1634e68`
+- Source tree: https://github.com/reppiks490/Icarus/tree/466c8b7645200317e5807d372bb6f71eb1634e68
+- Complete source archive: https://github.com/reppiks490/Icarus/archive/466c8b7645200317e5807d372bb6f71eb1634e68.zip
 - Coordination issue: https://github.com/reppiks490/Icarus/issues/515
 - Current PR: https://github.com/reppiks490/Icarus/pull/530
-- Exact-head focused checks: https://github.com/reppiks490/Icarus/actions/runs/47417377959
+- Exact-head focused checks: https://github.com/reppiks490/Icarus/actions/runs/47419651295
+- Most recent completed cross-platform HTTP and focused qualification: f522cb8035459c4ee4e26e6ea9d19564e01bdb2a — https://github.com/reppiks490/Icarus/actions/runs/47419483153
 
 All four draft PRs are stacked, not merged. The latest checkpoint contains their published ancestry. Do not independently merge or force-push any layer.
 
@@ -22,7 +23,7 @@ All four draft PRs are stacked, not merged. The latest checkpoint contains their
 | [513](https://github.com/reppiks490/Icarus/pull/513) | codex/six-firms-icarus-20261203 | b852ed32234118f5f4080670132260b87871da06 |
 | [514](https://github.com/reppiks490/Icarus/pull/514) | chatgpt/mffu-strategy-seam-20261203 | 3dd13eca18987844d4ecd494979fa4c2c1fffeb5 |
 | [517](https://github.com/reppiks490/Icarus/pull/517) | codex/mffu-device-lifecycle-20261204 | b934264500c0144b74b25d253487ad7ed0a488cc |
-| [530](https://github.com/reppiks490/Icarus/pull/530) | chatgpt/mffu-durable-readback-20261204 | ab071f82f5a5d47f84b8e58b8f0b5c144271a91b |
+| [530](https://github.com/reppiks490/Icarus/pull/530) | chatgpt/mffu-durable-readback-20261204 | 466c8b7645200317e5807d372bb6f71eb1634e68 |
 
 ## Start in Freebuff's own environment
 
@@ -32,7 +33,7 @@ Read the current coordination files at https://github.com/reppiks490/icarus-owne
 git clone --single-branch --branch chatgpt/mffu-durable-readback-20261204 https://github.com/reppiks490/Icarus.git Icarus-MFFU-Freebuff
 cd Icarus-MFFU-Freebuff
 git log -1 --format='%H %s'
-git switch -c freebuff/mffu-continuation-20261204 ab071f82f5a5d47f84b8e58b8f0b5c144271a91b
+git switch -c freebuff/mffu-continuation-20261204 466c8b7645200317e5807d372bb6f71eb1634e68
 git status --short --branch
 ```
 
@@ -70,12 +71,12 @@ Read the actual PR descriptions/diffs and the corresponding files, not just this
 
 - 58 focused tests passed on each OS at 0a9a65e320cf12e7cdfa050924a7d2069bd3dfb2; https://github.com/reppiks490/Icarus/actions/runs/47416073026.
 - 71 focused tests passed on each OS at 804332f96c3d851173db9834bf1f5d1b283cf5a4; Windows PowerShell parser passed; https://github.com/reppiks490/Icarus/actions/runs/47417126819.
-- Latest ab071f82f5a5d47f84b8e58b8f0b5c144271a91b: Linux 75 tests passed, Windows 75 tests passed; https://github.com/reppiks490/Icarus/actions/runs/47417377959. Full regression workflows must be checked on latest head, not assumed from prior green runs.
+- Earlier ab071f82f5a5d47f84b8e58b8f0b5c144271a91b: Linux 75 tests passed, Windows 75 tests passed; https://github.com/reppiks490/Icarus/actions/runs/47417377959. Full regression workflows must be checked on latest head, not assumed from prior green runs.
 - Genuine NinjaTrader SDK compilation, account-owner Simulation E2E, actual agreement, account-specific margin and complete execution history remain unverified. The owner PC previously lacked the NinjaTrader Core DLL. Do not interpret a static source check, synthetic test, or SDK-file inventory as an actual platform compile.
 
 ## Remaining engineering and verification gates
 
-1. Finish reviewing the exact-head PR530 checks. Add HTTP integration tests for receipt storage failure, account identity, session expiry, duplicate/conflicting payloads, disconnect/restart and unchanged empty command response. Validate SQLite retention/permissions and contention under bounded load. Surface partial comparison on the owner panel without marking it verified.
+1. Finish reviewing the newest exact-head PR530 checks. Real HTTP tests, SQLite contention/concurrent duplicate tests and owner-panel comparison are now implemented. Finish the latest browser gate, true server-process restart and transport-loss tests, durable retention/permissions and bounded-load benchmarking. Do not treat account readback as strategy reconciliation.
 2. Build a stronger **offline** reconciliation harness against explicit complete synthetic snapshots, ordered execution identities, baseline positions, corrections, fees and independently known expected results. Verify restart/replay and missing-data handling. Do not derive real broker positions or firm P&L from an incomplete callback window.
 3. Expand synthetic lifecycle fault coverage: disconnected transport, late/duplicate acknowledgments, ambiguous outcomes, partial cancellation and replacement, protective-order failure, restart with working orders, stale evidence. Compare actual strategy proposal stream to replay expectations; paper fills are not broker confirmations.
 4. Verify current official MFFU rules from source and exact account-specific agreement, program, stage, size, add-ons, drawdown/session alignment, holiday schedule, permitted instruments, scaling, news restrictions and per-contract margin. Keep conflicting or missing values blocked. Do not manufacture provider receipts or infer futures leverage from account balance.
@@ -86,3 +87,32 @@ Read the actual PR descriptions/diffs and the corresponding files, not just this
 ## Working instructions for Freebuff
 
 Act on the remaining engineering tasks, not just status reports. Use the repository's TDD process, keep the work isolated, record exact test commands/results and commits on issue 515 and the coordination bus. Continue on a new branch; preserve running systems. Report what is implemented versus tested versus externally blocked. Do not request or expose credentials, do not enable broker arming, and do not claim readiness from synthetic tests alone. Keep MFFU priority; no unrelated creative or mobile work.
+
+
+## Continuation checkpoint — subsequent ChatGPT work
+
+Source checkpoint: `466c8b7645200317e5807d372bb6f71eb1634e68` (19 files changed relative to PR517; current PR530 is a draft and mergeable in GitHub's structural check only). All prior published ancestry preserved. The new owner-only server access control, malformed callback invalidation and stricter product/risk preview are actual engine changes. The broker order command endpoint still returns no orders.
+
+### Actual server integration
+- `tests_engine/test_mffu_http.py` exercises the real loopback HTTP server with synthetic accounts: owner/viewer permission checks, legacy workspace privacy, one-use code, token supersession, duplicate/conflicting events, private SQLite commits, 503 storage failure and malformed callbacks, query rejection, empty commands. It has five tests.
+- Before the repair, Linux job 145341508468 at run 47418793138 reproduced two failures: viewer telemetry returned 200 and invalid-token malformed events were validated before authentication. After the repair, all five HTTP tests passed on Linux and Windows.
+- `icarus_engine/server.py`: owner-only direct account readback; private MFFU details suppressed on legacy command-center snapshots unless authenticated as owner. Authenticated malformed callback JSON invalidates the active readback. Unknown tokens cannot clear another session.
+- `icarus_engine/mffu_ninjatrader_bridge.py`: authenticate lifecycle callback before validation; clear fresh observation on invalid authenticated event or journal failure. Old invalid-field tests now isolate each case with a fresh heartbeat and prove new events cannot be accepted until a valid heartbeat returns.
+- Added real SQLite write-lock contention and eight concurrent duplicate receipt requests; verify no false acknowledgment, intact database and exact-once receipt.
+
+### Risk preview
+- `icarus_engine/mffu_policy.py`: reject boolean/string/nonfinite account risk metrics and snapshot times; explicit regular product hours for HE/LE and ZC in America/Chicago, in addition to the firm-wide session. ZS/ZM/ZL/ZW public schedule rows conflict with or are ambiguous relative to exchange schedules; report a source conflict instead of inferring availability. These are additional blockers, not broker qualification. Holiday hours, exact agreement and margin are still unresolved.
+- Sources rechecked 2026-12-04: https://help.myfundedfutures.com/en/articles/9735811-futures-instrument-list ; https://help.myfundedfutures.com/en/articles/8230009-news-trading-policy ; https://help.myfundedfutures.com/en/articles/14290805-builder-plan-50k-a-comprehensive-guide ; https://help.myfundedfutures.com/en/articles/13745661-payout-policy-overview-best-and-fastest-prop-firm-payouts ; https://www.cmegroup.com/markets/agriculture/oilseeds/soybean/specs . Builder DLL conflict persists; do not invent enforceable threshold. The two-minute release window and current restricted products remain public rules rather than account-specific proof.
+
+### Owner panel
+- `icarus_engine/connections-ui.js`: fresh partial order/execution comparison shows quantity matches/mismatches, unmatched executions, corrections, conflicts, missing identities and duplicates. Explicitly says complete history/strategy reconciliation not verified; stale status removes comparison on refresh.
+- `tests_engine/test_connections_layout_browser.py::test_mffu_comparison_panel_uses_real_readback_and_never_claims_reconciliation` uses actual local HTTP callbacks and Chromium, not a mocked bridge payload. Dedicated browser job is included on latest source head; inspect actual result before claiming pass.
+
+### Verified checkpoint and commands
+- `f522cb8035459c4ee4e26e6ea9d19564e01bdb2a`: 84 focused tests + 5 HTTP tests passed on **each** Windows and Linux, all four dedicated jobs succeeded, including Windows prerequisite script parse. https://github.com/reppiks490/Icarus/actions/runs/47419483153 .
+- Newer `466c8b7645200317e5807d372bb6f71eb1634e68` includes the owner panel and browser test; the exact-head five-job workflow is https://github.com/reppiks490/Icarus/actions/runs/47419651295 . Recheck conclusions; the earlier green checkpoint is not proof of browser success.
+- Earlier full regression run at ab071f82f5a5d47f84b8e58b8f0b5c144271a91b: four auxiliary workflows passed; full tests and visual-contract were cancelled as later commits superseded them. Do not mark broad regression verified.
+- Reproduce HTTP tests from an isolated venv: `python -m pip install -e ".[dev,bridge]" "cryptography>=44,<47"` then `python -m pytest -q tests_engine/test_mffu_http.py`.
+- For browser: `python -m pip install playwright`, `python -m playwright install chromium` (Linux system deps may be needed), then `python -m pytest -q tests_engine/test_connections_layout_browser.py::test_mffu_comparison_panel_uses_real_readback_and_never_claims_reconciliation`.
+- Next priorities: latest exact-head browser and full regression fixes; explicit baseline/ordered offline fill reconciliation, genuine NinjaTrader SDK compile, owner-operated Simulation readback, actual account rules and margin. No transport that places or modifies real orders, no live arming. The existing working independent paper ZIP is unchanged. Do not deploy this unfinished branch to it.
+
