@@ -1,11 +1,11 @@
 {
   "schema_version": "icarus-coordination-event-v2",
-  "event_id": "20261204T042500Z-update-vercel-classified",
+  "event_id": "20261204T042200Z-update-vercel-classified",
   "session_id": "codebuff-20261204-restart-safety-hardening",
-  "at_utc": "2026-12-04T04:25:00Z",
+  "at_utc": "2026-12-04T04:22:00Z",
   "type": "UPDATE",
   "phase": "restart-safety-hardening",
-  "summary": "Vercel failure on Icarus PR #516 is environmental: main has no ASGI entrypoint (no app.py/requirements.txt/vercel.json; icarus_engine/server.py is ThreadingHTTPServer), so Vercel's Python build fails before reaching the PR's files. The fix is open PR #518, whose preview passed; main-based PRs without app.py (#512/#513/#514/#516) fail, while #520 (which has app.py) passes. Recorded in the handoff at head 9e575ef3; all GitHub Actions checks passed on the prior head abc05f4f. Docs-only checklist PR #112 merged as 1a8d58e6.",
+  "summary": "Vercel failure on Icarus PR #516 is environmental: main has no ASGI entrypoint (no app.py/requirements.txt/vercel.json; icarus_engine/server.py is ThreadingHTTPServer), so Vercel's Python build cannot start. The fix is open PR #518, whose PR body reports a successful preview; reviewed PRs whose trees lack app.py (#512/#513/#514/#516) fail, while #520 has app.py and passes. The latest #516 attempt is rate-limited. Recorded in the handoff at head c748357e. Checklist PR #112 merged as 1a8d58e6.",
   "repos": [
     "reppiks490/Icarus",
     "reppiks490/icarus-owner-actions"
@@ -24,21 +24,22 @@
     }
   ],
   "dependencies": [
-    "github:reppiks490/Icarus#516@9e575ef39a6bdaca8a520c95a02cfcd5bc84d2db",
+    "github:reppiks490/Icarus#516@c748357e45d135588915ab49bb338f4c08c92b92",
     "github:reppiks490/Icarus#518",
     "github:reppiks490/icarus-owner-actions#112@1a8d58e648546fde9941c0c6eccd1d725d24f6bc",
     "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c"
   ],
   "evidence": [
     "vercel:dpl_C92WaUKuszcroYLAQ1ixAAViq5R1 failure at 2026-12-04T02:21:38Z",
+    "vercel:latest #516 attempt rate limited (retry in 24 hours)",
     "local:origin/main lacks app.py, requirements.txt, vercel.json, .vercelignore, .python-version",
-    "local:icarus_engine/server.py:53 imports ThreadingHTTPServer, no FastAPI app",
-    "github:reppiks490/Icarus#518 (freebuff/vercel-edge) adds app.py/requirements/vercel.json; its preview deployment succeeded; still open",
-    "github:reppiks490/Icarus#520 branch contains app.py and passes Vercel; #512/#513/#514/#516 lack it and fail",
+    "local:icarus_engine/server.py imports and subclasses ThreadingHTTPServer; no FastAPI app",
+    "github:reppiks490/Icarus#518 adds app.py/requirements/vercel.json; PR body reports a successful preview; still open",
+    "github:reppiks490/Icarus#520 tree contains app.py and passes Vercel; #512/#513/#514/#516 lack it and fail",
     "github:PR #516 GitHub Actions passed on abc05f4f (engine, engine-windows, browser, contracts, mobile, 3.10 setup)",
     "github:reppiks490/icarus-owner-actions#112 merged 2026-12-04T04:20:26Z as 1a8d58e6"
   ],
-  "next_action": "Wait for the exact-head checks on 9e575ef3, then un-draft #516. Land #518 (or an equivalent edge entrypoint) on main to clear the Vercel status for main-based PRs.",
+  "next_action": "Wait for the exact-head checks on c748357e, then un-draft #516. Land #518 (or an equivalent edge entrypoint) on main to clear the Vercel status for main-based PRs.",
   "coordination_mode": "independent",
   "cooperates_with": []
 }
