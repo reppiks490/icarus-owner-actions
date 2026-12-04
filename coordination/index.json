@@ -502,28 +502,11 @@
       "model_family": "chatgpt",
       "phase": "cloud-hardening-resource-recovery",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "app.py",
-        "tests_engine/test_vercel_edge.py",
-        "docs/VERCEL.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "app.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_vercel_edge.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/VERCEL.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261204-vercel-portal-repair",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -738,13 +721,15 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "tests_engine/test_external_execution_archive_audit.py",
+        "icarus_engine/source_text_io.py",
         "tests_engine/test_source_text_encoding.py",
-        "icarus_engine/source_text_io.py"
+        "icarus_engine/trainers/artifact.py",
+        "studies/2026-09-27-slot01/posthoc_newey_west.py",
+        "studies/2026-09-27-slot01/run_study.py"
       ],
       "declared_targets": [
         {
-          "path": "tests_engine/test_external_execution_archive_audit.py",
+          "path": "icarus_engine/source_text_io.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -752,31 +737,41 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/source_text_io.py",
+          "path": "icarus_engine/trainers/artifact.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "studies/2026-09-27-slot01/posthoc_newey_west.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "studies/2026-09-27-slot01/run_study.py",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#524@db993034b24ee20e5cf98955c599f21edb59fe37",
+        "pr:reppiks490/Icarus#524@e0549509",
         "constraint:execution_authorized_false"
       ],
       "goal": "Eliminate locale-dependent text I/O across every non-reserved production package and enforce the invariant with a fail-closed AST test.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T07:41:53Z",
-      "latest_summary": "PR #524 head db993034 has 19 passing code checks, including the full engine suite on Ubuntu (10m28s) and Windows, all four raw-data admission versions, source-data contract, source integrity, deep-learning contract, background processes, mobile, and restart setup. The only red check is Vercel, which is account-level build rate limiting, not code. Local gate 43/43 and tree scan 0 were re-run at this head.",
+      "last_event_at_utc": "2026-12-04T08:02:06Z",
+      "latest_summary": "PR #524 advanced to e0549509 after the first post-merge audit. Corrected codecs.open's positional encoding index; added subprocess encoding/errors implicit text-mode detection; made scope facts flow-sensitive so reassignment cannot leave stale Path or kwargs facts; extended Path provenance through cwd/home, division, parents, Optional and union annotations, imported subprocess/functools aliases, and Path.open partials; bound the brain exemption to the latest options mapping before the exact call; added studies/ to the production roots and fixed its two writes; restored the original JSON serialization byte contract. Gate is 63 cases, tree scan 0.",
       "latest_type": "UPDATE",
       "model_family": "codebuff",
-      "phase": "ci-green",
+      "phase": "audit-soundness-pass",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "tests_engine/test_external_execution_archive_audit.py",
+        "icarus_engine/source_text_io.py",
         "tests_engine/test_source_text_encoding.py",
-        "icarus_engine/source_text_io.py"
+        "icarus_engine/trainers/artifact.py",
+        "studies/2026-09-27-slot01/posthoc_newey_west.py",
+        "studies/2026-09-27-slot01/run_study.py"
       ],
       "reserved_targets": [
         {
-          "path": "tests_engine/test_external_execution_archive_audit.py",
+          "path": "icarus_engine/source_text_io.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -784,7 +779,15 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/source_text_io.py",
+          "path": "icarus_engine/trainers/artifact.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "studies/2026-09-27-slot01/posthoc_newey_west.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "studies/2026-09-27-slot01/run_study.py",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -2799,10 +2802,10 @@
   "counts": {
     "active": 46,
     "collisions": 0,
-    "stale": 42,
+    "stale": 43,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T07:42:08.593175Z",
+  "generated_at_utc": "2026-12-04T08:02:08.978363Z",
   "owner_status": {
     "claude": {
       "active": false,
