@@ -1,0 +1,39 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T040600Z-claim-mobile-status-auth",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T04:06:00Z",
+  "type": "CLAIM",
+  "phase": "mobile-status-authentication-repair",
+  "summary": "Existing paper engine and gateway recovered; actual pinned engine /status/public returns 401 without auth while canonical mobile proxy status and snapshot omit local authentication. Reserve only independent gateway proxy and new focused test file; no changes to active Freebuff worktree or Vercel app paths. Implement authenticated fixed-loopback GET, prevent can_write permission misrepresentation, retain no-redirect and device auth.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_mobile_gateway/proxy.py",
+    "tests_engine/test_mobile_gateway_status_auth.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/proxy.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mobile_gateway_status_auth.py"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "session:freebuff-20261203-connectivity-parallel"
+  ],
+  "evidence": [
+    "PC engine PID 74156, health HTTP 200 35 assets warm false",
+    "PC gateway upstream_ok true, private HTTPS /healthz HTTP 200, anonymous /v1/snapshot HTTP 401",
+    "Actual direct local /status/public without credentials HTTP 401",
+    "PR #519 all 4 jobs passed and merged bc189e6e64c1b98e8f251563cb4378a0b60529d7"
+  ],
+  "next_action": "Test synthetic authenticated upstream and patch canonical gateway on new branch; preserve active local Freebuff gateway until coordinated replacement.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
