@@ -1,0 +1,40 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T025805Z-update-mffu-lifecycle-scope",
+  "session_id": "codex-20261204-mffu-device-lifecycle",
+  "at_utc": "2026-12-04T02:58:05.194Z",
+  "type": "UPDATE",
+  "phase": "mffu-order-lifecycle-integration",
+  "summary": "Expanded the MFFU implementation claim to include Portfolio/AssetRunner and emulator integration so strategy proposals cannot silently diverge from a future broker-authoritative fill ledger; added a durable chat-history reliability and full ICARUS reconciliation backlog. GitHub branch refs are the source of truth: the owner-actions ACTIVE snapshot lists #513 da9110e and #514 f805e851, but the live branch refs and PR metadata still resolve to #513 b852ed32 and #514 3dd13eca. Treat those later ledger hashes as unverified until their refs are found.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/runtime.py",
+    "icarus_engine/emulator.py",
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "icarus_engine/server.py",
+    "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
+    "tests_engine/test_mffu_ninjatrader_bridge.py",
+    "tests_engine/test_mffu_order_lifecycle.py",
+    "docs/integrations/MFFU.md",
+    "AGENTS.md",
+    "docs/agent-handoffs/ICARUS_CHAT_RECONCILIATION_BACKLOG.md"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#513@b852ed32234118f5f4080670132260b87871da06",
+    "pr:reppiks490/Icarus#514@3dd13eca18987844d4ecd494979fa4c2c1fffeb5",
+    "external:account-owner-device-NinjaTrader-SDK-and-account-E2E",
+    "external:exact-account-program-agreement-and-margin-qualification",
+    "policy:live-broker-arming-disabled"
+  ],
+  "evidence": [
+    "Read the authenticated original Prop Firm Integration thread. It contains the six-firm completeness request, later MFFU-first reprioritization, and repeated demands to resolve blockers rather than only list them; the transcript also has many collapsed work-session records and is not fully extracted yet.",
+    "The live GitHub branch list resolves current refs to #513 b852ed32234118f5f4080670132260b87871da06 and #514 3dd13eca18987844d4ecd494979fa4c2c1fffeb5.",
+    "The compiled coordination ACTIVE view mentions newer #513 and #514 hashes that are not current branch refs; this mismatch is recorded for reconciliation.",
+    "Current strategy observer is an observer of paper-emulator mutations, the MFFU bridge command queue remains empty, and no NinjaTrader AddOn order or execution event route exists."
+  ],
+  "next_action": "Implement bounded, idempotent, fail-closed strategy intent and external fill/reconciliation seams; keep the order-dispatch authority hard-disabled. Add chat-history reliability and future cross-chat requirements-vs-code backlog to repo documentation. Run focused verification and current-head hosted CI.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
