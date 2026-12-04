@@ -1,0 +1,25 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T205557Z-claim-main-rehearsal",
+  "session_id": "chatgpt-20261204-mffu-lifecycle-continuation",
+  "at_utc": "2026-12-04T20:55:57.314Z",
+  "type": "CLAIM",
+  "phase": "isolated-main-merge-rehearsal",
+  "summary": "Create isolated branch at current main and draft merge-rehearsal PR from MFFU stack; no merges or production edits. Main/stack comparison showed 45/175 commits and no changed-path overlap at prior checkpoint. Test combined candidate only.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-merge-before-qualification"
+  ],
+  "evidence": [
+    "main:18ba53a483c604480010918f9ae4bebdd1a254bc",
+    "mffu-head:d9ee61e08cb11da463654e509b654d72cc95c7ea"
+  ],
+  "next_action": "Create draft rehearsal against isolated main snapshot, check structural mergeability and combined CI.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
