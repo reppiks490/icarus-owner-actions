@@ -470,55 +470,43 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "tools/portal_release_verify.mjs",
-        "tests_engine/test_portal_release_verify.mjs",
-        ".github/workflows/portal-release-verify.yml"
+        "icarus_mobile_gateway/server.py",
+        "tests_engine/test_mobile_snapshot_backoff.py"
       ],
       "declared_targets": [
         {
-          "path": "tools/portal_release_verify.mjs",
+          "path": "icarus_mobile_gateway/server.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_portal_release_verify.mjs",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/portal-release-verify.yml",
+          "path": "tests_engine/test_mobile_snapshot_backoff.py",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
-        "github-run:47365019606",
-        "github-run:47367779972",
         "constraint:no-live-broker-arming",
         "constraint:no-runtime-restart"
       ],
       "goal": "Repair Vercel deployment independently of MFFU work with a credential-free preview portal and tests",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T15:46:00Z",
-      "latest_summary": "Owner directed continue. #526 merged normally as 2ecc572782a9423e2e93c956da36966189bb96dd; main vercel.json readback git.deploymentEnabled=false, ignoreCommand=exit 0. #527 merged normally as 45bf17992a89d261c04b733f6f94b0df910432d8, dedicated GitHub run 47367780443 successful (14 regression cases + static artifact verifier). Static replacement artifacts all HTTP 200, exact Git blob hash matches on owner PC. Render service one live manual deployment, autoDeploy no, previews off; keep its dedicated source branch chatgpt/provider-neutral-portal-20261204, do not delete. General integration CI 47365019606 Linux/mobile/restart jobs passed, Windows engine suite still running; normal merge permitted, no branch protection changes. No paid compute provisioned; Render has monthly bandwidth/pipeline quotas and potential overage charges, account plan/spend limit not verified. Vercel paused, deletion still requires owner dashboard confirmation. PC supervisor unresponsive PID 9880, disk 1.08GB and available RAM 0.62GB at 15:44:46Z; pagefile 22645MB allocated 6085MB used. npm cache negligible, no further cleanup performed. No engine restart, live broker authority, public engine exposure, active process termination, or private data changes.",
-      "latest_type": "HANDOFF",
+      "last_event_at_utc": "2026-12-04T15:49:50Z",
+      "latest_summary": "PC guarded supervisor automatically restarted child after sustained unresponsiveness; no manual restart. Implement narrow snapshot failure backoff and stable sanitized error cursor; maintain normal success cadence, interruptible shutdown and observation permissions. Avoid additional PC workload; test in isolated sandbox and hosted CI.",
+      "latest_type": "CLAIM",
       "model_family": "chatgpt",
-      "phase": "render-migration-merged",
+      "phase": "private-gateway-pressure-recovery",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "tools/portal_release_verify.mjs",
-        "tests_engine/test_portal_release_verify.mjs",
-        ".github/workflows/portal-release-verify.yml"
+        "icarus_mobile_gateway/server.py",
+        "tests_engine/test_mobile_snapshot_backoff.py"
       ],
       "reserved_targets": [
         {
-          "path": "tools/portal_release_verify.mjs",
+          "path": "icarus_mobile_gateway/server.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_portal_release_verify.mjs",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/portal-release-verify.yml",
+          "path": "tests_engine/test_mobile_snapshot_backoff.py",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -2708,7 +2696,7 @@
     "stale": 44,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T15:46:31.966535Z",
+  "generated_at_utc": "2026-12-04T15:49:37.431195Z",
   "owner_status": {
     "claude": {
       "active": false,
