@@ -1,0 +1,22 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codebuff-20261204-restart-safety-hardening",
+  "actor": "Codebuff",
+  "model_family": "codebuff",
+  "goal": "Document and publish the restart-safety hardening for the PR #485 owner gate so Codex and other workers can review, reproduce and continue it.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codebuff/restart-safety-hardening-20261204",
+  "started_at_utc": "2026-12-04T02:00:00Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "local-tests",
+    "owner-pc"
+  ],
+  "initial_dependencies": [
+    "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c",
+    "constraint:restart-requires-owner-approval",
+    "constraint:no-live-broker-arming",
+    "constraint:execution_authorized_false"
+  ]
+}
