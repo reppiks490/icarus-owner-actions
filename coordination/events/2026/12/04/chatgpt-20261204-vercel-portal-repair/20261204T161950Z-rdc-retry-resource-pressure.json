@@ -1,0 +1,28 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T161950Z-rdc-retry-resource-pressure",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T16:19:50Z",
+  "type": "UPDATE",
+  "phase": "remote-access-retry",
+  "summary": "Owner requested retry. Two lightweight RDC commands succeeded; at 10:19:28 CT disk free 690413568 bytes (658 MiB), RAM available 990624 KiB (~0.94 GiB), supervisor healthy PID 17916 at 16:19:32Z; not independent HTTP verification. Largest single process working sets Codex 2148 MiB, ChatGPT 967, engine Python 780, Defender 603, terminal 420. Downloaded Blender ZIP 387 MiB and saved ICARUS archive 156 MiB identified, neither removed. Follow-up archive inspection rejected by RDC safety preflight timeout; nothing executed. #529 mobile and restart jobs passed, Linux/Windows still running. No data deletion, runtime modification, or live authority changes.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#529",
+    "github-run:47373240738",
+    "constraint:no-runtime-restart",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "RDC PID 32532 completed",
+    "RDC PID 4828 completed",
+    "RDC call 04c2db44-82b5-4a00-a755-a855aa48cb11 refused safety preflight"
+  ],
+  "next_action": "Reassess safe recovery only when preflight responsive. Preserve saved ICARUS archive. Verify Blender installer is disposable before deletion. Check exact observer CI, coordinate gateway deployment when resource headroom restored.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
