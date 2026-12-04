@@ -143,15 +143,21 @@ export ICARUS_CAPTURE_TOKEN
 PY="$HOME/Icarus-cloud-5eed06594c35/.venv/Scripts/python.exe"
 "$PY" -m icarus_engine.restart_defaults \
   --root "$ICARUS_HOME" --prepare \
-  --capture-output "$ICARUS_HOME/current-nq-restart-capture.json" \
+  --capture-output "$ICARUS_HOME/current-nq-restart-capture-pc.json" \
   --port 8791
 unset ICARUS_CAPTURE_TOKEN
 ```
 
+Capture, apply and verify must all use this `-pc.json` path. Never substitute the
+stale `current-nq-restart-capture.json` prepared 2026-10-28: its NQ values were
+never observed live. A follow-up utility revision also writes `-pc.json` by default
+and refuses captures older than 24 hours; until the candidate includes it, enforce
+the same rule by re-capturing whenever the restart is postponed.
+
 Expected JSON fields:
 
 - `status`: `PREPARED`
-- `capture_file`: `…/Icarus/current-nq-restart-capture.json`
+- `capture_file`: `…/Icarus/current-nq-restart-capture-pc.json`
 - `baseline_sha256`: 64 hex characters
 - `basis`: `captured_live_main_nq` when the engine answered;
   `saved_main_nq_resolution` only if the engine is genuinely stopped. If the
@@ -193,7 +199,7 @@ Use the candidate interpreter; the engine is stopped.
 
 ```bash
 PY="$HOME/Icarus-cloud-5eed06594c35/.venv/Scripts/python.exe"
-CAPTURE="$HOME/Icarus/current-nq-restart-capture.json"
+CAPTURE="$HOME/Icarus/current-nq-restart-capture-pc.json"
 
 "$PY" -m icarus_engine.restart_defaults \
   --root "$HOME/Icarus" --capture-file "$CAPTURE" --apply
@@ -205,6 +211,8 @@ CAPTURE="$HOME/Icarus/current-nq-restart-capture.json"
 Expected:
 
 - `--apply`: `status` `APPLIED` (or `UNCHANGED` if nothing differs),
+- the capture must still be current: re-capture with the engine listening instead
+  of reusing an aged file (the follow-up utility enforces a 24-hour limit).
   `baseline_sha256`, `changed_files`, `backup_directory` (present when
   `APPLIED`) under `Icarus/audit/restart-defaults/`,
   `execution_authorized: false`.
@@ -328,7 +336,7 @@ certificate.
 ```bash
 "$PY" -m icarus_engine.restart_defaults \
   --root "$HOME/Icarus" \
-  --capture-file "$HOME/Icarus/current-nq-restart-capture.json" --verify
+  --capture-file "$HOME/Icarus/current-nq-restart-capture-pc.json" --verify
 ```
 
 Expected: `status: VERIFIED`, `changed_files: []`.
