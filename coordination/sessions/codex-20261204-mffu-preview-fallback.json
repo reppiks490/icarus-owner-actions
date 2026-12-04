@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261204-mffu-preview-fallback",
+  "actor": "Codex",
+  "model_family": "openai",
+  "goal": "Repair and verify the failing MFFU public-limits refresh rendering contract on an isolated branch, preserving the existing MFFU owner worktree and keeping all broker arming disabled.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/mffu-preview-fallback-20261205",
+  "pr": 517,
+  "started_at_utc": "2026-12-04T15:27:09Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "local-tests"
+  ],
+  "initial_dependencies": [
+    "PR #517 exact head f8a4244f4340aa8c7fd6b3da81e86f31bcf66ccf",
+    "browser workflow 47361646152 failed at missing public limits render",
+    "constraint:no-live-broker-arming"
+  ]
+}
