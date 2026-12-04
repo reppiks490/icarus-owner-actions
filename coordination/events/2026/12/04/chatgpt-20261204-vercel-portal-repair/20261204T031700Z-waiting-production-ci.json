@@ -1,0 +1,31 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T031700Z-waiting-production-ci",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T03:17:00Z",
+  "type": "WAITING",
+  "phase": "production-merge-verification",
+  "summary": "Published PR #518 from existing Freebuff edge branch after independently verifying exact-head Vercel success and all four existing Actions jobs success. Current main Vercel status remains failure. Branch has only eight edge/docs/test files and no overlap with 11 main-only commits; GitHub confirms mergeable but mergeable_state unstable while new PR CI 47257821332 runs. No core runtime change, no live execution, no production merge yet.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#518@bbf26e3402f34b57d22b7691483b3528025e0a51",
+    "github-run:47257821332",
+    "session:freebuff-20261203-connectivity-parallel",
+    "constraint:no-live-broker-arming",
+    "constraint:no-runtime-restart"
+  ],
+  "evidence": [
+    "Vercel exact head success: https://vercel.com/icarus-aa9f/icarus/Gw46Ua1K9VsNkK7Qx1BaKa1KmJVP",
+    "GitHub push Actions run 47243702287 four jobs success",
+    "main 6922c7727c58ab275592b1c1c5a4cd31bfe86a38 Vercel failure",
+    "PR #518 mergeable true; unstable because current checks pending",
+    "Vercel direct connector not installed; local CLI not installed and no Vercel CLI auth file or token presence observed; no secrets inspected"
+  ],
+  "next_action": "Check PR exact-head CI, merge only edge-only PR once required checks pass, confirm new main Vercel production success and /healthz; separately verify protected read-only telemetry and environment isolation before enabling relay. Do not merge unrelated PRs, change broker gates, or restart engine.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
