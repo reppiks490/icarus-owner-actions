@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T163000Z-plan-mffu-owner-readiness",
+  "session_id": "codex-20261204-mffu-owner-readiness",
+  "at_utc": "2026-12-04T16:30:00Z",
+  "type": "PLAN",
+  "phase": "verification-and-implementation",
+  "summary": "Continue MFFU PR #517 from exact head ccc788e. Audit requirements and existing code, then implement bounded fail-closed lifecycle, risk/news/margin, reconciliation and evidence gaps with execution authorization remaining false; preserve unrelated dirty checkout edits.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "integration/mffu-ninjatrader/",
+    "icarus_engine/mffu_",
+    "tests/"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#517@ccc788e6b2057ea1611c2305bb59f9c2c4333cba",
+    "external:account-owner-ninjatrader-sdk-simulation"
+  ],
+  "evidence": [
+    "owner_status.live_broker_arming=false",
+    "PR #517 current head observed 2026-12-04T16:16:57Z",
+    "local checkout has two preserved uncommitted port-alignment edits"
+  ],
+  "next_action": "Read exact-head changed-file list and source/tests; classify independent implementation gaps and publish updates before changing source.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
