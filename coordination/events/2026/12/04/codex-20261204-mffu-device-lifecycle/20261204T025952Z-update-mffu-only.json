@@ -1,0 +1,38 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T025952Z-update-mffu-only",
+  "session_id": "codex-20261204-mffu-device-lifecycle",
+  "at_utc": "2026-12-04T02:59:52.807Z",
+  "type": "UPDATE",
+  "phase": "mffu-order-lifecycle-integration",
+  "summary": "Narrow current work to MFFU only per owner direction. Keep order-route integration fail-closed; add the chat-history reliability requirement and explicitly deferred all-Icarus audit to the MFFU handoff document. Do not work on Pepe StarNet or unrelated subsystem repairs in this phase.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/runtime.py",
+    "icarus_engine/emulator.py",
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "icarus_engine/server.py",
+    "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
+    "tests_engine/test_mffu_ninjatrader_bridge.py",
+    "tests_engine/test_mffu_order_lifecycle.py",
+    "tests_engine/test_mffu_strategy_routing.py",
+    "docs/integrations/MFFU.md"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#513@b852ed32234118f5f4080670132260b87871da06",
+    "pr:reppiks490/Icarus#514@3dd13eca18987844d4ecd494979fa4c2c1fffeb5",
+    "policy:live-broker-arming-disabled",
+    "external:account-owner-device-NinjaTrader-SDK-and-account-E2E",
+    "external:exact-account-program-agreement-and-margin-qualification"
+  ],
+  "evidence": [
+    "The current strategy observer is passive and not attached to the MFFU bridge.",
+    "The current MFFU command endpoint returns an empty list; the NinjaTrader AddOn has no order, cancel, change, flatten, OrderUpdate, or ExecutionUpdate lifecycle.",
+    "Paper-emulator state remains separate from NinjaTrader's account ledger."
+  ],
+  "next_action": "Implement MFFU intent transport and lifecycle scaffolding with hard-disabled execution; add focused contract tests; update only MFFU documentation with transcript reliability and deferred full-chat audit requirements.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
