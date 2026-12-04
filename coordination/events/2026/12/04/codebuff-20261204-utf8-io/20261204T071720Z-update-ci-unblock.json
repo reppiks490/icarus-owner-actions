@@ -1,0 +1,27 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T071720Z-update-ci-unblock",
+  "session_id": "codebuff-20261204-utf8-io",
+  "at_utc": "2026-12-04T07:17:19Z",
+  "type": "UPDATE",
+  "phase": "ci-unblock",
+  "summary": "PR #524 advanced to db993034. The standard-library-only raw-data admission matrix was failing before any tests ran because test_external_execution_archive_audit.py imported pytest at module scope. Replaced that import with a local raises helper; the module now imports under unittest discovery, and all four raw-data admission jobs (3.10-3.13) pass. The pytest-style tests keep their behavior and assertions.",
+  "repos": ["reppiks490/Icarus"],
+  "paths": [
+    "tests_engine/test_external_execution_archive_audit.py",
+    "tests_engine/test_source_text_encoding.py",
+    "icarus_engine/source_text_io.py"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#524@db993034",
+    "constraint:execution_authorized_false"
+  ],
+  "evidence": [
+    "Raw-data admission Python 3.10, 3.11, 3.12, 3.13 all pass on run 47287883162.",
+    "python -m unittest discover -s tests_engine -p test_external_execution_archive_audit.py: OK (imports cleanly).",
+    "The 43-case UTF-8 gate and zero-violation tree scan are unchanged from 66d6b5bf."
+  ],
+  "next_action": "Wait for the remaining engine and contract jobs, then merge after review.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

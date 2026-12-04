@@ -502,28 +502,11 @@
       "model_family": "chatgpt",
       "phase": "cloud-hardening-resource-recovery",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "app.py",
-        "tests_engine/test_vercel_edge.py",
-        "docs/VERCEL.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "app.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_vercel_edge.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/VERCEL.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261204-vercel-portal-repair",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -708,27 +691,100 @@
       "model_family": "codebuff",
       "phase": "restart-safety-hardening",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "docs/agent-handoffs/2026-12-04-restart-safety-hardening.md",
-        "icarus_engine/restart_defaults.py",
-        "icarus_engine/workspace_tools.py"
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codebuff-20261204-restart-safety-hardening",
+      "stale": true,
+      "status": "active"
+    },
+    {
+      "actor": "Codebuff",
+      "branch": "codebuff/utf8-io-20261204",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/source_text_io.py",
+        "tests_engine/test_source_text_encoding.py",
+        "tests_engine/test_external_execution_archive_audit.py",
+        "icarus_engine/trainers/artifact.py",
+        "studies/2026-09-27-slot01/posthoc_newey_west.py",
+        "studies/2026-09-27-slot01/run_study.py"
       ],
-      "reserved_targets": [
+      "declared_targets": [
         {
-          "path": "docs/agent-handoffs/2026-12-04-restart-safety-hardening.md",
+          "path": "icarus_engine/source_text_io.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/restart_defaults.py",
+          "path": "tests_engine/test_source_text_encoding.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/workspace_tools.py",
+          "path": "tests_engine/test_external_execution_archive_audit.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/trainers/artifact.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "studies/2026-09-27-slot01/posthoc_newey_west.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "studies/2026-09-27-slot01/run_study.py",
           "repo": "reppiks490/Icarus"
         }
       ],
-      "session_id": "codebuff-20261204-restart-safety-hardening",
+      "dependencies": [
+        "pr:reppiks490/Icarus#524@7ac423aa",
+        "constraint:execution_authorized_false"
+      ],
+      "goal": "Eliminate locale-dependent text I/O across every non-reserved production package and enforce the invariant with a fail-closed AST test.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-04T08:44:53Z",
+      "latest_summary": "PR #524 final head 7ac423aa has 19/19 code checks passing. The gate is 73 cases; the tree scan is 0 across all declared roots including studies/; and the raw-data admission matrix now executes 268 tests including all 11 archive-audit tests instead of only importing them. Final scanner work added control-flow joins, function binding at definition points, dict-alias mutation invalidation, narrowed mutation policy, explicit Path reassignment handling, and fail-closed empty roots. Only Vercel remains red due account-level build rate limiting.",
+      "latest_type": "UPDATE",
+      "model_family": "codebuff",
+      "phase": "final-ci-green",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/source_text_io.py",
+        "tests_engine/test_source_text_encoding.py",
+        "tests_engine/test_external_execution_archive_audit.py",
+        "icarus_engine/trainers/artifact.py",
+        "studies/2026-09-27-slot01/posthoc_newey_west.py",
+        "studies/2026-09-27-slot01/run_study.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/source_text_io.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_source_text_encoding.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_external_execution_archive_audit.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/trainers/artifact.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "studies/2026-09-27-slot01/posthoc_newey_west.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "studies/2026-09-27-slot01/run_study.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codebuff-20261204-utf8-io",
       "stale": false,
       "status": "active"
     },
@@ -2737,12 +2793,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 45,
+    "active": 46,
     "collisions": 0,
-    "stale": 42,
+    "stale": 44,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T06:37:04.131136Z",
+  "generated_at_utc": "2026-12-04T08:45:10.203327Z",
   "owner_status": {
     "claude": {
       "active": false,

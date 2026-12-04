@@ -1,0 +1,35 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T063448Z-plan-utf8-io",
+  "session_id": "codebuff-20261204-utf8-io",
+  "at_utc": "2026-12-04T06:34:48Z",
+  "type": "PLAN",
+  "phase": "deterministic-text-io",
+  "summary": "Fix every non-reserved production text I/O site that currently inherits the platform locale: 18 read_text/write_text/text-subprocess calls across 13 files. Add an AST regression test over all production packages so a new locale-dependent call fails the suite. Reserved runtime files stay untouched; the one existing server.py omission is documented as an explicit exception owned by the active MFFU/Vercel sessions. No execution, deployment, provider, or runtime authority changes.",
+  "repos": ["reppiks490/Icarus"],
+  "paths": [
+    "icarus_bridge/cli.py",
+    "icarus_engine/account_connections.py",
+    "icarus_engine/ascendancy/native_validation.py",
+    "icarus_engine/audit/run.py",
+    "icarus_engine/code_provenance.py",
+    "icarus_engine/engine_evidence_catalog.py",
+    "icarus_engine/external_research.py",
+    "icarus_engine/failure/losers.py",
+    "icarus_engine/process_identity.py",
+    "icarus_engine/trainers/artifact.py",
+    "icarus_engine/trainers/run.py",
+    "icarus_engine/trainers/xgb_slot.py",
+    "icarus_engine/umbra_lab/agent_lab.py",
+    "tests_engine/test_source_text_encoding.py"
+  ],
+  "dependencies": ["constraint:execution_authorized_false", "constraint:no-live-broker-arming"],
+  "evidence": [
+    "Whole-tree AST scan found 175 read_text, 245 write_text, and 53 text-subprocess calls without an explicit encoding; after excluding tests, studies, tools, and reserved runtime files, 18 sites remain across 13 production files.",
+    "Windows defaults text I/O to the active code page, so receipts, rules, and evidence containing non-ASCII can fail or corrupt outside UTF-8 locales.",
+    "No active coordination collision exists; server.py, runtime.py, brain.py, restart_defaults.py, workspace_tools.py, emulator.py, and MFFU paths are excluded."
+  ],
+  "next_action": "Apply UTF-8 to the 18 production sites, add the AST gate, run focused tests and compile checks, then publish exact-head evidence.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
