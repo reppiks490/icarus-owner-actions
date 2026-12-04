@@ -1,0 +1,36 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T034420Z-handoff-edge-ops",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T03:44:20Z",
+  "type": "HANDOFF",
+  "phase": "cloud-ops-verification",
+  "summary": "Two actual old MFFU branch pushes afb4bab and b02de11 were intentionally skipped by the Vercel Ignored Build Step (exit 0); production remains HTTP 200. PR #518 integration CI 47257821332 now all four jobs SUCCESS. New independent PR #519 adds read-only release verifier and operator runbook; 19 focused tests pass, exact Git blobs match tested local files, mergeable true, CI run 47261335416 pending. PC read-only probe confirms 127.0.0.1:8792 gateway listening, health upstream_ok=false, and no 8791 listener; no runtime restart or change. Gateway auth/route contract differs from current edge /status/public. Freebuff still reserves app.py and related edge paths; request coordinated release/handoff before editing them. Main build 47260166336 running. No secrets, live authority, broker or PC changes.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "tools/vercel_edge_verify.py",
+    "tests_engine/test_vercel_edge_verify.py",
+    "docs/VERCEL_OPERATIONS.md"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#519@6a3b80f778c95d05868a47857d41f8ded58e9e95",
+    "github-run:47261335416",
+    "github-run:47260166336",
+    "session:freebuff-20261203-connectivity-parallel",
+    "constraint:no-live-broker-arming",
+    "constraint:no-runtime-restart"
+  ],
+  "evidence": [
+    "https://vercel.com/icarus-aa9f/icarus/AK8x3GRCVEPCExCWKK5Zk2U2ih7j skip exit 0",
+    "https://vercel.com/icarus-aa9f/icarus/3wRbWYWUAszGPSdRUBBxLmeXAUdW skip exit 0",
+    "github-run:47257821332 four jobs success",
+    "19 passed local; source blob b15e37cc890e460b4febf3e668bfc7cc9b59c958; tests blob c9bea59f6d363bd88105cb5440df6fb37daeaa9f",
+    "PC netstat 127.0.0.1:8792 LISTENING 18740, SYN_SENT toward 8791; no 8791 listener"
+  ],
+  "next_action": "Merge PR #519 after its CI passes. Coordinate release of edge paths with Freebuff and remediate TLS/preview/invalid JSON defects, implement reviewed gateway authentication contract. Engine listener recovery is governed by active restart-safety coordination; avoid competing restart. No direct engine exposure or credential transfer.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
