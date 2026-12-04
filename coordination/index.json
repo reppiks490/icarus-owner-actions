@@ -502,28 +502,11 @@
       "model_family": "chatgpt",
       "phase": "cloud-hardening-resource-recovery",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "app.py",
-        "tests_engine/test_vercel_edge.py",
-        "docs/VERCEL.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "app.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_vercel_edge.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/VERCEL.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261204-vercel-portal-repair",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -708,28 +691,11 @@
       "model_family": "codebuff",
       "phase": "restart-safety-hardening",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "docs/agent-handoffs/2026-12-04-restart-safety-hardening.md",
-        "icarus_engine/restart_defaults.py",
-        "icarus_engine/workspace_tools.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "docs/agent-handoffs/2026-12-04-restart-safety-hardening.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/restart_defaults.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/workspace_tools.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codebuff-20261204-restart-safety-hardening",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2739,10 +2705,10 @@
   "counts": {
     "active": 45,
     "collisions": 0,
-    "stale": 42,
+    "stale": 44,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T06:37:04.131136Z",
+  "generated_at_utc": "2026-12-04T09:00:40.842044Z",
   "owner_status": {
     "claude": {
       "active": false,
