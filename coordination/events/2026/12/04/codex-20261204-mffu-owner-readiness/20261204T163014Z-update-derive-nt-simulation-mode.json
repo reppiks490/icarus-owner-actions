@@ -1,0 +1,27 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T163014Z-update-derive-nt-simulation-mode",
+  "session_id": "codex-20261204-mffu-owner-readiness",
+  "at_utc": "2026-12-04T16:30:14Z",
+  "type": "UPDATE",
+  "phase": "platform-mode-qualification",
+  "summary": "Official NinjaTrader ConnectOptions documentation exposes Mode.Live and Mode.Simulation, while the exact PR AddOn hardcodes account_type=Simulation regardless of connection mode. Derive the bridge's accepted mode from the actual account connection, fail closed for Live/unknown, and add a narrow source-contract test; SDK compile and device proof remain external.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
+    "tests_engine/test_mffu_ninjatrader_mode.py"
+  ],
+  "dependencies": [
+    "https://static.ninjatrader.com/support/helpGuides/nt8/connectoptions.htm",
+    "pr:reppiks490/Icarus#517@ccc788e6b2057ea1611c2305bb59f9c2c4333cba"
+  ],
+  "evidence": [
+    "official NinjaTrader ConnectOptions Mode property: Mode.Live or Mode.Simulation",
+    "exact AddOn SendSnapshot currently hardcodes account_type Simulation"
+  ],
+  "next_action": "Implement actual connection-mode reporting, reject non-Simulation snapshots without exposing a connected state, and add source-level regression checks.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
