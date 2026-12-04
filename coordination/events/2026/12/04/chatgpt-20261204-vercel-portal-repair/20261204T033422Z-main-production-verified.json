@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T033422Z-main-production-verified",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T03:34:22Z",
+  "type": "HANDOFF",
+  "phase": "main-production-verified",
+  "summary": "Owner explicitly requested permanent Vercel repair. PR #518 merged normally with expected head bbf26e3402f34b57d22b7691483b3528025e0a51, resulting main commit 4849dda19f59e69dfb0dd61cbb8408154aa2a0cf. Automatic Git production deployment dpl_GHmD5UbdijdEwcNxbYCx6aCf9aZP READY; production domain /api/deployment HTTP 200 reports merged SHA 4849dda19f59 and production; /healthz HTTP 200. GitHub Vercel status success. No repository protections changed, no force push, no runtime restart, no MFFU or core runtime source changed. Original exact-head run 47243702287 all four jobs passed; new integration run 47257821332 three jobs passed, Windows engine job still running at merge and verification; native auto-merge unavailable. Edge-only eight-file scope and no overlap with main changes supported normal merge under owner direction. No cloud engine credential configured; relay stays fail-closed 503; no live authority. Older branches lacking app.py and vercel.json have a configured ignored preview build rule; skip on actual old-branch push still unverified.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "github-run:47257821332",
+    "constraint:no-live-broker-arming",
+    "constraint:no-runtime-restart"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#518 merged",
+    "github:reppiks490/Icarus@4849dda19f59e69dfb0dd61cbb8408154aa2a0cf",
+    "https://vercel.com/icarus-aa9f/icarus/GHmD5UbdijdEwcNxbYCx6aCf9aZP READY",
+    "https://icarus-icarus-aa9f.vercel.app/healthz HTTP 200",
+    "https://icarus-icarus-aa9f.vercel.app/api/deployment HTTP 200 exact merged commit",
+    "Vercel runtime error scan last hour: no errors found"
+  ],
+  "next_action": "Read final Windows CI when available and any subsequent main CI. Active feature-branch workers should incorporate current main using their own coordinated merge, not overwrite or force push. Verify old-branch skip rule on next natural push. Secure live telemetry and full dashboard are separate engineering goals; no admin token exposure or live broker arming.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
