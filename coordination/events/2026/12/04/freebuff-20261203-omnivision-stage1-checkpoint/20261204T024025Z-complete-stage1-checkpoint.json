@@ -2,7 +2,7 @@
   "schema_version": "icarus-coordination-event-v2",
   "event_id": "20261204T024025Z-complete-stage1-checkpoint",
   "session_id": "freebuff-20261203-omnivision-stage1-checkpoint",
-  "at_utc": "2026-12-04T02:40:25Z",
+  "at_utc": "2026-12-04T02:46:41Z",
   "type": "COMPLETE",
   "phase": "omnivision-stage1-checkpoint",
   "summary": "Completed the OMNIVISION v2 Stage 1 trust-substrate audit and durable checkpoint with verdict GO_STAGE2_PLAN. Added nine synthetic capability-profile tests and a table-driven ISO-8601 compatibility test module; repaired the CI matrix (declared bridge/ml extras, Python 3.13 exception-type compatibility, Python 3.10 ISO parsing, a single full-suite run with --durations=20 under a 30-minute bound). Audited all 18 trust lanes and execution boundaries, wrote the audit and .icarus_loop/state.json, and pinned the S1-CAP-003 knowledge-time leak with an executable validity-time-only as_of test. Both final matrix runs passed all four Python versions; the last was 47250869927 at 8e75a807. No provider collection, merge, deployment, live broker arming, or execution-authority change.",
