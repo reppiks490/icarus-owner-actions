@@ -1,0 +1,36 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T160620Z-private-observer-handoff",
+  "session_id": "chatgpt-20261204-vercel-portal-repair",
+  "at_utc": "2026-12-04T16:06:20Z",
+  "type": "HANDOFF",
+  "phase": "private-observer-review-and-runtime-blocker",
+  "summary": "PR #528 Linux full engine suite passed, mobile and Python 3.10 restart jobs passed; Windows engine CI remains running. New stacked PR #529 implements private same-origin browser observer /observe with static CSS/JS, device pairing and rotating sessions, memory-only credentials, explicit revoke, cached snapshots with 30s freshness limit, 10s visible-tab polling and no trading/backtest UI. Latest exact head 623b92cdec9cdf36e6a3207d182d15422d298665; hosted CI 47372433964 pending. Added HTTP integration test for CSP, no embedded secret, unauthenticated snapshot denial, pairing, revoke and forbidden action; not yet independently executed on latest head. Existing native device credential retains existing backtest scope, so UI is not separate server-side read-only scope. Engine and gateway listen but both HTTP probes timed out; PC disk 0.98GB RAM 0.77GB at 16:00:39Z. Latest storage inventory command rejected by RDC safety check timeout, nothing executed; do not bypass. Render remains static, Vercel retired; no active runtime changes, paid compute, credential transfer, or public exposure.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_mobile_gateway/browser_observer.py",
+    "icarus_mobile_gateway/server.py",
+    "tests_engine/test_mobile_browser_observer.py",
+    "docs/PRIVATE_BROWSER_OBSERVER.md"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#528@8ff2f67f97af3964619279ab354f64794c4768ba",
+    "pr:reppiks490/Icarus#529@623b92cdec9cdf36e6a3207d182d15422d298665",
+    "github-run:47369316761",
+    "github-run:47372433964",
+    "constraint:no-live-broker-arming",
+    "constraint:no-runtime-restart"
+  ],
+  "evidence": [
+    "PR #528 Linux engine full pytest job 145167602347 success",
+    "PR #529 source and integration test published",
+    "PC both expected listeners present, health timed out",
+    "RDC preflight refused later command; no execution"
+  ],
+  "next_action": "Verify #528 remaining Windows CI, merge if green, retarget #529 to main and verify exact head. Deploy only after coordinated resource recovery and approved gateway startup preserving device store and secrets. Verify browser pairing, stale display and actual authorized snapshots through private HTTPS; do not claim current full dashboard or sustained engine health.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
