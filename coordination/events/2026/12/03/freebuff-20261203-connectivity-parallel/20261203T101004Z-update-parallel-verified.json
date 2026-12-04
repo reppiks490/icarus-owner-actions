@@ -1,0 +1,42 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T101004Z-update-parallel-verified",
+  "session_id": "freebuff-20261203-connectivity-parallel",
+  "at_utc": "2026-12-03T10:10:04Z",
+  "type": "UPDATE",
+  "phase": "parallel-verification",
+  "summary": "Parallel verification completed without code or runtime mutation. Freebuff is executing directly on NQMoney_Machine as tripl. The live engine answered three fresh /healthz probes (HTTP 200 in 0.338s, 0.652s, 0.443s; 35 assets, warm=true); one concurrent subagent probe timed out while the engine was busy, so one transient timeout is recorded but the later three-probe result is healthy. The mobile gateway answered HTTP 200 in about 1.08s with upstream_ok=true and execution_mutations=false; the old relay port 8790 is not listening, which is expected because docs/PHONE_ACCESS.md retires the relay in favor of the gateway. Vercel focused tests passed 18/18, including a fresh isolated Python 3.12 install, and the upload allowlist contains only app.py, requirements.txt, .python-version, vercel.json, .vercelignore, README.md, LICENSE.md; the files remain uncommitted and no Vercel build was attempted. The prior freebuff/icarus-reliability-audit-and-claim branch is at d7498c23, 319 ahead and 61 behind origin/main, has no PR, and its latest CI is red only on pre-existing mobile Expo drift while engine, Windows, and restart setup passed. No live broker arming, provider collection, deployment, or merge.",
+  "repos": ["reppiks490/Icarus", "reppiks490/icarus-owner-actions"],
+  "targets": [
+    {"repo": "reppiks490/Icarus", "path": "app.py"},
+    {"repo": "reppiks490/Icarus", "path": "requirements.txt"},
+    {"repo": "reppiks490/Icarus", "path": "vercel.json"},
+    {"repo": "reppiks490/Icarus", "path": ".vercelignore"},
+    {"repo": "reppiks490/Icarus", "path": ".python-version"},
+    {"repo": "reppiks490/Icarus", "path": "docs/VERCEL.md"},
+    {"repo": "reppiks490/Icarus", "path": "tests_engine/test_vercel_edge.py"},
+    {"repo": "reppiks490/icarus-owner-actions", "path": "coordination/events/2026/12/03/freebuff-20261203-connectivity-parallel"}
+  ],
+  "commit": "fce203485a176895a22dc5084a5b1fda9a739696",
+  "publication_state": "BRANCH_UPDATE; CODE_NOT_PUSHED; NO_DEPLOY",
+  "evidence": [
+    "Direct shell and filesystem: pwd=/c/Users/tripl/.freebuff/worktrees/91a4640a/1491c9d42fc1618e038950cf687d2b15dc96843cb2ac1f40; user=tripl; host=NQMoney_Machine; temp write/read/delete succeeded.",
+    "Engine PID 14132: /healthz 200 at 0.338411s, 0.652223s, 0.443544s; payload ok=true, 35 assets, warm=true.",
+    "Mobile gateway PID 18740: /healthz 200 at 1.081077s; upstream_ok=true; execution_mutations=false.",
+    "Relay 8790: connection refused; expected retired path per docs/PHONE_ACCESS.md.",
+    "Vercel focused tests: 18 passed; isolated Python 3.12.10 venv installed requirements and passed 18; app/config parse; upload simulation has seven intended files.",
+    "Reliability branch: d7498c23; 319 ahead, 61 behind origin/main fce20348; no PR; latest CI red only on pre-existing mobile Expo drift; engine, Windows, restart setup passed.",
+    "Coordination branch: freebuff/connectivity-parallel-20261203; session freebuff-20261203-connectivity-parallel and PLAN event present.",
+    "No secrets were read, copied, or written; no live broker arming."
+  ],
+  "limitations": [
+    "The Vercel project build/runtime was not exercised because Vercel CLI/auth is unavailable; local ASGI is not proof of Vercel packaging.",
+    "Vercel edge files are uncommitted; production branch remains untouched.",
+    "The earlier reliability branch is 61 commits behind main and has no PR; no rebase or merge was attempted.",
+    "One concurrent engine health probe timed out; the subsequent three probes were healthy. This is recorded as transient, not as a persistent failure.",
+    "No provider entitlement, data freshness, mobile pairing, or execution authority is claimed."
+  ],
+  "next_action": "Open a draft coordination PR for the new bus record; keep Vercel and reliability code publication separate until explicitly authorized; no deployment or merge.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

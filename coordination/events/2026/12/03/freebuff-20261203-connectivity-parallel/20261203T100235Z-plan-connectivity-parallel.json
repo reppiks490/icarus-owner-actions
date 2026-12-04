@@ -1,0 +1,43 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261203T100235Z-plan-connectivity-parallel",
+  "session_id": "freebuff-20261203-connectivity-parallel",
+  "at_utc": "2026-12-03T10:02:35Z",
+  "type": "PLAN",
+  "phase": "connectivity-and-parallel-execution",
+  "summary": "New Freebuff workstream verifies direct local-computer reachability and runs independent checks in parallel. Local shell and filesystem writes work; GitHub CLI is authenticated as reppiks490 with repo/workflow scopes; the live engine answers on 127.0.0.1:8791 with 35 assets and warm=true; the mobile gateway answers on 127.0.0.1:8792 with upstream_ok=true and execution_mutations=false; relay 8790 is not listening. The Vercel edge files remain uncommitted on freebuff/vercel-edge and will be re-tested, not deployed or pushed without separate authorization.",
+  "repos": ["reppiks490/Icarus", "reppiks490/icarus-owner-actions"],
+  "targets": [
+    {"repo": "reppiks490/Icarus", "path": "app.py"},
+    {"repo": "reppiks490/Icarus", "path": "requirements.txt"},
+    {"repo": "reppiks490/Icarus", "path": "vercel.json"},
+    {"repo": "reppiks490/Icarus", "path": ".vercelignore"},
+    {"repo": "reppiks490/Icarus", "path": ".python-version"},
+    {"repo": "reppiks490/Icarus", "path": "docs/VERCEL.md"},
+    {"repo": "reppiks490/Icarus", "path": "tests_engine/test_vercel_edge.py"},
+    {"repo": "reppiks490/Icarus", "path": "README.md"},
+    {"repo": "reppiks490/icarus-owner-actions", "path": "coordination/events/2026/12/03/freebuff-20261203-connectivity-parallel"}
+  ],
+  "commit": "fce203485a176895a22dc5084a5b1fda9a739696",
+  "publication_state": "PLAN_ON_BRANCH; CODE_NOT_PUSHED",
+  "evidence": [
+    "Freebuff local shell: pwd=/c/Users/tripl/.freebuff/worktrees/91a4640a/1491c9d42fc1618e038950cf687d2b15dc96843cb2ac1f40; user=tripl; host=NQMoney_Machine.",
+    "Filesystem write/read/delete succeeded under the OS temp directory.",
+    "git status: freebuff/vercel-edge tracks origin/main at fce20348; Vercel edge files are untracked plus README.md modified.",
+    "gh auth status: account reppiks490; token scopes gist, read:org, repo, workflow.",
+    "git ls-remote succeeded for both reppiks490/Icarus and reppiks490/icarus-owner-actions.",
+    "Engine 127.0.0.1:8791/healthz -> HTTP 200, ok=true, 35 assets, warm=true.",
+    "Mobile gateway 127.0.0.1:8792/healthz -> HTTP 200, upstream_ok=true, execution_mutations=false.",
+    "Relay 127.0.0.1:8790/healthz -> connection refused; no listener observed."
+  ],
+  "limitations": [
+    "No Vercel build or deployment was run; no Vercel authentication was used.",
+    "The Vercel edge files are uncommitted and the production branch is untouched.",
+    "Engine and mobile gateway health proves reachability, not provider entitlement, collection freshness, or execution authority.",
+    "Relay 8790 is down; no restart was attempted because that is outside this read-only reachability check.",
+    "No live broker arming, provider collection, training, scheduler change, merge, or deployment."
+  ],
+  "next_action": "Run the focused Vercel edge tests and independent parallel checks; publish UPDATE with results; keep code publication separate from this coordination note.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

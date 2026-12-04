@@ -1,0 +1,14 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "freebuff-20261203-connectivity-parallel",
+  "actor": "Buffy (Codebuff)",
+  "model_family": "codebuff",
+  "goal": "Verify Freebuff can reach the owner's computer and continue non-conflicting ICARUS work in parallel: local runtime reachability, Vercel edge completion, existing Freebuff reliability-branch status, and canonical coordination publication.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "freebuff/vercel-edge",
+  "pr": null,
+  "started_at_utc": "2026-12-03T10:02:35Z",
+  "stale_after_minutes": 180,
+  "capabilities": ["local-worktree", "shell", "process-control", "github-cli", "network", "parallel-subagents"],
+  "initial_dependencies": ["policy:live-execution-disabled", "constraint:no-live-broker-arming", "constraint:no-unrequested-code-push"]
+}
