@@ -544,6 +544,109 @@
       "status": "active"
     },
     {
+      "actor": "Codebuff",
+      "branch": "codebuff/restart-safety-hardening-20261204",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "docs/agent-handoffs/2026-12-04-restart-safety-hardening.md",
+        "docs/recovery/PRIME_AS_IS_RESTART.md",
+        "icarus_engine/restart_defaults.py",
+        "icarus_engine/workspace_tools.py",
+        "tests_engine/test_restart_defaults.py",
+        "tests_engine/test_workspace_tools.py",
+        "coordination/handoffs/2026-12-04-restart-safety-codex-handoff.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "docs/agent-handoffs/2026-12-04-restart-safety-hardening.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/recovery/PRIME_AS_IS_RESTART.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/restart_defaults.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/workspace_tools.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_restart_defaults.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_tools.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "coordination/handoffs/2026-12-04-restart-safety-codex-handoff.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
+      "dependencies": [
+        "github:reppiks490/Icarus#516@4cf5dcc0c9f7c8e566fc0017c4bf3f96bb33c609",
+        "github:reppiks490/icarus-owner-actions#112@3425c5e0906c92d648cebcf6b06a4582c19cea61",
+        "github:reppiks490/Icarus#485@5eed06594c3556f027ecdd5c50b3ec7ad297cd7c",
+        "constraint:no-live-broker-arming",
+        "constraint:execution_authorized_false"
+      ],
+      "goal": "Document and publish the restart-safety hardening for the PR #485 owner gate so Codex and other workers can review, reproduce and continue it.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-04T02:10:00Z",
+      "latest_summary": "Restart-safety hardening for the PR #485 owner gate is published as draft Icarus PR #516 and documented for Codex. Captures now expire after 24 hours, the safe -pc.json filename is the default, an explicit capture is never replaced by an older template, apply re-validates the capture stamp, a stopped-engine prepare refuses to downgrade live evidence without --replace-live-capture, and restart requires an exclusive bind proof instead of treating any OSError as a free port. Focused suite 42 passed, 1 skipped; the real stale 2026-10-28 capture is refused read-only. No restart, capture, merge or live arming was performed.",
+      "latest_type": "HANDOFF",
+      "model_family": "codebuff",
+      "phase": "restart-safety-hardening",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "docs/agent-handoffs/2026-12-04-restart-safety-hardening.md",
+        "docs/recovery/PRIME_AS_IS_RESTART.md",
+        "icarus_engine/restart_defaults.py",
+        "icarus_engine/workspace_tools.py",
+        "tests_engine/test_restart_defaults.py",
+        "tests_engine/test_workspace_tools.py",
+        "coordination/handoffs/2026-12-04-restart-safety-codex-handoff.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "docs/agent-handoffs/2026-12-04-restart-safety-hardening.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/recovery/PRIME_AS_IS_RESTART.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/restart_defaults.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/workspace_tools.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_restart_defaults.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_tools.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "coordination/handoffs/2026-12-04-restart-safety-codex-handoff.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
+      "session_id": "codebuff-20261204-restart-safety-hardening",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "ChatGPT / Codex",
       "branch": "codex/a200-probe-provider-scope-20261016",
       "cooperates_with": [],
@@ -2587,12 +2690,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 42,
+    "active": 43,
     "collisions": 0,
     "stale": 41,
     "terminal": 33
   },
-  "generated_at_utc": "2026-12-04T01:34:38.381143Z",
+  "generated_at_utc": "2026-12-04T02:14:04.126431Z",
   "owner_status": {
     "claude": {
       "active": false,
