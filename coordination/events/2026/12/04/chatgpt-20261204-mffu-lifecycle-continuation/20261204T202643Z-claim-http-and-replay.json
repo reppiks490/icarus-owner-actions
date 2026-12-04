@@ -1,0 +1,76 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T202643Z-claim-http-and-replay",
+  "session_id": "chatgpt-20261204-mffu-lifecycle-continuation",
+  "at_utc": "2026-12-04T20:26:43.493Z",
+  "type": "CLAIM",
+  "phase": "http-and-durable-evidence-qualification",
+  "summary": "Continue from verified 75-test baseline; real loopback HTTP regression, private owner account readback, malformed callback invalidation, transactional receipt contention and UI comparison. No live commands, credentials, local runtime changes or branch overwrite.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/server.py",
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "icarus_engine/mffu_readback_journal.py",
+    "icarus_engine/mffu_readback_reconciliation.py",
+    "icarus_engine/connections-ui.js",
+    "tests_engine/test_mffu_http.py",
+    "tests_engine/test_mffu_readback_journal.py",
+    "tests_engine/test_mffu_readback_reconciliation.py",
+    "tests_engine/test_connections_layout_browser.py",
+    ".github/workflows/mffu-durable-readback.yml"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_readback_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_readback_reconciliation.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_readback_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_readback_reconciliation.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_connections_layout_browser.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/mffu-durable-readback.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#530@ab071f82f5a5d47f84b8e58b8f0b5c144271a91b",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "github-run:47417377959"
+  ],
+  "next_action": "Add real HTTP tests and make fail-closed fixes; update Freebuff handoff on exact verified head.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
