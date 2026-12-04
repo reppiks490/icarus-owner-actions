@@ -8,13 +8,14 @@ The owner authorized continuation of the MFFU integration in ICARUS, with no liv
 
 - Repository: https://github.com/reppiks490/Icarus
 - Latest integrated development branch: `chatgpt/mffu-durable-readback-20261204`
-- Exact source checkpoint: `466c8b7645200317e5807d372bb6f71eb1634e68`
-- Source tree: https://github.com/reppiks490/Icarus/tree/466c8b7645200317e5807d372bb6f71eb1634e68
-- Complete source archive: https://github.com/reppiks490/Icarus/archive/466c8b7645200317e5807d372bb6f71eb1634e68.zip
+- Exact source checkpoint: `d9ee61e08cb11da463654e509b654d72cc95c7ea`
+- Source tree: https://github.com/reppiks490/Icarus/tree/d9ee61e08cb11da463654e509b654d72cc95c7ea
+- Complete source archive: https://github.com/reppiks490/Icarus/archive/d9ee61e08cb11da463654e509b654d72cc95c7ea.zip
 - Coordination issue: https://github.com/reppiks490/Icarus/issues/515
 - Current PR: https://github.com/reppiks490/Icarus/pull/530
-- Exact-head focused checks: https://github.com/reppiks490/Icarus/actions/runs/47419651295
-- Most recent completed cross-platform HTTP and focused qualification: f522cb8035459c4ee4e26e6ea9d19564e01bdb2a — https://github.com/reppiks490/Icarus/actions/runs/47419483153
+- Exact-head focused checks: https://github.com/reppiks490/Icarus/actions/runs/47423387218
+- Completed five-job qualification (95 focused + 6 HTTP tests per OS, browser passed): a20c80d24702e84ae61e9275f9b4d0985b80f4a7 — https://github.com/reppiks490/Icarus/actions/runs/47422475302
+- Isolated main merge rehearsal: https://github.com/reppiks490/Icarus/pull/531 (draft, do not merge).
 
 All four draft PRs are stacked, not merged. The latest checkpoint contains their published ancestry. Do not independently merge or force-push any layer.
 
@@ -23,7 +24,7 @@ All four draft PRs are stacked, not merged. The latest checkpoint contains their
 | [513](https://github.com/reppiks490/Icarus/pull/513) | codex/six-firms-icarus-20261203 | b852ed32234118f5f4080670132260b87871da06 |
 | [514](https://github.com/reppiks490/Icarus/pull/514) | chatgpt/mffu-strategy-seam-20261203 | 3dd13eca18987844d4ecd494979fa4c2c1fffeb5 |
 | [517](https://github.com/reppiks490/Icarus/pull/517) | codex/mffu-device-lifecycle-20261204 | b934264500c0144b74b25d253487ad7ed0a488cc |
-| [530](https://github.com/reppiks490/Icarus/pull/530) | chatgpt/mffu-durable-readback-20261204 | 466c8b7645200317e5807d372bb6f71eb1634e68 |
+| [530](https://github.com/reppiks490/Icarus/pull/530) | chatgpt/mffu-durable-readback-20261204 | d9ee61e08cb11da463654e509b654d72cc95c7ea |
 
 ## Start in Freebuff's own environment
 
@@ -33,7 +34,7 @@ Read the current coordination files at https://github.com/reppiks490/icarus-owne
 git clone --single-branch --branch chatgpt/mffu-durable-readback-20261204 https://github.com/reppiks490/Icarus.git Icarus-MFFU-Freebuff
 cd Icarus-MFFU-Freebuff
 git log -1 --format='%H %s'
-git switch -c freebuff/mffu-continuation-20261204 466c8b7645200317e5807d372bb6f71eb1634e68
+git switch -c freebuff/mffu-continuation-20261204 d9ee61e08cb11da463654e509b654d72cc95c7ea
 git status --short --branch
 ```
 
@@ -41,7 +42,7 @@ Check the current remote branch/PR first; if it advanced, review and preserve ne
 
 ```sh
 python -m pip install pytest tzdata
-python -m pytest -q tests_engine/test_mffu_readback_journal.py tests_engine/test_mffu_ninjatrader_bridge.py tests_engine/test_mffu_policy.py tests_engine/test_mffu_order_lifecycle.py tests_engine/test_mffu_simulation_lifecycle.py tests_engine/test_mffu_risk_evidence.py tests_engine/test_mffu_readback_reconciliation.py
+python -m pytest -q tests_engine/test_mffu_readback_journal.py tests_engine/test_mffu_ninjatrader_bridge.py tests_engine/test_mffu_policy.py tests_engine/test_mffu_order_lifecycle.py tests_engine/test_mffu_simulation_lifecycle.py tests_engine/test_mffu_risk_evidence.py tests_engine/test_mffu_readback_reconciliation.py tests_engine/test_mffu_offline_reconciliation.py tests_engine/test_mffu_sdk_preflight.py
 ```
 
 Use repository dependency/CI instructions for full engine integration tests. Never test against the owner runtime DB or actual account credentials. Synthetic fixtures only until genuine, owner-approved platform verification is available.
@@ -115,4 +116,41 @@ Source checkpoint: `466c8b7645200317e5807d372bb6f71eb1634e68` (19 files changed 
 - Reproduce HTTP tests from an isolated venv: `python -m pip install -e ".[dev,bridge]" "cryptography>=44,<47"` then `python -m pytest -q tests_engine/test_mffu_http.py`.
 - For browser: `python -m pip install playwright`, `python -m playwright install chromium` (Linux system deps may be needed), then `python -m pytest -q tests_engine/test_connections_layout_browser.py::test_mffu_comparison_panel_uses_real_readback_and_never_claims_reconciliation`.
 - Next priorities: latest exact-head browser and full regression fixes; explicit baseline/ordered offline fill reconciliation, genuine NinjaTrader SDK compile, owner-operated Simulation readback, actual account rules and margin. No transport that places or modifies real orders, no live arming. The existing working independent paper ZIP is unchanged. Do not deploy this unfinished branch to it.
+
+
+
+## Third continuation checkpoint — reconciliation, restart, release qualification
+
+Latest integrated source: `d9ee61e08cb11da463654e509b654d72cc95c7ea`. Draft #530 now has 24 changed files relative to Codex #517. Original #513/#514/#517 ancestry and the earlier verified checkpoints remain intact. Do not mistake this branch for an installed or live-qualified release.
+
+### Implemented and verified foundation
+- Fixed the browser test to select the real My Funded Futures firm in the dropdown. Previous failure showed the new comparison in the DOM but hidden because another firm was selected. No weakening of the visibility assertion.
+- `icarus_engine/mffu_offline_reconciliation.py` and `tests_engine/test_mffu_offline_reconciliation.py`: strictly synthetic complete-fixture verifier. Explicit starting positions, contiguous sequence coverage, exact execution identity and Add/Update/Remove handling, Decimal fee comparisons and mismatch reporting. Rejects unknown schemas, missing baseline/coverage, orphan corrections, duplicates, changed identities and malformed quantities/fees. Does not reconcile actual broker records, calculate real account P&L, or authorize orders.
+- `tests_engine/test_mffu_http.py`: additional real isolated server-process test. Commit an observation while discarding its HTTP response; terminate the process; restart using the same private state directory; confirm old bridge token is rejected, fresh pairing is required, replay is deduplicated, current observation window remains empty, SQLite integrity check passes and commands remain empty. No actual order transport.
+- Exact checkpoint `a20c80d24702e84ae61e9275f9b4d0985b80f4a7`: all five dedicated jobs passed: 95 focused + 6 actual HTTP integration tests per OS, one real Chromium browser test. https://github.com/reppiks490/Icarus/actions/runs/47422475302 .
+
+### Broad regression repair
+- Full Linux engine test job 145344535734 on earlier head failed 30 intelligence gateway/command plane tests with FastAPI telemetry get_logger signature error. Previous fully green Codex job 145197868413 used FastAPI 0.165.1, MCP 2.3.0, OpenTelemetry API 1.45.3; the failed install used same FastAPI/MCP and API 1.46.0.
+- `pyproject.toml` optional bridge dependency pins the prior-green API 1.45.3. Dedicated regression job (pip check plus command plane, gateway review/security/SSE/WebSocket) passed 64 tests on head a431833e1106da9b2854df602243bbf6d6cd52f9, job 145356019100. This is a candidate compatibility repair verified against the affected suite, not yet full regression approval. Review upstream compatibility and security before removing or carrying pin into a final release.
+- `connections-ui.js`: client clears previous telemetry before refresh, on owner token input, failed refresh and hidden tab; uses request generation to discard stale responses; limits display duration to remaining five-second observation freshness minus request elapsed time. New browser test advances the browser clock to assert expiry and checks invalid-token clearing. Earlier browser pass preceded these extensions.
+- Exact extended UI/dependency checkpoint a431833e1106da9b2854df602243bbf6d6cd52f9, run 47422964155 status at this handoff: dependency-regression=success; http-integration (ubuntu-latest)=success; readback (windows-latest)=success; http-integration (windows-latest)=success; readback (ubuntu-latest)=success; browser-integration=success.
+
+### SDK and account-specific evidence
+- Actual read-only inspection of NQMoney_Machine: NinjaTrader.Core.dll absent, NinjaTrader.Gui.dll absent, NinjaTrader desktop process absent, free C drive ~3704 MiB. Did not install software or touch existing worktrees. Genuine SDK compile cannot be performed in this environment.
+- `integration/mffu-ninjatrader/Test-IcarusMffuPrerequisites.ps1` now records assembly/file versions, SHA256, managed metadata and installed AddOn source hash versus expected hash. It omits absolute paths and private account data and always reports actual compile, Simulation and execution authority false. Test uses placeholder DLLs and mismatched source; cannot count as real SDK qualification. Updated integration README explains genuine owner-device compile/evidence steps. Official source: https://static.ninjatrader.com/support/helpGuides/nt8/compiling.htm .
+- Extended synthetic `mffu_risk_evidence.py` to distinguish explicit no-DLL from missing/conflicted daily loss rule, require complete session calendar coverage even when events list empty, validate session start/end and USD margin/account currency. No actual account rules are established by this model.
+- Rechecked MFFU official news and Builder sources on 2026-12-04: https://help.myfundedfutures.com/en/articles/8230009-news-trading-policy ; https://help.myfundedfutures.com/en/articles/11802636-traders-evaluation-simplified ; https://help.myfundedfutures.com/en/articles/17005296-builder-plan-100k-comprehensive-guide ; https://help.myfundedfutures.com/en/articles/13745661-payout-policy-overview-best-and-fastest-prop-firm-payouts . General payout overview and specific stage/plan daily-loss descriptions differ. Retain explicit account-specific rule blocker; no live calendar or margin qualified.
+
+### Main integration rehearsal and newest gates
+- Main snapshot 18ba53a483c604480010918f9ae4bebdd1a254bc diverged 45 commits from common merge-base 6922c7727c58ab275592b1c1c5a4cd31bfe86a38, stack 175 commits. Comparison reports no changed-path intersection (80 main / 39 stack files). This does not prove compatibility.
+- Created **draft PR #531** https://github.com/reppiks490/Icarus/pull/531 targeting isolated base branch `chatgpt/mffu-main-rehearsal-20261204` at that exact main snapshot. GitHub reports mergeable; no merge or deployment. Combined PR CI must be reviewed separately. Full regression gate: https://github.com/reppiks490/Icarus/actions/runs/47423582880 . Do not merge the rehearsal.
+- Exact current six-job run https://github.com/reppiks490/Icarus/actions/runs/47423387218 at d9ee61e08cb11da463654e509b654d72cc95c7ea. Observed at publication: readback (ubuntu-latest)=queued; http-integration (windows-latest)=queued; dependency-regression=queued; http-integration (ubuntu-latest)=queued; readback (windows-latest)=queued; browser-integration=queued. Recheck before claiming any latest-head pass. Full suite and browser must not be inferred from earlier green checkpoints.
+
+### Prioritized remaining work for Freebuff
+1. Read current exact-head CI, investigate new failures rather than skipping tests. Recheck dependency pin and both original PR #530 and isolated main rehearsal #531.
+2. Keep offline fixture verifier separate from actual broker evidence. Next develop complete read-only broker history acquisition/sequence and explicit baseline provenance only in authorized Simulation, then compare actual execution identities, fees and position snapshots to independent expected state. No inference of completeness from partial callbacks.
+3. Continue safe synthetic lifecycle fault scenarios (partial protective fills, late callbacks, ambiguous cancel/change outcome and recovery), but actual submit/cancel/change/flatten/protection transport and strategy-ledger reconciliation are not implemented. Do not route live orders or bypass no-arming constraint.
+4. Obtain genuine SDK on authorized account owner's device; actual NinjaScript Editor compilation and account-owner-operated Simulation readback/connection verification remain external gates. Preflight hashes/metadata are only evidence inventory. Do not install on storage-constrained owner PC or upgrade working independent paper ZIP with this unfinished branch.
+5. Obtain exact account agreement and rule clarification, reliable account-specific margin/product/session/holiday/news evidence. Do not accept caller booleans or public preview as qualification. Keep all risk gates fail closed.
+6. Preserve original local Codex modifications and running ICARUS, no force pushes, no merging without exact-head green and coordination approval. Keep live arming disabled.
 
