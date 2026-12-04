@@ -757,16 +757,16 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#524@db993034",
+        "pr:reppiks490/Icarus#524@db993034b24ee20e5cf98955c599f21edb59fe37",
         "constraint:execution_authorized_false"
       ],
       "goal": "Eliminate locale-dependent text I/O across every non-reserved production package and enforce the invariant with a fail-closed AST test.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-04T07:17:19Z",
-      "latest_summary": "PR #524 advanced to db993034. The standard-library-only raw-data admission matrix was failing before any tests ran because test_external_execution_archive_audit.py imported pytest at module scope. Replaced that import with a local raises helper; the module now imports under unittest discovery, and all four raw-data admission jobs (3.10-3.13) pass. The pytest-style tests keep their behavior and assertions.",
+      "last_event_at_utc": "2026-12-04T07:41:53Z",
+      "latest_summary": "PR #524 head db993034 has 19 passing code checks, including the full engine suite on Ubuntu (10m28s) and Windows, all four raw-data admission versions, source-data contract, source integrity, deep-learning contract, background processes, mobile, and restart setup. The only red check is Vercel, which is account-level build rate limiting, not code. Local gate 43/43 and tree scan 0 were re-run at this head.",
       "latest_type": "UPDATE",
       "model_family": "codebuff",
-      "phase": "ci-unblock",
+      "phase": "ci-green",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2802,7 +2802,7 @@
     "stale": 42,
     "terminal": 34
   },
-  "generated_at_utc": "2026-12-04T07:17:23.133615Z",
+  "generated_at_utc": "2026-12-04T07:42:08.593175Z",
   "owner_status": {
     "claude": {
       "active": false,
