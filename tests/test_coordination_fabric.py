@@ -391,6 +391,24 @@ class CoordinationFabricContractTests(unittest.TestCase):
             self.assertFalse(any((root / p).exists() for p in removed))
             self.assertTrue(any((root / "coordination/events").glob("**/active/*.json")))
 
+    def test_prune_skips_terminal_orphans_without_a_session_record(self):
+        _, prune_terminal_events, _, validate_tree = self._api()
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            _session(root, "done")
+            _event(root, "done", "2026-09-01T02:00:00Z", "COMPLETE", phase="complete", evidence=["run:1"])
+            _write(root, "coordination/summaries/done.json", {
+                "schema_version": "icarus-coordination-summary-v2", "session_id": "done",
+                "completed_at_utc": "2026-09-01T02:00:00Z", "result": "complete", "evidence": ["run:1"]
+            })
+            _event(root, "orphan", "2026-09-01T02:05:00Z", "CLAIM")
+            _event(root, "orphan", "2026-09-01T02:10:00Z", "COMPLETE")
+            removed = prune_terminal_events(root, now=datetime(2026, 10, 16, tzinfo=timezone.utc), days=14)
+            self.assertTrue(removed)
+            self.assertTrue(all("orphan" not in item for item in removed))
+            self.assertTrue(any((root / "coordination/events").glob("**/orphan/*.json")))
+            validate_tree(root)
+
     def test_scales_to_64_parallel_chats_with_precise_collision_accounting(self):
         compile_state, _, _, _ = self._api()
         with tempfile.TemporaryDirectory() as td:

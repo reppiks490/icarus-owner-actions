@@ -636,9 +636,13 @@ def prune_terminal_events(root: Path | str, *, now: datetime | None = None, days
     tree = validate_tree(root)
     now = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
     cutoff = now - timedelta(days=days)
-    by_session: dict[str, list[tuple[Path, dict[str, Any]]]] = {sid: [] for sid in tree["sessions"]}
+    # Group from the events themselves: validate_tree also accepts terminal
+    # orphan receipts whose session record was pruned or never published, and
+    # those ids are absent from tree["sessions"]. They are skipped below
+    # because pruning still requires a durable summary.
+    by_session: dict[str, list[tuple[Path, dict[str, Any]]]] = {}
     for path, event in tree["events"]:
-        by_session[event["session_id"]].append((path, event))
+        by_session.setdefault(event["session_id"], []).append((path, event))
 
     removed: list[str] = []
     for sid, records in by_session.items():
