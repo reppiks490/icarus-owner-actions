@@ -1,0 +1,66 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T152711Z-update-blind-spots-and-fabric-lock",
+  "session_id": "codebuff-20261204-source-integrity",
+  "at_utc": "2026-12-04T15:27:11Z",
+  "type": "UPDATE",
+  "phase": "source-integrity",
+  "summary": "The two silenced handlers the integrity doc named as real blind spots are fixed in place of merely documented, and the route constraint they exposed is gone. The plant supervisor's loop now records the last ingest, download-ingest and status-write failure per operation (message, count, timestamp, recovery time) and publishes them in status.json under failures and degraded; ok is false while any operation is degraded. The mobile gateway counts push attempts, sent messages and failures in PushDeliveryStats, keeps one failed alert from aborting the rest, keeps the snapshot sampler alive when a sink raises, and publishes the counters plus sampler callback failures from /healthz. Four silent-except sites became four that record, so the ledger falls: icarus_plant 8 to 5 and icarus_mobile_gateway 10 to 9. IntelligenceFabric now opens its SQLite connection with check_same_thread=False and runs every statement under one re-entrant lock, so the four command routes that had to stay async are plain def and Starlette runs all eleven converted routes in its worker threadpool; async-without-await in icarus_engine falls 6 to 2. Tests added: a supervisor loop that fails ingest twice and asserts the published payload, degraded/recovery semantics for the status writer, push counter semantics, a snapshot cache that keeps sampling after its sink raises, and eight threads publishing and querying one fabric. Head acb637aa; gate reports 0 errors and 98 warnings over 732 files and 194,598 lines.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_plant/supervisor.py",
+    "icarus_mobile_gateway/server.py",
+    "icarus_mobile_gateway/push.py",
+    "icarus_engine/intelligence_fabric.py",
+    "icarus_engine/intelligence_gateway.py",
+    "icarus_engine/source_integrity.py",
+    "docs/ascendancy/SOURCE_INTEGRITY.md",
+    "tests_engine/test_plant.py",
+    "tests_engine/test_mobile_gateway.py",
+    "tests_engine/test_intelligence_fabric.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_plant/supervisor.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/intelligence_fabric.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/source_integrity.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ascendancy/SOURCE_INTEGRITY.md"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:execution_authorized_false"
+  ],
+  "evidence": [
+    "local:python -m icarus_engine.source_integrity --check exits 0 on head acb637aa with 0 errors and 98 warnings over 732 files / 194,598 lines",
+    "local:ledger move measured, not typed -- icarus_plant silent-except 8 to 5, icarus_mobile_gateway 10 to 9, icarus_engine async-without-await 6 to 2",
+    "local:73 tests pass across test_plant, test_mobile_gateway, test_intelligence_fabric, test_intelligence_fabric_integrity and test_intelligence_command_plane",
+    "local:137 tests pass across the five gateway suites, review regressions and mobile gateway status auth",
+    "local:94 source-integrity contract tests pass with the new ceilings",
+    "local:eight threads publishing, querying, replaying and reading the inbox of one IntelligenceFabric complete without ProgrammingError"
+  ],
+  "next_action": "Owner review and merge of PR #525. Remaining follow-up if requested: split source_integrity.py's report model, rendering and CLI into separate modules, and pay down the 83 remaining silent-except sites one reviewed site at a time.",
+  "coordination_mode": "independent",
+  "cooperates_with": [
+    "codebuff-20261204-fabric-realization",
+    "codebuff-20261204-federation-index",
+    "codebuff-20261204-restart-safety-hardening"
+  ]
+}
