@@ -1,0 +1,36 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261205t080339z-plan-verify-runner",
+  "session_id": "codebuff-20261205-verify-runner",
+  "at_utc": "2026-12-05T08:03:39Z",
+  "type": "PLAN",
+  "phase": "verification-runner",
+  "summary": "Build the verification runner the source-integrity handoff left as next work. A new verify.yml is required because PR #523 owns test.yml. The runner splits verification into named chunks, each with its own deadline and its own receipt; the aggregate receipt re-verifies every part digest and refuses missing, unknown, tampered or failed chunks, so a cancelled matrix cannot fold into 'verified'. Test routing is declared and audited: a pattern that matches nothing fails, and the catch-all chunk carries a ceiling so new tests are routed deliberately. Branch protection will require only the aggregate check `verify-receipt`. A separate main-tip workflow re-checks main after every verify completion and daily, because main receives [skip ci] bot commits that never run verification.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/verify.py",
+    "icarus_engine/cli.py",
+    "pyproject.toml",
+    ".github/workflows/verify.yml",
+    ".github/workflows/verify-main-tip.yml",
+    "tests_engine/test_verify.py",
+    "docs/ascendancy/SOURCE_VERIFICATION.md",
+    ".gitignore"
+  ],
+  "dependencies": [
+    "policy:live-execution-disabled",
+    "constraint:no-live-broker-arming",
+    "pr:reppiks490/Icarus#523"
+  ],
+  "evidence": [
+    "test.yml runs the whole tests_engine suite in one job (line 22) and the engine-windows job has no timeout-minutes.",
+    "gh api repos/reppiks490/Icarus/branches/main returns protected: false with no protection object.",
+    "origin/main tip fd9dd829 is a [skip ci] federation packet, so the current tip has no verification run.",
+    "PR #523 owns .github/workflows/test.yml, so the verify gate is added as a new workflow file."
+  ],
+  "next_action": "Push the Icarus branch and open the PR, confirm verify.yml is green on the PR head, then enable the verify-receipt required check and report the owner actions that remain.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codebuff-20261205-verify-runner",
+  "actor": "Buffy (Codebuff)",
+  "model_family": "codebuff",
+  "goal": "Land a chunked `icarus verify` runner (per-chunk deadlines, digest-checked receipts, declared test routing) with a new verify.yml whose aggregate job is the single required check, plus a main-tip verifier that alarms when main's tip has no successful verify run.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codebuff/verify-runner-20261205",
+  "pr": null,
+  "started_at_utc": "2026-12-05T08:03:39Z",
+  "stale_after_minutes": 240,
+  "capabilities": [
+    "local-worktree",
+    "shell",
+    "github-cli",
+    "python"
+  ],
+  "initial_dependencies": [
+    "policy:live-execution-disabled",
+    "constraint:no-live-broker-arming",
+    "pr:reppiks490/Icarus#523"
+  ]
+}
