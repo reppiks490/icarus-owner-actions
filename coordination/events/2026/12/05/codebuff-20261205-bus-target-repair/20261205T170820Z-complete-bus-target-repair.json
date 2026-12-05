@@ -1,0 +1,28 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261205T170820Z-complete-bus-target-repair",
+  "session_id": "codebuff-20261205-bus-target-repair",
+  "at_utc": "2026-12-05T17:08:20Z",
+  "type": "COMPLETE",
+  "phase": "coordination-record-repair",
+  "summary": "The MFFU PLAN now carries the three repo-qualified Icarus targets its sibling events already implied, so validate and compile pass on the branch without any validator change. Local validate reports 537 events, 81 sessions, 33 summaries; the contract matrix is green on 3.11, 3.12 and 3.13 in run 47545998384. The 2026-10-16 atlas-data-health-accuracy pair stays untouched and accepted under the #109 terminal-receipt orphan rule. Reservations released.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "constraint:no-validator-weakening"
+  ],
+  "evidence": [
+    "github-run:47545998384 contract (3.11) pass",
+    "github-run:47545998384 contract (3.12) pass",
+    "github-run:47545998384 contract (3.13) pass",
+    "validate:537-events-81-sessions-33-summaries-valid",
+    "local:35-coordination-tests-and-23-mission-compiler-tests-pass",
+    "compile:active-48-collisions-0-stale-47-terminal-34"
+  ],
+  "next_action": "Merge #127 so coordination-maintenance can publish a fresh board again, then refresh #126's merge ref against the repaired main.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

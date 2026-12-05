@@ -15,6 +15,20 @@
     "icarus_engine/mffu_",
     "tests/"
   ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "integration/mffu-ninjatrader/"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests/"
+    }
+  ],
   "dependencies": [
     "pr:reppiks490/Icarus#517@ccc788e6b2057ea1611c2305bb59f9c2c4333cba",
     "external:account-owner-ninjatrader-sdk-simulation"

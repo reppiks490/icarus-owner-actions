@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codebuff-20261205-bus-target-repair",
+  "actor": "Buffy (Codebuff)",
+  "model_family": "codebuff",
+  "goal": "Unblock the owner-actions coordination gate without weakening the validator: qualify the one live event whose two-repo declaration carries unqualified paths, and record why the two 2026-10-16 terminal orphan events need no edit.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "codebuff/repair-mffu-targets-20261205",
+  "pr": null,
+  "started_at_utc": "2026-12-05T17:05:50Z",
+  "stale_after_minutes": 240,
+  "capabilities": [
+    "github",
+    "shell",
+    "python"
+  ],
+  "initial_dependencies": [
+    "constraint:no-validator-weakening",
+    "policy:live-execution-disabled"
+  ]
+}

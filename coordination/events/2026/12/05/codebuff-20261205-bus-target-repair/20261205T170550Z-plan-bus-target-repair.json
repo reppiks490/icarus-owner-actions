@@ -1,0 +1,60 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261205T170550Z-plan-bus-target-repair",
+  "session_id": "codebuff-20261205-bus-target-repair",
+  "at_utc": "2026-12-05T17:05:50Z",
+  "type": "PLAN",
+  "phase": "coordination-record-repair",
+  "summary": "Repair the single live record that blocks validate and compile: the 2026-12-04 MFFU PLAN declares reppiks490/Icarus and reppiks490/icarus-owner-actions while its three paths carry no repo qualifier. Add repo-qualified targets taken from the same session's five sibling events, which all reserve Icarus paths. No validator rule changes. The two 2026-10-16 atlas-data-health-accuracy events are already accepted terminal orphan history under the receipt rule added in #109, so they need no edit.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "coordination/events/2026/12/04/codex-20261204-mffu-owner-readiness/20261204T163000Z-plan-mffu-owner-readiness.json",
+    "coordination/events/2026/12/05/codebuff-20261205-bus-target-repair/",
+    "coordination/sessions/codebuff-20261205-bus-target-repair.json",
+    "coordination/ACTIVE.md",
+    "coordination/index.json",
+    "coordination/collisions.json"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/04/codex-20261204-mffu-owner-readiness/20261204T163000Z-plan-mffu-owner-readiness.json"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/2026/12/05/codebuff-20261205-bus-target-repair/"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/sessions/codebuff-20261205-bus-target-repair.json"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/ACTIVE.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/index.json"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/collisions.json"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-validator-weakening",
+    "policy:live-execution-disabled"
+  ],
+  "evidence": [
+    "python -m coordination_fabric validate fails at main d258f85 with 'unqualified paths require exactly one repo' for the 2026-12-04T163000Z MFFU PLAN.",
+    "The five sibling events of codex-20261204-mffu-owner-readiness reserve only reppiks490/Icarus paths: icarus_engine/mffu_ninjatrader_bridge.py, icarus_engine/connections-ui.js, integration/mffu-ninjatrader/IcarusMffuBridge.cs, docs/integrations/MFFU.md and tests_engine/*, so all three PLAN paths qualify to Icarus while the second declared repo is only the publication home.",
+    "coordination/events/2026/10/16/chatgpt-20261016-atlas-data-health-accuracy has a CLAIM and a COMPLETE and no session file in any revision; validate accepts the pair under the terminal-receipt orphan rule added by #109 and projects no reservation, so editing those immutable events would add nothing.",
+    "coordination-fabric and coordination-maintenance have failed on every main push since 2026-12-04T20:51Z with this same record, so the compiled board has not advanced since then.",
+    "The pre-#109 validator (b65acf9^1) has no orphan handling, which is why the 2026-10-16 pair was reported as a missing session before that merge."
+  ],
+  "next_action": "Add the qualified targets, regenerate the compiled views, confirm contract on 3.11/3.12/3.13, then publish COMPLETE with the run ids.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
