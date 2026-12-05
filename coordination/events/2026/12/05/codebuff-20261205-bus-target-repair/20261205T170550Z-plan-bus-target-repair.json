@@ -50,7 +50,7 @@
   "evidence": [
     "python -m coordination_fabric validate fails at main d258f85 with 'unqualified paths require exactly one repo' for the 2026-12-04T163000Z MFFU PLAN.",
     "The five sibling events of codex-20261204-mffu-owner-readiness reserve only reppiks490/Icarus paths: icarus_engine/mffu_ninjatrader_bridge.py, icarus_engine/connections-ui.js, integration/mffu-ninjatrader/IcarusMffuBridge.cs, docs/integrations/MFFU.md and tests_engine/*, so all three PLAN paths qualify to Icarus while the second declared repo is only the publication home.",
-    "coordination/events/2026/10/16/chatgpt-20261016-atlas-data-health-accuracy has a CLAIM at 2026-10-16T05:17Z and a COMPLETE at 06:40Z, no session file in any revision, and validate accepts the pair under the terminal-receipt orphan rule added by 58c37e2 (#22) at 07:11Z; it projects no reservation, so editing those immutable events would add nothing.",
+    "coordination/events/2026/10/16/chatgpt-20261016-atlas-data-health-accuracy has a CLAIM at 2026-10-16T05:18Z and a COMPLETE at 06:40Z, no session file in any revision, and validate accepts the pair under the terminal-receipt orphan rule added by 58c37e2 (#22) at 07:11Z; it projects no reservation, so editing those immutable events would add nothing.",
     "coordination-fabric and coordination-maintenance have failed on every main push since 2026-12-04T16:21Z with this same record; the board's last publish was 16:20:38Z, so it did not advance until this repair.",
     "The validator at 58c37e2^ has no orphan handling, so the pair was rejected only between its 2026-10-16 creation and that same-day compiler fix; the rule is unchanged since, apart from normalizing legacy events before the check."
   ],
