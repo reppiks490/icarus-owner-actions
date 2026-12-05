@@ -2796,7 +2796,7 @@
     "stale": 47,
     "terminal": 35
   },
-  "generated_at_utc": "2026-12-05T17:11:12.652165Z",
+  "generated_at_utc": "2026-12-05T17:21:49.600989Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -3251,7 +3251,7 @@
       "goal": "Unblock the owner-actions coordination gate without weakening the validator: qualify the one live event whose two-repo declaration carries unqualified paths, and record why the two 2026-10-16 terminal orphan events need no edit.",
       "home_repo": "reppiks490/icarus-owner-actions",
       "last_event_at_utc": "2026-12-05T17:08:20Z",
-      "latest_summary": "The MFFU PLAN now carries the three repo-qualified Icarus targets its sibling events already implied, so validate and compile pass on the branch without any validator change. Local validate reports 537 events, 81 sessions, 33 summaries; the contract matrix is green on 3.11, 3.12 and 3.13 in run 47545998384. The 2026-10-16 atlas-data-health-accuracy pair stays untouched and accepted under the #109 terminal-receipt orphan rule. Reservations released.",
+      "latest_summary": "The MFFU PLAN now carries the three repo-qualified Icarus targets its sibling events already implied, so validate and compile pass on the branch without any validator change. Local validate reported 537 events before this receipt (538 after), 81 sessions, 33 summaries; the contract matrix is green on 3.11, 3.12 and 3.13 in run 47545998384. The 2026-10-16 atlas-data-health-accuracy pair stays untouched and accepted under the 58c37e2 terminal-receipt orphan rule. Reservations released.",
       "latest_type": "COMPLETE",
       "model_family": "codebuff",
       "phase": "coordination-record-repair",
