@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codebuff-20261205-bus-target-repair",
+  "status": "COMPLETE",
+  "at_utc": "2026-12-05T17:08:20Z",
+  "completed_at_utc": "2026-12-05T17:08:20Z",
+  "result": "complete",
+  "summary": "Qualified the 2026-12-04 MFFU PLAN's three unqualified paths to reppiks490/Icarus, published the repair session, and refreshed the compiled views; validate went from failing to valid. #127 merged as 4d46ec5d and the contract matrix passed on 3.11, 3.12 and 3.13. The two 2026-10-16 atlas-data-health-accuracy events were left untouched: their CLAIM (05:18Z) and COMPLETE (06:40Z) precede the terminal-receipt orphan rule added by 58c37e2 (PR #22) at 07:11Z, so they were rejected for 1h53m after the claim and accepted ever since, and no session file exists in any revision. #128 corrected four provenance strings in this session's PLAN and COMPLETE in place (rule attribution, first-failure time 16:21Z, pre/post-receipt counts, final-head run), so Git history carries that edit.",
+  "evidence": [
+    "repair-merge:4d46ec5d99d17366696b6301c8dd7a5068aa3031",
+    "provenance-merge:8734fcfa64ddde78c4b8cfc5f4dde09f9ef03a94",
+    "github-run:47545998384 contract 3.11/3.12/3.13 pass",
+    "github-run:47546104706 contract 3.11/3.12/3.13 pass on the final head",
+    "validate-pre-summary:538-events-81-sessions-33-summaries-valid",
+    "compile:active-47-collisions-0-stale-47-terminal-35",
+    "orphan-rule:58c37e2-introduced-2026-10-16T07:11:11Z",
+    "orphan-pair:claim-2026-10-16T05:18:00Z-complete-2026-10-16T06:40:00Z",
+    "pre-rule-validator:58c37e2-parent-has-zero-orphan-handling"
+  ],
+  "limitations": [
+    "The MFFU PLAN still lists tests/ rather than the tests_engine/ paths its later events use; the record is qualified as written and later targets override it, so it was not reinterpreted.",
+    "PR #126's green contract run was built from base ec62d34, one commit before #128; a local merge of its head into current main validates 540 events and compiles, but the hosted check has not been re-run on the newest base.",
+    "PRs #124 and #125 still show pre-repair failures on stale merge refs; they are stale, not new breakage."
+  ],
+  "next_action": "None for this repair. Merge #126 when the Icarus verify-runner work is ready; its claim and this bus repair are independent.",
+  "follow_ups": [
+    "Re-run #124's contract check when the source-integrity plan resumes; #125 belongs to the Codex MFFU gateway session."
+  ]
+}
