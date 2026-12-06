@@ -9,11 +9,13 @@ gate: it fails when the board stopped refreshing, when a generated file was
 edited by hand, or when the generated files disagree with each other or with
 the records they claim to summarise.
 
-Records added after the board was generated are deliberately tolerated: a pull
-request that publishes session records cannot carry a board the cron has not
-written yet, and that is exactly the case the maintenance job repairs within
-five minutes. Everything that already existed when the board was written must
-be reflected, or the board is reported as drifted.
+Records added after the board was generated are deliberately tolerated, because
+they cannot be distinguished from backdated records: a pull request that
+publishes session records cannot carry a board the maintenance job has not
+written yet. Those trees therefore get `staleness_only=True`, which keeps the
+freshness and timestamp-coherence gates but skips the comparison with the
+records. The strict comparison runs where the board is authoritative: the
+scheduled verification run and any job that has just compiled it.
 """
 from __future__ import annotations
 
@@ -81,8 +83,14 @@ def check_state(
     *,
     max_age_minutes: int = 30,
     now: datetime | None = None,
+    staleness_only: bool = False,
 ) -> dict[str, Any]:
-    """Return {"ok": bool, "problems": [...]} for the committed board at `root`."""
+    """Return {"ok": bool, "problems": [...]} for the committed board at `root`.
+
+    `staleness_only` keeps every check that does not depend on comparing the
+    board with the records, for trees that may legitimately carry records the
+    board predates.
+    """
     if not isinstance(max_age_minutes, int) or max_age_minutes < 1:
         raise ValueError("max_age_minutes must be a positive integer")
     root = Path(root)
@@ -160,7 +168,31 @@ def check_state(
             f"{_stamp_text(generated)}; it comes from a different run"
         )
 
-    # 3. Recompute the board from the records at the board's own clock and
+    # 3. Collision diagnostics must stay a list of well-formed entries. An
+    # empty list is only acceptable when the records genuinely describe no
+    # collision, which the strict comparison below decides.
+    items = collisions_doc.get("collisions")
+    if not isinstance(items, list):
+        problems.append("collisions.json collisions must be a list")
+    else:
+        for position, item in enumerate(items):
+            if not isinstance(item, dict) or not isinstance(item.get("sessions"), list):
+                problems.append(
+                    f"collisions.json entry {position} must be an object with a sessions list"
+                )
+                break
+
+    if staleness_only:
+        return {
+            "ok": not problems,
+            "generated_at_utc": _stamp_text(generated),
+            "age_minutes": age_minutes,
+            "max_age_minutes": max_age_minutes,
+            "mode": "staleness_only",
+            "problems": problems,
+        }
+
+    # 4. Recompute the board from the records at the board's own clock and
     # compare. Compiling at the committed timestamp keeps the result
     # deterministic, so a mismatch is drift rather than elapsed time.
     expected = _as_of(compile_state(root, now=generated), generated)
@@ -184,7 +216,7 @@ def check_state(
             f"{_stamp_text(generated)}; the board was edited or truncated"
         )
 
-    # 4. Every session the records describe at that clock must be indexed, and
+    # 5. Every session the records describe at that clock must be indexed, and
     # the index must not invent sessions the records do not contain.
     committed_ids = {
         row["session_id"]
@@ -217,6 +249,7 @@ def check_state(
         "generated_at_utc": _stamp_text(generated),
         "age_minutes": age_minutes,
         "max_age_minutes": max_age_minutes,
+        "mode": "strict",
         "counts": expected["counts"],
         "problems": problems,
     }
