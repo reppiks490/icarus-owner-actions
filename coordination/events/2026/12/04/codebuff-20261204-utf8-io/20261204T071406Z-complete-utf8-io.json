@@ -1,0 +1,49 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T071406Z-complete-utf8-io",
+  "session_id": "codebuff-20261204-utf8-io",
+  "at_utc": "2026-12-04T07:14:06Z",
+  "type": "COMPLETE",
+  "phase": "verified-text-io-determinism",
+  "summary": "Published Icarus PR #524: deterministic text I/O across every operational root. 36 production text-I/O sites across 19 production files now pin literal UTF-8, and icarus_engine/source_text_io.py provides a reusable, scope-aware scanner covering builtin open, io.open, codecs.open, pathlib.open, os.fdopen, TextIOWrapper, read_text/write_text, and text-mode subprocess calls. The scanner resolves import aliases, Path provenance through resolve/assignment chains, annotated parameters, and dict-backed kwargs; it flags non-UTF-8 partial bindings and ignores locally defined open functions. Only two call-scoped exemptions remain, both reserved and context-bound. Icarus only; satellite repositories were not checked out or modified.",
+  "repos": ["reppiks490/Icarus"],
+  "paths": [
+    "icarus_engine/source_text_io.py",
+    "tests_engine/test_source_text_encoding.py",
+    "icarus_bridge/cli.py",
+    "icarus_engine/account_connections.py",
+    "icarus_engine/ascendancy/native_validation.py",
+    "icarus_engine/audit/run.py",
+    "icarus_engine/code_provenance.py",
+    "icarus_engine/engine_evidence_catalog.py",
+    "icarus_engine/external_rd_agent_preflight.py",
+    "icarus_engine/external_research.py",
+    "icarus_engine/failure/losers.py",
+    "icarus_engine/process_identity.py",
+    "icarus_engine/trainers/artifact.py",
+    "icarus_engine/trainers/run.py",
+    "icarus_engine/trainers/xgb_slot.py",
+    "icarus_engine/umbra_lab/agent_lab.py",
+    "icarus_plant/cli.py",
+    "icarus_plant/supervisor.py",
+    "tools/build_provider_catalog.py",
+    "tools/provider_exhaustive_collection.py"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#524@66d6b5bf796266ef7cbf0f18588cc1002f1373e7",
+    "constraint:execution_authorized_false",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "PR #524 head 66d6b5bf: 36 production text-I/O sites across 19 production files, plus the reusable scanner and 43-case gate.",
+    "icarus_engine.source_text_io.scan('.') reports 0 violations across app.py, tools, and every production package.",
+    "Gate suite 43/43 passes on Python 3.10 and 3.11, covering aliases, Path provenance, annotated parameters, dict kwargs, partial bindings, keyword binary modes, and exemption revocation.",
+    "Focused touched-module suites pass (source gate, trainers, plant, RD-agent preflight, native validation, code provenance, audit).",
+    "python -m compileall and git diff --check pass.",
+    "Full 4,000-test suite not run: host disk is at 100% with ~550 MB free and RAM is low; the earlier full-run failure was disk-induced native-validation INCONCLUSIVE and passes in isolation.",
+    "Icarus repository only; no satellite repository, deployment, secret, provider, execution, or runtime authority changed."
+  ],
+  "next_action": "Review PR #524. On a host with disk headroom, run the full suite. Adopt icarus_engine/source_text_io.py in the satellite repositories, then fix their reported sites in separate PRs.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
