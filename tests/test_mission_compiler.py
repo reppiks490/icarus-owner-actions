@@ -101,6 +101,29 @@ class CompilerTests(unittest.TestCase):
             license_verified=True, acquisition_kind='DIAGNOSTIC_ONLY')
         with self.assertRaises(ValueError): validate(self.record)
 
+    def test_unrecognised_coverage_status_cannot_bypass_completeness_gates(self):
+        self.verified()
+        coverage = self.complete_coverage()
+        # A plausible spelling with no eligible scope, licence, entitlement, partitions
+        # or durable bytes must not be read as a coverage claim.
+        for status in ('COMPLETE', 'complete', 'DONE', 'VERIFIED', None):
+            with self.subTest(status=status):
+                coverage['status'] = status
+                coverage['eligible_scope_known'] = False
+                coverage['license_verified'] = False
+                with self.assertRaisesRegex(ValueError, 'unknown data coverage status'):
+                    validate(self.record)
+
+    def test_explicit_non_complete_coverage_status_is_not_a_claim(self):
+        self.verified()
+        for status in ('PARTIAL', 'NOT_ASSESSED', 'BLOCKED'):
+            with self.subTest(status=status):
+                coverage = self.complete_coverage()
+                coverage.update(status=status, eligible_scope_known=False,
+                    license_verified=False, acquisition_kind='DIAGNOSTIC_ONLY')
+                coverage.pop('durable_partitions')
+                validate(self.record)
+
     def test_partition_identity_not_just_count(self):
         row = self.verified()
         row['data_coverage'] = dict(status='COMPLETE_WITHIN_VERIFIED_ENTITLEMENT',
