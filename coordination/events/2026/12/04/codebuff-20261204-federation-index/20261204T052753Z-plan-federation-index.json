@@ -1,0 +1,32 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T052753Z-plan-federation-index",
+  "session_id": "codebuff-20261204-federation-index",
+  "at_utc": "2026-12-04T05:27:53Z",
+  "type": "PLAN",
+  "phase": "whole-federation-capability-index",
+  "summary": "Add a read-only federation index that extends the canonical futures asset graph to every transport plane and enforces the contracts that keep them coherent. It reuses system_index as the asset authority, discovers engine/gateway/edge/bridge routes from source, checks gateway upstream parity against engine dispatch, verifies edge read-only behavior and authority flags, checks webhook-secret validation, verifies federation authority ceilings and lane monotonicity, and refuses literal True execution authority or execution imports in transport planes. Deterministic JSON/Markdown with SHA-256 integrity; --check exits nonzero on drift.",
+  "repos": ["reppiks490/Icarus"],
+  "paths": [
+    "icarus_engine/federation_index.py",
+    "tests_engine/test_federation_index.py",
+    "docs/FEDERATION_INDEX.md"
+  ],
+  "dependencies": [
+    "policy:no-live-broker-arming",
+    "policy:execution-authorized-false",
+    "session:chatgpt-20261204-vercel-portal-repair",
+    "session:codebuff-20261204-restart-safety-hardening",
+    "session:codex-20261204-mffu-device-lifecycle"
+  ],
+  "evidence": [
+    "Current main 721c51f2 was fetched; the workspace is on the already-merged freebuff/vercel-edge branch, so the new branch is cut from origin/main.",
+    "icarus_engine/system_index.py already provides deterministic 32-root capability, execution-qualification and integrity records; this work composes that authority instead of duplicating it.",
+    "Engine dispatch is p.path equality/containment, the gateway forwards 20 curated upstream paths, the hosted edge declares GET-only routes, and the paper bridge exposes a secret-validated POST /webhook.",
+    "Focused tests passed 15/15 on Python 3.11 and 3.13; the CLI reports 4 surfaces, 291 routes, 32 futures roots and 13 passing invariants.",
+    "No path in this claim overlaps the app.py/VERCEL.md reservation, the restart-safety reservation, or the MFFU reservation."
+  ],
+  "next_action": "Commit the three new files on codebuff/federation-index-20261204, run the focused and adjacent suites again, open an unmerged PR, then publish COMPLETE with the exact head and test evidence.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
