@@ -143,8 +143,9 @@ amounts are not approvals to spend.
   banning losses. **Proof:** sample redacted ledger and reconciliation.
 - [ ] **O18 - Review data rights and privacy before sharing (decision).**
   Check each provider's personal-use, API, derived-data, retention and
-  redistribution rules. Keep this repository private and free of keys and
-  market-data dumps. **Proof:** license/plan name and permitted use noted.
+  redistribution rules. This repository is currently **public**: keep it free of keys,
+  secrets and market-data dumps, and treat anything sensitive as a reason to make it
+  private first. **Proof:** license/plan name and permitted use noted.
 - [ ] **O19 - Explicitly approve any transition beyond shadow mode.** Only
   after source freshness, parity, broker-paper fills, risk stops, kill switch,
   restart/recovery, and independent review pass should an operator consider
