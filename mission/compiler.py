@@ -20,6 +20,10 @@ STATES = frozenset(('DISCOVERED', 'NOT_STARTED', 'DEPENDENCY_BLOCKED', 'READY',
 INVARIANTS = ('chatgpt_automation_changes_authorized', 'live_trading_authorized',
     'broker_activation_authorized', 'new_spend_authorized', 'force_push_authorized',
     'unreviewed_merge_authorized', 'protected_holdout_tuning_authorized')
+# Only the first status claims coverage; the others explicitly do not. Any other
+# spelling is rejected rather than silently skipping the completeness checks.
+COVERAGE_STATUSES = frozenset(('COMPLETE_WITHIN_VERIFIED_ENTITLEMENT', 'PARTIAL',
+    'NOT_ASSESSED', 'BLOCKED'))
 
 
 def require(condition, message):
@@ -58,7 +62,9 @@ def compile_directive(text):
 
 def validate_coverage(coverage):
     require(isinstance(coverage, dict), 'coverage object required')
-    if coverage.get('status') != 'COMPLETE_WITHIN_VERIFIED_ENTITLEMENT': return
+    status = coverage.get('status')
+    require(status in COVERAGE_STATUSES, 'unknown data coverage status')
+    if status != 'COMPLETE_WITHIN_VERIFIED_ENTITLEMENT': return
     require(coverage.get('eligible_scope_known') is True, 'unknown coverage denominator')
     require(coverage.get('license_verified') is True, 'unverified license')
     require(coverage.get('acquisition_kind') == 'PRODUCTION', 'diagnostic data cannot prove full acquisition')
