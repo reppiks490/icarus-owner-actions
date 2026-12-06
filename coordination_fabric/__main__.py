@@ -23,6 +23,7 @@ def main() -> int:
     sub.add_parser("compile")
     check = sub.add_parser("check", help="fail when the committed board is stale or drifted")
     check.add_argument("--max-age-minutes", type=int, default=30)
+    check.add_argument("--staleness-only", action="store_true")
     prune = sub.add_parser("prune")
     prune.add_argument("--days", type=int, default=14)
     args = parser.parse_args()
@@ -51,7 +52,8 @@ def main() -> int:
         return 0
 
     if args.command == "check":
-        result = check_state(args.root, max_age_minutes=args.max_age_minutes)
+        result = check_state(args.root, max_age_minutes=args.max_age_minutes,
+                             staleness_only=args.staleness_only)
         print(json.dumps(result, sort_keys=True))
         return 0 if result["ok"] else 1
 
