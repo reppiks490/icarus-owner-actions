@@ -1,0 +1,64 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T094130Z-update-source-integrity",
+  "session_id": "codebuff-20261204-source-integrity",
+  "at_utc": "2026-12-04T09:41:30Z",
+  "type": "UPDATE",
+  "phase": "source-integrity",
+  "summary": "Scope grew from building the gate to paying down the debt it measures, in the same PR (#525), after three review passes rejected the instrument-only version as measurement presented in place of improvement. The gate now reports 0 errors and 106 warnings over 731 files and 194,324 lines. missing-module-docstring was cleared rather than capped. Eleven FastAPI routes declared async without awaiting were made synchronous; four of them read IntelligenceFabric's thread-affine SQLite connection and had to be reverted to async. Three smaller fixes: two json.loads handlers in the bridge journal narrowed from Exception to (TypeError, ValueError); the equity sampler records an unobservable positions() call as unrealized=NULL instead of zero or a dropped point; two WebSocket paths stopped catching BaseException. Two silenced handlers remain real blind spots and are named in the docs rather than hidden in the count.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_engine/source_integrity.py",
+    "docs/ascendancy/SOURCE_INTEGRITY.md",
+    "icarus_engine/intelligence_gateway.py",
+    "icarus_engine/intelligence_fabric.py",
+    "icarus_bridge/journal.py",
+    "icarus_bridge/webhook.py",
+    "tests_engine/test_source_integrity.py",
+    "tests_engine/test_bridge_journal.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/source_integrity.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ascendancy/SOURCE_INTEGRITY.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/intelligence_gateway.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_bridge/webhook.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_bridge_journal.py"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:execution_authorized_false"
+  ],
+  "evidence": [
+    "local:scan of 731 files / 194,324 lines reports 0 errors and 106 warnings",
+    "local:python -m icarus_engine.source_integrity --check exits 0 on branch head 8c344722",
+    "local:94 contract tests pass, including a negative case for every rule and the coverage formatter",
+    "local:command-plane and six gateway suites pass after the four DB-bound routes were reverted to async",
+    "local:node --check over 36 JavaScript files reports javascript_check=ok",
+    "github:source-integrity workflow green on earlier heads of the same branch"
+  ],
+  "next_action": "Owner review and merge of PR #525. The 87 remaining silent handlers, including the two named blind spots, are follow-up work with their own ledger movement.",
+  "coordination_mode": "independent",
+  "cooperates_with": [
+    "codebuff-20261204-fabric-realization",
+    "codebuff-20261204-federation-index",
+    "codebuff-20261204-restart-safety-hardening"
+  ]
+}
