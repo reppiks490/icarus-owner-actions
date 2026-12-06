@@ -1,0 +1,39 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T164500Z-update-exemption-hardening",
+  "session_id": "codebuff-20261204-source-integrity",
+  "at_utc": "2026-12-04T16:45:00Z",
+  "type": "UPDATE",
+  "phase": "source-integrity",
+  "summary": "Review pass three found two ways the previous fixes could lie, both closed on head 210b4119. The vendored exemption was severity-blind and directory-scoped: a pinned file that did not parse still produced a CONFORMANT verdict, and the ICARUS-owned _divine/__init__.py adapters inherited an exemption they never needed. VENDORED_PREFIXES is replaced by VENDORED_FILES, exactly the four paths in source_manifest.json, with a contract test asserting the two lists are equal. Only warnings are suppressed now: errors stay in the verdict, because an unparseable pinned file means the pin is broken. Separately, persisted_failures returned an empty record for a truncated status.json; a present-but-unreadable record now surfaces as a failing status_record row and exits 1. degraded is computed by one shared helper. Gate: 0 errors, 98 warnings over 732 files and 194,913 lines.",
+  "repos": ["reppiks490/Icarus", "reppiks490/icarus-owner-actions"],
+  "paths": [
+    "icarus_engine/source_integrity.py",
+    "icarus_plant/supervisor.py",
+    "icarus_plant/cli.py",
+    "tests_engine/test_source_integrity.py",
+    "tests_engine/test_plant.py",
+    "tests_engine/test_mobile_gateway.py",
+    "docs/ascendancy/SOURCE_INTEGRITY.md"
+  ],
+  "targets": [
+    {"repo": "reppiks490/Icarus", "path": "icarus_engine/source_integrity.py"},
+    {"repo": "reppiks490/Icarus", "path": "icarus_plant/supervisor.py"}
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:execution_authorized_false",
+    "constraint:divine-bytes-pinned-to-upstream-blobs"
+  ],
+  "evidence": [
+    "local:python -m icarus_engine.source_integrity --check exits 0 on head 210b4119 with 0 errors and 98 warnings",
+    "local:183 tests pass, 1 skipped, across source integrity, plant, mobile gateway, intelligence fabric, native pins and the command plane",
+    "local:an unparseable pinned file yields a syntax-error finding and a non-conformant report; a mutable default in _divine/__init__.py is still reported",
+    "local:the vendored exemption list equals the source_manifest.json file set in a contract test",
+    "local:a truncated status.json makes plant status exit 1 with a degraded status_record row",
+    "github:no failing checks on the previous head; the current head's run is pending"
+  ],
+  "next_action": "Owner review and merge of PR #525 after CI settles on head 210b4119.",
+  "coordination_mode": "independent",
+  "cooperates_with": ["codebuff-20261204-fabric-realization", "codebuff-20261204-federation-index", "codebuff-20261204-restart-safety-hardening"]
+}

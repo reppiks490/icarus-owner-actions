@@ -1,0 +1,45 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T160500Z-update-pin-exemption-and-status-reader",
+  "session_id": "codebuff-20261204-source-integrity",
+  "at_utc": "2026-12-04T16:05:00Z",
+  "type": "UPDATE",
+  "phase": "source-integrity",
+  "summary": "Review pass two found a self-inflicted regression and two gaps, all fixed on head d03f3ff5. Two byte-pinned vendored DIVINE sources had gained module docstrings, violating the pin contract; both are back to origin/main bytes. The gate now parses the vendored tree but keeps its findings out of the verdict, because a rule that demands an edit the pin forbids is unsatisfiable. The plant's failure record was inert because `plant status` builds a fresh Plant; cmd_status now merges supervisor.persisted_failures with the live rows, recomputes degraded and prints each recorded failure. Two review-named test gaps are closed: a counting lock asserts every public fabric method acquires the lock, and a fake Expo client proves the alert wiring counts both a raise and a rejected send. The PR body was rewritten ASCII-only. Gate: 0 errors, 98 warnings over 732 files and 194,820 lines, with 2 vendored findings suppressed and reported.",
+  "repos": ["reppiks490/Icarus", "reppiks490/icarus-owner-actions"],
+  "paths": [
+    "icarus_engine/native_subsystems/_divine/nexus/contracts.py",
+    "icarus_engine/native_subsystems/_divine/nexus/source_health.py",
+    "icarus_engine/source_integrity.py",
+    "icarus_engine/intelligence_fabric.py",
+    "icarus_mobile_gateway/push.py",
+    "icarus_plant/cli.py",
+    "icarus_plant/supervisor.py",
+    "docs/ascendancy/SOURCE_INTEGRITY.md",
+    "tests_engine/test_source_integrity.py",
+    "tests_engine/test_intelligence_fabric.py",
+    "tests_engine/test_mobile_gateway.py",
+    "tests_engine/test_plant.py"
+  ],
+  "targets": [
+    {"repo": "reppiks490/Icarus", "path": "icarus_engine/source_integrity.py"},
+    {"repo": "reppiks490/Icarus", "path": "icarus_engine/native_subsystems/_divine/nexus/contracts.py"},
+    {"repo": "reppiks490/Icarus", "path": "icarus_plant/cli.py"},
+    {"repo": "reppiks490/Icarus", "path": "icarus_mobile_gateway/push.py"}
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:execution_authorized_false",
+    "constraint:divine-bytes-pinned-to-upstream-blobs"
+  ],
+  "evidence": [
+    "local:python -m pytest tests_engine/test_native_subsystem_sources.py -q passes after both pinned files were restored from origin/main",
+    "local:python -m icarus_engine.source_integrity --check exits 0 on head d03f3ff5 with 0 errors and 98 warnings; human report prints 'vendored (byte-pinned, not editable): 2 findings suppressed'",
+    "local:175 tests pass, 1 skipped, across source integrity, plant, mobile gateway, intelligence fabric, native pins and the command plane",
+    "local:137 tests pass across the five gateway suites, review regressions and mobile gateway status auth",
+    "local:plant status exits 1 and reports degraded ingest_drop with its count and error when status.json holds a recorded failure"
+  ],
+  "next_action": "Owner review and merge of PR #525. The engine job needs a fresh run on head d03f3ff5 now that the pinned bytes are restored.",
+  "coordination_mode": "independent",
+  "cooperates_with": ["codebuff-20261204-fabric-realization", "codebuff-20261204-federation-index", "codebuff-20261204-restart-safety-hardening"]
+}

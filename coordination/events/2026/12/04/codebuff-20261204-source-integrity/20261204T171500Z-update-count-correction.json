@@ -1,0 +1,35 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T171500Z-update-count-correction",
+  "session_id": "codebuff-20261204-source-integrity",
+  "at_utc": "2026-12-04T17:15:00Z",
+  "type": "UPDATE",
+  "phase": "source-integrity",
+  "summary": "Correction and two closing guards on head 1bfc64ec. The test count quoted in the previous two events was wrong: the six-file suite is 180 passed, 1 skipped, not 183, because the four new tests were counted twice across runs. The PR body has been corrected; the earlier event and commit messages are left as written so the mistake stays visible rather than being rewritten. Two real gaps are closed: a status.json containing valid JSON that is not an object read as 'no failures' and let a corrupt record pass as healthy; and the loop's write_status failure branch had no test, so a fault-injected write_status now asserts count, error and ok=false. The --root help and the docs now say the ledger and vendored exemption are repository-root-relative. Gate: 0 errors, 98 warnings over 732 files and 194,962 lines.",
+  "repos": ["reppiks490/Icarus", "reppiks490/icarus-owner-actions"],
+  "paths": [
+    "icarus_plant/supervisor.py",
+    "icarus_engine/source_integrity.py",
+    "tests_engine/test_plant.py",
+    "docs/ascendancy/SOURCE_INTEGRITY.md"
+  ],
+  "targets": [
+    {"repo": "reppiks490/Icarus", "path": "icarus_plant/supervisor.py"},
+    {"repo": "reppiks490/Icarus", "path": "icarus_engine/source_integrity.py"}
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:execution_authorized_false",
+    "constraint:divine-bytes-pinned-to-upstream-blobs"
+  ],
+  "evidence": [
+    "local:python -m icarus_engine.source_integrity --check exits 0 on the final head with 0 errors and 98 warnings",
+    "local:180 passed, 1 skipped across source integrity, plant, mobile gateway, intelligence fabric, native pins and the command plane",
+    "local:a status.json of [] makes plant status exit 1 with degraded ['status_record'] and 'not an object'",
+    "local:a fault-injected write_status records OSError: disk full with count 1 and ok false in the Plant",
+    "github:integrity job passes in 20s; engine, mobile and contract jobs run on each head"
+  ],
+  "next_action": "Owner review and merge of PR #525 once CI settles. No further code changes planned for this turn.",
+  "coordination_mode": "independent",
+  "cooperates_with": ["codebuff-20261204-fabric-realization", "codebuff-20261204-federation-index", "codebuff-20261204-restart-safety-hardening"]
+}
