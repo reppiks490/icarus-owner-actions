@@ -22,6 +22,14 @@ EVENT_TYPES = {
     "HANDOFF", "RELEASE", "COMPLETE", "CANCELLED", "NOTE",
 }
 TERMINAL_TYPES = {"COMPLETE", "CANCELLED"}
+# How far ahead of the validating clock a record may be dated. Clock skew between
+# a worker host and GitHub is real and routinely a few seconds, so this is not
+# zero; it is the same five minutes the board gate already allows its own
+# generated_at_utc (`check.py`, _FUTURE_TOLERANCE), so the fabric has one answer
+# for "the future" rather than two. Anything beyond it is not skew: it is a stamp
+# that makes every age computed from the record negative, which reads as fresher
+# than the record is and hides real staleness instead of reporting it.
+CLOCK_SKEW_TOLERANCE = timedelta(minutes=5)
 SESSION_ID_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,127}\Z")
 REPO_RE = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+\Z")
 CLAIM_ID_RE = re.compile(r"[A-Z][A-Z0-9]*-\d{2,}\Z")
@@ -268,7 +276,13 @@ def _validate_event(doc: dict[str, Any], path: Path, sessions: set[str]) -> dict
     kind = doc.get("type")
     if kind not in EVENT_TYPES:
         raise ValueError(f"unknown event type {kind!r}: {path}")
-    _stamp(doc.get("at_utc"))
+    at_utc = _stamp(doc.get("at_utc"))
+    ahead = at_utc - datetime.now(timezone.utc)
+    if ahead > CLOCK_SKEW_TOLERANCE:
+        raise ValueError(
+            f"at_utc {doc['at_utc']} is {ahead} ahead of the validating clock "
+            f"(tolerance {CLOCK_SKEW_TOLERANCE}): {path}"
+        )
     if not isinstance(doc.get("event_id"), str) or not doc["event_id"].strip():
         raise ValueError(f"missing event_id: {path}")
     if not isinstance(doc.get("phase"), str) or not doc["phase"].strip():
