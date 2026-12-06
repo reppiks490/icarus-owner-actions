@@ -170,16 +170,33 @@ def validate(record):
     return True
 
 
+CERTIFIED_STATES = frozenset(('VERIFIED', 'INTEGRATED', 'NOT_APPLICABLE'))
+
+
 def certificate(record):
     validate(record)
-    counts = Counter(row['completion_state'] for row in record['requirements'])
+    rows = record['requirements']
+    counts = Counter(row['completion_state'] for row in rows)
+    # `entire_system_certified` used to be the literal False, which carries no
+    # information: it answered the same for an empty register, for a register of
+    # 202 unverified requirements, and for one where every requirement carries the
+    # pinned source, exact-commit test and artifact that validate() demands. It is
+    # now derived, and the requirements that keep it false are named, so the
+    # owner can see what is missing instead of only that something is.
+    # An empty register cannot certify itself: validate() requires every baseline
+    # id, so this list can only be empty when all of them are accounted for.
+    uncertified = sorted(row['id'] for row in rows
+                         if row['completion_state'] not in CERTIFIED_STATES)
     return dict(schema_version='icarus-scoped-mission-certificate-v1',
         verification_scope='OFFLINE_RECORD_CONSISTENCY_ONLY',
-        required_baseline_count=202, registered_count=len(record['requirements']),
-        additional_discoveries=len(record['requirements'])-202,
+        required_baseline_count=202, registered_count=len(rows),
+        additional_discoveries=len(rows)-202,
         declared_verified_count=counts['VERIFIED']+counts['INTEGRATED'],
         declared_integrated_count=counts['INTEGRATED'], state_counts=dict(counts),
-        entire_system_certified=False, completion_probability=None,
+        entire_system_certified=not uncertified,
+        uncertified_count=len(uncertified),
+        uncertified_requirement_ids=uncertified,
+        completion_probability=None,
         limitation='Evidence truth, complete accessible universe, source-to-UI behavior and durability require independent verification.',
         execution_authorized=False)
 
