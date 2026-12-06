@@ -1,19 +1,32 @@
 name: coordination-maintenance
 
+# The board is a function of coordination/, so the refresh is driven by the events
+# that change it rather than by a timer. This repository does not receive the
+# five-minute cron the schedule entry asks for: measured over the sixteen days to
+# 2026-12-06, the `schedule` event fired two to four times a day, and the published
+# board sat 276 minutes stale while every run reported success. Every push to main
+# and every completion of the record workflows now refreshes it, the cron is a
+# backstop for a quiet repository, and the final step refuses to pass unless the
+# board it compiled is the board that actually landed.
+
 on:
   push:
     branches: [main]
     paths:
+      - 'coordination/**'
       - 'coordination/sessions/**'
       - 'coordination/events/**'
       - 'coordination/summaries/**'
       - 'coordination/owner_status.json'
       - '.github/workflows/coordination-maintenance.yml'
   schedule:
-    # Keep the canonical compiled board fresh within five minutes of new
-    # coordination evidence, even when a connector's commit skipped triggers.
-    # Offset the cadence so this workflow does not align at minute zero.
+    # Backstop only, and offset so this workflow does not align at minute zero.
     - cron: '2-57/5 * * * *'
+  workflow_run:
+    # No branch filter on purpose: a pull request's run is evidence that the
+    # repository is active, and the compile reads main, not the pull request.
+    workflows: ['coordination-fabric', 'Mission register consistency']
+    types: [completed]
   workflow_dispatch:
     inputs:
       retention_days:
@@ -31,6 +44,8 @@ concurrency:
 
 jobs:
   compile-and-maintain:
+    # workflow_run fires for failures too; a failed upstream run must not publish.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     env:
       RETENTION_DAYS: ${{ github.event_name == 'workflow_dispatch' && inputs.retention_days || '0' }}
@@ -59,6 +74,7 @@ jobs:
           set -euo pipefail
           git config user.name 'icarus-coordination-bot'
           git config user.email '162067269+reppiks490@users.noreply.github.com'
+          published=0
           for attempt in 1 2 3 4 5 6 7 8; do
             git fetch origin main
             git reset --hard origin/main
@@ -79,14 +95,28 @@ jobs:
             git add -A coordination/events
             if git diff --cached --quiet; then
               echo 'Coordination state already current.'
-              exit 0
+              published=1
+              break
             fi
             git commit -m "coordination: refresh compiled state retention=${RETENTION_DAYS}d [skip ci]"
             if git push origin HEAD:main; then
-              exit 0
+              published=1
+              break
             fi
             echo "Main moved during publish attempt $attempt; recomputing from fresh main." >&2
             sleep $((attempt * 2))
           done
-          echo 'Unable to publish a fresh coordination snapshot after retries.' >&2
-          exit 1
+          if [ "$published" -ne 1 ]; then
+            echo 'Unable to publish a fresh coordination snapshot after retries.' >&2
+            exit 1
+          fi
+      - name: Verify the published board landed
+        shell: bash
+        run: |
+          set -euo pipefail
+          # This step is the whole point: the job used to trust `git push` and
+          # exit. It now compares the board on origin/main with the one just
+          # compiled, so a push that did not change the remote, a stale fetch, or
+          # a board older than the freshness bound fails the run instead of
+          # leaving the published state unverified.
+          python -m coordination_fabric.publish --ref origin/main --max-age-minutes 30
