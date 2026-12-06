@@ -96,6 +96,31 @@ def validate_coverage(coverage):
     require(stored == set(eligible), 'durable and eligible partitions differ')
 
 
+def _declared_packages(record):
+    """The packages a register declares, or None when it declares none.
+
+    A directive-compiled record has no `work_packages` list, so the declaration
+    checks apply only where the register actually declares its packages. Nothing
+    else about requirement validation changes.
+    """
+    packages = record.get('work_packages')
+    if packages is None:
+        return None
+    require(isinstance(packages, list) and packages, 'work_packages list required')
+    declared = {}
+    for package in packages:
+        require(isinstance(package, dict), 'work package object required')
+        ident = package.get('id')
+        require(isinstance(ident, str) and ident and ident not in declared,
+            'invalid or duplicate work package id: ' + repr(ident))
+        deps = package.get('dependencies')
+        require(deps is None or (isinstance(deps, list)
+            and all(isinstance(dep, str) for dep in deps)),
+            'work package dependencies must be a list of strings: ' + ident)
+        declared[ident] = package
+    return declared
+
+
 def validate(record):
     require(isinstance(record, dict), 'record object required')
     require(record.get('schema_version') == '1.0', 'unsupported schema')
@@ -105,6 +130,7 @@ def validate(record):
         require(record.get('invariants', {}).get(key) is False, 'mandatory authority invariant: ' + key)
     rows = record.get('requirements')
     require(isinstance(rows, list), 'requirements list required')
+    declared = _declared_packages(record)
     ids, packages = set(), set()
     for row in rows:
         require(isinstance(row, dict), 'requirement object required')
@@ -119,6 +145,9 @@ def validate(record):
             require(bool(row.get('disposition_reason')), 'NOT_APPLICABLE reason required')
         package = row.get('work_package_id')
         require(isinstance(package, str) and package, 'work package identity required')
+        if declared is not None:
+            require(package in declared,
+                'requirement %d names undeclared work package %s' % (ident, package))
         packages.add(package)
         deps = row.get('dependencies')
         require(isinstance(deps, list) and all(isinstance(d, str) for d in deps), 'dependencies list required')
@@ -153,11 +182,19 @@ def validate(record):
                     and consumer.get('artifact_identity') in {a['identity'] for a in artifacts}
                     and bool(consumer.get('contract_test')), 'verified bound consumer contract required')
     require(BASELINE <= ids, 'baseline requirements missing')
+    known = declared if declared is not None else packages
     graph = {p: set() for p in packages}
     for row in rows:
         for dep in row['dependencies']:
-            require(dep in packages, 'dependency package missing: ' + dep)
+            require(dep in known, 'dependency package missing: ' + dep)
             graph[row['work_package_id']].add(dep)
+    if declared is not None:
+        for name, package in declared.items():
+            graph.setdefault(name, set())
+            for dep in package.get('dependencies') or ():
+                require(dep in declared,
+                    'work package %s depends on undeclared package %s' % (name, dep))
+                graph[name].add(dep)
     visited, active = set(), set()
     def visit(node):
         require(node not in active, 'dependency cycle')
@@ -173,6 +210,41 @@ def validate(record):
 CERTIFIED_STATES = frozenset(('VERIFIED', 'INTEGRATED', 'NOT_APPLICABLE'))
 
 
+def _package_certification(declared, rows):
+    """Certify packages over the graph, not requirement by requirement alone.
+
+    A package is certified only when every requirement assigned to it is in a
+    certified state, its own declared state is certified, and every package it
+    depends on is certified. `validate()` has already proved the graph acyclic,
+    so the recursion terminates; the memo guard is defence in depth. A package
+    with no requirements is certified by its declared state and dependencies
+    alone. `CERTIFIED_STATES` is untouched: this narrows what may be claimed, it
+    does not widen what "done" means.
+    """
+    owning = {}
+    for row in rows:
+        owning.setdefault(row['work_package_id'], []).append(row['completion_state'])
+    packages = set(owning) | set(declared or {})
+    edges = {name: set() for name in packages}
+    for row in rows:
+        edges[row['work_package_id']].update(row['dependencies'])
+    for name, package in (declared or {}).items():
+        edges[name].update(package.get('dependencies') or ())
+    memo = {}
+    def verify(name):
+        if name in memo:
+            return memo[name]
+        memo[name] = False
+        ok = all(state in CERTIFIED_STATES for state in owning.get(name, []))
+        if declared is not None and name in declared:
+            ok = ok and declared[name].get('state') in CERTIFIED_STATES
+        for dep in edges.get(name, ()):
+            ok = ok and verify(dep)
+        memo[name] = ok
+        return ok
+    return {name: verify(name) for name in packages}
+
+
 def certificate(record):
     validate(record)
     rows = record['requirements']
@@ -185,8 +257,30 @@ def certificate(record):
     # owner can see what is missing instead of only that something is.
     # An empty register cannot certify itself: validate() requires every baseline
     # id, so this list can only be empty when all of them are accounted for.
-    uncertified = sorted(row['id'] for row in rows
-                         if row['completion_state'] not in CERTIFIED_STATES)
+    # The requirement's own state is necessary and no longer sufficient: every
+    # package it depends on, transitively, must certify too. Otherwise a register
+    # where all 202 rows claim VERIFIED over DISCOVERED packages reported the
+    # system certified, which is the one answer that must never be wrong.
+    declared = _declared_packages(record)
+    done = _package_certification(declared, rows)
+
+    def row_certified(row):
+        # The requirement's own state is necessary, not sufficient. A row also
+        # inherits the declared state of the package it belongs to and every
+        # package that package depends on, transitively. Sibling requirements in
+        # the same package are not dependencies of each other, so one unfinished
+        # sibling does not un-certify a finished one; an unfinished dependency
+        # package does.
+        if row['completion_state'] not in CERTIFIED_STATES:
+            return False
+        package = (declared or {}).get(row['work_package_id'])
+        if declared is not None and (package is None
+                or package.get('state') not in CERTIFIED_STATES):
+            return False
+        deps = set(row['dependencies']) | set((package or {}).get('dependencies') or ())
+        return all(done.get(dep, False) for dep in deps)
+
+    uncertified = sorted(row['id'] for row in rows if not row_certified(row))
     return dict(schema_version='icarus-scoped-mission-certificate-v1',
         verification_scope='OFFLINE_RECORD_CONSISTENCY_ONLY',
         required_baseline_count=202, registered_count=len(rows),
