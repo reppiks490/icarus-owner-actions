@@ -1,0 +1,48 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T065814Z-update-utf8-io",
+  "session_id": "codebuff-20261204-utf8-io",
+  "at_utc": "2026-12-04T06:58:14Z",
+  "type": "UPDATE",
+  "phase": "semantic-gate-and-operational-scope",
+  "summary": "Corrected the 18-site count to 19 and made the gate semantic rather than presence-only. The reusable icarus_engine/source_text_io.py scanner now requires literal UTF-8, covers builtin open/io.open/pathlib.open/os.fdopen/TextIOWrapper, and scans app.py, tools, and every production package instead of nine roots. It found 17 more operational sites, which are fixed: provider catalog and collection generation, plant feed/PID files, RD-agent preflight, and trainer artifact readability. Total is 36 text-I/O sites across 19 production files plus the scanner and test (20 files). Only two call-scoped reserved exemptions remain: server.py propfirm-rules read_text and brain.py os.fdopen with **options. No file-wide skips.",
+  "repos": ["reppiks490/Icarus"],
+  "paths": [
+    "icarus_engine/source_text_io.py",
+    "tests_engine/test_source_text_encoding.py",
+    "icarus_bridge/cli.py",
+    "icarus_engine/account_connections.py",
+    "icarus_engine/ascendancy/native_validation.py",
+    "icarus_engine/audit/run.py",
+    "icarus_engine/code_provenance.py",
+    "icarus_engine/engine_evidence_catalog.py",
+    "icarus_engine/external_rd_agent_preflight.py",
+    "icarus_engine/external_research.py",
+    "icarus_engine/failure/losers.py",
+    "icarus_engine/process_identity.py",
+    "icarus_engine/trainers/artifact.py",
+    "icarus_engine/trainers/run.py",
+    "icarus_engine/trainers/xgb_slot.py",
+    "icarus_engine/umbra_lab/agent_lab.py",
+    "icarus_plant/cli.py",
+    "icarus_plant/supervisor.py",
+    "tools/build_provider_catalog.py",
+    "tools/provider_exhaustive_collection.py"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#524@274dd8beb30adc5ec7d56ffe7173adcb2da8fba9",
+    "constraint:execution_authorized_false",
+    "constraint:no-live-broker-arming"
+  ],
+  "evidence": [
+    "icarus_engine.source_text_io.scan('.') reports 0 violations across app.py, tools, and all production packages.",
+    "The gate suite passes 17/17 on Python 3.10 and 3.11, including tamper cases for open, Path.open, fdopen, TextIOWrapper, wrong encodings, text=1, and valid positional encodings.",
+    "Focused touched-module suites pass (code provenance, account connections, native validation, audit, external research, trainers, xgb slot, umbra agent lab, evidence catalog, RD-agent preflight, plant), with only the RAM-dependent parallel-wave test deselected.",
+    "A raw non-ASCII trainer artifact round-trips through write_json_atomic/read_json after switching to readable UTF-8 output.",
+    "Full suite not run: host disk is at 100% with ~550 MB free and RAM is low; the earlier full-run failure was disk-induced native-validation INCONCLUSIVE and that test passes in isolation.",
+    "Icarus repository only; satellite repositories are not checked out and are not claimed modified."
+  ],
+  "next_action": "Second audit on PR #524 head 274dd8be, focused on scanner correctness and remaining call-shape bypasses.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
