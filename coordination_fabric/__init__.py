@@ -22,6 +22,9 @@ EVENT_TYPES = {
     "HANDOFF", "RELEASE", "COMPLETE", "CANCELLED", "NOTE",
 }
 TERMINAL_TYPES = {"COMPLETE", "CANCELLED"}
+# Summary results that mean the session is over. `blocked` is deliberately absent:
+# a blocked session did not finish, so it must not project as terminal.
+TERMINAL_RESULTS = {"complete", "cancelled"}
 # How far ahead of the validating clock a record may be dated. Clock skew between
 # a worker host and GitHub is real and routinely a few seconds, so this is not
 # zero; it is the same five minutes the board gate already allows its own
@@ -526,6 +529,17 @@ def compile_state(root: Path | str, *, now: datetime | None = None) -> dict[str,
         latest = events[-1] if events else None
         last_at = _stamp(latest["at_utc"]) if latest else _stamp(session["started_at_utc"])
         terminal = bool(latest and latest["type"] in TERMINAL_TYPES)
+        # A summarized session whose events retention has removed is still
+        # finished. The summary is the durable terminal record and prune keeps it
+        # by design, so the projection must read it: without this, removing the
+        # event files made a completed session reappear as active and, since the
+        # only surviving timestamp was started_at_utc, reclaimable.
+        summary = tree["summaries"].get(sid)
+        summary_result = summary.get("result") if summary else None
+        terminal_by_summary = latest is None and summary_result in TERMINAL_RESULTS
+        if terminal_by_summary:
+            terminal = True
+            last_at = _stamp(summary["completed_at_utc"])
         stale = (not terminal) and now - last_at > timedelta(minutes=session["stale_after_minutes"])
 
         reservation_targets: list[dict[str, str]] = []
@@ -552,11 +566,11 @@ def compile_state(root: Path | str, *, now: datetime | None = None) -> dict[str,
             "home_repo": session["home_repo"],
             "branch": session["branch"],
             "pr": session.get("pr"),
-            "status": "complete" if latest and latest["type"] == "COMPLETE" else "cancelled" if latest and latest["type"] == "CANCELLED" else "active",
-            "phase": latest["phase"] if latest else "registered",
-            "latest_type": latest["type"] if latest else "REGISTERED",
-            "latest_summary": latest["summary"] if latest else session["goal"],
-            "last_event_at_utc": latest["at_utc"] if latest else session["started_at_utc"],
+            "status": (summary_result if terminal_by_summary else "complete" if latest and latest["type"] == "COMPLETE" else "cancelled" if latest and latest["type"] == "CANCELLED" else "active"),
+            "phase": latest["phase"] if latest else "summarized" if terminal_by_summary else "registered",
+            "latest_type": latest["type"] if latest else "COMPLETE" if summary_result == "complete" else "CANCELLED" if summary_result == "cancelled" else "REGISTERED",
+            "latest_summary": latest["summary"] if latest else (summary.get("summary") or session["goal"]) if terminal_by_summary else session["goal"],
+            "last_event_at_utc": latest["at_utc"] if latest else summary["completed_at_utc"] if terminal_by_summary else session["started_at_utc"],
             "dependencies": dependencies,
             "reserved_targets": active_targets,
             "declared_targets": reservation_targets,
