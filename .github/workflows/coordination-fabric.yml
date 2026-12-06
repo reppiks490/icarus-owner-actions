@@ -44,12 +44,17 @@ jobs:
         run: python -m unittest tests.test_mission_compiler -v
       - name: Validate live coordination records
         run: python -m coordination_fabric validate
-      # Must run before `compile`, which rewrites the board and would make the
-      # comparison trivially pass. The scheduled run is the one that matters:
-      # it asserts real freshness and compares the committed board with the
-      # records. A pull request or push may carry records the board predates,
-      # so those runs keep the freshness and coherence gates and skip the
-      # comparison with records.
+      # The board gate must run before `compile`, which rewrites the board and
+      # would make the comparison trivially pass. The scheduled run is the one
+      # that matters: it asserts real freshness and compares the committed board
+      # with the records. A pull request or push may carry records the board
+      # predates, so those runs keep the freshness and coherence gates and skip
+      # the comparison with records.
+      #
+      # This is the gate that decides: staleness, generated-file coherence and,
+      # where the board is authoritative, equality with a fresh compile. The
+      # type-only assertion in the step below is retained because an existing
+      # contract test pins it, and it cannot fail where this gate passes.
       - name: Fail when the committed coordination board is stale or drifted
         env:
           MAX_AGE_MINUTES: '1440'
@@ -61,5 +66,8 @@ jobs:
             extra="--staleness-only"
           fi
           python -m coordination_fabric check --max-age-minutes "$MAX_AGE_MINUTES" $extra
+      - name: Validate collision diagnostics are present
+        run: >-
+          python -c "import json; d=json.load(open('coordination/collisions.json')); assert isinstance(d.get('collisions'), list)"
       - name: Compile active coordination view
         run: python -m coordination_fabric compile
