@@ -1,0 +1,32 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T084453Z-update-final",
+  "session_id": "codebuff-20261204-utf8-io",
+  "at_utc": "2026-12-04T08:44:53Z",
+  "type": "UPDATE",
+  "phase": "final-ci-green",
+  "summary": "PR #524 final head 7ac423aa has 19/19 code checks passing. The gate is 73 cases; the tree scan is 0 across all declared roots including studies/; and the raw-data admission matrix now executes 268 tests including all 11 archive-audit tests instead of only importing them. Final scanner work added control-flow joins, function binding at definition points, dict-alias mutation invalidation, narrowed mutation policy, explicit Path reassignment handling, and fail-closed empty roots. Only Vercel remains red due account-level build rate limiting.",
+  "repos": ["reppiks490/Icarus"],
+  "paths": [
+    "icarus_engine/source_text_io.py",
+    "tests_engine/test_source_text_encoding.py",
+    "tests_engine/test_external_execution_archive_audit.py",
+    "icarus_engine/trainers/artifact.py",
+    "studies/2026-09-27-slot01/posthoc_newey_west.py",
+    "studies/2026-09-27-slot01/run_study.py"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#524@7ac423aa",
+    "constraint:execution_authorized_false"
+  ],
+  "evidence": [
+    "19/19 code checks pass at 7ac423aa; the sole failure is Vercel deployment rate limiting.",
+    "Full engine suite passes on Ubuntu and Windows in CI.",
+    "Raw-data admission 3.10-3.13 all pass; Python 3.11 job log reports Ran 268 tests, including ExecutionArchiveAuditTests.",
+    "73/73 local gate cases pass on 3.10 and 3.11; scan('.') reports 0; compileall and git diff --check pass.",
+    "PR is OPEN and MERGEABLE at 7ac423aa."
+  ],
+  "next_action": "Owner review and merge; retry Vercel after its 24-hour rate-limit window. Satellite repositories remain a separate follow-up.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

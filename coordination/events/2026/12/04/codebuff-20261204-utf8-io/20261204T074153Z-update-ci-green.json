@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T074153Z-update-ci-green",
+  "session_id": "codebuff-20261204-utf8-io",
+  "at_utc": "2026-12-04T07:41:53Z",
+  "type": "UPDATE",
+  "phase": "ci-green",
+  "summary": "PR #524 head db993034 has 19 passing code checks, including the full engine suite on Ubuntu (10m28s) and Windows, all four raw-data admission versions, source-data contract, source integrity, deep-learning contract, background processes, mobile, and restart setup. The only red check is Vercel, which is account-level build rate limiting, not code. Local gate 43/43 and tree scan 0 were re-run at this head.",
+  "repos": ["reppiks490/Icarus"],
+  "paths": [
+    "tests_engine/test_external_execution_archive_audit.py",
+    "tests_engine/test_source_text_encoding.py",
+    "icarus_engine/source_text_io.py"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#524@db993034b24ee20e5cf98955c599f21edb59fe37",
+    "constraint:execution_authorized_false"
+  ],
+  "evidence": [
+    "19/19 code checks pass on db993034; the sole failure is Vercel deployment rate limiting (retry in 24 hours).",
+    "Full engine suite passes on Ubuntu and Windows in CI, so the local disk/RAM limitation no longer withholds a full-run result.",
+    "Raw-data admission Python 3.10-3.13 all pass after the stdlib-only import fix.",
+    "Local gate 43/43, scan 0 violations, and compileall pass at db993034.",
+    "PR is OPEN and MERGEABLE at db993034."
+  ],
+  "next_action": "Owner review and merge; Vercel will need a retry after its rate-limit window. Satellite repos remain a separate follow-up.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

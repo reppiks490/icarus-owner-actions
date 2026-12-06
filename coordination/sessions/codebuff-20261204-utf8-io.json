@@ -1,0 +1,13 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codebuff-20261204-utf8-io",
+  "actor": "Codebuff",
+  "model_family": "codebuff",
+  "goal": "Eliminate locale-dependent text I/O across every non-reserved production package and enforce the invariant with a fail-closed AST test.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codebuff/utf8-io-20261204",
+  "started_at_utc": "2026-12-04T06:30:00Z",
+  "stale_after_minutes": 240,
+  "capabilities": ["github", "local-tests"],
+  "initial_dependencies": ["constraint:execution_authorized_false", "constraint:no-live-broker-arming"]
+}

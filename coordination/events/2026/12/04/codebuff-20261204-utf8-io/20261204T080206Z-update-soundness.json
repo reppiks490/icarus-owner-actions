@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T080206Z-update-soundness",
+  "session_id": "codebuff-20261204-utf8-io",
+  "at_utc": "2026-12-04T08:02:06Z",
+  "type": "UPDATE",
+  "phase": "audit-soundness-pass",
+  "summary": "PR #524 advanced to e0549509 after the first post-merge audit. Corrected codecs.open's positional encoding index; added subprocess encoding/errors implicit text-mode detection; made scope facts flow-sensitive so reassignment cannot leave stale Path or kwargs facts; extended Path provenance through cwd/home, division, parents, Optional and union annotations, imported subprocess/functools aliases, and Path.open partials; bound the brain exemption to the latest options mapping before the exact call; added studies/ to the production roots and fixed its two writes; restored the original JSON serialization byte contract. Gate is 63 cases, tree scan 0.",
+  "repos": ["reppiks490/Icarus"],
+  "paths": [
+    "icarus_engine/source_text_io.py",
+    "tests_engine/test_source_text_encoding.py",
+    "icarus_engine/trainers/artifact.py",
+    "studies/2026-09-27-slot01/posthoc_newey_west.py",
+    "studies/2026-09-27-slot01/run_study.py"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#524@e0549509",
+    "constraint:execution_authorized_false"
+  ],
+  "evidence": [
+    "63/63 gate cases pass on Python 3.10 and 3.11.",
+    "scan('.') reports 0 violations across all roots including studies/.",
+    "Focused trainer, plant, preflight, native-validation, provenance, and audit suites pass.",
+    "compileall and git diff --check pass."
+  ],
+  "next_action": "Second independent audit of the new scanner semantics; then CI and merge review.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
