@@ -1,0 +1,54 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T073923Z-plan-source-integrity",
+  "session_id": "codebuff-20261204-source-integrity",
+  "at_utc": "2026-12-04T07:39:23Z",
+  "type": "PLAN",
+  "phase": "source-integrity",
+  "summary": "Add a deterministic, offline, CI-enforced source-integrity contract over every Python and JavaScript file in the fabric: 731 files and 193,660 lines across icarus_engine, icarus_agent, icarus_bridge, icarus_control, icarus_futures, icarus_mobile_gateway, icarus_plant, tools, studies, tests and tests_engine. Every module is parsed (never imported) and syntax-checked; 23 rules are applied at AST level. Thirteen error rules have a zero budget with no baseline or allow-list: syntax errors, syntax warnings, bare except, mutable defaults, unreachable duplicate definitions, unreachable code, return in finally, wildcard imports, unguarded eval, os.system, shell=True, identity comparison against literals, and hardcoded credentials. Ten warning rules are ratcheted per rule and per package by WARN_CEILINGS, so a count may fall but never rise and debt cannot be moved between packages. Measured baseline on origin/main 4488099f is 0 errors and 407 warnings, dominated by 248 dead f-prefixes and 88 silent handlers that are mostly correct teardown. The change adds four new paths only; it edits no shared file, so it cannot collide with #522 federation_index.py, #523 subsystem_realization.py/brain.py/test.yml, #524 UTF-8 I/O or #516 restart paths. Rule precision was corrected against real code before freezing the numbers: torch model.eval() is not eval(), alias-captured facade layering is not a dead duplicate, and an OAuth token URL is not a credential.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "icarus_engine/source_integrity.py",
+    "tests_engine/test_source_integrity.py",
+    ".github/workflows/source-integrity.yml",
+    "docs/ascendancy/SOURCE_INTEGRITY.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/source_integrity.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_source_integrity.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/source-integrity.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ascendancy/SOURCE_INTEGRITY.md"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:execution_authorized_false"
+  ],
+  "evidence": [
+    "local:scan of 731 files / 193,660 lines reports 0 errors and 407 warnings",
+    "local:python -m icarus_engine.source_integrity --check exits 0 on origin/main 4488099f",
+    "local:64 contract tests pass, including a negative case for every rule",
+    "local:node --check over 36 JavaScript files reports javascript_check=ok"
+  ],
+  "next_action": "Push the new-paths-only branch, open the PR with the measured baseline and the audit trail, and leave merge to the owner.",
+  "coordination_mode": "independent",
+  "cooperates_with": [
+    "codebuff-20261204-fabric-realization",
+    "codebuff-20261204-federation-index",
+    "codebuff-20261204-restart-safety-hardening"
+  ]
+}

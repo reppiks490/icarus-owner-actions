@@ -1,0 +1,41 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T173500Z-update-rebase-and-handoff-correction",
+  "session_id": "codebuff-20261204-source-integrity",
+  "at_utc": "2026-12-04T17:35:00Z",
+  "type": "UPDATE",
+  "phase": "source-integrity",
+  "summary": "Head 6ae69e7e at this update: rebased onto main 18ba53a4, re-verified, handoff corrected. The coordinating process rebased codebuff/source-integrity-20261204 onto origin/main 18ba53a4 at 17:10Z while the handoff was being written, force-pushed the result, and moved this worktree to the new tip. The branch is now 13 linear commits with no merge commits. Content survived exactly: git diff between the pre-rebase head and the new head is empty for every path this session touched, including icarus_mobile_gateway/server.py and the handoff file. On the new head dd56635f I re-ran the gate (CONFORMANT, 0 errors, 98 warnings, 735 files, javascript ok, 2 vendored findings suppressed) and the 16-file suite (326 passed, 1 skipped in 55.26s, exit 0), then corrected three claims in docs/agent-handoffs/2026-12-04-source-integrity-handoff.md that only became false with the rebase: the merge-commit narrative is replaced by the actual linear history, the skipped test is named correctly (test_yahoo_launcher_uses_existing_install_and_ecosystem_assets, skipped when pwsh is absent), and the CRLF-checkout digest is removed because CI hashes the LF blob and cannot reproduce it. The same line-ending qualification was added to docs/ascendancy/SOURCE_INTEGRITY.md, the coordination trail now lists all events, and the verification block warns that a second -q suppresses pytest's summary. The correction is pushed as 6ae69e7e, and the PR body now describes the rebase rather than a merge. No code changed in this update. Every commit after it is documentation only (the first three are 852d00dd, 18e9ccaf and ab230cb4): they regenerate the trail from these event files, make the state verifiable rather than transcribed, and replace the handoff copies of the ledger and gate output with the commands that own them. git diff 6ae69e7e..ab230cb4 over Python, JavaScript, YAML and JSON prints nothing.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "docs/agent-handoffs/2026-12-04-source-integrity-handoff.md",
+    "docs/ascendancy/SOURCE_INTEGRITY.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/2026-12-04-source-integrity-handoff.md"
+    }
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:execution_authorized_false"
+  ],
+  "evidence": [
+    "local:head 6ae69e7e is a fast-forward of the rebased tip dd56635f and origin equals HEAD",
+    "local:git diff dd56635f..6ae69e7e touches only the handoff and the gate contract doc",
+    "local:gate --check exits 0 (CONFORMANT, 0 errors, 98 warnings) on 6ae69e7e",
+    "local:326 passed, 1 skipped in 55.26s across the 16-file verification set on 6ae69e7e",
+    "github:PR #525 body now says rebased onto 18ba53a4 and links the corrected handoff"
+  ],
+  "next_action": "Owner: review and merge PR #525. Next worker: read the handoff, then pick one of the three deferred tranches under a new session and a PLAN note.",
+  "coordination_mode": "independent",
+  "cooperates_with": [
+    "codebuff-20261204-fabric-realization",
+    "codebuff-20261204-federation-index",
+    "codebuff-20261204-restart-safety-hardening"
+  ]
+}
