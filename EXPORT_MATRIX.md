@@ -125,9 +125,12 @@ survive as-of availability, lag and final-holdout tests.
 
 This is a **broad shortlist**, not a claim that every item improves returns.
 Prioritize missing direct execution data before spending time on context.
-The six recent candidate-data archives already contain 177 CSV files but only
-89 distinct content hashes and 15 distinct instrument names; duplicate files
-do not create independent evidence.
+The six recent candidate-data archives were reported to contain 177 CSV files,
+89 distinct content hashes and 15 distinct instrument names. Those three figures
+are an **unrevalidated historical claim**, not a measurement with provenance: no
+evidence artifact or `ledger:` reference carries them, and they appear nowhere
+else in this repository. Duplicate files do not create independent evidence
+whatever the count, so this is a list to re-derive before relying on it.
 
 ### Data that a chart CSV cannot supply
 
@@ -170,9 +173,16 @@ roll mode.
 ### Existing multi-representation corpus rule
 
 Before requesting new O14 exports, reconcile the owner's existing historical
-multi-asset corpus. The recovered PARALLAX checkpoint contains 10 source ZIPs,
-659 usable archive members, 13,788,256 logical rows and 542 distinct byte
-contents; the DAEDALUS extracted catalog reconciled to 803 physical CSV files.
+multi-asset corpus. The recovered PARALLAX checkpoint is **recorded as**
+containing 10 source ZIPs, 659 usable archive members, 13,788,256 logical rows
+and 542 distinct byte contents, and the DAEDALUS extracted catalog is recorded
+as reconciling to 803 physical CSV files. All five figures are **unrevalidated
+historical claims**, not current measurements:
+`mission/continuations/2026-10-09-hybrid-reconciliation.json` records that the
+original ten CSV archives were not located through current repository and scoped
+Library search, so corpus-wide byte, row, availability and representation
+revalidation cannot be completed from metadata. Treat them as an inventory to
+re-derive, not as fact.
 
 Those files intentionally span **orthogonal chart/view, price-geometry and sampling axes**.
 Chart/view families include regular candles, Heikin Ashi, Renko, TPO, volume

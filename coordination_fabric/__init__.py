@@ -52,7 +52,7 @@ def _load(path: Path) -> dict[str, Any]:
     return value
 
 
-def _stamp(value: str) -> datetime:
+def _stamp(value: str, field: str = "timestamp") -> datetime:
     if not isinstance(value, str) or not value:
         raise ValueError("timestamp must be a non-empty ISO-8601 string")
     try:
@@ -61,7 +61,16 @@ def _stamp(value: str) -> datetime:
         raise ValueError(f"invalid timestamp: {value}") from exc
     if dt.tzinfo is None:
         raise ValueError(f"timestamp must include timezone: {value}")
-    return dt.astimezone(timezone.utc)
+    utc = dt.astimezone(timezone.utc)
+    # Every validated timestamp shares this parser, so the clock bound is
+    # enforced here once instead of at each field that happens to remember it.
+    ahead = utc - datetime.now(timezone.utc)
+    if ahead > CLOCK_SKEW_TOLERANCE:
+        raise ValueError(
+            f"{field} {value} is {ahead} ahead of the validating clock "
+            f"(tolerance {CLOCK_SKEW_TOLERANCE})"
+        )
+    return utc
 
 
 def _safe_session_id(value: Any) -> str:
@@ -240,7 +249,7 @@ def _validate_session(doc: dict[str, Any], path: Path) -> dict[str, Any]:
     sid = _safe_session_id(doc.get("session_id"))
     if path.stem != sid:
         raise ValueError(f"session filename/id mismatch: {path}")
-    _stamp(doc.get("started_at_utc"))
+    _stamp(doc.get("started_at_utc"), "started_at_utc")
     stale = doc.get("stale_after_minutes")
     if not isinstance(stale, int) or stale < 1 or stale > 10080:
         raise ValueError(f"invalid stale_after_minutes: {path}")
@@ -279,7 +288,7 @@ def _validate_event(doc: dict[str, Any], path: Path, sessions: set[str]) -> dict
     kind = doc.get("type")
     if kind not in EVENT_TYPES:
         raise ValueError(f"unknown event type {kind!r}: {path}")
-    at_utc = _stamp(doc.get("at_utc"))
+    at_utc = _stamp(doc.get("at_utc"), "at_utc")
     ahead = at_utc - datetime.now(timezone.utc)
     if ahead > CLOCK_SKEW_TOLERANCE:
         raise ValueError(
@@ -343,7 +352,7 @@ def _validate_summary(doc: dict[str, Any], path: Path, sessions: set[str]) -> di
     sid = _safe_session_id(doc.get("session_id"))
     if sid not in sessions or path.stem != sid:
         raise ValueError(f"invalid summary session: {path}")
-    _stamp(doc.get("completed_at_utc"))
+    _stamp(doc.get("completed_at_utc"), "completed_at_utc")
     if doc.get("result") not in {"complete", "cancelled", "blocked"}:
         raise ValueError(f"invalid summary result: {path}")
     _string_list(doc.get("evidence", []), "evidence")
@@ -375,7 +384,7 @@ def _validate_evidence(root: Path, summaries: dict[str, dict[str, Any]]) -> dict
                 if not isinstance(claim.get(field), str) or not claim[field].strip():
                     raise ValueError(f"claim {cid} missing {field}: {path}")
             _safe_repo(claim["repo"])
-            _stamp(claim["observed_at"])
+            _stamp(claim["observed_at"], f"claim {cid} observed_at")
             if claim["source"] not in {"github", "local"}:
                 raise ValueError(f"claim {cid} source must be github or local: {path}")
             if not isinstance(claim.get("snapshot"), bool):
@@ -462,7 +471,7 @@ def validate_tree(root: Path | str) -> dict[str, Any]:
         owner_status = _load(owner_path)
         if owner_status.get("schema_version") != OWNER_SCHEMA:
             raise ValueError("unsupported owner-status schema")
-        _stamp(owner_status.get("updated_at_utc"))
+        _stamp(owner_status.get("updated_at_utc"), "owner_status updated_at_utc")
         if "live_broker_arming" in owner_status and not isinstance(owner_status["live_broker_arming"], bool):
             raise ValueError("live_broker_arming must be boolean")
         claude = owner_status.get("claude")
