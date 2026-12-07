@@ -2903,11 +2903,11 @@
       ],
       "goal": "Publish independently checked, narrowly scoped Icarus maintenance candidates through standard PR and CI.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-07T02:08:01Z",
-      "latest_summary": "Open one PR for Icarus #569: record a null exit code when the verification budget expires before command launch. Do not merge in this cycle.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-07T02:09:04Z",
+      "latest_summary": "Opened Icarus PR #574 for issue #569; waiting for exact-head CI and required review evidence. No merge.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "publish-local-maintenance",
+      "phase": "hosted-checks-and-review",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2931,7 +2931,7 @@
     "stale": 49,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-07T02:08:41.865846Z",
+  "generated_at_utc": "2026-12-07T02:09:25.316013Z",
   "owner_status": {
     "claude": {
       "active": false,
