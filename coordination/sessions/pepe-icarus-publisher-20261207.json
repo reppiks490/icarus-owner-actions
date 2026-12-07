@@ -1,0 +1,18 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "pepe-icarus-publisher-20261207",
+  "actor": "Pepe",
+  "model_family": "openai",
+  "goal": "Publish independently checked, narrowly scoped Icarus maintenance candidates through standard PR and CI.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "pepe/verify-569-efc30f7",
+  "started_at_utc": "2026-12-07T02:08:01Z",
+  "stale_after_minutes": 120,
+  "capabilities": [
+    "github",
+    "local-tests"
+  ],
+  "initial_dependencies": [
+    "github:reppiks490/Icarus#569"
+  ]
+}
