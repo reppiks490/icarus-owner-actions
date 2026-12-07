@@ -607,16 +607,16 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#581",
-        "pr:reppiks490/Icarus#582"
+        "pr:reppiks490/Icarus#582",
+        "policy:live-execution-disabled"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-07T21:45:00Z",
-      "latest_summary": "Extend merged MFFU readback into actual primary dashboard header using bounded freshness and explicit conflict labeling; retain previously claimed release link work. No runtime restart or execution.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-07T21:50:52Z",
+      "latest_summary": "Merged #581 into ICARUS main and complete #310/#309/#308 stack into Engine main after green exact-head hosted checks. Pushed dashboard follow-up #582 with pinned release artifacts and primary badge freshness fixes. Source integrated; old PC runtime untouched and still serves old route. No native install or execution authority.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "primary-dashboard-freshness",
+      "phase": "owner-authorized-source-merges",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2999,7 +2999,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-07T21:47:55.131137Z",
+  "generated_at_utc": "2026-12-07T21:52:18.667360Z",
   "owner_status": {
     "claude": {
       "active": false,
