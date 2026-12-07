@@ -627,18 +627,17 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#517",
-        "pr:reppiks490/Icarus#530",
-        "pr:reppiks490/Icarus-engine#309",
+        "pr:reppiks490/Icarus#581",
+        "pr:reppiks490/Icarus-engine#310",
         "policy:live-execution-disabled"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-07T08:18:09Z",
-      "latest_summary": "Implement isolated MFFU branch composition and Engine federation validation followup, preserving dirty worktrees and paper-only authority.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-07T10:06:42Z",
+      "latest_summary": "Published real MFFU composition with both prior heads and pinned main as ancestors; GitHub PR #581 reports mergeable; 148 isolated Windows tests passed after main integration. Engine PR #310 corrects five reproduced faults on exact #309 source; 33 focused Windows tests passed and published bytes match. No live execution, deployment, production merge, paid collection or existing runtime modification.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "source-repair",
+      "phase": "exact-head-qualification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -3041,7 +3040,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-07T08:47:36.641503Z",
+  "generated_at_utc": "2026-12-07T10:11:10.261307Z",
   "owner_status": {
     "claude": {
       "active": false,
