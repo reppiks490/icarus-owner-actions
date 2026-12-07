@@ -1,0 +1,32 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261207T031204Z-plan-565",
+  "session_id": "pepe-icarus-publisher-20261207",
+  "at_utc": "2026-12-07T03:12:04Z",
+  "type": "PLAN",
+  "phase": "publish-mobile-delivery-accounting",
+  "summary": "Publish independently verified issue #565 fix only: report accepted push tickets and count rejected batches accurately.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/push.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/server.py"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus@efc30f7ee4972295f4323ad326b0e5d5351167f6",
+    "branch:pepe/expo-565-efc30f7"
+  ],
+  "evidence": [
+    "Exact-base local offline and independent check; no real push delivery."
+  ],
+  "next_action": "Publish branch and open one reviewable PR, then wait for checks.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
