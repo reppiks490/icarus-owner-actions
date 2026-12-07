@@ -583,12 +583,22 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
+        "tests_engine/test_mffu_order_lifecycle.py",
+        "tests_engine/browser_depth.cjs",
         "icarus_engine/propfirm-status-ui.js",
         "tests_engine/test_workspace_dashboard_browser.py",
         "icarus_engine/connections-ui.js",
         "tests_engine/test_connections_layout_browser.py"
       ],
       "declared_targets": [
+        {
+          "path": "tests_engine/test_mffu_order_lifecycle.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/browser_depth.cjs",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": "icarus_engine/propfirm-status-ui.js",
           "repo": "reppiks490/Icarus"
@@ -607,26 +617,34 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#582",
-        "policy:live-execution-disabled",
-        "policy:full-restart-held"
+        "pr:reppiks490/Icarus#582"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-07T21:59:43Z",
-      "latest_summary": "Exact latest primary dashboard browser 4 passed; candidate clean and launcher help verified under active Python 3.10.11. Existing live engine warm with 35 assets; old six-asset restart example superseded by actual observed selection. Read-only backup sizing supports further preparation, not restart authorization. Latest hosted checks pending.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-07T22:22:00Z",
+      "latest_summary": "Repair exact hosted core and topology browser failures on #582, preserve state and held restart.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "dashboard-release-qualification",
+      "phase": "dashboard-hosted-remediation",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
+        "tests_engine/test_mffu_order_lifecycle.py",
+        "tests_engine/browser_depth.cjs",
         "icarus_engine/propfirm-status-ui.js",
         "tests_engine/test_workspace_dashboard_browser.py",
         "icarus_engine/connections-ui.js",
         "tests_engine/test_connections_layout_browser.py"
       ],
       "reserved_targets": [
+        {
+          "path": "tests_engine/test_mffu_order_lifecycle.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/browser_depth.cjs",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": "icarus_engine/propfirm-status-ui.js",
           "repo": "reppiks490/Icarus"
@@ -3000,7 +3018,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-07T22:21:16.440450Z",
+  "generated_at_utc": "2026-12-07T22:25:11.642976Z",
   "owner_status": {
     "claude": {
       "active": false,
