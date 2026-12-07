@@ -2913,11 +2913,11 @@
       ],
       "goal": "Publish independently checked, narrowly scoped Icarus maintenance candidates through standard PR and CI.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-07T02:15:22Z",
-      "latest_summary": "Open a separate PR for Icarus #573. Remove the protected-main self-push while preserving explicit canonical acceptance checks; no rules or runtime changes.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-07T02:16:07Z",
+      "latest_summary": "Icarus PR #575 is open on the exact verified source; wait for hosted checks and review. PR #574 remains unmerged.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "publish-federation-candidate-fix",
+      "phase": "hosted-checks-and-review",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2951,7 +2951,7 @@
     "stale": 49,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-07T02:15:47.232163Z",
+  "generated_at_utc": "2026-12-07T02:16:21.203993Z",
   "owner_status": {
     "claude": {
       "active": false,
