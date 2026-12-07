@@ -608,15 +608,16 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#581",
-        "pr:reppiks490/Icarus-engine#310"
+        "pr:reppiks490/Icarus-engine#310",
+        "policy:live-execution-disabled"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-07T10:12:21Z",
-      "latest_summary": "Repair actual source-integrity ceiling and missing MCP event on isolated PRs #581 and #310; retain prior claims and live execution disabled.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-07T10:15:38Z",
+      "latest_summary": "MFFU PR #581 composed both original branches and exact main, then repaired observed source-integrity failure without raising thresholds. Engine PR #310 fixed five boundary regressions and added required MCP event after actual hosted failure. Both mergeable, latest CI/native review remains distinct; no live authority or deployment.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "hosted-ci-repair",
+      "phase": "exact-head-review",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2999,7 +3000,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-07T10:15:19.222466Z",
+  "generated_at_utc": "2026-12-07T10:16:58.331064Z",
   "owner_status": {
     "claude": {
       "active": false,
