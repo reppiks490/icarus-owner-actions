@@ -619,33 +619,11 @@
       "model_family": "openai",
       "phase": "exact-head-review",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/runtime.py",
-        "icarus_engine/server.py",
-        "tests_engine/test_mffu_http.py",
-        "automation_intelligence/mcp_interface/events/20261207T101221Z_convergence_watch_strict_boundaries.json"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/runtime.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_http.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/20261207T101221Z_convergence_watch_strict_boundaries.json",
-          "repo": "reppiks490/Icarus-engine"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2997,10 +2975,10 @@
   "counts": {
     "active": 51,
     "collisions": 0,
-    "stale": 50,
+    "stale": 51,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-07T10:18:06.155864Z",
+  "generated_at_utc": "2026-12-07T12:24:04.411896Z",
   "owner_status": {
     "claude": {
       "active": false,
