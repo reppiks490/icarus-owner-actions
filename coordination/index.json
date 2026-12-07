@@ -583,26 +583,21 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "icarus_engine/runtime.py",
-        "icarus_engine/server.py",
-        "tests_engine/test_mffu_http.py",
-        "automation_intelligence/mcp_interface/events/20261207T101221Z_convergence_watch_strict_boundaries.json"
+        "icarus_engine/connections-ui.js",
+        "tests_engine/test_connections_layout_browser.py",
+        "cl_lab/watch.py"
       ],
       "declared_targets": [
         {
-          "path": "icarus_engine/runtime.py",
+          "path": "icarus_engine/connections-ui.js",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/server.py",
+          "path": "tests_engine/test_connections_layout_browser.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_mffu_http.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/20261207T101221Z_convergence_watch_strict_boundaries.json",
+          "path": "cl_lab/watch.py",
           "repo": "reppiks490/Icarus-engine"
         }
       ],
@@ -613,17 +608,34 @@
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-07T10:15:38Z",
-      "latest_summary": "MFFU PR #581 composed both original branches and exact main, then repaired observed source-integrity failure without raising thresholds. Engine PR #310 fixed five boundary regressions and added required MCP event after actual hosted failure. Both mergeable, latest CI/native review remains distinct; no live authority or deployment.",
-      "latest_type": "HANDOFF",
+      "last_event_at_utc": "2026-12-07T21:39:40Z",
+      "latest_summary": "Owner explicitly requests merge, push, and dashboard integration. Merge only exact green heads, preserve original commits, no live execution, native installation or restart; qualify dashboard source and repair stale artifact link if needed.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "exact-head-review",
+      "phase": "owner-authorized-source-merges",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/connections-ui.js",
+        "tests_engine/test_connections_layout_browser.py",
+        "cl_lab/watch.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/connections-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_connections_layout_browser.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "cl_lab/watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
       "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -2975,10 +2987,10 @@
   "counts": {
     "active": 51,
     "collisions": 0,
-    "stale": 51,
+    "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-07T12:24:04.411896Z",
+  "generated_at_utc": "2026-12-07T21:40:28.845433Z",
   "owner_status": {
     "claude": {
       "active": false,
