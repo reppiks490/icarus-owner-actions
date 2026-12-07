@@ -583,11 +583,20 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
+        "icarus_engine/propfirm-status-ui.js",
+        "tests_engine/test_workspace_dashboard_browser.py",
         "icarus_engine/connections-ui.js",
-        "tests_engine/test_connections_layout_browser.py",
-        "cl_lab/watch.py"
+        "tests_engine/test_connections_layout_browser.py"
       ],
       "declared_targets": [
+        {
+          "path": "icarus_engine/propfirm-status-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_dashboard_browser.py",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": "icarus_engine/connections-ui.js",
           "repo": "reppiks490/Icarus"
@@ -595,32 +604,36 @@
         {
           "path": "tests_engine/test_connections_layout_browser.py",
           "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "cl_lab/watch.py",
-          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#581",
-        "pr:reppiks490/Icarus-engine#310",
-        "policy:live-execution-disabled"
+        "pr:reppiks490/Icarus#582"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-07T21:39:40Z",
-      "latest_summary": "Owner explicitly requests merge, push, and dashboard integration. Merge only exact green heads, preserve original commits, no live execution, native installation or restart; qualify dashboard source and repair stale artifact link if needed.",
+      "last_event_at_utc": "2026-12-07T21:45:00Z",
+      "latest_summary": "Extend merged MFFU readback into actual primary dashboard header using bounded freshness and explicit conflict labeling; retain previously claimed release link work. No runtime restart or execution.",
       "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "owner-authorized-source-merges",
+      "phase": "primary-dashboard-freshness",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
+        "icarus_engine/propfirm-status-ui.js",
+        "tests_engine/test_workspace_dashboard_browser.py",
         "icarus_engine/connections-ui.js",
-        "tests_engine/test_connections_layout_browser.py",
-        "cl_lab/watch.py"
+        "tests_engine/test_connections_layout_browser.py"
       ],
       "reserved_targets": [
+        {
+          "path": "icarus_engine/propfirm-status-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_dashboard_browser.py",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": "icarus_engine/connections-ui.js",
           "repo": "reppiks490/Icarus"
@@ -628,10 +641,6 @@
         {
           "path": "tests_engine/test_connections_layout_browser.py",
           "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "cl_lab/watch.py",
-          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
@@ -2990,7 +2999,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-07T21:40:53.428422Z",
+  "generated_at_utc": "2026-12-07T21:46:50.390559Z",
   "owner_status": {
     "claude": {
       "active": false,
