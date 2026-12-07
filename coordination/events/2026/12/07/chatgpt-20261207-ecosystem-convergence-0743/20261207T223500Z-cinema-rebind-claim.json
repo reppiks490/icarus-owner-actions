@@ -1,0 +1,50 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261207T223500Z-cinema-rebind-claim",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-07T22:35:00Z",
+  "type": "CLAIM",
+  "phase": "dashboard-pointer-rebind",
+  "summary": "Investigate actual world-cinema DOM replacement defect identified by repeated optics timeouts; test and repair in isolated #582 candidate.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/world-cinema.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_dashboard_browser.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/browser_depth.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_order_lifecycle.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/propfirm-status-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_connections_layout_browser.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#582"
+  ],
+  "evidence": [],
+  "next_action": "Deterministic browser red/green control of detached pointer target; no live runtime change.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
