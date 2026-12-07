@@ -11,6 +11,8 @@ verifier run at all.
 """
 from __future__ import annotations
 
+import contextlib
+import io
 import json
 import subprocess
 import tempfile
@@ -20,6 +22,7 @@ from pathlib import Path
 
 from coordination_fabric.publish import (
     board_stamp,
+    main,
     read_published_board,
     verify_published,
 )
@@ -132,6 +135,61 @@ class VerifyPublishedTests(unittest.TestCase):
         self.assertIn("generated_at_utc", published)
 
 
+class PublishedBoardContentTests(unittest.TestCase):
+    """The published board must equal the compiled board, not just share its stamp."""
+
+    def setUp(self):
+        self.repo = _Repo()
+
+    def tearDown(self):
+        self.repo.cleanup()
+
+    def test_same_stamp_different_content_fails(self):
+        stamp = json.loads(
+            (self.repo.root / "coordination" / "index.json").read_text(encoding="utf-8")
+        )["generated_at_utc"]
+        # origin/main already carries an empty board at this stamp.
+        # The job's own compiled board lists a session it must find published.
+        (self.repo.root / "coordination" / "index.json").write_text(json.dumps({
+            "generated_at_utc": stamp,
+            "counts": {"active": 1, "terminal": 0, "stale": 0, "collisions": 0},
+            "active_sessions": [{"session_id": "codebuff-live"}],
+        }, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        result = verify_published(
+            self.repo.root, board_stamp(stamp), ref="origin/main", max_age_minutes=30,
+        )
+        self.assertFalse(result["ok"], result)
+        self.assertIn("content", result["reason"])
+
+
+class FetchFailureTests(unittest.TestCase):
+    """A failed fetch must fail the gate, not silently verify a local ref."""
+
+    def setUp(self):
+        self.repo = _Repo()
+
+    def tearDown(self):
+        self.repo.cleanup()
+
+    def _run(self, *extra):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            code = main(["--root", str(self.repo.root), "--ref", "origin/main", *extra])
+        return code, json.loads(out.getvalue())
+
+    def test_failed_fetch_fails_closed(self):
+        # _Repo has no origin remote, so the fetch the gate performs cannot run.
+        code, payload = self._run()
+        self.assertEqual(code, 1, payload)
+        self.assertFalse(payload["ok"])
+        self.assertIn("fetch", payload["reason"].lower())
+
+    def test_no_fetch_opt_out_still_verifies_the_existing_ref(self):
+        code, payload = self._run("--no-fetch")
+        self.assertEqual(code, 0, payload)
+        self.assertTrue(payload["ok"])
+
+
 class WorkflowWiringTests(unittest.TestCase):
     """The verifier is worthless if the job never calls it."""
 
@@ -184,6 +242,16 @@ class WorkflowWiringTests(unittest.TestCase):
 
     def test_job_keeps_the_skip_ci_marker(self):
         self.assertIn("[skip ci]", self.text)
+
+    def test_verifier_compares_the_published_ref_not_the_local_commit(self):
+        # `--ref HEAD` verifies the commit the job just made instead of the one
+        # that landed, so a push that did not reach the remote would pass. No
+        # test pinned the ref; the suite stayed green when it was changed.
+        self.assertRegex(
+            self.text,
+            r"python -m coordination_fabric\.publish\b[^\n]*--ref origin/main(?:\s|$)",
+            "the publish gate no longer verifies origin/main",
+        )
 
     def test_job_never_force_pushes(self):
         self.assertNotIn("--force", self.text)

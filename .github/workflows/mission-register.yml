@@ -5,6 +5,12 @@ on:
       - 'mission/**'
       - 'tests/test_mission_compiler.py'
       - '.github/workflows/mission-register.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'mission/**'
+      - 'tests/test_mission_compiler.py'
+      - '.github/workflows/mission-register.yml'
 permissions:
   contents: read
 jobs:

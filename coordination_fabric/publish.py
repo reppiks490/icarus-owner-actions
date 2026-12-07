@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import argparse
 from datetime import datetime, timezone
+import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -45,6 +46,24 @@ def board_stamp(value: Any) -> datetime:
 
 def _stamp_text(value: datetime) -> str:
     return value.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
+
+
+def _board_digest(board: dict[str, Any]) -> str:
+    """A canonical digest of a board's whole content, not only its timestamp."""
+    canonical = json.dumps(board, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+    return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
+
+
+def read_compiled_board(root: Path | str) -> dict[str, Any]:
+    """Read the board the job just compiled, from the working tree."""
+    path = Path(root) / BOARD_PATH
+    try:
+        value = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise RuntimeError(f"cannot read the compiled {BOARD_PATH}: {exc}") from exc
+    if not isinstance(value, dict):
+        raise RuntimeError(f"compiled {BOARD_PATH} must be a JSON object")
+    return value
 
 
 def _git(root: Path, *args: str) -> str:
@@ -90,10 +109,31 @@ def verify_published(
 
     published_at = board_stamp(published.get("generated_at_utc"))
     age_minutes = (current - published_at).total_seconds() / 60.0
+    try:
+        compiled_board = read_compiled_board(root)
+    except RuntimeError as exc:
+        return {
+            "ok": False,
+            "reason": str(exc),
+            "compiled_stamp": _stamp_text(compiled),
+            "published_stamp": _stamp_text(published_at),
+            "age_minutes": round(age_minutes, 2),
+        }
+    # A timestamp match is not a publication: a board that kept the stamp and
+    # lost its rows used to report "matches the compiled board". Compare the
+    # whole content, canonically, so only a byte-equal board passes.
+    compiled_digest = _board_digest(compiled_board)
+    published_digest = _board_digest(published)
     if published_at != compiled:
         ok, reason = False, (
             f"compiled board {_stamp_text(compiled)} did not land; "
             f"{ref} still carries {_stamp_text(published_at)}"
+        )
+    elif published_digest != compiled_digest:
+        ok, reason = False, (
+            f"compiled board did not land: {ref} carries a board with the same timestamp "
+            f"{_stamp_text(published_at)} but different content "
+            f"(published sha256 {published_digest[:12]}, compiled {compiled_digest[:12]})"
         )
     elif age_minutes > max_age_minutes:
         ok, reason = False, (
@@ -108,6 +148,8 @@ def verify_published(
         "compiled_stamp": _stamp_text(compiled),
         "published_stamp": _stamp_text(published_at),
         "age_minutes": round(age_minutes, 2),
+        "published_digest": published_digest,
+        "compiled_digest": compiled_digest,
     }
 
 
@@ -124,7 +166,19 @@ def main(argv: list[str] | None = None) -> int:
         try:
             _git(args.root, "fetch", "--quiet", "origin", "main")
         except subprocess.CalledProcessError as exc:
-            print(f"warning: git fetch failed: {exc.stderr.strip()}", file=sys.stderr)
+            detail = (exc.stderr or "").strip().splitlines()
+            # A failed fetch used to be a warning, so the gate compared against
+            # whatever origin/main happened to be in the local clone and could
+            # report "matches the compiled board" without reading the remote.
+            print(json.dumps({
+                "ok": False,
+                "reason": (
+                    "cannot refresh origin/main, so the published board was not read: "
+                    f"{detail[-1] if detail else 'git fetch failed'}; "
+                    "pass --no-fetch to compare the existing remote-tracking ref deliberately"
+                ),
+            }, sort_keys=True))
+            return 1
 
     compiled = board_stamp(json.loads(
         (args.root / BOARD_PATH).read_text(encoding="utf-8")

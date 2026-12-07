@@ -169,6 +169,48 @@ class CoordinationBoardGateTests(unittest.TestCase):
                 any("omits" in problem or "counts" in problem for problem in result["problems"]),
                 result["problems"])
 
+    def test_hand_edited_index_row_is_rejected(self):
+        check_state = self._gate()
+        with tempfile.TemporaryDirectory() as td:
+            root = self._fixture(td)
+            now = datetime(2026, 10, 16, 2, 30, tzinfo=timezone.utc)
+            _publish_board(root, now)
+            index_path = root / "coordination" / "index.json"
+            index = json.loads(index_path.read_text(encoding="utf-8"))
+            index["active_sessions"][0]["phase"] = "TAMPERED"
+            index["active_sessions"][0]["latest_summary"] = "not what the event says"
+            index_path.write_text(json.dumps(index, indent=2, sort_keys=True) + "\n",
+                                  encoding="utf-8")
+            result = check_state(root, max_age_minutes=30, now=now)
+            self.assertFalse(result["ok"])
+            self.assertTrue(
+                any("row" in problem for problem in result["problems"]),
+                result["problems"])
+
+    def test_hand_edited_index_collision_entry_is_rejected(self):
+        check_state = self._gate()
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            now = datetime(2026, 10, 16, 2, 30, tzinfo=timezone.utc)
+            _session(root, "alpha")
+            _session(root, "beta")
+            _event(root, "alpha", "2026-10-16T02:10:00Z", "PLAN",
+                   paths=["icarus_engine/assets.py"])
+            _event(root, "beta", "2026-10-16T02:12:00Z", "PLAN",
+                   paths=["icarus_engine/assets.py"])
+            _publish_board(root, now)
+            index_path = root / "coordination" / "index.json"
+            index = json.loads(index_path.read_text(encoding="utf-8"))
+            self.assertTrue(index["collisions"], "fixture must produce a real collision")
+            index["collisions"][0]["sessions"] = ["alpha", "ghost-fabricated"]
+            index_path.write_text(json.dumps(index, indent=2, sort_keys=True) + "\n",
+                                  encoding="utf-8")
+            result = check_state(root, max_age_minutes=30, now=now)
+            self.assertFalse(result["ok"])
+            self.assertTrue(
+                any("collisions" in problem for problem in result["problems"]),
+                result["problems"])
+
     def test_records_newer_than_the_board_are_not_drift(self):
         check_state = self._gate()
         with tempfile.TemporaryDirectory() as td:

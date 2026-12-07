@@ -281,15 +281,20 @@ def certificate(record):
         return all(done.get(dep, False) for dep in deps)
 
     uncertified = sorted(row['id'] for row in rows if not row_certified(row))
+    # `done` covers every declared package, including one that owns no
+    # requirements. Such a package used to be invisible here: a DISCOVERED
+    # placeholder made the certificate report the whole system certified.
+    uncertified_packages = sorted(name for name, certified in done.items() if not certified)
     return dict(schema_version='icarus-scoped-mission-certificate-v1',
         verification_scope='OFFLINE_RECORD_CONSISTENCY_ONLY',
         required_baseline_count=202, registered_count=len(rows),
         additional_discoveries=len(rows)-202,
         declared_verified_count=counts['VERIFIED']+counts['INTEGRATED'],
         declared_integrated_count=counts['INTEGRATED'], state_counts=dict(counts),
-        entire_system_certified=not uncertified,
+        entire_system_certified=not uncertified and not uncertified_packages,
         uncertified_count=len(uncertified),
         uncertified_requirement_ids=uncertified,
+        uncertified_package_ids=uncertified_packages,
         completion_probability=None,
         limitation='Evidence truth, complete accessible universe, source-to-UI behavior and durability require independent verification.',
         execution_authorized=False)
