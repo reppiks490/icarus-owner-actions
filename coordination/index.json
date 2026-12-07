@@ -583,35 +583,106 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "fixtures/convergence_20261207_0743"
+        "docs/integrations/MFFU.md",
+        "icarus_engine/mffu_ninjatrader_bridge.py",
+        "icarus_engine/server.py",
+        "integration/mffu-ninjatrader/README.md",
+        "pyproject.toml",
+        "tests_engine/test_mffu_ninjatrader_bridge.py",
+        "cl_lab/watch.py",
+        "tests_cl/test_watch.py"
       ],
       "declared_targets": [
         {
-          "path": "fixtures/convergence_20261207_0743",
-          "repo": "reppiks490/icarus-context-ledger"
+          "path": "docs/integrations/MFFU.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/mffu_ninjatrader_bridge.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "integration/mffu-ninjatrader/README.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "pyproject.toml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "cl_lab/watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests_cl/test_watch.py",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus-engine#309",
         "pr:reppiks490/Icarus#517",
-        "pr:reppiks490/Icarus#530"
+        "pr:reppiks490/Icarus#530",
+        "pr:reppiks490/Icarus-engine#309",
+        "policy:live-execution-disabled"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-07T08:07:53Z",
-      "latest_summary": "Draft PR #8 published; 9 exact source/test/JSON blobs verified against local files, 29 published tests, 68 local tests passed. Engine guard reduced-policy edge cases and MFFU constructor composition seam reproduced. 42 selected hosted jobs, 86 health rows reconciled; operational readiness remains NO-GO. Full archive delivered separately; no production or native changes.",
-      "latest_type": "HANDOFF",
+      "last_event_at_utc": "2026-12-07T08:18:09Z",
+      "latest_summary": "Implement isolated MFFU branch composition and Engine federation validation followup, preserving dirty worktrees and paper-only authority.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "ecosystem-readiness-review",
+      "phase": "source-repair",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "fixtures/convergence_20261207_0743"
+        "docs/integrations/MFFU.md",
+        "icarus_engine/mffu_ninjatrader_bridge.py",
+        "icarus_engine/server.py",
+        "integration/mffu-ninjatrader/README.md",
+        "pyproject.toml",
+        "tests_engine/test_mffu_ninjatrader_bridge.py",
+        "cl_lab/watch.py",
+        "tests_cl/test_watch.py"
       ],
       "reserved_targets": [
         {
-          "path": "fixtures/convergence_20261207_0743",
-          "repo": "reppiks490/icarus-context-ledger"
+          "path": "docs/integrations/MFFU.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/mffu_ninjatrader_bridge.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "integration/mffu-ninjatrader/README.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "pyproject.toml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "cl_lab/watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests_cl/test_watch.py",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
@@ -2970,7 +3041,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-07T08:08:36.591769Z",
+  "generated_at_utc": "2026-12-07T08:18:41.666541Z",
   "owner_status": {
     "claude": {
       "active": false,
