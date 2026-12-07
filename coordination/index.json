@@ -593,15 +593,16 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus-engine#309",
-        "policy:live-execution-disabled"
+        "pr:reppiks490/Icarus#517",
+        "pr:reppiks490/Icarus#530"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-07T07:43:02Z",
-      "latest_summary": "Review current exact PR heads and evidence freshness across the federation; build an additive isolated fail-closed release review harness. No production edits, paid collection, activation, merge or native execution.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-07T08:07:53Z",
+      "latest_summary": "Draft PR #8 published; 9 exact source/test/JSON blobs verified against local files, 29 published tests, 68 local tests passed. Engine guard reduced-policy edge cases and MFFU constructor composition seam reproduced. 42 selected hosted jobs, 86 health rows reconciled; operational readiness remains NO-GO. Full archive delivered separately; no production or native changes.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "ecosystem-readiness",
+      "phase": "ecosystem-readiness-review",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2969,7 +2970,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-07T08:06:21.504484Z",
+  "generated_at_utc": "2026-12-07T08:08:18.211314Z",
   "owner_status": {
     "claude": {
       "active": false,
