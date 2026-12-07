@@ -578,6 +578,46 @@
       "status": "active"
     },
     {
+      "actor": "ChatGPT",
+      "branch": "audit/convergence-20261207-0743",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "fixtures/convergence_20261207_0743"
+      ],
+      "declared_targets": [
+        {
+          "path": "fixtures/convergence_20261207_0743",
+          "repo": "reppiks490/icarus-context-ledger"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus-engine#309",
+        "policy:live-execution-disabled"
+      ],
+      "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
+      "home_repo": "reppiks490/icarus-context-ledger",
+      "last_event_at_utc": "2026-12-07T07:43:02Z",
+      "latest_summary": "Review current exact PR heads and evidence freshness across the federation; build an additive isolated fail-closed release review harness. No production edits, paid collection, activation, merge or native execution.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "ecosystem-readiness",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "fixtures/convergence_20261207_0743"
+      ],
+      "reserved_targets": [
+        {
+          "path": "fixtures/convergence_20261207_0743",
+          "repo": "reppiks490/icarus-context-ledger"
+        }
+      ],
+      "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "Codebuff",
       "branch": "codebuff/peer-heartbeat-20261203",
       "cooperates_with": [],
@@ -2914,34 +2954,22 @@
       "model_family": "openai",
       "phase": "hosted-checks-and-review",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_mobile_gateway/push.py",
-        "icarus_mobile_gateway/server.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_mobile_gateway/push.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_mobile_gateway/server.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "pepe-icarus-publisher-20261207",
-      "stale": false,
+      "stale": true,
       "status": "active"
     }
   ],
   "collisions": [],
   "counts": {
-    "active": 50,
+    "active": 51,
     "collisions": 0,
-    "stale": 49,
+    "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-07T03:53:01.401864Z",
+  "generated_at_utc": "2026-12-07T07:44:58.146870Z",
   "owner_status": {
     "claude": {
       "active": false,
