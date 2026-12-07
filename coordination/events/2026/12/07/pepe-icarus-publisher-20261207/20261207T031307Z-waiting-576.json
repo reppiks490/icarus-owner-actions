@@ -1,0 +1,33 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261207T031307Z-waiting-576",
+  "session_id": "pepe-icarus-publisher-20261207",
+  "at_utc": "2026-12-07T03:13:07Z",
+  "type": "WAITING",
+  "phase": "hosted-checks-and-review",
+  "summary": "Opened Icarus #576 with exactly the approved #565 two-file patch; hosted checks and review pending.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/push.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/server.py"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus@efc30f7ee4972295f4323ad326b0e5d5351167f6",
+    "branch:pepe/expo-565-efc30f7"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/576",
+    "github:reppiks490/Icarus@5a5ce27832f651fd0fef81aaefbdacf1bfc77bd5"
+  ],
+  "next_action": "Publish branch and open one reviewable PR, then wait for checks.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
