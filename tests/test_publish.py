@@ -125,6 +125,18 @@ class VerifyPublishedTests(unittest.TestCase):
         self.assertIn("stale", result["reason"])
         self.assertGreater(result["age_minutes"], 30)
 
+    def test_matching_future_board_is_rejected(self):
+        now = datetime(2026, 12, 6, 12, tzinfo=timezone.utc)
+        future = now + timedelta(minutes=10)
+        self.repo.write_board(_stamp(future))
+        self.repo.commit("future board")
+        result = verify_published(self.repo.root, future, ref="origin/main", now=now)
+        self.assertFalse(result["ok"], result)
+        self.assertIn("future", result["reason"])
+        self.repo.write_board(_stamp(now))
+        self.repo.commit("current board")
+        self.assertTrue(verify_published(self.repo.root, now, ref="origin/main", now=now)["ok"])
+
     def test_missing_remote_board_fails_closed(self):
         result = verify_published(self.repo.root, datetime.now(timezone.utc), ref="origin/absent")
         self.assertFalse(result["ok"])

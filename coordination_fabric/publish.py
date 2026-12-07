@@ -135,6 +135,8 @@ def verify_published(
             f"{_stamp_text(published_at)} but different content "
             f"(published sha256 {published_digest[:12]}, compiled {compiled_digest[:12]})"
         )
+    elif age_minutes < 0:
+        ok, reason = False, "published board timestamp is in the future"
     elif age_minutes > max_age_minutes:
         ok, reason = False, (
             f"published board is stale by {age_minutes:.0f} min "
