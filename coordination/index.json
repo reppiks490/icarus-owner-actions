@@ -2882,16 +2882,56 @@
       "session_id": "icarus2-20261020-federation-integration",
       "stale": true,
       "status": "active"
+    },
+    {
+      "actor": "Pepe",
+      "branch": "pepe/verify-569-efc30f7",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/verify.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/verify.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "github:reppiks490/Icarus@efc30f7ee4972295f4323ad326b0e5d5351167f6",
+        "branch:pepe/verify-569-efc30f7"
+      ],
+      "goal": "Publish independently checked, narrowly scoped Icarus maintenance candidates through standard PR and CI.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-07T02:08:01Z",
+      "latest_summary": "Open one PR for Icarus #569: record a null exit code when the verification budget expires before command launch. Do not merge in this cycle.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "publish-local-maintenance",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/verify.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/verify.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "pepe-icarus-publisher-20261207",
+      "stale": false,
+      "status": "active"
     }
   ],
   "collisions": [],
   "counts": {
-    "active": 49,
+    "active": 50,
     "collisions": 0,
     "stale": 49,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-06T21:29:17.465604Z",
+  "generated_at_utc": "2026-12-07T02:08:27.428432Z",
   "owner_status": {
     "claude": {
       "active": false,
