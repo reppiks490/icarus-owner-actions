@@ -1,0 +1,60 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261207T100642Z-convergence-published",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-07T10:06:42Z",
+  "type": "UPDATE",
+  "phase": "exact-head-qualification",
+  "summary": "Published real MFFU composition with both prior heads and pinned main as ancestors; GitHub PR #581 reports mergeable; 148 isolated Windows tests passed after main integration. Engine PR #310 corrects five reproduced faults on exact #309 source; 33 focused Windows tests passed and published bytes match. No live execution, deployment, production merge, paid collection or existing runtime modification.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/MFFU.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "integration/mffu-ninjatrader/README.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "pyproject.toml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#581",
+    "pr:reppiks490/Icarus-engine#310",
+    "policy:live-execution-disabled"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#581@34fa8523d6b4596187af2127422ea57a9b0812ab",
+    "pr:reppiks490/Icarus-engine#310@89b8c60bb099862d05805b8588cd098f19abcb60"
+  ],
+  "next_action": "Qualify additional source seam tests; preserve hosted and actual native evidence separately.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
