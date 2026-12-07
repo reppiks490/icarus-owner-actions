@@ -1,0 +1,43 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261207T101221Z-hosted-repair",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-07T10:12:21Z",
+  "type": "CLAIM",
+  "phase": "hosted-ci-repair",
+  "summary": "Repair actual source-integrity ceiling and missing MCP event on isolated PRs #581 and #310; retain prior claims and live execution disabled.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/runtime.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261207T101221Z_convergence_watch_strict_boundaries.json"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#581",
+    "pr:reppiks490/Icarus-engine#310"
+  ],
+  "evidence": [
+    "github-run:47797313967",
+    "github-run:47797101210"
+  ],
+  "next_action": "Correct new silent handlers without weakening ceiling and add truthful provenance event.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
