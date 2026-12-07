@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "actor": "ChatGPT",
+  "model_family": "openai",
+  "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
+  "home_repo": "reppiks490/icarus-context-ledger",
+  "branch": "audit/convergence-20261207-0743",
+  "pr": null,
+  "started_at_utc": "2026-12-07T07:43:02Z",
+  "stale_after_minutes": 120,
+  "capabilities": [
+    "github",
+    "offline-tests"
+  ],
+  "initial_dependencies": [
+    "policy:live-execution-disabled",
+    "constraint:no-additional-spend"
+  ]
+}
