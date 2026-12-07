@@ -2889,53 +2889,43 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        ".github/workflows/live-engine-federation-gate.yml",
-        "icarus_engine/federation_acceptance.py",
-        "tests_engine/test_federation_acceptance.py"
+        "icarus_mobile_gateway/push.py",
+        "icarus_mobile_gateway/server.py"
       ],
       "declared_targets": [
         {
-          "path": ".github/workflows/live-engine-federation-gate.yml",
+          "path": "icarus_mobile_gateway/push.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/federation_acceptance.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_federation_acceptance.py",
+          "path": "icarus_mobile_gateway/server.py",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
         "github:reppiks490/Icarus@efc30f7ee4972295f4323ad326b0e5d5351167f6",
-        "branch:pepe/federation-573-efc30f7"
+        "branch:pepe/expo-565-efc30f7"
       ],
       "goal": "Publish independently checked, narrowly scoped Icarus maintenance candidates through standard PR and CI.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-07T02:16:07Z",
-      "latest_summary": "Icarus PR #575 is open on the exact verified source; wait for hosted checks and review. PR #574 remains unmerged.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-07T03:12:04Z",
+      "latest_summary": "Publish independently verified issue #565 fix only: report accepted push tickets and count rejected batches accurately.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "hosted-checks-and-review",
+      "phase": "publish-mobile-delivery-accounting",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        ".github/workflows/live-engine-federation-gate.yml",
-        "icarus_engine/federation_acceptance.py",
-        "tests_engine/test_federation_acceptance.py"
+        "icarus_mobile_gateway/push.py",
+        "icarus_mobile_gateway/server.py"
       ],
       "reserved_targets": [
         {
-          "path": ".github/workflows/live-engine-federation-gate.yml",
+          "path": "icarus_mobile_gateway/push.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/federation_acceptance.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_federation_acceptance.py",
+          "path": "icarus_mobile_gateway/server.py",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -2951,7 +2941,7 @@
     "stale": 49,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-07T02:50:41.330607Z",
+  "generated_at_utc": "2026-12-07T03:12:15.098986Z",
   "owner_status": {
     "claude": {
       "active": false,
