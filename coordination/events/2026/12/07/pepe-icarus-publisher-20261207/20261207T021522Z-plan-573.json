@@ -1,0 +1,36 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261207T021522Z-plan-573",
+  "session_id": "pepe-icarus-publisher-20261207",
+  "at_utc": "2026-12-07T02:15:22Z",
+  "type": "PLAN",
+  "phase": "publish-federation-candidate-fix",
+  "summary": "Open a separate PR for Icarus #573. Remove the protected-main self-push while preserving explicit canonical acceptance checks; no rules or runtime changes.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/live-engine-federation-gate.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/federation_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_acceptance.py"
+    }
+  ],
+  "dependencies": [
+    "github:reppiks490/Icarus@efc30f7ee4972295f4323ad326b0e5d5351167f6",
+    "branch:pepe/federation-573-efc30f7"
+  ],
+  "evidence": [
+    "Exact-base local replay: six controls; candidate artifact is not canonical acceptance."
+  ],
+  "next_action": "Publish the one verified patch to a dedicated branch, then wait for hosted review.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
