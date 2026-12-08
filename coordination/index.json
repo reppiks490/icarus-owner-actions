@@ -584,15 +584,19 @@
       "coordination_mode": "independent",
       "declared_paths": [
         "icarus_engine/blackbox.py",
-        "icarus_engine/blackbox-release.json",
-        "icarus_engine/blackbox-rios-audit.json",
         "icarus_engine/blackbox.html",
         "icarus_engine/blackbox-ui.js",
+        "icarus_engine/blackbox_science.py",
+        "icarus_engine/blackbox-science-release.json",
+        "tests_engine/test_blackbox_science.py",
+        "tests_engine/test_blackbox_http.py",
+        "docs/icarus/BLACKBOX_OMEGA.md",
+        "docs/icarus/BLACKBOX_SCIENCE_PLAN.md",
+        "icarus_engine/blackbox-release.json",
+        "icarus_engine/blackbox-rios-audit.json",
         "icarus_engine/server.py",
         "icarus_engine/dashboard.html",
-        "tests_engine/test_blackbox.py",
-        "tests_engine/test_blackbox_http.py",
-        "docs/icarus/BLACKBOX_OMEGA.md"
+        "tests_engine/test_blackbox.py"
       ],
       "declared_targets": [
         {
@@ -600,19 +604,43 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/blackbox-release.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox-rios-audit.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
           "path": "icarus_engine/blackbox.html",
           "repo": "reppiks490/Icarus"
         },
         {
           "path": "icarus_engine/blackbox-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox_science.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-science-release.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_blackbox_science.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_blackbox_http.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/BLACKBOX_OMEGA.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/BLACKBOX_SCIENCE_PLAN.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-release.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-rios-audit.json",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -626,41 +654,37 @@
         {
           "path": "tests_engine/test_blackbox.py",
           "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_blackbox_http.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/BLACKBOX_OMEGA.md",
-          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#583",
-        "policy:full-restart-held",
-        "policy:live-execution-disabled"
+        "commit:54820ab956aeb0f4c817c52cf153d6abe4045559",
+        "policy:full-restart-held"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-08T01:26:00Z",
-      "latest_summary": "Implemented two bounded mathematical primitives, compiler, transfer evaluator, negative-results registry projection, review-only RIOS proposal, actual R5 offline audit and owner-only GET dashboard. Public PR #583 54820ab9 pushed, 16 focused tests passed; actual R5 replay three tests passed; 775 integrity files conformant. Private combined dashboard 66223c32 preserved StarNet and passed exact read guard and real guarded desktop/mobile browser smoke with disarmed MFFU. Hosted source integrity, configuration and intelligence contract passed; remaining hosted gates pending, runtime unchanged.",
-      "latest_type": "HANDOFF",
+      "last_event_at_utc": "2026-12-08T01:27:00Z",
+      "latest_summary": "Extend exact PR583 candidate using Phase XXII anchor/adverse-path findings and existing APEX contracts/ancestry; bounded synthetic evidence/independence/path controls, separate immutable receipt and dashboard projection. Preserve prior RIOS audit identity and private StarNet. No restart, paid data or live authority.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "blackbox-rios-dashboard-qualification",
+      "phase": "blackbox-science-transfer",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
         "icarus_engine/blackbox.py",
-        "icarus_engine/blackbox-release.json",
-        "icarus_engine/blackbox-rios-audit.json",
         "icarus_engine/blackbox.html",
         "icarus_engine/blackbox-ui.js",
+        "icarus_engine/blackbox_science.py",
+        "icarus_engine/blackbox-science-release.json",
+        "tests_engine/test_blackbox_science.py",
+        "tests_engine/test_blackbox_http.py",
+        "docs/icarus/BLACKBOX_OMEGA.md",
+        "docs/icarus/BLACKBOX_SCIENCE_PLAN.md",
+        "icarus_engine/blackbox-release.json",
+        "icarus_engine/blackbox-rios-audit.json",
         "icarus_engine/server.py",
         "icarus_engine/dashboard.html",
-        "tests_engine/test_blackbox.py",
-        "tests_engine/test_blackbox_http.py",
-        "docs/icarus/BLACKBOX_OMEGA.md"
+        "tests_engine/test_blackbox.py"
       ],
       "reserved_targets": [
         {
@@ -668,19 +692,43 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/blackbox-release.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox-rios-audit.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
           "path": "icarus_engine/blackbox.html",
           "repo": "reppiks490/Icarus"
         },
         {
           "path": "icarus_engine/blackbox-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox_science.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-science-release.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_blackbox_science.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_blackbox_http.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/BLACKBOX_OMEGA.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/BLACKBOX_SCIENCE_PLAN.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-release.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-rios-audit.json",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -693,14 +741,6 @@
         },
         {
           "path": "tests_engine/test_blackbox.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_blackbox_http.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/BLACKBOX_OMEGA.md",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -3060,7 +3100,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-08T01:26:10.507473Z",
+  "generated_at_utc": "2026-12-08T01:27:25.237338Z",
   "owner_status": {
     "claude": {
       "active": false,
