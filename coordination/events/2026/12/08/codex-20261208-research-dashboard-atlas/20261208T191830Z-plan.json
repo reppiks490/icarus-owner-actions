@@ -1,0 +1,68 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T191830Z-plan",
+  "session_id": "codex-20261208-research-dashboard-atlas",
+  "at_utc": "2026-12-08T19:18:30.297Z",
+  "type": "PLAN",
+  "phase": "implement-dashboard",
+  "summary": "Stack a read-only evidence explorer and visual redesign on Horizon #584. Add an aggregate-only Phase XXII producer on an isolated Oracle branch and consume an exact pinned example. Keep frozen windows and all existing execution settings intact.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-oracle-blackbox"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-atlas.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-atlas.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/oracle-phase22-summary.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/oracle_benchmark_receipt.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox_atlas.py"
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": "code/phase22_dashboard.py"
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": "code/test_phase22_dashboard.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#584",
+    "pr:reppiks490/Icarus#583"
+  ],
+  "evidence": [
+    "402544ac403820012770e961d872f6a6f04dc43b",
+    "fd54ab064ee8358714ec5b610b0bbe610aa2cf29"
+  ],
+  "coordination_mode": "independent"
+}

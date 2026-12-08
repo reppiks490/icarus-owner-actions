@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261208-research-dashboard-atlas",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Build a research dashboard joining Blackbox cases with Horizon families, RIOS provenance and frozen Oracle benchmark coverage.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/research-dashboard-atlas",
+  "started_at_utc": "2026-12-08T19:18:30.297Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "testing",
+    "dashboard"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#584",
+    "pr:reppiks490/Icarus#583"
+  ]
+}
