@@ -583,94 +583,115 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "icarus_engine/world-cinema.js",
-        "tests_engine/test_workspace_dashboard_browser.py",
-        "tests_engine/browser_depth.cjs",
-        "tests_engine/test_mffu_order_lifecycle.py",
-        "icarus_engine/propfirm-status-ui.js",
-        "icarus_engine/connections-ui.js",
-        "tests_engine/test_connections_layout_browser.py"
+        "icarus_engine/blackbox.py",
+        "icarus_engine/blackbox-release.json",
+        "icarus_engine/blackbox.html",
+        "icarus_engine/blackbox-ui.js",
+        "icarus_engine/server.py",
+        "icarus_engine/dashboard.html",
+        "tests_engine/test_blackbox.py",
+        "tests_engine/test_blackbox_http.py",
+        "docs/icarus/BLACKBOX_OMEGA.md"
       ],
       "declared_targets": [
         {
-          "path": "icarus_engine/world-cinema.js",
+          "path": "icarus_engine/blackbox.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_workspace_dashboard_browser.py",
+          "path": "icarus_engine/blackbox-release.json",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/browser_depth.cjs",
+          "path": "icarus_engine/blackbox.html",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_mffu_order_lifecycle.py",
+          "path": "icarus_engine/blackbox-ui.js",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/propfirm-status-ui.js",
+          "path": "icarus_engine/server.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/connections-ui.js",
+          "path": "icarus_engine/dashboard.html",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_connections_layout_browser.py",
+          "path": "tests_engine/test_blackbox.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_blackbox_http.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/BLACKBOX_OMEGA.md",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#582",
-        "policy:full-restart-held",
-        "policy:live-execution-disabled"
+        "commit:13bb51c280d755bdd518dce73dbba64a2fd37c85",
+        "pr:reppiks490/icarus-context-ledger#7",
+        "policy:live-execution-disabled",
+        "policy:full-restart-held"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-08T00:35:00Z",
-      "latest_summary": "All five exact #582 hosted workflows passed; merged 13bb51c2. Found actual Windows supervisor and private StarNet overlay absent from main. Preserved old dashboard and integrated overlay in local-only 00227036; rollback c840e87d preserves old exact HTML. Both exact revisions pass strict existing read guard with four aggregate negative controls and actual Python 3.10 adapter import. Combined isolated Edge desktop/mobile StarNet and disarmed MFFU UI passed without errors or writes. Staged next and rollback supervisor variants pass prerequisite checks with unchanged non-pin AST. Active Main 35 and CC2 13 warm, zero observed positions/pending, but all three final observations stale; cannot certify safe cutover. Active supervisor unchanged; no full stopped-state backup or restart, no spend, no execution enablement.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-08T00:40:00Z",
+      "latest_summary": "Owner requests expanded Blackbox and RIOS dashboard integration. Build bounded offline mathematical genome and transfer evaluation with immutable published research receipts, authenticated read-only dashboard API, and isolated tests; no live research activation, paid calls, restart, or private StarNet publication.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "desktop-cutover-qualification",
+      "phase": "blackbox-discovery-observatory",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "icarus_engine/world-cinema.js",
-        "tests_engine/test_workspace_dashboard_browser.py",
-        "tests_engine/browser_depth.cjs",
-        "tests_engine/test_mffu_order_lifecycle.py",
-        "icarus_engine/propfirm-status-ui.js",
-        "icarus_engine/connections-ui.js",
-        "tests_engine/test_connections_layout_browser.py"
+        "icarus_engine/blackbox.py",
+        "icarus_engine/blackbox-release.json",
+        "icarus_engine/blackbox.html",
+        "icarus_engine/blackbox-ui.js",
+        "icarus_engine/server.py",
+        "icarus_engine/dashboard.html",
+        "tests_engine/test_blackbox.py",
+        "tests_engine/test_blackbox_http.py",
+        "docs/icarus/BLACKBOX_OMEGA.md"
       ],
       "reserved_targets": [
         {
-          "path": "icarus_engine/world-cinema.js",
+          "path": "icarus_engine/blackbox.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_workspace_dashboard_browser.py",
+          "path": "icarus_engine/blackbox-release.json",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/browser_depth.cjs",
+          "path": "icarus_engine/blackbox.html",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_mffu_order_lifecycle.py",
+          "path": "icarus_engine/blackbox-ui.js",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/propfirm-status-ui.js",
+          "path": "icarus_engine/server.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/connections-ui.js",
+          "path": "icarus_engine/dashboard.html",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_connections_layout_browser.py",
+          "path": "tests_engine/test_blackbox.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_blackbox_http.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/BLACKBOX_OMEGA.md",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -3030,7 +3051,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-08T00:36:38.492592Z",
+  "generated_at_utc": "2026-12-08T01:08:35.264101Z",
   "owner_status": {
     "claude": {
       "active": false,
