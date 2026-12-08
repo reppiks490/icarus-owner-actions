@@ -1,0 +1,80 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T062318Z-drafts-waiting",
+  "session_id": "codex-20261208-federation-evidence-2e76",
+  "at_utc": "2026-12-08T06:23:18.033363Z",
+  "type": "WAITING",
+  "phase": "draft-pr-verification",
+  "summary": "Published three draft PRs after 231 local checks. GitHub Actions and review are pending on the published work.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/verify-main-tip.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_main_tip.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ascendancy/SOURCE_VERIFICATION.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/__init__.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_prune_retention.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/README.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/heartbeat_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_watch_policy.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_coordination_prune_retention.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_federation_heartbeat_delivery.py"
+    }
+  ],
+  "dependencies": [
+    "github-run:48001700547",
+    "github-run:48001700667",
+    "github-run:48001703406",
+    "github-run:48001696882"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#585@88b347bbc36f8e2fdbebe1c246dcfff57cc8b552",
+    "pr:reppiks490/icarus-owner-actions#166@a810911eea415c6253e1f5192fb5b892264018f1",
+    "pr:reppiks490/Icarus-engine#311@320a10c3c57c867f98a3075182239d6ca9f2b585",
+    "Icarus:70 local tests, source integrity and exact-tip workflow fetch",
+    "Owner Actions:119 local tests, coordination validator and board age check",
+    "Engine:42 local federation tests and independent GitHub history sample"
+  ],
+  "next_action": "Inspect initial checks and confirm the three PR heads and test wiring. Preserve existing open issue and rollout gates.",
+  "coordination_mode": "independent"
+}
