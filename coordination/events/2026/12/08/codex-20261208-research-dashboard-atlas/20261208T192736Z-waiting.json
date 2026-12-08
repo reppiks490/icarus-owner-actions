@@ -1,0 +1,26 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T192736Z-waiting",
+  "session_id": "codex-20261208-research-dashboard-atlas",
+  "at_utc": "2026-12-08T19:27:36.020Z",
+  "type": "WAITING",
+  "phase": "verify-review-branches",
+  "summary": "Both dashboard and Oracle producer are in isolated draft pull requests. Core and browser checks passed locally. Verify the published revisions and the separate workspace regression run while the parent stack is under review.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-oracle-blackbox"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#584",
+    "pr:reppiks490/Icarus#583"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/592",
+    "https://github.com/reppiks490/icarus-oracle-blackbox/pull/7",
+    "c43ccd97dfd795b7e322d68e657631489076ac3d",
+    "cb897e02072a94ff6a847f1d84d229b33d190585",
+    "122 Icarus and 25 Oracle tests passed locally."
+  ],
+  "coordination_mode": "independent"
+}
