@@ -2,7 +2,7 @@
   "schema_version": "icarus-coordination-summary-v2",
   "session_id": "codex-20261208-bridge-security-convergence",
   "completed_at_utc": "2026-12-08T16:58:32.725Z",
-  "result": "handoff",
+  "result": "blocked",
   "summary": "Corrected and verified the bridge launcher trust policy on the composed PR. Hosted testing is active on the integrated tree. Keep the PR in draft pending complete results and any relevant review.",
   "evidence": [
     "https://github.com/reppiks490/Icarus/pull/545",
