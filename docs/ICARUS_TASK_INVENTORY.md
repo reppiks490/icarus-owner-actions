@@ -11,3 +11,7 @@ Open the HTML file locally to search titles, select repositories, and filter by 
 Each issue lists open PRs in the selected repositories for which GitHub returned a formal closing reference. A prose mention or an already merged fix can leave an issue with zero linked open PRs. A missing or mismatched head rollup appears as unknown. A check rollup describes CI at the observed head. Review and merge decisions remain separate.
 
 Pagination covers issues, pull requests, and closing references. A repository that fails mid-read appears under errors and is excluded from item counts. The process writes the available results and exits with status 1 when any repository is incomplete. GitHub can change during the collection interval.
+
+## Include subsystem validation
+
+Add `--hub-report /path/to/divine-providence/provenance/validation_report.json` to show the measured test counts, compile results, and cross-system contract outcomes beside repository work. The report records the source file's SHA-256 and its own generation time. The optional input is local and the dashboard works offline. The scope comes from the hub's declaration and must agree with the listed systems. Older reports display unspecified scope. Scoped runs retain their omissions. A check marked failed stays visible in the table.

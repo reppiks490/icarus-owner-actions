@@ -64,3 +64,24 @@ class TaskInventoryTests(unittest.TestCase):
     def test_cursor_loop_fails_instead_of_repeating_or_truncating(self):
         with self.assertRaisesRegex(ValueError, "did not advance"):
             list(tasks.pages(page([], "stuck"), lambda cursor: page([], "stuck")))
+
+    def test_hub_report_preserves_scope_and_hash(self):
+        import hashlib
+        report = {"generated_at": "2026-12-08T06:30:00Z", "scope": {"full_build": False,
+                  "requested": ["aion"], "omitted": ["nexus"]},
+                  "systems": {"aion": {"passed": True, "counts": {"passed": 3}}},
+                  "compile": {"aion": {"ok": False}}, "connections": {"connections": {}}}
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "evidence.json"
+            path.write_text(json.dumps(report))
+            evidence = tasks.hub_evidence(path)
+            self.assertEqual(evidence["sha256"], hashlib.sha256(path.read_bytes()).hexdigest())
+            self.assertEqual(evidence["scope"], "Partial")
+            self.assertIn("Failed", tasks.hub_section(evidence))
+            report["scope"]["full_build"] = True
+            path.write_text(json.dumps(report))
+            with self.assertRaisesRegex(ValueError, "scope disagrees"):
+                tasks.hub_evidence(path)
+            del report["scope"]
+            path.write_text(json.dumps(report))
+            self.assertEqual(tasks.hub_evidence(path)["scope"], "Unspecified")

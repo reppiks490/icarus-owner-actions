@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -125,6 +126,69 @@ def link(url, label):
     return f'<a href="{escape(url, quote=True)}">{escape(label)}</a>'
 
 
+def hub_evidence(path):
+    """Project only measured fields from the optional native validation report."""
+    raw = path.read_bytes()
+    data = json.loads(raw)
+    systems, compiled = data["systems"], data["compile"]
+    if not isinstance(systems, dict) or not systems or not isinstance(compiled, dict) or systems.keys() != compiled.keys():
+        raise ValueError("validation suite and compile entries must cover the same systems")
+    scope = data.get("scope")
+    label, omitted = "Unspecified", []
+    if scope is not None:
+        requested, omitted = scope["requested"], scope["omitted"]
+        if (not isinstance(requested, list) or not isinstance(omitted, list)
+                or not all(isinstance(name, str) for name in requested + omitted)
+                or sorted(requested) != sorted(systems) or set(requested).intersection(omitted)
+                or len(set(omitted)) != len(omitted) or scope["full_build"] is not (not omitted)):
+            raise ValueError("validation scope disagrees with the reported systems")
+        label = "Partial" if omitted else "Full"
+
+    def boolean(value):
+        if type(value) is not bool:
+            raise ValueError("validation outcome must be a boolean")
+        return value
+
+    suites = {}
+    for name, row in systems.items():
+        count = row["counts"].get("passed", 0)
+        if type(count) is not int or count < 0:
+            raise ValueError("invalid passed test count")
+        suites[name] = {"passedTests": count, "suitePassed": boolean(row["passed"]),
+                        "compilePassed": boolean(compiled[name]["ok"])}
+    contracts = {}
+    for name, row in data["connections"]["connections"].items():
+        if not isinstance(row["contract"], str):
+            raise ValueError("invalid connection description")
+        contracts[name] = {"contract": row["contract"], "passed": boolean(row["ok"])}
+    if not isinstance(data["generated_at"], str) or not data["generated_at"].strip():
+        raise ValueError("missing validation timestamp")
+    return {"sha256": hashlib.sha256(raw).hexdigest(), "generatedAt": data["generated_at"],
+            "scope": label, "omitted": omitted, "systems": suites, "connections": contracts}
+
+
+def hub_section(evidence):
+    if not evidence:
+        return ""
+    def outcome(value):
+        return "Passed" if value else "Failed"
+
+    suites = evidence["systems"]
+    rows = "".join(f'<tr><td>{escape(name)}</td><td>{r["passedTests"]}</td>'
+                   f'<td>{outcome(r["suitePassed"])}</td><td>{outcome(r["compilePassed"])}</td></tr>'
+                   for name, r in sorted(suites.items()))
+    contracts = "".join(f'<li><b>{escape(name)}</b> — {outcome(row["passed"])}. {escape(row["contract"])}</li>'
+                        for name, row in sorted(evidence["connections"].items()))
+    omitted = ", ".join(evidence["omitted"])
+    missing = f"<p>Omitted systems: {escape(omitted)}</p>" if omitted else ""
+    return (f'<details><summary>System validation · {escape(evidence["scope"])} scope · '
+            f'{sum(r["passedTests"] for r in suites.values()):,} tests passed</summary>'
+            f'<p>Native hub report generated {escape(evidence["generatedAt"])}. '
+            f'SHA-256 <code>{evidence["sha256"]}</code>.</p>{missing}'
+            '<table><thead><tr><th>Subsystem</th><th>Tests passed</th><th>Suite</th><th>Compile</th></tr>'
+            f'</thead><tbody>{rows}</tbody></table><h3>Cross-system contracts</h3><ul>{contracts}</ul></details>')
+
+
 def html_report(report):
     rows = [(repo, row) for repo, items in report["repositories"].items() for row in items]
     repos = sorted({*report["repositories"], *report["errors"]})
@@ -153,15 +217,16 @@ h1{{font:clamp(36px,6vw,62px)/1.1 Georgia,serif;margin:22px 0 10px}}p{{margin:4p
 .cards,nav{{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}}.cards div{{flex:1;min-width:130px;background:#e5ece7;padding:14px 20px}}
 strong{{display:block;font:32px Georgia,serif}}label{{display:grid;gap:3px;font-size:13px}}input,select{{border:1px solid #899e94;border-radius:4px;padding:9px;background:white;color:inherit;max-width:100%}}
 section{{overflow:auto}}table{{width:100%;border-collapse:collapse;text-align:left;font-size:15px}}th,td{{padding:12px 8px;border-bottom:1px solid #c8d3cb;vertical-align:top}}th{{color:#315d4c}}a{{color:#0d5947}}small{{display:block;color:#52625a}}aside{{background:#fff1cf;padding:12px}} #count{{font-variant-numeric:tabular-nums}}
+details{{margin:24px 0;padding:12px;background:#fff}}summary{{cursor:pointer;font-weight:600}}code{{overflow-wrap:anywhere}}
 </style><main><header><h1>Icarus task inventory</h1><p>Observed through {escape(report['finishedAt'])}. Links open the source on GitHub.</p></header>
 <div class="cards"><div><strong>{len(report['repositories'])}/{len(repos)}</strong>Repositories read</div><div><strong>{issue_count}</strong>Open issues</div><div><strong>{len(rows)-issue_count}</strong>Open PRs</div><div><strong>{failed_count}</strong>PRs with failing checks</div></div>
-{coverage}<nav aria-label="Filter tasks"><label>Search<input id="q" type="search"></label><label>Repository<select id="repo"><option value="">All repositories</option>{options(repos)}</select></label>
+{coverage}{hub_section(report.get("hubEvidence"))}<nav aria-label="Filter tasks"><label>Search<input id="q" type="search"></label><label>Repository<select id="repo"><option value="">All repositories</option>{options(repos)}</select></label>
 <label>Type<select id="kind"><option value="">All types</option><option>Issue</option><option>PR</option></select></label><label>Status<select id="state"><option value="">All statuses</option>{options(set(status(r) for _,r in rows))}</select></label></nav>
-<p id="count" aria-live="polite">{len(rows)} results</p><section><table><thead><tr><th>Repository</th><th>Task and related work</th><th>Status</th><th>Updated (UTC)</th></tr></thead><tbody>{''.join(body)}</tbody></table></section>
+<p id="count" aria-live="polite">{len(rows)} results</p><section id="tasks"><table><thead><tr><th>Repository</th><th>Task and related work</th><th>Status</th><th>Updated (UTC)</th></tr></thead><tbody>{''.join(body)}</tbody></table></section>
 <p>Issue links come from GitHub closing references on open PRs in the selected repositories. PR checks describe the observed head commit. A passing check does not establish merge approval.</p></main>
 <script>
 const get=id=>document.getElementById(id);
-function filter(){{let count=0;const query=get('q').value.trim().toLowerCase();for(const r of document.querySelectorAll('tbody tr')){{r.hidden=!(['repo','kind','state'].every(k=>!get(k).value||get(k).value===r.dataset[k])&&r.textContent.toLowerCase().includes(query));if(!r.hidden)count++;}}get('count').textContent=count+' results';}}
+function filter(){{let count=0;const query=get('q').value.trim().toLowerCase();for(const r of document.querySelectorAll('#tasks tbody tr')){{r.hidden=!(['repo','kind','state'].every(k=>!get(k).value||get(k).value===r.dataset[k])&&r.textContent.toLowerCase().includes(query));if(!r.hidden)count++;}}get('count').textContent=count+' results';}}
 document.querySelector('nav').addEventListener('input',filter);
 </script></html>"""
 
@@ -182,13 +247,22 @@ def main(argv=None):
     parser.add_argument("--repo", action="append", help="OWNER/REPO (repeat to replace the default list)")
     parser.add_argument("--json", type=Path, help="write JSON here (default: stdout)")
     parser.add_argument("--html", type=Path, help="also write a searchable offline HTML report")
+    parser.add_argument("--hub-report", type=Path, help="attach local system-hub validation evidence")
     args = parser.parse_args(argv)
     repos = list(dict.fromkeys(args.repo or REPOSITORIES))
     if any(not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", r) for r in repos):
         parser.error("expected OWNER/REPO")
     if args.html and args.json and args.html.resolve() == args.json.resolve():
         parser.error("HTML and JSON need separate output paths")
+    if args.hub_report and args.hub_report.resolve() in {p.resolve() for p in (args.html, args.json) if p}:
+        parser.error("output paths must differ from the hub report")
+    try:
+        evidence = hub_evidence(args.hub_report) if args.hub_report else None
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
+        parser.error(f"cannot read hub validation evidence: {exc}")
     report = snapshot(repos)
+    if evidence:
+        report["hubEvidence"] = evidence
     data = json.dumps(report, indent=2, ensure_ascii=False) + "\n"
     if args.json:
         save(args.json, data)
