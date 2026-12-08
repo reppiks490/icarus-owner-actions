@@ -1,15 +1,4 @@
-"""Retention must not turn a finished session into reclaimable work.
-
-`prune_terminal_events` removes the event files of a summarized terminal session.
-The summary is kept deliberately: it is the durable record that the session
-ended. `compile_state` then built the row from the session record alone, so a
-pruned session reported `active` and, because `started_at_utc` was the only
-surviving timestamp, `stale`/`reclaimable` — the board offering finished work for
-reclaim while the summary on disk said the session completed.
-
-The wrong part was the status computation, not the retention: retention keeps the
-terminal record, and the projection now reads it.
-"""
+"""Retention must preserve the board's terminal result and its evidence."""
 from __future__ import annotations
 
 import json
@@ -31,7 +20,7 @@ def _stamp(value: datetime) -> str:
     return value.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
 
 
-def _tree(result: str) -> Path:
+def _tree(result: str, event_type: str = "COMPLETE", summary_at: datetime = _FINISHED) -> Path:
     root = Path(tempfile.mkdtemp(prefix="retention-"))
     sessions = root / "coordination" / "sessions"
     sessions.mkdir(parents=True)
@@ -48,7 +37,7 @@ def _tree(result: str) -> Path:
             "repos": [_REPO], "paths": ["coordination_fabric/__init__.py"],
             "dependencies": [], "evidence": [], "phase": "done"}
     for event_id, kind, at in (("20261101T000000Z-start", "START", _STARTED),
-                               ("20261101T010000Z-complete", "COMPLETE", _FINISHED)):
+                               ("20261101T010000Z-complete", event_type, _FINISHED)):
         record = dict(base)
         record.update({"event_id": event_id, "type": kind, "at_utc": _stamp(at),
                        "summary": kind.lower()})
@@ -57,7 +46,7 @@ def _tree(result: str) -> Path:
     summaries.mkdir(parents=True)
     (summaries / f"{_SID}.json").write_text(json.dumps({
         "schema_version": "icarus-coordination-summary-v2", "session_id": _SID,
-        "completed_at_utc": _stamp(_FINISHED), "result": result,
+        "completed_at_utc": _stamp(summary_at), "result": result,
         "summary": "the session finished", "evidence": ["done"],
     }) + "\n", encoding="utf-8")
     return root
@@ -70,7 +59,7 @@ def _rel(name: str) -> str:
 
 class RetentionTests(unittest.TestCase):
     def _pruned(self, result: str) -> dict:
-        root = _tree(result)
+        root = _tree(result, event_type=result.upper())
         removed = prune_terminal_events(root, now=_NOW, days=14)
         self.assertEqual(len(removed), 2, "both event files are past retention")
         self.assertTrue((root / "coordination" / "summaries" / f"{_SID}.json").exists(),
@@ -92,10 +81,27 @@ class RetentionTests(unittest.TestCase):
         self.assertEqual(row["status"], "cancelled")
         self.assertFalse(row["reclaimable"])
 
-    def test_a_blocked_summary_does_not_claim_the_session_finished(self):
-        state = self._pruned("blocked")
+    def test_disagreeing_summary_cannot_remove_the_terminal_event(self):
+        for result, event_type in (("blocked", "COMPLETE"), ("cancelled", "COMPLETE"),
+                                   ("complete", "CANCELLED")):
+            with self.subTest(result=result, event_type=event_type):
+                root = _tree(result, event_type)
+                before = compile_state(root, now=_NOW)
+                self.assertEqual(prune_terminal_events(root, now=_NOW, days=14), [])
+                self.assertTrue((root / _rel("20261101T010000Z-complete.json")).exists())
+                self.assertEqual(compile_state(root, now=_NOW), before)
+
+    def test_an_older_summary_cannot_replace_a_newer_terminal_event(self):
+        root = _tree("complete", summary_at=_FINISHED - timedelta(seconds=1))
+        self.assertEqual(prune_terminal_events(root, now=_NOW, days=14), [])
+        self.assertTrue((root / _rel("20261101T010000Z-complete.json")).exists())
+
+    def test_blocked_sessions_remain_visible(self):
+        root = _tree("blocked", event_type="BLOCKED")
+        self.assertEqual(prune_terminal_events(root, now=_NOW, days=14), [])
+        state = compile_state(root, now=_NOW)
         self.assertEqual(state["terminal_sessions"], [])
-        self.assertEqual(len(state["active_sessions"]), 1)
+        self.assertEqual(state["active_sessions"][0]["latest_type"], "BLOCKED")
 
     def test_the_terminal_state_survives_only_because_the_summary_does(self):
         root = _tree("complete")

@@ -27,7 +27,7 @@ A chat waiting on CI should say so explicitly, for example: `waiting on Icarus-e
 - Publish `COMPLETE` only with concrete evidence: PR/head, test run, runtime receipt, artifact, or exact external blocker.
 - Publish `RELEASE` when abandoning reserved paths without completing the whole session.
 - Publish `CANCELLED` only when the workstream itself is intentionally abandoned.
-- Write `coordination/summaries/<session_id>.json` before old terminal events are eligible for pruning.
+- Write `coordination/summaries/<session_id>.json` before old terminal events are eligible for pruning. The summary must match the latest terminal event's result and be dated at or after that event. Retention preserves event history when the two records disagree.
 
 ## Record model
 
