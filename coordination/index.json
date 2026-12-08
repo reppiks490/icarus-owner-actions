@@ -2490,52 +2490,36 @@
       "model_family": "openai",
       "phase": "merge-and-verify",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "coordination_fabric/tasks.py",
-        "tests/test_coordination_task_inventory.py",
-        "docs/ICARUS_TASK_INVENTORY.md",
-        ".github/workflows/icarus-task-inventory.yml",
-        "docs/ICARUS_OBSERVATORY.md",
-        "cl_lab/watch.py",
-        "tests_cl/test_watch.py",
-        "tests/test_federation_monitor_run_selection.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "coordination_fabric/tasks.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "tests/test_coordination_task_inventory.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "docs/ICARUS_TASK_INVENTORY.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": ".github/workflows/icarus-task-inventory.yml",
-          "repo": "reppiks490/divine-providence"
-        },
-        {
-          "path": "docs/ICARUS_OBSERVATORY.md",
-          "repo": "reppiks490/divine-providence"
-        },
-        {
-          "path": "cl_lab/watch.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests_cl/test_watch.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_federation_monitor_run_selection.py",
-          "repo": "reppiks490/Icarus-engine"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261208-dashboard-federation-health",
+      "stale": true,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/Icarus#580",
+        "pr:reppiks490/Icarus#576"
+      ],
+      "goal": "Review and merge the exact-head mobile gateway fixes for the observed Unicode pairing and Expo push-ticket defects.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-08T16:25:52.002Z",
+      "latest_summary": "Review and merge the exact-head mobile gateway fixes for the observed Unicode pairing and Expo push-ticket defects.",
+      "latest_type": "REGISTERED",
+      "model_family": "openai",
+      "phase": "registered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261208-mobile-gateway-review",
       "stale": false,
       "status": "active"
     },
@@ -3101,12 +3085,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 52,
+    "active": 53,
     "collisions": 0,
-    "stale": 51,
+    "stale": 52,
     "terminal": 39
   },
-  "generated_at_utc": "2026-12-08T13:37:17.048649Z",
+  "generated_at_utc": "2026-12-08T16:26:09.570635Z",
   "owner_status": {
     "claude": {
       "active": false,
