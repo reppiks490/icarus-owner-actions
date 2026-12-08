@@ -92,10 +92,16 @@ class WorkflowTestCoverageTests(unittest.TestCase):
         )
         self.assertEqual(
             set(_paths(text, "push") or []),
-            {"mission/**", "tests/test_mission_compiler.py",
+            {"mission/**", "tests/test_mission_*.py",
              ".github/workflows/mission-register.yml"},
             "mission-register's push path filter drifted",
         )
+
+    def test_mission_job_runs_the_certificate_suite_on_both_events(self):
+        workflow = _workflows()["mission-register.yml"]
+        for event in ("push", "pull_request"):
+            self.assertIn("tests/test_mission_*.py", _paths(workflow, event))
+        self.assertIn("unittest discover -s tests -p 'test_mission_*.py'", workflow)
 
     def test_gates_are_present_and_cannot_be_neutralised(self):
         # #157: the publication verify step passed with `|| true` appended.
