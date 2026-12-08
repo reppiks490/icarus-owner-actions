@@ -638,16 +638,16 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#583",
-        "pr:reppiks490/icarus-context-ledger#7",
-        "policy:full-restart-held"
+        "policy:full-restart-held",
+        "policy:live-execution-disabled"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-08T01:21:13Z",
-      "latest_summary": "Extend existing Blackbox observatory with a genuine isolated R5 retrospective audit receipt. Exact published Blackbox bytes reconstructed and matched Git blob/SHA256; exact 30-file R5 manifest matched; three replay tests passed. Preserve earlier claims; add packaged audit and reproduction script. No runtime activation or private source publication.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-08T01:26:00Z",
+      "latest_summary": "Implemented two bounded mathematical primitives, compiler, transfer evaluator, negative-results registry projection, review-only RIOS proposal, actual R5 offline audit and owner-only GET dashboard. Public PR #583 54820ab9 pushed, 16 focused tests passed; actual R5 replay three tests passed; 775 integrity files conformant. Private combined dashboard 66223c32 preserved StarNet and passed exact read guard and real guarded desktop/mobile browser smoke with disarmed MFFU. Hosted source integrity, configuration and intelligence contract passed; remaining hosted gates pending, runtime unchanged.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "blackbox-rios-receipt-integration",
+      "phase": "blackbox-rios-dashboard-qualification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -3060,7 +3060,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-08T01:22:05.753107Z",
+  "generated_at_utc": "2026-12-08T01:25:59.091768Z",
   "owner_status": {
     "claude": {
       "active": false,
