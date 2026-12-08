@@ -11,12 +11,15 @@ def _stamp(minutes):
 
 
 def _verify(published, compiled, **kw):
-    orig = publish.read_published_board
-    publish.read_published_board = lambda root, ref: {"generated_at_utc": published}
+    # These tests are about the clock; the content comparison is covered in
+    # test_publish, so both readers return one board.
+    board = {"generated_at_utc": published}
+    originals = publish.read_published_board, publish.read_compiled_board
+    publish.read_published_board = publish.read_compiled_board = lambda *_: board
     try:
         return publish.verify_published(".", publish.board_stamp(compiled), now=NOW, **kw)
     finally:
-        publish.read_published_board = orig
+        publish.read_published_board, publish.read_compiled_board = originals
 
 
 class PublishedBoardAgeTests(unittest.TestCase):

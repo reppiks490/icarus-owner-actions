@@ -86,6 +86,23 @@ class CertificateCanSayYesTests(unittest.TestCase):
         self.assertEqual(cert["uncertified_count"], 0)
         self.assertEqual(cert["uncertified_requirement_ids"], [])
 
+    def test_declared_package_without_requirements_blocks_certification(self):
+        # RED before the fix: `done` marked this package uncertified, but only
+        # requirement rows fed `entire_system_certified`, so a DISCOVERED
+        # placeholder package was invisible and the system reported certified.
+        record = _fully_evidenced_record()
+        record["work_packages"] = [
+            {"id": "WP-1", "state": "VERIFIED", "dependencies": []},
+            {"id": "WP-EMPTY", "state": "DISCOVERED", "dependencies": []},
+        ]
+        cert = certificate(record)
+        self.assertFalse(
+            cert["entire_system_certified"],
+            f"WP-EMPTY is DISCOVERED but the certificate says the system is "
+            f"certified: {cert}",
+        )
+        self.assertEqual(cert["uncertified_package_ids"], ["WP-EMPTY"])
+
     def test_one_unverified_requirement_blocks_certification(self):
         record = _fully_evidenced_record()
         broken = record["requirements"][7]

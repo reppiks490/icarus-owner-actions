@@ -209,6 +209,21 @@ def check_state(
             f"index.json counts {committed_counts!r} disagree with a fresh "
             f"compile {expected['counts']!r}"
         )
+    # Counts alone do not pin the rows: a row's phase, latest note or reserved
+    # targets could be rewritten while counts stayed put, and the index's own
+    # collision list was never compared at all (only collisions.json was).
+    if index.get("collisions") != expected["collisions"]:
+        problems.append(
+            "index.json collisions disagree with a fresh compile of the records "
+            f"as of {_stamp_text(generated)}; the list was edited"
+        )
+    committed_rows = {key: index.get(key) for key in _SESSION_KEYS}
+    expected_rows = {key: expected[key] for key in _SESSION_KEYS}
+    if committed_rows != expected_rows:
+        problems.append(
+            "index.json session rows disagree with a fresh compile of the records "
+            f"as of {_stamp_text(generated)}; a row was edited"
+        )
     expected_active = render_active(expected)
     if active_text != expected_active:
         problems.append(

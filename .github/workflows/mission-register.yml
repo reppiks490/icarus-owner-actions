@@ -3,7 +3,13 @@ on:
   pull_request:
     paths:
       - 'mission/**'
-      - 'tests/test_mission_compiler.py'
+      - 'tests/test_mission_*.py'
+      - '.github/workflows/mission-register.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'mission/**'
+      - 'tests/test_mission_*.py'
       - '.github/workflows/mission-register.yml'
 permissions:
   contents: read
@@ -20,6 +26,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - run: python -m unittest discover -s tests -p 'test_mission_compiler.py' -v
+      - run: python -m unittest discover -s tests -p 'test_mission_*.py' -v
       - run: python -m mission.compiler validate mission/register.json
       - run: python -m mission.compiler certificate mission/register.json
