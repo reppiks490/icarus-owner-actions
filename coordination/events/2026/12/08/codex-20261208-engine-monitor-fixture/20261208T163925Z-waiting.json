@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T163925Z-waiting",
+  "session_id": "codex-20261208-engine-monitor-fixture",
+  "at_utc": "2026-12-08T16:39:25.402Z",
+  "type": "WAITING",
+  "phase": "verify-hosted-matrix",
+  "summary": "The repaired PR head is on GitHub. Python 3.11, 3.12, 3.13 and CLI and zero-dependency checks passed. Awaiting final MCP check.",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#314"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48108179690",
+    "09edc8c9caa3c5d1c497b319e9d257f6b160ed45"
+  ],
+  "coordination_mode": "independent"
+}
