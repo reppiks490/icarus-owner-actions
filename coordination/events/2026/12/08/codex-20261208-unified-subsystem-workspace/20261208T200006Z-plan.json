@@ -1,0 +1,61 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T200006Z-plan",
+  "session_id": "codex-20261208-unified-subsystem-workspace",
+  "at_utc": "2026-12-08T20:00:06.008Z",
+  "type": "PLAN",
+  "phase": "compose-subsystems",
+  "summary": "Unify the complete Adaptive Brain subsystem registry, actual observations, explicitly comparable intelligence contributions and Blackbox research evidence in one operational research workspace.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/unified_system.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/brain.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/unified-system.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/unified-system.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/unified-system.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_unified_system.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/UNIFIED_SYSTEM.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#592"
+  ],
+  "evidence": [
+    "32d6f139809add625b1e46fd3bd559c2d9bdf255"
+  ],
+  "coordination_mode": "independent"
+}

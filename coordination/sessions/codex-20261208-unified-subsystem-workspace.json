@@ -1,0 +1,19 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261208-unified-subsystem-workspace",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Unify the complete Adaptive Brain subsystem registry, actual observations, explicitly comparable intelligence contributions and Blackbox research evidence in one operational research workspace.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/research-dashboard-atlas",
+  "started_at_utc": "2026-12-08T20:00:06.008Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "testing",
+    "dashboard"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#592"
+  ]
+}
