@@ -1,0 +1,15 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261208-integrate-reviewed-work",
+  "completed_at_utc": "2026-12-08T13:09:36.700235Z",
+  "result": "complete",
+  "summary": "Merged fourteen pull requests across four repositories. Shipped and ran a read-only dashboard across twelve repositories and verified the downloaded evidence. Federation acceptance and scheduled watchdog health remain open.",
+  "evidence": [
+    "Icarus merged #585, #586, #587, #588, #578 and #575. Main b14844fdb5299d8a2bb2ccb8b31cdf1f45131c1d passed canonical verification (48059596190), source integrity (48059596129), and Linux, Windows and mobile tests (48059596103). The local routing audit assigned all 346 test files exactly once.",
+    "Icarus-engine merged #311, #312 and #313. Main c6845fb3bdf95718c3b8c64c07b4017f7d4ed5e7 passed tests (48006866449) and federation checks (48006866680).",
+    "Owner Actions merged #166, #167 and #168. Main coordination workflow 48006564978 passed.",
+    "Divine Providence merged #63 and #64. Main Observatory run 48059058405 on 7190fb5e21b43dfbf18e17e8a7740441d9587c2d passed Linux collection, Windows validation and history publication. Its full Linux report records 2179 tests across 12 subsystem suites, 12 compile checks, five fixture scripts and ten cross-system contracts.",
+    "Dashboard run https://github.com/reppiks490/divine-providence/actions/runs/48066926875 succeeded on main. Artifact 16170363557 SHA-256 04225824abcf886a60c0fce0a0a372db84f28069dc07e6ab21c4af523223330f matched the downloaded bytes. All 12 repositories read, 84 issues and 117 PRs. Validated search, failing-check filter, mobile rendering, full system scope and connection rows.",
+    "Canonical federation gate 48059596166 produced a five-lane verified receipt and reviewable candidate but failed exact peer packet matching. The peer moved before publication. The scheduled watchdog remains below cadence, tracked in https://github.com/reppiks490/Icarus-engine/issues/300."
+  ]
+}
