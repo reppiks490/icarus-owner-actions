@@ -15,3 +15,5 @@ Pagination covers issues, pull requests, and closing references. A repository th
 ## Include subsystem validation
 
 Add `--hub-report /path/to/divine-providence/provenance/validation_report.json` to show the measured test counts, compile results, and cross-system contract outcomes beside repository work. The report records the source file's SHA-256 and its own generation time. The optional input is local and the dashboard works offline. The scope comes from the hub's declaration and must agree with the listed systems. Older reports display unspecified scope. Scoped runs retain their omissions. A check marked failed stays visible in the table.
+
+For a failed head, the inventory also reads the named check runs and commit statuses on that exact commit. A failed detail lookup preserves the observed rollup and displays an explicit missing-detail message. Use **View checks** to see the PR's current GitHub check details.

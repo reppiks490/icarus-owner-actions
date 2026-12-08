@@ -85,3 +85,15 @@ class TaskInventoryTests(unittest.TestCase):
             del report["scope"]
             path.write_text(json.dumps(report))
             self.assertEqual(tasks.hub_evidence(path)["scope"], "Unspecified")
+
+    def test_failed_checks_are_paginated_and_bound_to_the_observed_commit(self):
+        def read(repo, field, cursor=None, *, oid):
+            self.assertEqual((repo, field, oid), ("org/main", tasks.CHECKS, "a"*40))
+            listing = page([{"name": "tests", "conclusion": "TIMED_OUT"},
+                            {"name": "lint", "conclusion": "SUCCESS"}], "second") if cursor is None else page([
+                                {"context": "external review", "state": "ERROR"}])
+            return {"object": {"statusCheckRollup": {"contexts": listing}}}
+
+        failures = tasks.failing_contexts("org/main", "a"*40, read)
+        self.assertEqual(failures, [{"name": "tests", "state": "TIMED_OUT"},
+                                    {"name": "external review", "state": "ERROR"}])

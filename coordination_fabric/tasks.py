@@ -29,9 +29,13 @@ PULLS = f"""pullRequests(states:OPEN,first:50,after:$cursor) {{ nodes {{ {BASE}
     closingIssuesReferences(first:100) {{ {LINKS} }}
 }} {PAGE} }}"""
 MORE_LINKS = f"pullRequest(number:$number) {{ closingIssuesReferences(first:100,after:$cursor) {{ {LINKS} }} }}"
+CHECKS = f"""object(oid:$oid) {{ ... on Commit {{ statusCheckRollup {{ contexts(first:100,after:$cursor) {{
+    nodes {{ ... on CheckRun {{ name conclusion }} ... on StatusContext {{ context state }} }} {PAGE}
+}} }} }} }}"""
 
 
-def github(repo, field, cursor=None, number=None):
+
+def github(repo, field, cursor=None, number=None, *, oid=None):
     owner, name = repo.split("/")
     variables = ["-f", f"owner={owner}", "-f", f"name={name}"]
     signature = "$owner:String!,$name:String!,$cursor:String"
@@ -40,13 +44,16 @@ def github(repo, field, cursor=None, number=None):
     if number is not None:
         signature += ",$number:Int!"
         variables.extend(["-F", f"number={number}"])
+    if oid is not None:
+        signature += ",$oid:GitObjectID!"
+        variables.extend(["-f", f"oid={oid}"])
     query = f"query({signature}) {{ repository(owner:$owner,name:$name) {{ {field} }} }}"
     result = subprocess.run(["gh", "api", "graphql", "-f", "query=" + query, *variables],
                             capture_output=True, text=True, timeout=60)
     if result.returncode:
         raise ValueError(f"GitHub query failed (gh exit {result.returncode})")
     payload = json.loads(result.stdout)
-    if payload.get("errors") or not payload.get("data", {}).get("repository"):
+    if payload.get("errors") or not isinstance(payload.get("data"), dict) or not payload["data"].get("repository"):
         raise ValueError("GitHub returned incomplete repository data")
     return payload["data"]["repository"]
 
@@ -68,6 +75,19 @@ def pages(first, fetch):
         page = fetch(cursor)
 
 
+def failing_contexts(repo, sha, read):
+    def contexts(cursor=None):
+        result = read(repo, CHECKS, cursor, oid=sha)
+        return result["object"]["statusCheckRollup"]["contexts"]
+
+    failures = []
+    for item in pages(contexts(), contexts):
+        state = item.get("conclusion") or item.get("state")
+        if state in {"FAILURE", "ERROR", "TIMED_OUT", "CANCELLED", "ACTION_REQUIRED", "STARTUP_FAILURE", "STALE"}:
+            failures.append({"name": item.get("name") or item["context"], "state": state})
+    return failures
+
+
 def collect_repo(repo, read=github):
     def issues(cursor=None):
         return read(repo, ISSUES, cursor)["issues"]
@@ -84,9 +104,15 @@ def collect_repo(repo, read=github):
         commits = pr["commits"]["nodes"]
         head = commits[-1]["commit"] if commits else {}
         check = head.get("statusCheckRollup") if head.get("oid") == pr["headRefOid"] else None
-        rows.append({**{k: pr[k] for k in ("number", "url", "title", "updatedAt", "headRefOid",
+        row = {**{k: pr[k] for k in ("number", "url", "title", "updatedAt", "headRefOid",
                                             "isDraft", "reviewDecision")},
-                     "kind": "PR", "closingIssues": closing, "checks": check["state"] if check else "UNKNOWN"})
+                     "kind": "PR", "closingIssues": closing, "checks": check["state"] if check else "UNKNOWN"}
+        if row["checks"] in {"ERROR", "FAILURE"}:
+            try:
+                row["failingChecks"] = failing_contexts(repo, pr["headRefOid"], read)
+            except (OSError, subprocess.TimeoutExpired, ValueError, KeyError, TypeError) as exc:
+                row["checkDetailsError"] = str(exc)
+        rows.append(row)
     # An item can move while GitHub is paginating. Keep its newest observation.
     unique = {row["url"]: row for row in sorted(rows, key=lambda item: item["updatedAt"])}
     return list(unique.values())
@@ -203,10 +229,16 @@ def html_report(report):
         tag = "Draft PR" if row.get("isDraft") else row["kind"]
         related = row.get("closingIssues", []) if row["kind"] == "PR" else row["linkedOpenPRs"]
         refs = " ".join(link(url, url.split("/")[-3] + " #" + url.split("/")[-1]) for url in related)
+        failure_names = ", ".join(escape(f["name"]) for f in row.get("failingChecks", []))
+        if row.get("checkDetailsError"):
+            failure_names = "Check details unavailable"
+        detail = ""
+        if row["kind"] == "PR" and re.fullmatch(r"https://github\.com/[\w.-]+/[\w.-]+/pull/[0-9]+", row["url"]):
+            detail = f'<small><a href="{escape(row["url"])}/checks">View checks</a></small>'
         body.append(f'<tr data-repo="{escape(repo)}" data-state="{state}" data-kind="{row["kind"]}">'
                     f'<td>{escape(name)}<small>{tag} #{int(row["number"])}</small></td>'
                     f'<td>{link(row["url"], row["title"])}<small>{refs}</small></td>'
-                    f'<td>{state}</td><td>{escape(row["updatedAt"][:10])}</td></tr>')
+                    f'<td>{state}<small>{failure_names}</small>{detail}</td><td>{escape(row["updatedAt"][:10])}</td></tr>')
     errors = "".join(f"<li>{escape(r)} — {escape(e)}</li>" for r, e in report["errors"].items())
     coverage = f'<aside>Incomplete repository reads<ul>{errors}</ul></aside>' if errors else ""
     return f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
