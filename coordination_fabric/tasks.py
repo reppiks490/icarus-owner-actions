@@ -215,6 +215,43 @@ def hub_section(evidence):
             f'</thead><tbody>{rows}</tbody></table><h3>Cross-system contracts</h3><ul>{contracts}</ul></details>')
 
 
+def federation_evidence(path, commit):
+    """Read the Engine monitor's recorded verdict at the supplied revision."""
+    if not re.fullmatch(r"[a-f0-9]{40}", commit):
+        raise ValueError("expected a full Engine commit SHA")
+    raw = path.read_bytes()
+    data = json.loads(raw)
+    verdict, reasons = data["verdict"], data["reasons"]
+    if data["lane"] != "CL" or data["execution_authorized"] is not False:
+        raise ValueError("expected a research-only Engine health report")
+    if verdict not in ("GREEN", "RED", "UNKNOWN"):
+        raise ValueError("unknown federation verdict")
+    if (not isinstance(reasons, list) or not all(isinstance(r, str) and r.strip() for r in reasons)
+            or (verdict == "GREEN") != (not reasons)):
+        raise ValueError("federation verdict and reasons disagree")
+    checked = datetime.fromisoformat(data["checked_at"].replace("Z", "+00:00"))
+    if checked.tzinfo is None or checked > datetime.now(timezone.utc):
+        raise ValueError("expected a timezone-aware past observation")
+    return {"commit": commit, "sha256": hashlib.sha256(raw).hexdigest(),
+            "checkedAt": checked.astimezone(timezone.utc).isoformat(),
+            "verdict": verdict, "reasons": reasons}
+
+
+def federation_section(report):
+    if report.get("federationError"):
+        return f'<p>Federation health unavailable. {escape(report["federationError"])}</p>'
+    evidence = report.get("federationEvidence")
+    if not evidence:
+        return ""
+    source = (f'https://github.com/reppiks490/Icarus-engine/blob/{evidence["commit"]}/'
+              'automation_intelligence/cl_lab/federation_health.json')
+    reasons = "".join(f"<li>{escape(reason)}</li>" for reason in evidence["reasons"])
+    return (f'<details><summary>Recorded federation health · {escape(evidence["verdict"])}'
+            f' · {escape(evidence["checkedAt"])}</summary><ul>{reasons}</ul>'
+            f'<p><a href="{escape(source, quote=True)}">Engine monitor report</a> · '
+            f'SHA-256 <code>{escape(evidence["sha256"])}</code></p></details>')
+
+
 def html_report(report):
     rows = [(repo, row) for repo, items in report["repositories"].items() for row in items]
     repos = sorted({*report["repositories"], *report["errors"]})
@@ -241,6 +278,8 @@ def html_report(report):
                     f'<td>{state}<small>{failure_names}</small>{detail}</td><td>{escape(row["updatedAt"][:10])}</td></tr>')
     errors = "".join(f"<li>{escape(r)} — {escape(e)}</li>" for r, e in report["errors"].items())
     coverage = f'<aside>Incomplete repository reads<ul>{errors}</ul></aside>' if errors else ""
+    hub = (f'<p>System validation unavailable. {escape(report["hubError"])}</p>'
+           if "hubError" in report else hub_section(report.get("hubEvidence")))
     return f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Icarus task inventory</title><style>
 *{{box-sizing:border-box}}body{{margin:0;background:#f6f7f5;color:#172824;font:16px/1.5 'IBM Plex Sans',Arial,sans-serif}}
@@ -252,7 +291,7 @@ section{{overflow:auto}}table{{width:100%;border-collapse:collapse;text-align:le
 details{{margin:24px 0;padding:12px;background:#fff}}summary{{cursor:pointer;font-weight:600}}code{{overflow-wrap:anywhere}}
 </style><main><header><h1>Icarus task inventory</h1><p>Observed through {escape(report['finishedAt'])}. Links open the source on GitHub.</p></header>
 <div class="cards"><div><strong>{len(report['repositories'])}/{len(repos)}</strong>Repositories read</div><div><strong>{issue_count}</strong>Open issues</div><div><strong>{len(rows)-issue_count}</strong>Open PRs</div><div><strong>{failed_count}</strong>PRs with failing checks</div></div>
-{coverage}{hub_section(report.get("hubEvidence"))}<nav aria-label="Filter tasks"><label>Search<input id="q" type="search"></label><label>Repository<select id="repo"><option value="">All repositories</option>{options(repos)}</select></label>
+{coverage}{federation_section(report)}{hub}<nav aria-label="Filter tasks"><label>Search<input id="q" type="search"></label><label>Repository<select id="repo"><option value="">All repositories</option>{options(repos)}</select></label>
 <label>Type<select id="kind"><option value="">All types</option><option>Issue</option><option>PR</option></select></label><label>Status<select id="state"><option value="">All statuses</option>{options(set(status(r) for _,r in rows))}</select></label></nav>
 <p id="count" aria-live="polite">{len(rows)} results</p><section id="tasks"><table><thead><tr><th>Repository</th><th>Task and related work</th><th>Status</th><th>Updated (UTC)</th></tr></thead><tbody>{''.join(body)}</tbody></table></section>
 <p>Issue links come from GitHub closing references on open PRs in the selected repositories. PR checks describe the observed head commit. A passing check does not establish merge approval.</p></main>
@@ -280,21 +319,30 @@ def main(argv=None):
     parser.add_argument("--json", type=Path, help="write JSON here (default: stdout)")
     parser.add_argument("--html", type=Path, help="also write a searchable offline HTML report")
     parser.add_argument("--hub-report", type=Path, help="attach local system-hub validation evidence")
+    parser.add_argument("--federation-report", type=Path, help="attach the recorded Engine health verdict")
+    parser.add_argument("--engine-commit", help="full Engine commit supplying the federation report")
     args = parser.parse_args(argv)
+    if (args.federation_report is None) != (args.engine_commit is None):
+        parser.error("--federation-report and --engine-commit must be supplied together")
     repos = list(dict.fromkeys(args.repo or REPOSITORIES))
     if any(not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", r) for r in repos):
         parser.error("expected OWNER/REPO")
     if args.html and args.json and args.html.resolve() == args.json.resolve():
         parser.error("HTML and JSON need separate output paths")
-    if args.hub_report and args.hub_report.resolve() in {p.resolve() for p in (args.html, args.json) if p}:
-        parser.error("output paths must differ from the hub report")
-    try:
-        evidence = hub_evidence(args.hub_report) if args.hub_report else None
-    except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
-        parser.error(f"cannot read hub validation evidence: {exc}")
+    outputs = {p.resolve() for p in (args.html, args.json) if p}
+    if any(p and p.resolve() in outputs for p in (args.hub_report, args.federation_report)):
+        parser.error("output paths must differ from evidence inputs")
     report = snapshot(repos)
-    if evidence:
-        report["hubEvidence"] = evidence
+    if args.hub_report:
+        try:
+            report["hubEvidence"] = hub_evidence(args.hub_report)
+        except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
+            report["hubError"] = str(exc)
+    if args.federation_report:
+        try:
+            report["federationEvidence"] = federation_evidence(args.federation_report, args.engine_commit)
+        except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
+            report["federationError"] = str(exc)
     data = json.dumps(report, indent=2, ensure_ascii=False) + "\n"
     if args.json:
         save(args.json, data)
@@ -302,7 +350,7 @@ def main(argv=None):
         sys.stdout.write(data)
     if args.html:
         save(args.html, html_report(report))
-    return int(bool(report["errors"]))
+    return int(bool(report["errors"] or "federationError" in report or "hubError" in report))
 
 
 if __name__ == "__main__":

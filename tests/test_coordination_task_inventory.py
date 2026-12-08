@@ -97,3 +97,48 @@ class TaskInventoryTests(unittest.TestCase):
         failures = tasks.failing_contexts("org/main", "a"*40, read)
         self.assertEqual(failures, [{"name": "tests", "state": "TIMED_OUT"},
                                     {"name": "external review", "state": "ERROR"}])
+
+    def test_recorded_federation_verdict_keeps_timestamp_and_source(self):
+        import hashlib
+        native = {"lane": "CL", "execution_authorized": False, "verdict": "RED",
+                  "checked_at": "2026-01-03T01:30:00+01:00", "reasons": ["gate <failed>"]}
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "report.json"
+            path.write_text(json.dumps(native))
+            projected = tasks.federation_evidence(path, "a"*40)
+            self.assertEqual(projected["sha256"], hashlib.sha256(path.read_bytes()).hexdigest())
+            self.assertEqual(projected["checkedAt"], "2026-01-03T00:30:00+00:00")
+            html = tasks.federation_section({"federationEvidence": projected})
+            self.assertIn("Recorded federation health · RED", html)
+            self.assertIn("gate &lt;failed&gt;", html)
+            self.assertIn("/blob/" + "a"*40 + "/", html)
+            for change in ({"execution_authorized": True}, {"verdict": "GREEN"}, {"reasons": []},
+                           {"verdict": "unavailable"}, {"checked_at": "2026-01-02"}, {"lane": "other"}):
+                with self.subTest(change=change):
+                    path.write_text(json.dumps(dict(native, **change)))
+                    with self.assertRaises(ValueError):
+                        tasks.federation_evidence(path, "a"*40)
+
+    def test_missing_federation_report_retains_inventory_and_fails_collection(self):
+        snapshot = {"repositories": {"org/r": []}, "errors": {}, "finishedAt": "today"}
+        with tempfile.TemporaryDirectory() as d, patch.object(tasks, "snapshot", return_value=snapshot):
+            output, html = Path(d) / "inventory.json", Path(d) / "inventory.html"
+            result = tasks.main(["--json", str(output), "--html", str(html),
+                                 "--federation-report", str(Path(d) / "missing"), "--engine-commit", "a"*40])
+            self.assertEqual(result, 1)
+            self.assertEqual(json.loads(output.read_text())["repositories"], {"org/r": []})
+            self.assertIn("Federation health unavailable", html.read_text())
+
+    def test_unreadable_hub_report_preserves_a_valid_federation_observation(self):
+        with tempfile.TemporaryDirectory() as d:
+            native, output = Path(d) / "health.json", Path(d) / "inventory.json"
+            native.write_text(json.dumps({"verdict": "UNKNOWN", "reasons": ["run unavailable"],
+                                          "execution_authorized": False, "lane": "CL",
+                                          "checked_at": "2026-01-01T01:00:00Z"}))
+            with patch.object(tasks, "snapshot", return_value={"repositories": {}, "errors": {}}):
+                result = tasks.main(["--json", str(output), "--hub-report", str(Path(d) / "missing"),
+                                     "--federation-report", str(native), "--engine-commit", "b"*40])
+            report = json.loads(output.read_text())
+            self.assertEqual(result, 1)
+            self.assertIn("hubError", report)
+            self.assertEqual(report["federationEvidence"]["verdict"], "UNKNOWN")
