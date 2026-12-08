@@ -48,3 +48,9 @@ Record terminal CI for both exact heads above. Inspect any failure by job, keepi
 ## Operational health investigation
 
 Traced the 16:00 UTC report in [Engine #300](https://github.com/reppiks490/Icarus-engine/issues/300) to the [canonical gate run](https://github.com/reppiks490/Icarus/actions/runs/48059596166). Bilateral validation passed. The [protected-main acceptance job](https://github.com/reppiks490/Icarus/actions/runs/48059596166/job/147457257221) failed because the published acceptance and the candidate differ in `peer_packet_blob_sha`. Review the candidate packet and its provenance before accepting it. The monitor also reported 0 of 2 required scheduled canonical successes and 3 of 144 required watchdog successes in its 24-hour window. These remain separate delivery gaps. The monitor fixture and provenance repairs in #314 do not change those thresholds or grant acceptance.
+
+## Campaign index and inventory
+
+Published the [itemized six-repository snapshot](../evidence/2026-12-08-codex-six-repository-inventory.json) with 63 open issues and 70 open PRs after the mobile closures. The earlier per-PR check counts are indexed by observed head SHA. Cross-linked the work log and inventory on the [existing campaign issue](https://github.com/reppiks490/icarus-owner-actions/issues/170#issuecomment-7523872478). That issue describes a December 8–January 7 campaign. Its schedule execution was not independently verified here.
+
+At this checkpoint, exact-main Icarus Linux engine, mobile, and Windows setup passed; Windows engine remained running. Engine #314 had seven successful check records and one outstanding provenance job, still checking out the repository. Inspect both linked runs before attributing terminal results. No Engine #314 or bridge #545 merge was performed in this checkpoint.
