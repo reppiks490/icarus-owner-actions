@@ -1,0 +1,43 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T185330Z-update",
+  "session_id": "codex-20261208-dashboard-federation-health",
+  "at_utc": "2026-12-08T18:53:30.109355Z",
+  "type": "UPDATE",
+  "phase": "merge-and-verify",
+  "summary": "Expose the exact pinned review command in the native gate summary when GitHub retains a candidate. This gives reviewers the run and attempt directly at the publication handoff.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/live-engine-federation-gate.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/federation-acceptance-review.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/federation_acceptance_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests/test_federation_acceptance_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_acceptance_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/FEDERATION_ACCEPTANCE_REVIEW.md"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "New review jobs passed at d00fa8d; reproduced scheduled run 48129879476 from both original archive digests. Exact fixed-window watchdog audit found three successful scheduled runs, one cancelled, and seventeen successful workflow-triggered runs."
+  ],
+  "coordination_mode": "independent"
+}
