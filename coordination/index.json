@@ -2437,6 +2437,31 @@
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/Icarus#545"
+      ],
+      "goal": "Review the composed ICARUS bridge security candidate, reconcile its newer regression issues, and merge the verified fix set.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-08T16:33:54.600Z",
+      "latest_summary": "Review the composed ICARUS bridge security candidate, reconcile its newer regression issues, and merge the verified fix set.",
+      "latest_type": "REGISTERED",
+      "model_family": "openai",
+      "phase": "registered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261208-bridge-security-convergence",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
       "declared_paths": [
         "coordination_fabric/tasks.py",
         "tests/test_coordination_task_inventory.py",
@@ -3138,12 +3163,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 53,
+    "active": 54,
     "collisions": 0,
     "stale": 52,
     "terminal": 39
   },
-  "generated_at_utc": "2026-12-08T16:29:15.804345Z",
+  "generated_at_utc": "2026-12-08T16:34:10.014295Z",
   "owner_status": {
     "claude": {
       "active": false,
