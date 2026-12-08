@@ -1,0 +1,110 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T065556Z-complete",
+  "session_id": "codex-20261208-routing-donor-review",
+  "at_utc": "2026-12-08T06:55:56.607971Z",
+  "type": "COMPLETE",
+  "phase": "routing-and-donor-review",
+  "summary": "Delivered the working offline task and system-validation inventory plus eight review-ready PRs across four repositories. Native full-build validation passed. This closes the engineering and review-delivery scope. Hosted CI and independent review remain in progress for several PRs.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/divine-providence"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ascendancy/SOURCE_VERIFICATION.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/WSM_D01_RUNTIME_REVIEW.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/verify.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/federation_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/WSM_D01_ENGINE_REVIEW.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/agents/apex.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_engine/test_agent_fabric.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/codex-council-vote-identity-20261208.json"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/WSM_D01_REVIEW_REGISTER.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/tasks.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_coordination_task_inventory.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/ICARUS_TASK_INVENTORY.md"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "src/divine_providence/validate.py"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "tests/test_validation_scope.py"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "docs/VALIDATION.md"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": ".gitignore"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "pr:reppiks490/Icarus#586@10bb92661bfb174cbd4d149be55d386adec95958",
+    "pr:reppiks490/Icarus#587@2f240a9f8be6cf6b133412ccbb42bde9a4ece4e0",
+    "pr:reppiks490/Icarus#588@65bb7ae0fa5a13cf586118f0adfdf99b9d624817",
+    "pr:reppiks490/Icarus-engine#312@918272edb72ca5614abd4352f0d0de801e2a6fe2",
+    "pr:reppiks490/Icarus-engine#313@85bc39bb5919b82c35ad124dbaf56da13059aff1",
+    "pr:reppiks490/icarus-owner-actions#167@72cc66dd72b6643af58ca47c9a2e6e791180bdcb",
+    "pr:reppiks490/icarus-owner-actions#168@30d21d89e1232210ca5f24c6433900f5e41fb20d",
+    "pr:reppiks490/divine-providence#63@03e56f718b83120469b8c64c83aef2b7debc47af",
+    "System hub: 2179 tests across 12 subsystem suites, 12 compile checks, 5 ASCENSION fixture checks and 10 cross-system connections passed. The separate hub test suite had 179 passes and 3 skips.",
+    "Full native validation JSON SHA256:7b25161b403dd68888c9f27248b71b211c7af8bf7d1c0d3e454ce2828f59e639. A subsequent ATHENA-only run left this full receipt byte-identical.",
+    "Icarus #586 complements the gate in #578. Combined #575/#578/#585/#586/#587/#588 routed 346 files and passed 108 tests locally. Owner Actions #163/#166/#167 passed 142 tests together. Engine #311/#313 passed 66 focused tests together.",
+    "2026-12-08T06:55:32Z snapshot: 12 repositories read, 88 issues, 130 open PRs, 25 failing heads with named checks. Chromium verified search, filters, 218 rows, all 12 system entries, 10 contract entries and mobile width.",
+    "Original delivery #585, #166 and #311 had 40 successful hosted checks in aggregate and were marked ready for review."
+  ],
+  "coordination_mode": "independent"
+}
