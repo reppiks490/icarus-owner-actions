@@ -2442,7 +2442,10 @@
         "tests/test_coordination_task_inventory.py",
         "docs/ICARUS_TASK_INVENTORY.md",
         ".github/workflows/icarus-task-inventory.yml",
-        "docs/ICARUS_OBSERVATORY.md"
+        "docs/ICARUS_OBSERVATORY.md",
+        "cl_lab/watch.py",
+        "tests_cl/test_watch.py",
+        "tests/test_federation_monitor_run_selection.py"
       ],
       "declared_targets": [
         {
@@ -2464,14 +2467,26 @@
         {
           "path": "docs/ICARUS_OBSERVATORY.md",
           "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": "cl_lab/watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests_cl/test_watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_federation_monitor_run_selection.py",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "dependencies": [],
       "goal": "Integrate immutable Engine federation health observations into the cross-repository task inventory and verify the hosted artifact.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-08T13:17:00.133298Z",
-      "latest_summary": "Bring the last recorded Engine federation verdict, timestamp, reasons and immutable source into the hub inventory, alongside build validation. Retain independent evidence on collection failures.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-08T13:20:06.034489Z",
+      "latest_summary": "Reader and hosted dashboard merged. Inspection of the upstream Engine health monitor found its latest-main selector accepts PR runs from branches named main and its scheduled count window has no upper bound. Repair both GitHub reads and test actual source attribution.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "merge-and-verify",
       "pr": null,
@@ -2481,7 +2496,10 @@
         "tests/test_coordination_task_inventory.py",
         "docs/ICARUS_TASK_INVENTORY.md",
         ".github/workflows/icarus-task-inventory.yml",
-        "docs/ICARUS_OBSERVATORY.md"
+        "docs/ICARUS_OBSERVATORY.md",
+        "cl_lab/watch.py",
+        "tests_cl/test_watch.py",
+        "tests/test_federation_monitor_run_selection.py"
       ],
       "reserved_targets": [
         {
@@ -2503,6 +2521,18 @@
         {
           "path": "docs/ICARUS_OBSERVATORY.md",
           "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": "cl_lab/watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests_cl/test_watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_federation_monitor_run_selection.py",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "session_id": "codex-20261208-dashboard-federation-health",
@@ -3076,7 +3106,7 @@
     "stale": 51,
     "terminal": 39
   },
-  "generated_at_utc": "2026-12-08T13:19:47.864483Z",
+  "generated_at_utc": "2026-12-08T13:37:17.048649Z",
   "owner_status": {
     "claude": {
       "active": false,
