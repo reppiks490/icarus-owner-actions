@@ -1,0 +1,55 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T200900Z-plan",
+  "session_id": "codex-20261208-restore-federation-rotation",
+  "at_utc": "2026-12-08T20:09:00.659304Z",
+  "type": "PLAN",
+  "phase": "merge-and-verify",
+  "summary": "Publish an independently reproducible baseline and allow validated heartbeats to inherit review only when the full packet evidence is equivalent. Validate freshness, both commit lineages, and packet identities on every run.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/live-engine-federation-gate.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/federation-acceptance-review.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/federation_acceptance_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/federation_heartbeat_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_heartbeat_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/FEDERATION_ACCEPTANCE_REVIEW.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/federation/icarus_engine_acceptance.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/federation/icarus_engine_acceptance_source.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/federation/icarus_engine_acceptance_receipt.json"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Eight recent packet snapshots differed only in observed_at, packet_id, and source_commit. Icarus run 48137216987 validated five lanes and exact reproduction is available from 48139037187."
+  ],
+  "coordination_mode": "independent"
+}
