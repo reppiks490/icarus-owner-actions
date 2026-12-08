@@ -1,0 +1,142 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T065915Z-update",
+  "session_id": "codex-20261208-integrate-reviewed-work",
+  "at_utc": "2026-12-08T06:59:15.218399Z",
+  "type": "UPDATE",
+  "phase": "merge-and-verify",
+  "summary": "Add a read-only, on-demand Actions workflow to the hub. Run the merged Owner Actions inventory against GitHub and attach the trusted main Observatory run receipt with provenance when available. Deliver the downloadable report from Actions and preserve failed or missing evidence.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/divine-providence"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/verify-main-tip.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ascendancy/SOURCE_VERIFICATION.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_main_tip.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/WSM_D01_RUNTIME_REVIEW.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/federation_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/codex-peer-heartbeat-delivery-20261208.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/heartbeat_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_watch_policy.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_federation_heartbeat_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/WSM_D01_ENGINE_REVIEW.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/codex-council-vote-identity-20261208.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/agents/apex.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_engine/test_agent_fabric.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/README.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/__init__.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_coordination_prune_retention.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/tasks.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/ICARUS_TASK_INVENTORY.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_coordination_task_inventory.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/WSM_D01_REVIEW_REGISTER.md"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": ".gitignore"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "docs/VALIDATION.md"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "src/divine_providence/validate.py"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "tests/test_validation_scope.py"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": ".github/workflows/icarus-task-inventory.yml"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "docs/ICARUS_OBSERVATORY.md"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "pr:reppiks490/icarus-owner-actions#167:merged"
+  ],
+  "coordination_mode": "independent"
+}
