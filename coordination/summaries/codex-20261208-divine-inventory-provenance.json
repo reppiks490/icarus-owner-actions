@@ -1,0 +1,15 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261208-divine-inventory-provenance",
+  "completed_at_utc": "2026-12-08T16:57:59.458Z",
+  "result": "complete",
+  "summary": "Divine task inventory now records immutable Engine source metadata when source resolution succeeds, including when the health report itself is missing or malformed. Verified four local fixture cases, the real hosted collection, retained archive and merged main. #62 closed.",
+  "evidence": [
+    "https://github.com/reppiks490/divine-providence/pull/66",
+    "https://github.com/reppiks490/divine-providence/issues/62",
+    "merge cf2b64820a6b8f9ff8c042731bc908aacea0d40f; merged workflow read back and matched exact locally checked bytes",
+    "https://github.com/reppiks490/divine-providence/actions/runs/48112040645/artifacts/16190802518",
+    "Artifact ca7a08d219a7cc912af7b0bd0518f73fec7da9e7649e068ef7debb6cf6765ac2 downloaded and independently verified. Source record repository, path and commit match the inventory; SHA-256 of raw Engine report matches inventory digest. Engine commit 202aab8ed0f9598ea0df3e4bd84a5ccdf2a5a5fc recorded RED; 12 repositories, 0 read errors.",
+    "Four local cases and exact-head hosted inventory passed; #62 read back closed/completed."
+  ]
+}

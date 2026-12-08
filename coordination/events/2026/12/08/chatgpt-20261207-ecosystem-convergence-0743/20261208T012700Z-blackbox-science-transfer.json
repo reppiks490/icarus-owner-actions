@@ -1,0 +1,84 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T012700Z-blackbox-science-transfer",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-08T01:27:00Z",
+  "type": "CLAIM",
+  "phase": "blackbox-science-transfer",
+  "summary": "Extend exact PR583 candidate using Phase XXII anchor/adverse-path findings and existing APEX contracts/ancestry; bounded synthetic evidence/independence/path controls, separate immutable receipt and dashboard projection. Preserve prior RIOS audit identity and private StarNet. No restart, paid data or live authority.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox_science.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-science-release.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox_science.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/BLACKBOX_OMEGA.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/BLACKBOX_SCIENCE_PLAN.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-release.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-rios-audit.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#583",
+    "commit:54820ab956aeb0f4c817c52cf153d6abe4045559",
+    "policy:full-restart-held"
+  ],
+  "evidence": [
+    "oracle source blob:1a8409c982e1da67ca8dcc40ba9db988f3cd7b79",
+    "APEX contracts blob:5a50d43ed2ec4445776ba66b9498f48feb998b93",
+    "Engine data manifest blob:1ce5c66892020ebd2831dfc78242dee525c6c2bc"
+  ],
+  "next_action": "TDD bounded science module, projection and private compose; run focused checks and exact-hosted release gates.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

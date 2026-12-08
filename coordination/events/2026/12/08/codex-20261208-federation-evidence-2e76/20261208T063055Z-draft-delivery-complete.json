@@ -1,0 +1,89 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T063055Z-draft-delivery-complete",
+  "session_id": "codex-20261208-federation-evidence-2e76",
+  "at_utc": "2026-12-08T06:30:55.698477Z",
+  "type": "COMPLETE",
+  "phase": "drafts-delivered",
+  "summary": "Delivered three draft PRs for exact Icarus tip verification, coordination retention integrity, and Engine heartbeat delivery. The changes passed 232 local tests. The scoped hosted checks passed and the broader Icarus test workflow was still running at handoff.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/verify-main-tip.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_main_tip.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ascendancy/SOURCE_VERIFICATION.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/__init__.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_prune_retention.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/README.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/heartbeat_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_watch_policy.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_coordination_prune_retention.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_federation_heartbeat_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/codex-peer-heartbeat-delivery-20261208.json"
+    }
+  ],
+  "dependencies": [
+    "github-run:48001700667",
+    "review:three draft PRs"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#585@88b347bbc36f8e2fdbebe1c246dcfff57cc8b552",
+    "pr:reppiks490/icarus-owner-actions#166@a810911eea415c6253e1f5192fb5b892264018f1",
+    "pr:reppiks490/Icarus-engine#311@fbb8ce4947ab018067f6f57233cea6363c5ff779",
+    "Icarus:70 focused tests, routing audit and source integrity check passed locally. Exact-tip workflow was exercised with a successful GitHub read and a failed request fixture.",
+    "Owner Actions:119 local tests, record validation and board age check passed",
+    "Engine:43 local tests and same-changeset MCP provenance gate passed",
+    "github-run:48001700547:success",
+    "github-run:48001700643:success",
+    "github-run:48001703406:success",
+    "github-run:48002332761:success",
+    "github-run:48002332770:success",
+    "github-run:48001700667:in_progress at handoff",
+    "Read-only Engine observation on main 3bc152eff5b0420690e5fcb82d705354e55dff4c at 2026-12-08T06:22:53Z: 76 peer publications, 1212 s largest gap. The canonical gate failed and the restored-five watchdog was below its delivery floor."
+  ],
+  "next_action": "Review the three drafts and the remaining Icarus test workflow. The federation health issue tracks the canonical gate and watchdog separately.",
+  "coordination_mode": "independent"
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T062006Z-ci-discovery",
+  "session_id": "codex-20261208-federation-evidence-2e76",
+  "at_utc": "2026-12-08T06:20:06.526371Z",
+  "type": "UPDATE",
+  "phase": "ci-discovery",
+  "summary": "Local suites pass. Place the Owner Actions retention tests under the existing coordination discovery pattern and the Engine heartbeat regressions under its normal pull request test suite.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/verify-main-tip.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_main_tip.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ascendancy/SOURCE_VERIFICATION.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/__init__.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_prune_retention.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/README.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/heartbeat_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_watch_policy.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_coordination_prune_retention.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_federation_heartbeat_delivery.py"
+    }
+  ],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#151",
+    "issue:reppiks490/Icarus-engine#300",
+    "pr:reppiks490/Icarus#536"
+  ],
+  "evidence": [
+    "Icarus:68 focused tests; source integrity 0 errors; current main tip run verified",
+    "Owner Actions:118 local tests",
+    "Engine:40 local monitor/policy tests; 76 observed peer heartbeat commits, 1212 s largest gap as of 2026-12-08T06:18:04Z"
+  ],
+  "next_action": "Recheck exact changed files and publish draft pull requests for the three repairs.",
+  "coordination_mode": "independent"
+}

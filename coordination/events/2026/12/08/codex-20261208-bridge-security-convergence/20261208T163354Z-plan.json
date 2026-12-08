@@ -1,0 +1,59 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T163354Z-plan",
+  "session_id": "codex-20261208-bridge-security-convergence",
+  "at_utc": "2026-12-08T16:33:54.600Z",
+  "type": "PLAN",
+  "phase": "review-compose-pr",
+  "summary": "Review the composed bridge hardening candidate on exact head 7a27f118 and its newer issue regressions; make its closure references explicit, then merge only if current checks and mergeability remain sound. No runtime, broker, credential, or deployment action.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_bridge/config.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_bridge/models.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_bridge/webhook.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_bridge_webhook_allowlist.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_bridge_webhook_secret.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_bridge_public_read_surface.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_bridge_composed_read_path.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#545",
+    "issue:reppiks490/Icarus#537",
+    "issue:reppiks490/Icarus#539",
+    "issue:reppiks490/Icarus#541",
+    "issue:reppiks490/Icarus#544",
+    "issue:reppiks490/Icarus#555",
+    "issue:reppiks490/Icarus#556",
+    "issue:reppiks490/Icarus#557",
+    "issue:reppiks490/Icarus#559"
+  ],
+  "evidence": [
+    "PR #545 exact head 7a27f118b247097bb3adf22e6bec774213cf1e4f has 29/29 successful checks and is currently mergeable with a clean tree.",
+    "The branch includes guards for default admin/webhook credentials, authenticated text alerts, safe parse-error journaling, prefixed-secret scrubbing, and anonymous omission of raw/meta/comments, with regression coverage in the composed tests.",
+    "Current main post-merge checks from mobile PRs #576/#580 remain pending; bridge paths are independent."
+  ],
+  "coordination_mode": "independent"
+}

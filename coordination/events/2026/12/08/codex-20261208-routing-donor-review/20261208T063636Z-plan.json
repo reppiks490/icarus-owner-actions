@@ -1,0 +1,47 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T063636Z-plan",
+  "session_id": "codex-20261208-routing-donor-review",
+  "at_utc": "2026-12-08T06:36:36.210794Z",
+  "type": "PLAN",
+  "phase": "routing-and-donor-review",
+  "summary": "Resolve issue 562 and audit the independent WSM-D01 assignments in Icarus 470, Engine 229 and Owner Actions 61. Keep runtime adoption outside the review.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ascendancy/SOURCE_VERIFICATION.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/WSM_D01_RUNTIME_REVIEW.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/verify.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/WSM_D01_ENGINE_REVIEW.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/WSM_D01_REVIEW_REGISTER.md"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [],
+  "coordination_mode": "independent"
+}

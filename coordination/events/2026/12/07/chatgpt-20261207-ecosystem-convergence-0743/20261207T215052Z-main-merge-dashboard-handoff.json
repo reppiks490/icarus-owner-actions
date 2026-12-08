@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261207T215052Z-main-merge-dashboard-handoff",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-07T21:50:52Z",
+  "type": "HANDOFF",
+  "phase": "owner-authorized-source-merges",
+  "summary": "Merged #581 into ICARUS main and complete #310/#309/#308 stack into Engine main after green exact-head hosted checks. Pushed dashboard follow-up #582 with pinned release artifacts and primary badge freshness fixes. Source integrated; old PC runtime untouched and still serves old route. No native install or execution authority.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#582",
+    "policy:live-execution-disabled"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#581@0d54d4a5cc2f223b5c565a48131e28ac28b96a86",
+    "pr:reppiks490/Icarus-engine#310@c66e2951f464cf49ce685a9e0391f29ee7226511",
+    "pr:reppiks490/Icarus-engine#309@dbd97f0f4322cbfd26505f915b8a067c40380553",
+    "pr:reppiks490/Icarus-engine#308@51052d5a6016860ea3f642e928d9fab97900a87b",
+    "pr:reppiks490/Icarus#582@60b97edaf1370ac4ce4555f46dec69d905ecef25",
+    "Windows Edge Connections 4 passed; Node header red/green 4 cases; full header browser acceptance pending; 8791 older runtime observed"
+  ],
+  "next_action": "Qualify latest dashboard PR before merge, stage state-preserving runtime upgrade only under owner authorization; no live execution.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

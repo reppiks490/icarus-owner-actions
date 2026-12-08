@@ -1,0 +1,37 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T165524Z-claim",
+  "session_id": "codex-20261208-bridge-security-convergence",
+  "at_utc": "2026-12-08T16:55:24.989Z",
+  "type": "CLAIM",
+  "phase": "preserve-asgi-peer",
+  "summary": "Set the bridge CLI's Uvicorn configuration to preserve the original peer for the application trust policy. Add a launch-configuration assertion and verify it without opening a listener.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_bridge/cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_bridge_webhook_allowlist.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#545",
+    "issue:reppiks490/Icarus#537",
+    "issue:reppiks490/Icarus#539",
+    "issue:reppiks490/Icarus#541",
+    "issue:reppiks490/Icarus#544",
+    "issue:reppiks490/Icarus#555",
+    "issue:reppiks490/Icarus#556",
+    "issue:reppiks490/Icarus#557",
+    "issue:reppiks490/Icarus#559"
+  ],
+  "evidence": [
+    "cmd_serve does not override Uvicorn's proxy_headers=True default on merge tree 689bf532. Three benign shadow health and status ASGI checks passed against 11 Git blob-verified integrated modules."
+  ],
+  "coordination_mode": "independent"
+}

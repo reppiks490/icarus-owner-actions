@@ -1,0 +1,24 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T165633Z-complete",
+  "session_id": "codex-20261208-runner-timeout-reconciliation",
+  "at_utc": "2026-12-08T16:56:33.325Z",
+  "type": "COMPLETE",
+  "phase": "runner-timeout-reconciliation",
+  "summary": "Closed verified issue #569 as completed and the redundant PR #574 as superseded; retained all code from merged #578.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#574",
+    "issue:reppiks490/Icarus#569"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/574#issuecomment-7524276522",
+    "https://github.com/reppiks490/Icarus/issues/569#issuecomment-7524286317",
+    "Three exact-main runner probes passed on blob ea328c70aac7489ffdc5afa30557e38eb075afb6.",
+    "https://github.com/reppiks490/Icarus/actions/runs/48106195936/job/147626932475"
+  ],
+  "coordination_mode": "independent"
+}

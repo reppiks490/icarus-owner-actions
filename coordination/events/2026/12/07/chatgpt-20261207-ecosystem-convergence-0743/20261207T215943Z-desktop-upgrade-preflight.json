@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261207T215943Z-desktop-upgrade-preflight",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-07T21:59:43Z",
+  "type": "UPDATE",
+  "phase": "dashboard-release-qualification",
+  "summary": "Exact latest primary dashboard browser 4 passed; candidate clean and launcher help verified under active Python 3.10.11. Existing live engine warm with 35 assets; old six-asset restart example superseded by actual observed selection. Read-only backup sizing supports further preparation, not restart authorization. Latest hosted checks pending.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#582",
+    "policy:live-execution-disabled",
+    "policy:full-restart-held"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#582@60b97edaf1370ac4ce4555f46dec69d905ecef25",
+    "Windows Edge focused browser: 4 passed, 88 deselected, 32.74s",
+    "PC checkout 8929c9664a64c126bf2a080624aa5c109533cc90; candidate clean",
+    "Private state inventory 2394 files, 1085517095 bytes, available 6944100352 bytes",
+    "Node fixture c29402576caf761f17345cf6704805dfbe304c47e1716105f00227dcdedfcf79"
+  ],
+  "next_action": "Merge exact #582 only after green required hosted checks; preserve actual 35-asset selection, private state and rollback on any later authorized restart.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

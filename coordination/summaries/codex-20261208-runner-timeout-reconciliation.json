@@ -1,0 +1,14 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261208-runner-timeout-reconciliation",
+  "completed_at_utc": "2026-12-08T16:56:54.681Z",
+  "result": "complete",
+  "summary": "Reconciled Icarus #574 with merged #578 and closed #569 after verifying the recorded outcomes on exact main.",
+  "evidence": [
+    "Main ee7b833d4e7480145787b6fa07d4a66d880dac3d has runner blob ea328c70aac7489ffdc5afa30557e38eb075afb6. Local git hash-object matched GitHub before running the final three runtime probes.",
+    "run_chunk returned timeout/null/skipped, passed/0/passed, and failed/3/failed. The skipped command exit code was null and the failure_reason named the exhausted budget.",
+    "Successful hosted verify-receipt: https://github.com/reppiks490/Icarus/actions/runs/48106195936/job/147626932475",
+    "PR closed unmerged: https://github.com/reppiks490/Icarus/pull/574#issuecomment-7524276522",
+    "Issue closed as completed: https://github.com/reppiks490/Icarus/issues/569#issuecomment-7524286317"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "icarus-evidence-ledger-v1",
+  "snapshot_path": "coordination/handoffs/2026-12-08-codex-six-repository-inventory.json",
+  "snapshot_git_blob": "69cf5609d2a52846af4aa23c5857b0c704354ec9",
+  "snapshot_original_url": "https://github.com/reppiks490/icarus-owner-actions/blob/d7203c25b17f3c03e6821acc49117936fc55c7a4/coordination/evidence/2026-12-08-codex-six-repository-inventory.json",
+  "claims": [
+    {
+      "claim_id": "INV20261208-01",
+      "statement": "Six-repository inventory snapshot at the stated observation time; earlier check counts retain their separately recorded revisions.",
+      "repo": "reppiks490/icarus-owner-actions",
+      "ref": "d7203c25b17f3c03e6821acc49117936fc55c7a4",
+      "observed_at": "2026-12-08T16:40:58.053Z",
+      "source": "github",
+      "snapshot": true
+    }
+  ]
+}

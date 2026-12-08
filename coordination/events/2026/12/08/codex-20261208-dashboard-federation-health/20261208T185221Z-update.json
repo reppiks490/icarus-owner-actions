@@ -1,0 +1,39 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T185221Z-update",
+  "session_id": "codex-20261208-dashboard-federation-health",
+  "at_utc": "2026-12-08T18:52:21.731159Z",
+  "type": "UPDATE",
+  "phase": "merge-and-verify",
+  "summary": "Exact PR check identified an unrouted new test. Move it into the existing Engine federation verification chunk and rerun the normal aggregate.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/federation-acceptance-review.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/federation_acceptance_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests/test_federation_acceptance_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_acceptance_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/FEDERATION_ACCEPTANCE_REVIEW.md"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Icarus PR 591; plan job 147721790773; the read-only review and its workflow tests passed."
+  ],
+  "coordination_mode": "independent"
+}

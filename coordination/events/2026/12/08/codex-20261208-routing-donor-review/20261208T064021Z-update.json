@@ -1,0 +1,61 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T064021Z-update",
+  "session_id": "codex-20261208-routing-donor-review",
+  "at_utc": "2026-12-08T06:40:21.016362Z",
+  "type": "UPDATE",
+  "phase": "routing-and-donor-review",
+  "summary": "Build a read-only cross-repository GitHub task inventory with head-check status, closing references, HTML and JSON across the named research and system repositories.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ascendancy/SOURCE_VERIFICATION.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/WSM_D01_RUNTIME_REVIEW.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/verify.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/WSM_D01_ENGINE_REVIEW.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/WSM_D01_REVIEW_REGISTER.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/tasks.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_coordination_task_inventory.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/ICARUS_TASK_INVENTORY.md"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "pr:reppiks490/Icarus#586"
+  ],
+  "coordination_mode": "independent"
+}

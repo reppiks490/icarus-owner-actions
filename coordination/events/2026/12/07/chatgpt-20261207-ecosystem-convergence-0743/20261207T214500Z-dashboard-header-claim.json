@@ -1,0 +1,39 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261207T214500Z-dashboard-header-claim",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-07T21:45:00Z",
+  "type": "CLAIM",
+  "phase": "primary-dashboard-freshness",
+  "summary": "Extend merged MFFU readback into actual primary dashboard header using bounded freshness and explicit conflict labeling; retain previously claimed release link work. No runtime restart or execution.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/propfirm-status-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_dashboard_browser.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_connections_layout_browser.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#581",
+    "pr:reppiks490/Icarus#582"
+  ],
+  "evidence": [],
+  "next_action": "Reproduce stale badge and conflict wording, patch and test actual browser.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

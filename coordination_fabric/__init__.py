@@ -667,6 +667,7 @@ def render_active(state: dict[str, Any]) -> str:
 
 
 def prune_terminal_events(root: Path | str, *, now: datetime | None = None, days: int = 14) -> list[str]:
+    """Prune old events only when a durable summary preserves the terminal result."""
     if not isinstance(days, int) or days < 1:
         raise ValueError("days must be a positive integer")
     root = Path(root)
@@ -683,11 +684,15 @@ def prune_terminal_events(root: Path | str, *, now: datetime | None = None, days
 
     removed: list[str] = []
     for sid, records in by_session.items():
-        if not records or sid not in tree["summaries"]:
+        summary = tree["summaries"].get(sid)
+        if not summary:
             continue
         records.sort(key=lambda pair: (_stamp(pair[1]["at_utc"]), pair[1]["event_id"]))
         latest = records[-1][1]
-        if latest["type"] not in TERMINAL_TYPES or _stamp(latest["at_utc"]) >= cutoff:
+        if latest["type"] not in TERMINAL_TYPES or summary["result"] != latest["type"].lower():
+            continue
+        latest_at = _stamp(latest["at_utc"])
+        if latest_at >= cutoff or _stamp(summary["completed_at_utc"]) < latest_at:
             continue
         for path, _ in records:
             rel = path.relative_to(root).as_posix()

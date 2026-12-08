@@ -1,0 +1,16 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261208-bridge-security-convergence",
+  "completed_at_utc": "2026-12-08T16:58:32.725Z",
+  "result": "blocked",
+  "summary": "Corrected and verified the bridge launcher trust policy on the composed PR. Hosted testing is active on the integrated tree. Keep the PR in draft pending complete results and any relevant review.",
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/545",
+    "https://github.com/reppiks490/Icarus/commit/ed66ab824a4929a191ada61c433964fed1c88cc2",
+    "https://github.com/reppiks490/Icarus/commit/e640f3368b434bc775f107273f55d511d8e00d78",
+    "The focused CLI startup regression failed before the fix and passed after. Shadow health, public status and authorized status smoke checks passed against the application modules without a broker or network connection.",
+    "Readback of CLI and regression blobs on 384e3a0a1db5b649bc6930c34f4661f123170852 matched the local edits.",
+    "https://github.com/reppiks490/Icarus/actions/runs/48112091517/job/147639585479 logged checkout of refs/pull/545/merge at 384e3a0a1db5b649bc6930c34f4661f123170852.",
+    "Job(s) passed at this observation: engine-windows-python310-restart-setup, mobile. Remaining jobs pending."
+  ]
+}

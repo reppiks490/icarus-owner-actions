@@ -1,0 +1,35 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T184823Z-update",
+  "session_id": "codex-20261208-dashboard-federation-health",
+  "at_utc": "2026-12-08T18:48:23.616002Z",
+  "type": "UPDATE",
+  "phase": "merge-and-verify",
+  "summary": "Review prospective canonical publications against a specific trusted main workflow attempt and its hashed native receipt. Build a reproducible review bundle and test it on a hosted completed run. Preserve issue 589 aggregate policy and the watchdog schedule.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/federation-acceptance-review.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/federation_acceptance_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests/test_federation_acceptance_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/FEDERATION_ACCEPTANCE_REVIEW.md"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Engine #314 merged 202aab8e after the fixture and provenance follow-ups. Scheduled Icarus run 48129879476 produced a good bilateral receipt while current published acceptance differed. Observed Engine heartbeat commits every ~20 minutes."
+  ],
+  "coordination_mode": "independent"
+}

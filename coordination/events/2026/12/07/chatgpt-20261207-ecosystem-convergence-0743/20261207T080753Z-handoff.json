@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261207T080753Z-handoff",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-07T08:07:53Z",
+  "type": "HANDOFF",
+  "phase": "ecosystem-readiness-review",
+  "summary": "Draft PR #8 published; 9 exact source/test/JSON blobs verified against local files, 29 published tests, 68 local tests passed. Engine guard reduced-policy edge cases and MFFU constructor composition seam reproduced. 42 selected hosted jobs, 86 health rows reconciled; operational readiness remains NO-GO. Full archive delivered separately; no production or native changes.",
+  "repos": [
+    "reppiks490/icarus-context-ledger"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-context-ledger",
+      "path": "fixtures/convergence_20261207_0743"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#309",
+    "pr:reppiks490/Icarus#517",
+    "pr:reppiks490/Icarus#530"
+  ],
+  "evidence": [
+    "pr:reppiks490/icarus-context-ledger#8@27929c6fa142372d4744bbaf5e5a0841626b61de"
+  ],
+  "next_action": "Proposed independent Engine/Release QA guard reproduction and MFFU-06/CORE composed server review. Review full native evidence separately, do not arm or merge. Context ledger PR remains draft and full local suite archive is not in GitHub.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

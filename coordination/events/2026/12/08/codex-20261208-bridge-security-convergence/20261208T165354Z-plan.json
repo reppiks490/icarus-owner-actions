@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T165354Z-plan",
+  "session_id": "codex-20261208-bridge-security-convergence",
+  "at_utc": "2026-12-08T16:53:54.630Z",
+  "type": "PLAN",
+  "phase": "validate-integrated-bridge",
+  "summary": "Resume integration review. Publish a verification ref at the exact GitHub-generated merge tree so the existing push CI tests this candidate. No code changes or deployment.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#545"
+  ],
+  "evidence": [
+    "GitHub generated merge commit 689bf532a8fd8f45387ba92758f2bfc177b57063 with parents ee7b833d4e7480145787b6fa07d4a66d880dac3d and 7a27f118b247097bb3adf22e6bec774213cf1e4f. Its check-runs count is zero."
+  ],
+  "coordination_mode": "independent"
+}

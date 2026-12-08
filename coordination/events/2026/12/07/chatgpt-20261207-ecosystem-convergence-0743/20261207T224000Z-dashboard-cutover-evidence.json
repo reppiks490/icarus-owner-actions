@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261207T224000Z-dashboard-cutover-evidence",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-07T22:40:00Z",
+  "type": "UPDATE",
+  "phase": "dashboard-cutover-qualification",
+  "summary": "Repaired exact hosted lifecycle assertion, reproduced and corrected actual cinematic pointer rebind after DOM replacement, pushed 5f31588f. Full revised depth contract and source integrity passed locally. Six SQLite snapshots and 43 selected configs verified locally; disposable actual-state rehearsal preserved 10 historical tables and all configs, initialized six pages and disarmed dual journals. Live runtime unchanged; full hosted gates pending.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#582",
+    "policy:full-restart-held",
+    "policy:live-execution-disabled"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#582@5f31588f4a2f615e8506197962629777f8ea779d",
+    "github-run:47935854502",
+    "github-run:47935854129",
+    "Windows depth browser exit 0; deterministic rebind 1 passed; lifecycle 12 passed; integrity 771 files conformant",
+    "Local online snapshot 6 databases 43 configs 200451929 bytes; actual-state rehearsal 10 preserved tables, 6 pages and disarmed dual journal"
+  ],
+  "next_action": "Require complete hosted green exact head before merge; stopped-engine backup and controlled upgrade remain separate from online snapshot and fixture rehearsal.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

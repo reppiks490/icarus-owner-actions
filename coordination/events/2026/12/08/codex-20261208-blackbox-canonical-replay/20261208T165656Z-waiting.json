@@ -1,0 +1,24 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T165656Z-waiting",
+  "session_id": "codex-20261208-blackbox-canonical-replay",
+  "at_utc": "2026-12-08T16:56:56.520Z",
+  "type": "WAITING",
+  "phase": "hosted-ci",
+  "summary": "Opened Icarus #590 on the #583 branch. Checked both files by readback. Local standalone verification and 22 Blackbox/Horizon test functions passed; track hosted Linux/Windows and independent review.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#583",
+    "pr:reppiks490/Icarus#584"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/590",
+    "80dd6a60100da3b801afff8c592588ef46eaa276",
+    "Ledger Oracle source and R5 README blob IDs matched 98f70d4618e9df50580d2a6bee4c7f3c0de15997 and 31801a50deadda748e7c16c2051bbff58bc0f69f.",
+    "Hosted integrity passed in one run; remaining checks still pending at this observation."
+  ],
+  "coordination_mode": "independent"
+}

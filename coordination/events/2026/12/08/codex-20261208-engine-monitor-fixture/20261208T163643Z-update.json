@@ -1,0 +1,26 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T163643Z-update",
+  "session_id": "codex-20261208-engine-monitor-fixture",
+  "at_utc": "2026-12-08T16:36:43.586Z",
+  "type": "UPDATE",
+  "phase": "record-monitor-provenance",
+  "summary": "Pushed the heartbeat fixture repair. Add the missing interface event to the same PR for the existing critical watch.py change.",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261208-federation-monitor-run-evidence.json"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#314"
+  ],
+  "evidence": [
+    "Fixture commit 351278abe47cf297a4f844c658c25d2fa9bb8bb0",
+    "MCP job 147487759726 identified missing changeset event."
+  ],
+  "coordination_mode": "independent"
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T162552Z-plan",
+  "session_id": "codex-20261208-mobile-gateway-review",
+  "at_utc": "2026-12-08T16:25:52.002Z",
+  "type": "PLAN",
+  "phase": "independent-review-and-merge",
+  "summary": "Review Icarus #580's Unicode pairing and peer-cap change and #576's Expo ticket accounting at their exact heads; merge only if the patch scope, CI, and GitHub merge state remain sound. Keep the remaining peer throttling and unauthenticated-events coverage gaps visible.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/federation_index.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/push.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_index.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mobile_browser_observer.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#580",
+    "pr:reppiks490/Icarus#576"
+  ],
+  "evidence": [
+    "Exact-head check runs observed: #580 29/29 success; #576 29/29 success.",
+    "Both PRs are non-draft and mergeable at the reviewed heads; patch review completed against current diff.",
+    "No overlapping active reservation was present in the coordination collision view."
+  ],
+  "coordination_mode": "independent"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261208-runner-timeout-reconciliation",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Reconcile the #574 conflict and issue #569 with the timeout behavior already on main.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-08T16:55:20.700Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "code-review",
+    "runtime-verification"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#574",
+    "issue:reppiks490/Icarus#569"
+  ]
+}

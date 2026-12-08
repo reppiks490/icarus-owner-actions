@@ -1,0 +1,40 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T131700Z-plan",
+  "session_id": "codex-20261208-dashboard-federation-health",
+  "at_utc": "2026-12-08T13:17:00.133298Z",
+  "type": "PLAN",
+  "phase": "merge-and-verify",
+  "summary": "Bring the last recorded Engine federation verdict, timestamp, reasons and immutable source into the hub inventory, alongside build validation. Retain independent evidence on collection failures.",
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/divine-providence"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/tasks.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_coordination_task_inventory.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/ICARUS_TASK_INVENTORY.md"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": ".github/workflows/icarus-task-inventory.yml"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "docs/ICARUS_OBSERVATORY.md"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Baseline inventory run 48066926875 reported full system validation; separate Engine observation at 08:17 UTC was RED on canonical acceptance and scheduled delivery."
+  ],
+  "coordination_mode": "independent"
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T165424Z-plan",
+  "session_id": "codex-20261208-blackbox-canonical-replay",
+  "at_utc": "2026-12-08T16:54:24.792Z",
+  "type": "PLAN",
+  "phase": "verify-canonical-receipts",
+  "summary": "Check a JSON type mismatch in the existing synthetic receipt verifier. If confirmed, patch the two isolated paths on a separate branch targeting the observatory parent and verify downstream Horizon replay.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#583",
+    "pr:reppiks490/Icarus#584"
+  ],
+  "evidence": [
+    "74e88db1376de815f693c109d948b4c20f837fa3",
+    "402544ac403820012770e961d872f6a6f04dc43b"
+  ],
+  "coordination_mode": "independent"
+}

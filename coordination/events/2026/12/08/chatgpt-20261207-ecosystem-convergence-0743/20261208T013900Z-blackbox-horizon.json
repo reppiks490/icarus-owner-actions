@@ -1,0 +1,56 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T013900Z-blackbox-horizon",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-08T01:39:00Z",
+  "type": "CLAIM",
+  "phase": "blackbox-horizon",
+  "summary": "Add exact finite-population paired partial identification, scenario minimax regret with unknown-state veto, and causal prequential conformal calibration with delayed outcomes; synthetic-only immutable receipt and native dashboard projection. Preserve earlier science/R5 and frozen Oracle evidence. Separate successor branch, no restart or spending.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox_horizon.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-horizon-release.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox_horizon.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/BLACKBOX_HORIZON.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#583@74e88db1376de815f693c109d948b4c20f837fa3",
+    "policy:full-restart-held",
+    "policy:live-execution-disabled"
+  ],
+  "evidence": [],
+  "next_action": "TDD isolated bounded methods, immutable read-only projection and test native integration before publishing successor.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

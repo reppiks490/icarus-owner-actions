@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261208-event-scan-integration",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Integrate outstanding Engine monitor event input validation from drafts 301/304 against current main and identify separate corpus work in 307.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-08T16:57:01.839Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "code-review",
+    "validation"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus-engine#301",
+    "pr:reppiks490/Icarus-engine#304",
+    "pr:reppiks490/Icarus-engine#307"
+  ]
+}

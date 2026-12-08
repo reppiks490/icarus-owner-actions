@@ -1,0 +1,58 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261207T081809Z-source-repair-claim",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-07T08:18:09Z",
+  "type": "CLAIM",
+  "phase": "source-repair",
+  "summary": "Implement isolated MFFU branch composition and Engine federation validation followup, preserving dirty worktrees and paper-only authority.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/MFFU.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "integration/mffu-ninjatrader/README.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "pyproject.toml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#517",
+    "pr:reppiks490/Icarus#530",
+    "pr:reppiks490/Icarus-engine#309",
+    "policy:live-execution-disabled"
+  ],
+  "evidence": [],
+  "next_action": "Exact pinned merge candidate and tests, no runtime changes or paid data.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

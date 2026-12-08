@@ -1,0 +1,16 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261208-integrate-reviewed-work",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Integrate verified GitHub task inventory, evidence and CI changes through the normal pull request gates.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-08T06:57:11.616990Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "offline-verification"
+  ],
+  "initial_dependencies": []
+}

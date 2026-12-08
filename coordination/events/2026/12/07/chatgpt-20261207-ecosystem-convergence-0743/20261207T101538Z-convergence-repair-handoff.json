@@ -1,0 +1,31 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261207T101538Z-convergence-repair-handoff",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-07T10:15:38Z",
+  "type": "HANDOFF",
+  "phase": "exact-head-review",
+  "summary": "MFFU PR #581 composed both original branches and exact main, then repaired observed source-integrity failure without raising thresholds. Engine PR #310 fixed five boundary regressions and added required MCP event after actual hosted failure. Both mergeable, latest CI/native review remains distinct; no live authority or deployment.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#581",
+    "pr:reppiks490/Icarus-engine#310",
+    "policy:live-execution-disabled"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#581@b700d26a5be680c297b6164630f2c4abd741ffc0",
+    "pr:reppiks490/Icarus-engine#310@25a301aaf3dc1111fd55a9dca85af71a29dea0bf",
+    "github-comment:7478813248",
+    "github-comment:7478813942",
+    "github-run:47797935914",
+    "Windows local: 306 pre-diagnostic MFFU/cross-seam tests, 118 affected successor tests, 33 Engine focused tests, source integrity 771 files zero errors conformant, isolated AddOn compile exit 0 against installed NinjaTrader 8.1.9.2."
+  ],
+  "next_action": "Independent review exact heads, hosted checks and native owner Simulation acceptance; no live order or installation implied.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T002900Z-guarded-desktop-integration",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-08T00:29:00Z",
+  "type": "UPDATE",
+  "phase": "desktop-guarded-integration",
+  "summary": "PR #582 exact five hosted workflows green; merged at 13bb51c2 and PC candidate fast-forwarded. Actual supervisor is source-pinned to a215 and old running dashboard has a private Pepe/StarNet overlay not present in main. Preserve overlay and qualify local additive candidate and exact guard profiles; no active supervisor modification or stop until rollback and qualification established.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#582",
+    "policy:live-execution-disabled"
+  ],
+  "evidence": [
+    "commit:13bb51c280d755bdd518dce73dbba64a2fd37c85",
+    "github-run:47935854263",
+    "github-run:47935854494",
+    "github-run:47935854045",
+    "github-run:47935854502",
+    "github-run:47935854129",
+    "local overlay preserved SHA256 d8f2669be65893f28c28844fa2fc91a044df06a3568cc0b47374edee90495a7e"
+  ],
+  "next_action": "Local additive UI integration and read-guard compatibility; preserve existing runtime and avoid publishing private overlay.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

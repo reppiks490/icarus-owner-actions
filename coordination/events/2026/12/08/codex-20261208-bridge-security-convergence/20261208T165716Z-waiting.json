@@ -1,0 +1,27 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T165716Z-waiting",
+  "session_id": "codex-20261208-bridge-security-convergence",
+  "at_utc": "2026-12-08T16:57:16.346Z",
+  "type": "WAITING",
+  "phase": "integrated-launch-policy-ci",
+  "summary": "Corrected launcher trust policy on #545. Read back the integrated source and published revision-specific evidence in the PR. Awaiting hosted Linux and Windows jobs on the updated candidate.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#545",
+    "github-run:48112091517"
+  ],
+  "evidence": [
+    "Previous integration ref verify/bridge-545-689bf532 triggered hosted CI on 689bf532 and did not change main. The subsequent policy fix supersedes that revision.",
+    "The 11 source modules read from the first merge tree matched Git blob hashes. Normal health, public dashboard contract and authorized status passed using an in-process shadow ASGI app.",
+    "Production CLI delegated proxy-header processing to Uvicorn defaults. Set proxy_headers=False in cmd_serve, leaving the bridge in charge of its own trusted_proxy_ips.",
+    "Focused mock startup regression failed on previous source (parameter absent) and passed on the corrected source. Source and regression read back identically from merge tree 384e3a0a1db5b649bc6930c34f4661f123170852 against ee7b833d4e7480145787b6fa07d4a66d880dac3d.",
+    "https://github.com/reppiks490/Icarus/commit/ed66ab824a4929a191ada61c433964fed1c88cc2",
+    "https://github.com/reppiks490/Icarus/commit/e640f3368b434bc775f107273f55d511d8e00d78",
+    "https://github.com/reppiks490/Icarus/actions/runs/48112091517"
+  ],
+  "coordination_mode": "independent"
+}

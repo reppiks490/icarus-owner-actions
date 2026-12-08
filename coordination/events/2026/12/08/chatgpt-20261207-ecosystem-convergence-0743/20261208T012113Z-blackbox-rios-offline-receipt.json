@@ -1,0 +1,67 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T012113Z-blackbox-rios-offline-receipt",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-08T01:21:13Z",
+  "type": "CLAIM",
+  "phase": "blackbox-rios-receipt-integration",
+  "summary": "Extend existing Blackbox observatory with a genuine isolated R5 retrospective audit receipt. Exact published Blackbox bytes reconstructed and matched Git blob/SHA256; exact 30-file R5 manifest matched; three replay tests passed. Preserve earlier claims; add packaged audit and reproduction script. No runtime activation or private source publication.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-release.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-rios-audit.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/BLACKBOX_OMEGA.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#583",
+    "pr:reppiks490/icarus-context-ledger#7",
+    "policy:full-restart-held"
+  ],
+  "evidence": [
+    "commit:509d286cf4050f20a1766064bddb26375bd2eec2",
+    "receipt:9b8cd2405232737293946029089d04f36c36e62c56e11374801c47e2379c629c"
+  ],
+  "next_action": "Bind packaged audit to exact parent receipt, test and publish; preserve private StarNet merge in isolated local branch.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

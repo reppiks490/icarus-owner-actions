@@ -1,0 +1,53 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T132006Z-update",
+  "session_id": "codex-20261208-dashboard-federation-health",
+  "at_utc": "2026-12-08T13:20:06.034489Z",
+  "type": "UPDATE",
+  "phase": "merge-and-verify",
+  "summary": "Reader and hosted dashboard merged. Inspection of the upstream Engine health monitor found its latest-main selector accepts PR runs from branches named main and its scheduled count window has no upper bound. Repair both GitHub reads and test actual source attribution.",
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/divine-providence",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/tasks.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_coordination_task_inventory.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/ICARUS_TASK_INVENTORY.md"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": ".github/workflows/icarus-task-inventory.yml"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "docs/ICARUS_OBSERVATORY.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_federation_monitor_run_selection.py"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Owner Actions #169 merged; hub #65 merged; PR inventory run 48068800827 passed."
+  ],
+  "coordination_mode": "independent"
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T165533Z-plan",
+  "session_id": "codex-20261208-runner-timeout-reconciliation",
+  "at_utc": "2026-12-08T16:55:33.051Z",
+  "type": "PLAN",
+  "phase": "runner-timeout-reconciliation",
+  "summary": "Reconcile the redundant PR and original issue using the merged runner fix, source-exact local probes and hosted check evidence.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#574",
+    "issue:reppiks490/Icarus#569"
+  ],
+  "evidence": [
+    "ee7b833d4e7480145787b6fa07d4a66d880dac3d main",
+    "548ae7a3ba2c5bb7ef7bc3afda7005395a4c7abf via Icarus #578"
+  ],
+  "coordination_mode": "independent"
+}

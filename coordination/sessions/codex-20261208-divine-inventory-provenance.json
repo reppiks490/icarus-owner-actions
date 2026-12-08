@@ -1,0 +1,18 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261208-divine-inventory-provenance",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Preserve immutable source provenance for missing or invalid Engine reports consumed by the Divine task inventory; clarify the existing dashboard contract for #62.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-08T16:54:04.927Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "code-review"
+  ],
+  "initial_dependencies": [
+    "issue:reppiks490/divine-providence#62"
+  ]
+}

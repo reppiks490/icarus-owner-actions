@@ -1,0 +1,45 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T162836Z-waiting",
+  "session_id": "codex-20261208-mobile-gateway-review",
+  "at_utc": "2026-12-08T16:28:36.421Z",
+  "type": "WAITING",
+  "phase": "post-merge-validation",
+  "summary": "Merged Icarus #576 and #580. Their linked issues #565 and #558 closed automatically. Waiting on exact-main post-merge CI for ee7b833d4e7480145787b6fa07d4a66d880dac3d; continue non-conflicting audit while it runs.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/federation_index.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/push.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_index.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mobile_browser_observer.py"
+    }
+  ],
+  "dependencies": [
+    "github-run:48106195884"
+  ],
+  "evidence": [
+    "Icarus #576 merged as e4b13720aa8ce702cf43ce17523fc893edc44d1e; exact PR-head checks were 29/29 success.",
+    "Icarus #580 merged as ee7b833d4e7480145787b6fa07d4a66d880dac3d; exact PR-head checks were 29/29 success.",
+    "Issues Icarus #565 and #558 are closed by the merges.",
+    "Post-merge run 48106195884 currently has four jobs in progress; integrity passed."
+  ],
+  "coordination_mode": "independent"
+}

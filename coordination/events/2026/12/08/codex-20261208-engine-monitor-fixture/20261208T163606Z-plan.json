@@ -1,0 +1,25 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T163606Z-plan",
+  "session_id": "codex-20261208-engine-monitor-fixture",
+  "at_utc": "2026-12-08T16:36:06.541Z",
+  "type": "PLAN",
+  "phase": "heartbeat-fixture",
+  "summary": "Update the existing test API response to supply the same origin fields the monitor reads. Investigate the separate MCP provenance failure.",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_federation_heartbeat_delivery.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#314"
+  ],
+  "evidence": [
+    "Python 3.11 job 147487759906 reported UNKNOWN instead of GREEN at test_federation_heartbeat_delivery.py:82."
+  ],
+  "coordination_mode": "independent"
+}
