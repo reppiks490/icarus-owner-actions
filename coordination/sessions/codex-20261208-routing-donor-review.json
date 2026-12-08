@@ -1,0 +1,16 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261208-routing-donor-review",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Enforce the Icarus routing budget and deliver scoped WSM-D01 reviews in all three repositories.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "codex/donor-review-register-20261208",
+  "started_at_utc": "2026-12-08T06:36:36.210794Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "offline-verification"
+  ],
+  "initial_dependencies": []
+}
