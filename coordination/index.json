@@ -623,15 +623,16 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#582",
+        "policy:full-restart-held",
         "policy:live-execution-disabled"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-08T00:29:00Z",
-      "latest_summary": "PR #582 exact five hosted workflows green; merged at 13bb51c2 and PC candidate fast-forwarded. Actual supervisor is source-pinned to a215 and old running dashboard has a private Pepe/StarNet overlay not present in main. Preserve overlay and qualify local additive candidate and exact guard profiles; no active supervisor modification or stop until rollback and qualification established.",
+      "last_event_at_utc": "2026-12-08T00:35:00Z",
+      "latest_summary": "All five exact #582 hosted workflows passed; merged 13bb51c2. Found actual Windows supervisor and private StarNet overlay absent from main. Preserved old dashboard and integrated overlay in local-only 00227036; rollback c840e87d preserves old exact HTML. Both exact revisions pass strict existing read guard with four aggregate negative controls and actual Python 3.10 adapter import. Combined isolated Edge desktop/mobile StarNet and disarmed MFFU UI passed without errors or writes. Staged next and rollback supervisor variants pass prerequisite checks with unchanged non-pin AST. Active Main 35 and CC2 13 warm, zero observed positions/pending, but all three final observations stale; cannot certify safe cutover. Active supervisor unchanged; no full stopped-state backup or restart, no spend, no execution enablement.",
       "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "desktop-guarded-integration",
+      "phase": "desktop-cutover-qualification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -3029,7 +3030,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-08T00:27:58.241724Z",
+  "generated_at_utc": "2026-12-08T00:36:27.302706Z",
   "owner_status": {
     "claude": {
       "active": false,
