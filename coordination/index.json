@@ -2437,22 +2437,104 @@
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "icarus_bridge/config.py",
+        "icarus_bridge/models.py",
+        "icarus_bridge/webhook.py",
+        "tests_engine/test_bridge_webhook_allowlist.py",
+        "tests_engine/test_bridge_webhook_secret.py",
+        "tests_engine/test_bridge_public_read_surface.py",
+        "tests_engine/test_bridge_composed_read_path.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_bridge/config.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_bridge/models.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_bridge/webhook.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_webhook_allowlist.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_webhook_secret.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_public_read_surface.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_composed_read_path.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
-        "pr:reppiks490/Icarus#545"
+        "pr:reppiks490/Icarus#545",
+        "issue:reppiks490/Icarus#537",
+        "issue:reppiks490/Icarus#539",
+        "issue:reppiks490/Icarus#541",
+        "issue:reppiks490/Icarus#544",
+        "issue:reppiks490/Icarus#555",
+        "issue:reppiks490/Icarus#556",
+        "issue:reppiks490/Icarus#557",
+        "issue:reppiks490/Icarus#559"
       ],
       "goal": "Review the composed ICARUS bridge security candidate, reconcile its newer regression issues, and merge the verified fix set.",
       "home_repo": "reppiks490/icarus-owner-actions",
       "last_event_at_utc": "2026-12-08T16:33:54.600Z",
-      "latest_summary": "Review the composed ICARUS bridge security candidate, reconcile its newer regression issues, and merge the verified fix set.",
-      "latest_type": "REGISTERED",
+      "latest_summary": "Review the composed bridge hardening candidate on exact head 7a27f118 and its newer issue regressions; make its closure references explicit, then merge only if current checks and mergeability remain sound. No runtime, broker, credential, or deployment action.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "registered",
+      "phase": "review-compose-pr",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "icarus_bridge/config.py",
+        "icarus_bridge/models.py",
+        "icarus_bridge/webhook.py",
+        "tests_engine/test_bridge_webhook_allowlist.py",
+        "tests_engine/test_bridge_webhook_secret.py",
+        "tests_engine/test_bridge_public_read_surface.py",
+        "tests_engine/test_bridge_composed_read_path.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_bridge/config.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_bridge/models.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_bridge/webhook.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_webhook_allowlist.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_webhook_secret.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_public_read_surface.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_composed_read_path.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261208-bridge-security-convergence",
       "stale": false,
       "status": "active"
@@ -3168,7 +3250,7 @@
     "stale": 52,
     "terminal": 39
   },
-  "generated_at_utc": "2026-12-08T16:34:10.014295Z",
+  "generated_at_utc": "2026-12-08T16:34:27.475336Z",
   "owner_status": {
     "claude": {
       "active": false,
