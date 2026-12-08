@@ -658,16 +658,16 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#583",
-        "commit:54820ab956aeb0f4c817c52cf153d6abe4045559",
-        "policy:full-restart-held"
+        "policy:full-restart-held",
+        "policy:live-execution-disabled"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-08T01:27:00Z",
-      "latest_summary": "Extend exact PR583 candidate using Phase XXII anchor/adverse-path findings and existing APEX contracts/ancestry; bounded synthetic evidence/independence/path controls, separate immutable receipt and dashboard projection. Preserve prior RIOS audit identity and private StarNet. No restart, paid data or live authority.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-08T01:33:00Z",
+      "latest_summary": "Implemented Phase XXII-inspired as-of anchors, APEX ancestry with conservative cross-revision/transitive overlap grouping, exact rational sampled adverse-path bounds, and pinned separate dashboard science receipt. Fixed exponential traversal and browser CSP/availability assertions. 30 focused tests passed; Python 3.10 receipt replay matched; source integrity 777 files, 0 errors, 98 unchanged warnings. Published 74e88db1, PR583 mergeable. Private StarNet composition 36f76264 passed strict source guard, real Python3.10 loopback API and Edge desktop/mobile preview; StarNet map, Blackbox, RIOS rejected audit, disarmed MFFU, no browser errors/writes. Staged supervisor prerequisites passed with unchanged active launcher. Latest exact hosted acceptance and stopped-state cutover remain separate; independent review pending, no real market evidence or research activation claimed.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "blackbox-science-transfer",
+      "phase": "blackbox-science-hosted-acceptance",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -3100,7 +3100,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-08T01:27:38.630126Z",
+  "generated_at_utc": "2026-12-08T01:35:38.993122Z",
   "owner_status": {
     "claude": {
       "active": false,
