@@ -2557,18 +2557,11 @@
       "model_family": "openai",
       "phase": "align-monitor-runbook",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "docs/CL_LAB.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "docs/CL_LAB.md",
-          "repo": "reppiks490/Icarus-engine"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261208-engine-monitor-fixture",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -3245,10 +3238,10 @@
   "counts": {
     "active": 56,
     "collisions": 0,
-    "stale": 51,
+    "stale": 52,
     "terminal": 44
   },
-  "generated_at_utc": "2026-12-08T19:33:52.780884Z",
+  "generated_at_utc": "2026-12-08T19:55:32.654064Z",
   "owner_status": {
     "claude": {
       "active": false,
