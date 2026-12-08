@@ -2444,7 +2444,10 @@
         "docs/WSM_D01_RUNTIME_REVIEW.md",
         ".github/workflows/verify.yml",
         "docs/WSM_D01_ENGINE_REVIEW.md",
-        "docs/WSM_D01_REVIEW_REGISTER.md"
+        "docs/WSM_D01_REVIEW_REGISTER.md",
+        "coordination_fabric/tasks.py",
+        "tests/test_coordination_task_inventory.py",
+        "docs/ICARUS_TASK_INVENTORY.md"
       ],
       "declared_targets": [
         {
@@ -2474,14 +2477,26 @@
         {
           "path": "docs/WSM_D01_REVIEW_REGISTER.md",
           "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination_fabric/tasks.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_coordination_task_inventory.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "docs/ICARUS_TASK_INVENTORY.md",
+          "repo": "reppiks490/icarus-owner-actions"
         }
       ],
       "dependencies": [],
       "goal": "Enforce the Icarus routing budget and deliver scoped WSM-D01 reviews in all three repositories.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-08T06:36:36.210794Z",
-      "latest_summary": "Resolve issue 562 and audit the independent WSM-D01 assignments in Icarus 470, Engine 229 and Owner Actions 61. Keep runtime adoption outside the review.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-08T06:40:21.016362Z",
+      "latest_summary": "Build a read-only cross-repository GitHub task inventory with head-check status, closing references, HTML and JSON across the named research and system repositories.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "routing-and-donor-review",
       "pr": null,
@@ -2493,7 +2508,10 @@
         "docs/WSM_D01_RUNTIME_REVIEW.md",
         ".github/workflows/verify.yml",
         "docs/WSM_D01_ENGINE_REVIEW.md",
-        "docs/WSM_D01_REVIEW_REGISTER.md"
+        "docs/WSM_D01_REVIEW_REGISTER.md",
+        "coordination_fabric/tasks.py",
+        "tests/test_coordination_task_inventory.py",
+        "docs/ICARUS_TASK_INVENTORY.md"
       ],
       "reserved_targets": [
         {
@@ -2522,6 +2540,18 @@
         },
         {
           "path": "docs/WSM_D01_REVIEW_REGISTER.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination_fabric/tasks.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_coordination_task_inventory.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "docs/ICARUS_TASK_INVENTORY.md",
           "repo": "reppiks490/icarus-owner-actions"
         }
       ],
@@ -3096,7 +3126,7 @@
     "stale": 51,
     "terminal": 37
   },
-  "generated_at_utc": "2026-12-08T06:37:04.738137Z",
+  "generated_at_utc": "2026-12-08T06:40:31.916880Z",
   "owner_status": {
     "claude": {
       "active": false,
