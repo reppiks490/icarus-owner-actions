@@ -2434,37 +2434,44 @@
     },
     {
       "actor": "OpenAI Codex",
-      "branch": "codex/donor-review-register-20261208",
+      "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "icarus_engine/verify.py",
-        "tests_engine/test_verify.py",
+        ".github/workflows/verify-main-tip.yml",
         "docs/ascendancy/SOURCE_VERIFICATION.md",
+        "icarus_engine/verify.py",
+        "tests_engine/test_verify_main_tip.py",
+        "tests_engine/test_verify.py",
         "docs/WSM_D01_RUNTIME_REVIEW.md",
-        ".github/workflows/verify.yml",
         "icarus_engine/federation_acceptance.py",
         "tests_engine/test_federation_acceptance.py",
+        "automation_intelligence/mcp_interface/events/codex-peer-heartbeat-delivery-20261208.json",
+        "cl_lab/heartbeat_delivery.py",
+        "cl_lab/watch.py",
+        "icarus_engine/federation_watch_policy.py",
+        "tests/test_federation_heartbeat_delivery.py",
         "docs/WSM_D01_ENGINE_REVIEW.md",
+        "automation_intelligence/mcp_interface/events/codex-council-vote-identity-20261208.json",
         "icarus_engine/agents/apex.py",
         "tests_engine/test_agent_fabric.py",
-        "automation_intelligence/mcp_interface/events/codex-council-vote-identity-20261208.json",
-        "docs/WSM_D01_REVIEW_REGISTER.md",
+        "coordination/README.md",
+        "coordination_fabric/__init__.py",
+        "tests/test_coordination_prune_retention.py",
         "coordination_fabric/tasks.py",
-        "tests/test_coordination_task_inventory.py",
         "docs/ICARUS_TASK_INVENTORY.md",
+        "tests/test_coordination_task_inventory.py",
+        "docs/WSM_D01_REVIEW_REGISTER.md",
+        ".gitignore",
+        "docs/VALIDATION.md",
         "src/divine_providence/validate.py",
         "tests/test_validation_scope.py",
-        "docs/VALIDATION.md",
-        ".gitignore"
+        ".github/workflows/icarus-task-inventory.yml",
+        "docs/ICARUS_OBSERVATORY.md"
       ],
       "declared_targets": [
         {
-          "path": "icarus_engine/verify.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_verify.py",
+          "path": ".github/workflows/verify-main-tip.yml",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -2472,11 +2479,19 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "docs/WSM_D01_RUNTIME_REVIEW.md",
+          "path": "icarus_engine/verify.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": ".github/workflows/verify.yml",
+          "path": "tests_engine/test_verify_main_tip.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_verify.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/WSM_D01_RUNTIME_REVIEW.md",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -2488,7 +2503,31 @@
           "repo": "reppiks490/Icarus"
         },
         {
+          "path": "automation_intelligence/mcp_interface/events/codex-peer-heartbeat-delivery-20261208.json",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "cl_lab/heartbeat_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "cl_lab/watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "icarus_engine/federation_watch_policy.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_federation_heartbeat_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
           "path": "docs/WSM_D01_ENGINE_REVIEW.md",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/codex-council-vote-identity-20261208.json",
           "repo": "reppiks490/Icarus-engine"
         },
         {
@@ -2500,11 +2539,15 @@
           "repo": "reppiks490/Icarus-engine"
         },
         {
-          "path": "automation_intelligence/mcp_interface/events/codex-council-vote-identity-20261208.json",
-          "repo": "reppiks490/Icarus-engine"
+          "path": "coordination/README.md",
+          "repo": "reppiks490/icarus-owner-actions"
         },
         {
-          "path": "docs/WSM_D01_REVIEW_REGISTER.md",
+          "path": "coordination_fabric/__init__.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_coordination_prune_retention.py",
           "repo": "reppiks490/icarus-owner-actions"
         },
         {
@@ -2512,12 +2555,24 @@
           "repo": "reppiks490/icarus-owner-actions"
         },
         {
+          "path": "docs/ICARUS_TASK_INVENTORY.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
           "path": "tests/test_coordination_task_inventory.py",
           "repo": "reppiks490/icarus-owner-actions"
         },
         {
-          "path": "docs/ICARUS_TASK_INVENTORY.md",
+          "path": "docs/WSM_D01_REVIEW_REGISTER.md",
           "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": ".gitignore",
+          "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": "docs/VALIDATION.md",
+          "repo": "reppiks490/divine-providence"
         },
         {
           "path": "src/divine_providence/validate.py",
@@ -2528,52 +2583,59 @@
           "repo": "reppiks490/divine-providence"
         },
         {
-          "path": "docs/VALIDATION.md",
+          "path": ".github/workflows/icarus-task-inventory.yml",
           "repo": "reppiks490/divine-providence"
         },
         {
-          "path": ".gitignore",
+          "path": "docs/ICARUS_OBSERVATORY.md",
           "repo": "reppiks490/divine-providence"
         }
       ],
       "dependencies": [],
-      "goal": "Enforce the Icarus routing budget and deliver scoped WSM-D01 reviews in all three repositories.",
+      "goal": "Integrate verified GitHub task inventory, evidence and CI changes through the normal pull request gates.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-08T06:49:46.234465Z",
-      "latest_summary": "Published eight review-ready PRs across four repositories. All 12 system suites and ten connections passed locally. Inspect hosted checks and run the offline dashboard through Chromium.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-08T06:59:15.218399Z",
+      "latest_summary": "Add a read-only, on-demand Actions workflow to the hub. Run the merged Owner Actions inventory against GitHub and attach the trusted main Observatory run receipt with provenance when available. Deliver the downloadable report from Actions and preserve failed or missing evidence.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "routing-and-donor-review",
+      "phase": "merge-and-verify",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "icarus_engine/verify.py",
-        "tests_engine/test_verify.py",
+        ".github/workflows/verify-main-tip.yml",
         "docs/ascendancy/SOURCE_VERIFICATION.md",
+        "icarus_engine/verify.py",
+        "tests_engine/test_verify_main_tip.py",
+        "tests_engine/test_verify.py",
         "docs/WSM_D01_RUNTIME_REVIEW.md",
-        ".github/workflows/verify.yml",
         "icarus_engine/federation_acceptance.py",
         "tests_engine/test_federation_acceptance.py",
+        "automation_intelligence/mcp_interface/events/codex-peer-heartbeat-delivery-20261208.json",
+        "cl_lab/heartbeat_delivery.py",
+        "cl_lab/watch.py",
+        "icarus_engine/federation_watch_policy.py",
+        "tests/test_federation_heartbeat_delivery.py",
         "docs/WSM_D01_ENGINE_REVIEW.md",
+        "automation_intelligence/mcp_interface/events/codex-council-vote-identity-20261208.json",
         "icarus_engine/agents/apex.py",
         "tests_engine/test_agent_fabric.py",
-        "automation_intelligence/mcp_interface/events/codex-council-vote-identity-20261208.json",
-        "docs/WSM_D01_REVIEW_REGISTER.md",
+        "coordination/README.md",
+        "coordination_fabric/__init__.py",
+        "tests/test_coordination_prune_retention.py",
         "coordination_fabric/tasks.py",
-        "tests/test_coordination_task_inventory.py",
         "docs/ICARUS_TASK_INVENTORY.md",
+        "tests/test_coordination_task_inventory.py",
+        "docs/WSM_D01_REVIEW_REGISTER.md",
+        ".gitignore",
+        "docs/VALIDATION.md",
         "src/divine_providence/validate.py",
         "tests/test_validation_scope.py",
-        "docs/VALIDATION.md",
-        ".gitignore"
+        ".github/workflows/icarus-task-inventory.yml",
+        "docs/ICARUS_OBSERVATORY.md"
       ],
       "reserved_targets": [
         {
-          "path": "icarus_engine/verify.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_verify.py",
+          "path": ".github/workflows/verify-main-tip.yml",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -2581,11 +2643,19 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "docs/WSM_D01_RUNTIME_REVIEW.md",
+          "path": "icarus_engine/verify.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": ".github/workflows/verify.yml",
+          "path": "tests_engine/test_verify_main_tip.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_verify.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/WSM_D01_RUNTIME_REVIEW.md",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -2597,7 +2667,31 @@
           "repo": "reppiks490/Icarus"
         },
         {
+          "path": "automation_intelligence/mcp_interface/events/codex-peer-heartbeat-delivery-20261208.json",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "cl_lab/heartbeat_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "cl_lab/watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "icarus_engine/federation_watch_policy.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_federation_heartbeat_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
           "path": "docs/WSM_D01_ENGINE_REVIEW.md",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/codex-council-vote-identity-20261208.json",
           "repo": "reppiks490/Icarus-engine"
         },
         {
@@ -2609,11 +2703,15 @@
           "repo": "reppiks490/Icarus-engine"
         },
         {
-          "path": "automation_intelligence/mcp_interface/events/codex-council-vote-identity-20261208.json",
-          "repo": "reppiks490/Icarus-engine"
+          "path": "coordination/README.md",
+          "repo": "reppiks490/icarus-owner-actions"
         },
         {
-          "path": "docs/WSM_D01_REVIEW_REGISTER.md",
+          "path": "coordination_fabric/__init__.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_coordination_prune_retention.py",
           "repo": "reppiks490/icarus-owner-actions"
         },
         {
@@ -2621,12 +2719,24 @@
           "repo": "reppiks490/icarus-owner-actions"
         },
         {
+          "path": "docs/ICARUS_TASK_INVENTORY.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
           "path": "tests/test_coordination_task_inventory.py",
           "repo": "reppiks490/icarus-owner-actions"
         },
         {
-          "path": "docs/ICARUS_TASK_INVENTORY.md",
+          "path": "docs/WSM_D01_REVIEW_REGISTER.md",
           "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": ".gitignore",
+          "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": "docs/VALIDATION.md",
+          "repo": "reppiks490/divine-providence"
         },
         {
           "path": "src/divine_providence/validate.py",
@@ -2637,15 +2747,15 @@
           "repo": "reppiks490/divine-providence"
         },
         {
-          "path": "docs/VALIDATION.md",
+          "path": ".github/workflows/icarus-task-inventory.yml",
           "repo": "reppiks490/divine-providence"
         },
         {
-          "path": ".gitignore",
+          "path": "docs/ICARUS_OBSERVATORY.md",
           "repo": "reppiks490/divine-providence"
         }
       ],
-      "session_id": "codex-20261208-routing-donor-review",
+      "session_id": "codex-20261208-integrate-reviewed-work",
       "stale": false,
       "status": "active"
     },
@@ -3214,9 +3324,9 @@
     "active": 52,
     "collisions": 0,
     "stale": 51,
-    "terminal": 37
+    "terminal": 38
   },
-  "generated_at_utc": "2026-12-08T06:55:21.644470Z",
+  "generated_at_utc": "2026-12-08T06:59:56.116983Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -4152,6 +4262,29 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261208-federation-evidence-2e76",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "codex/donor-review-register-20261208",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [],
+      "goal": "Enforce the Icarus routing budget and deliver scoped WSM-D01 reviews in all three repositories.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-08T06:55:56.607971Z",
+      "latest_summary": "Delivered the working offline task and system-validation inventory plus eight review-ready PRs across four repositories. Native full-build validation passed. This closes the engineering and review-delivery scope. Hosted CI and independent review remain in progress for several PRs.",
+      "latest_type": "COMPLETE",
+      "model_family": "openai",
+      "phase": "routing-and-donor-review",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261208-routing-donor-review",
       "stale": false,
       "status": "complete"
     },
