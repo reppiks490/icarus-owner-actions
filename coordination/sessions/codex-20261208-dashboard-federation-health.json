@@ -1,0 +1,16 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261208-dashboard-federation-health",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Integrate immutable Engine federation health observations into the cross-repository task inventory and verify the hosted artifact.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-08T13:17:00.133298Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "offline-verification"
+  ],
+  "initial_dependencies": []
+}
