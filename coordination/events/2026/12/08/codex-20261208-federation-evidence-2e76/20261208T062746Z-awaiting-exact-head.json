@@ -1,0 +1,81 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T062746Z-awaiting-exact-head",
+  "session_id": "codex-20261208-federation-evidence-2e76",
+  "at_utc": "2026-12-08T06:27:46.048353Z",
+  "type": "WAITING",
+  "phase": "hosted-verification",
+  "summary": "Engine provenance record is committed to PR #311. The repository's same-changeset gate and 43 local tests passed. Hosted Engine federation contract passed at the new head and the full test run is in progress.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/verify-main-tip.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_main_tip.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ascendancy/SOURCE_VERIFICATION.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/__init__.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_prune_retention.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/README.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/heartbeat_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_watch_policy.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_coordination_prune_retention.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_federation_heartbeat_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/codex-peer-heartbeat-delivery-20261208.json"
+    }
+  ],
+  "dependencies": [
+    "github-run:48002332761",
+    "github-run:48001700547",
+    "github-run:48001700667"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus-engine#311@fbb8ce4947ab018067f6f57233cea6363c5ff779",
+    "github-run:48002332770:success",
+    "github-run:48001703406:success",
+    "github-run:48001700643:success"
+  ],
+  "next_action": "Confirm available exact-head results and leave a durable PR and review handoff.",
+  "coordination_mode": "independent"
+}
