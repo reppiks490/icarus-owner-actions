@@ -2610,6 +2610,45 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
+        "tests/test_federation_heartbeat_delivery.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "tests/test_federation_heartbeat_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus-engine#314"
+      ],
+      "goal": "Repair the Engine #314 heartbeat fixture and document its independent provenance gate and federation handoff.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-08T16:36:06.541Z",
+      "latest_summary": "Update the existing test API response to supply the same origin fields the monitor reads. Investigate the separate MCP provenance failure.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "heartbeat-fixture",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "tests/test_federation_heartbeat_delivery.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "tests/test_federation_heartbeat_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
+      "session_id": "codex-20261208-engine-monitor-fixture",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
         "icarus_engine/federation_index.py",
         "icarus_mobile_gateway/server.py",
         "icarus_mobile_gateway/push.py",
@@ -3245,12 +3284,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 54,
+    "active": 55,
     "collisions": 0,
     "stale": 52,
     "terminal": 39
   },
-  "generated_at_utc": "2026-12-08T16:34:59.380556Z",
+  "generated_at_utc": "2026-12-08T16:36:16.910336Z",
   "owner_status": {
     "claude": {
       "active": false,
