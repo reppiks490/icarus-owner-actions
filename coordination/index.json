@@ -2938,11 +2938,11 @@
       ],
       "goal": "Build a research dashboard joining Blackbox cases with Horizon families, RIOS provenance and frozen Oracle benchmark coverage.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-08T19:18:30.297Z",
-      "latest_summary": "Stack a read-only evidence explorer and visual redesign on Horizon #584. Add an aggregate-only Phase XXII producer on an isolated Oracle branch and consume an exact pinned example. Keep frozen windows and all existing execution settings intact.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-08T19:27:36.020Z",
+      "latest_summary": "Both dashboard and Oracle producer are in isolated draft pull requests. Core and browser checks passed locally. Verify the published revisions and the separate workspace regression run while the parent stack is under review.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "implement-dashboard",
+      "phase": "verify-review-branches",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -3575,7 +3575,7 @@
     "stale": 51,
     "terminal": 42
   },
-  "generated_at_utc": "2026-12-08T19:19:19.737550Z",
+  "generated_at_utc": "2026-12-08T19:28:17.497854Z",
   "owner_status": {
     "claude": {
       "active": false,
