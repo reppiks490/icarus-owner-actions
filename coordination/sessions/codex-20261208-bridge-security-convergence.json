@@ -1,0 +1,19 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261208-bridge-security-convergence",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Review the composed ICARUS bridge security candidate, reconcile its newer regression issues, and merge the verified fix set.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-08T16:33:54.600Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "code-review",
+    "merge"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#545"
+  ]
+}
