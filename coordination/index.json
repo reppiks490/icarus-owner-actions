@@ -2594,9 +2594,9 @@
       "dependencies": [],
       "goal": "Integrate verified GitHub task inventory, evidence and CI changes through the normal pull request gates.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-08T06:59:15.218399Z",
-      "latest_summary": "Add a read-only, on-demand Actions workflow to the hub. Run the merged Owner Actions inventory against GitHub and attach the trusted main Observatory run receipt with provenance when available. Deliver the downloadable report from Actions and preserve failed or missing evidence.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-08T07:00:36.820477Z",
+      "latest_summary": "Seven of the eleven prior changes are merged, including all Engine and Owner Actions changes. Remaining exact-head checks are running. Hosted inventory PR 64 exercises the same entry point as the intended main dispatch.",
+      "latest_type": "WAITING",
       "model_family": "openai",
       "phase": "merge-and-verify",
       "pr": null,
@@ -3326,7 +3326,7 @@
     "stale": 51,
     "terminal": 38
   },
-  "generated_at_utc": "2026-12-08T06:59:56.116983Z",
+  "generated_at_utc": "2026-12-08T07:01:24.710524Z",
   "owner_status": {
     "claude": {
       "active": false,
