@@ -2538,12 +2538,28 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
+        ".github/workflows/live-engine-federation-gate.yml",
         ".github/workflows/federation-acceptance-review.yml",
         "tools/federation_acceptance_review.py",
         "tests/test_federation_acceptance_review.py",
-        "docs/icarus/FEDERATION_ACCEPTANCE_REVIEW.md"
+        "tests_engine/test_federation_acceptance_review.py",
+        "docs/icarus/FEDERATION_ACCEPTANCE_REVIEW.md",
+        ".github/workflows/coordination-fabric.yml",
+        ".github/workflows/mission-register.yml",
+        "coordination_fabric/check.py",
+        "coordination_fabric/publish.py",
+        "mission/compiler.py",
+        "tests/test_board_age.py",
+        "tests/test_coordination_check.py",
+        "tests/test_mission_certificate.py",
+        "tests/test_publish.py",
+        "tests/test_workflow_test_coverage.py"
       ],
       "declared_targets": [
+        {
+          "path": ".github/workflows/live-engine-federation-gate.yml",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": ".github/workflows/federation-acceptance-review.yml",
           "repo": "reppiks490/Icarus"
@@ -2557,27 +2573,87 @@
           "repo": "reppiks490/Icarus"
         },
         {
+          "path": "tests_engine/test_federation_acceptance_review.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
           "path": "docs/icarus/FEDERATION_ACCEPTANCE_REVIEW.md",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/coordination-fabric.yml",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": ".github/workflows/mission-register.yml",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination_fabric/check.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination_fabric/publish.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "mission/compiler.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_board_age.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_coordination_check.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_mission_certificate.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_publish.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_workflow_test_coverage.py",
+          "repo": "reppiks490/icarus-owner-actions"
         }
       ],
       "dependencies": [],
       "goal": "Integrate immutable Engine federation health observations into the cross-repository task inventory and verify the hosted artifact.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-08T18:48:23.616002Z",
-      "latest_summary": "Review prospective canonical publications against a specific trusted main workflow attempt and its hashed native receipt. Build a reproducible review bundle and test it on a hosted completed run. Preserve issue 589 aggregate policy and the watchdog schedule.",
+      "last_event_at_utc": "2026-12-08T18:55:11.332839Z",
+      "latest_summary": "After recovering the board with reviewed #172, qualify the existing publication and mission validation repairs in #163 against the current board, including strict content comparison and main publication. Keep canonical acceptance CI running independently.",
       "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "merge-and-verify",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
+        ".github/workflows/live-engine-federation-gate.yml",
         ".github/workflows/federation-acceptance-review.yml",
         "tools/federation_acceptance_review.py",
         "tests/test_federation_acceptance_review.py",
-        "docs/icarus/FEDERATION_ACCEPTANCE_REVIEW.md"
+        "tests_engine/test_federation_acceptance_review.py",
+        "docs/icarus/FEDERATION_ACCEPTANCE_REVIEW.md",
+        ".github/workflows/coordination-fabric.yml",
+        ".github/workflows/mission-register.yml",
+        "coordination_fabric/check.py",
+        "coordination_fabric/publish.py",
+        "mission/compiler.py",
+        "tests/test_board_age.py",
+        "tests/test_coordination_check.py",
+        "tests/test_mission_certificate.py",
+        "tests/test_publish.py",
+        "tests/test_workflow_test_coverage.py"
       ],
       "reserved_targets": [
+        {
+          "path": ".github/workflows/live-engine-federation-gate.yml",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": ".github/workflows/federation-acceptance-review.yml",
           "repo": "reppiks490/Icarus"
@@ -2591,8 +2667,52 @@
           "repo": "reppiks490/Icarus"
         },
         {
+          "path": "tests_engine/test_federation_acceptance_review.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
           "path": "docs/icarus/FEDERATION_ACCEPTANCE_REVIEW.md",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/coordination-fabric.yml",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": ".github/workflows/mission-register.yml",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination_fabric/check.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination_fabric/publish.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "mission/compiler.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_board_age.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_coordination_check.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_mission_certificate.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_publish.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_workflow_test_coverage.py",
+          "repo": "reppiks490/icarus-owner-actions"
         }
       ],
       "session_id": "codex-20261208-dashboard-federation-health",
@@ -3315,7 +3435,7 @@
     "stale": 51,
     "terminal": 42
   },
-  "generated_at_utc": "2026-12-08T18:49:42.142162Z",
+  "generated_at_utc": "2026-12-08T18:56:33.227136Z",
   "owner_status": {
     "claude": {
       "active": false,
