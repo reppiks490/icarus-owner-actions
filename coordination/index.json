@@ -2446,6 +2446,9 @@
         "icarus_engine/federation_acceptance.py",
         "tests_engine/test_federation_acceptance.py",
         "docs/WSM_D01_ENGINE_REVIEW.md",
+        "icarus_engine/agents/apex.py",
+        "tests_engine/test_agent_fabric.py",
+        "automation_intelligence/mcp_interface/events/codex-council-vote-identity-20261208.json",
         "docs/WSM_D01_REVIEW_REGISTER.md",
         "coordination_fabric/tasks.py",
         "tests/test_coordination_task_inventory.py",
@@ -2489,6 +2492,18 @@
           "repo": "reppiks490/Icarus-engine"
         },
         {
+          "path": "icarus_engine/agents/apex.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests_engine/test_agent_fabric.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/codex-council-vote-identity-20261208.json",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
           "path": "docs/WSM_D01_REVIEW_REGISTER.md",
           "repo": "reppiks490/icarus-owner-actions"
         },
@@ -2524,8 +2539,8 @@
       "dependencies": [],
       "goal": "Enforce the Icarus routing budget and deliver scoped WSM-D01 reviews in all three repositories.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-08T06:44:29.354039Z",
-      "latest_summary": "Repair two demonstrated native contract defects: restrict canonical receipt witness counts to integers and separate partial system-hub validation from full-build evidence. Offline contract tests and a full hub validation will qualify the changes.",
+      "last_event_at_utc": "2026-12-08T06:48:52.250638Z",
+      "latest_summary": "Separate native Engine repair: reject duplicated specialist verdict identities as an independent quorum. Preserve default roster decisions and shadow-only authority. No donor strategy or family-weight policy adoption.",
       "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "routing-and-donor-review",
@@ -2540,6 +2555,9 @@
         "icarus_engine/federation_acceptance.py",
         "tests_engine/test_federation_acceptance.py",
         "docs/WSM_D01_ENGINE_REVIEW.md",
+        "icarus_engine/agents/apex.py",
+        "tests_engine/test_agent_fabric.py",
+        "automation_intelligence/mcp_interface/events/codex-council-vote-identity-20261208.json",
         "docs/WSM_D01_REVIEW_REGISTER.md",
         "coordination_fabric/tasks.py",
         "tests/test_coordination_task_inventory.py",
@@ -2580,6 +2598,18 @@
         },
         {
           "path": "docs/WSM_D01_ENGINE_REVIEW.md",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "icarus_engine/agents/apex.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests_engine/test_agent_fabric.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/codex-council-vote-identity-20261208.json",
           "repo": "reppiks490/Icarus-engine"
         },
         {
@@ -3186,7 +3216,7 @@
     "stale": 51,
     "terminal": 37
   },
-  "generated_at_utc": "2026-12-08T06:45:30.818959Z",
+  "generated_at_utc": "2026-12-08T06:49:32.574481Z",
   "owner_status": {
     "claude": {
       "active": false,
