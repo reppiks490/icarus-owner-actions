@@ -1,0 +1,33 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T165422Z-plan",
+  "session_id": "codex-20261208-divine-inventory-provenance",
+  "at_utc": "2026-12-08T16:54:22.999Z",
+  "type": "PLAN",
+  "phase": "inventory-evidence",
+  "summary": "Preserve the resolved Engine revision in a standalone source record even when the health report is absent or rejected. Connect the agent guide to the consumed verdict and the local ASCENSION schema boundary.",
+  "repos": [
+    "reppiks490/divine-providence"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": ".github/workflows/icarus-task-inventory.yml"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "docs/ICARUS_OBSERVATORY.md"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "AGENTS.md"
+    }
+  ],
+  "dependencies": [
+    "issue:reppiks490/divine-providence#62"
+  ],
+  "evidence": [
+    "Observed Divine main 08ba2f6d0be58281df4ccbe4efc7dab057d68c94 and pinned owner reader 8269ad017e4483b04eea0c77033e35797241b31f. The workflow currently persists the revision only through a successfully parsed report."
+  ],
+  "coordination_mode": "independent"
+}
