@@ -1,0 +1,28 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T193236Z-complete",
+  "session_id": "codex-20261208-research-dashboard-atlas",
+  "at_utc": "2026-12-08T19:32:36.211Z",
+  "type": "COMPLETE",
+  "phase": "dashboard-pr-delivery",
+  "summary": "Delivered the research atlas and Oracle exporter in linked review branches. Local source integrity, browser interaction, accessibility and receipt replay were verified. Hosted checks and independent integration review remain open.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-oracle-blackbox"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#584",
+    "pr:reppiks490/Icarus#583"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/592 @ 32d6f139809add625b1e46fd3bd559c2d9bdf255",
+    "https://github.com/reppiks490/icarus-oracle-blackbox/pull/7 @ cb897e02072a94ff6a847f1d84d229b33d190585",
+    "Final published Icarus tree 8987fd8b2df589c18bd9c202fa3166ca2d37ae9f matched the locally tested checkout. Both draft PR heads were read back.",
+    "122 Blackbox, Science, Horizon, HTTP, Atlas and dashboard JavaScript tests passed on the final changes. 25 Oracle tests passed. 290 additional workspace API/client/UI and integrity checks passed. All 93 pre-existing workspace browser tests passed in a broader development run; its earlier workspace-return failure in the new Atlas test was corrected and passed in the final focused suite.",
+    "Source integrity checked 782 files with zero errors and 98 existing warnings. Axe WCAG 2/2.1 A/AA checks found zero violations in the authenticated Atlas at 390 and 1440 CSS pixels. Chromium tested 320, 390, 768, and 1440 pixel layouts.",
+    "Oracle packaged aggregate SHA-256 af388e65de28dbc02b7f68dde5d8e46b493f44bd20315345cb304ae4d05acc34 reproduced from the pinned exporter. 8/8 benchmark dates and 0/15 original Oracle windows are distinct populations; RIOS rejected audit retained.",
+    "Exact-head hosted checks are pending; parent Icarus #583 and #584 are under review. This delivery covers code and local verification in review branches only."
+  ],
+  "coordination_mode": "independent"
+}
