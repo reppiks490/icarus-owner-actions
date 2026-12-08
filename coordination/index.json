@@ -2623,11 +2623,11 @@
       ],
       "goal": "Repair the Engine #314 heartbeat fixture and document its independent provenance gate and federation handoff.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-08T16:36:43.586Z",
-      "latest_summary": "Pushed the heartbeat fixture repair. Add the missing interface event to the same PR for the existing critical watch.py change.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-08T16:39:25.402Z",
+      "latest_summary": "The repaired PR head is on GitHub. Python 3.11, 3.12, 3.13 and CLI and zero-dependency checks passed. Awaiting final MCP check.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "record-monitor-provenance",
+      "phase": "verify-hosted-matrix",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -3289,7 +3289,7 @@
     "stale": 52,
     "terminal": 39
   },
-  "generated_at_utc": "2026-12-08T16:39:20.577798Z",
+  "generated_at_utc": "2026-12-08T16:39:39.472602Z",
   "owner_status": {
     "claude": {
       "active": false,
