@@ -1,0 +1,28 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T014500Z-horizon-verified-handoff",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-08T01:45:00Z",
+  "type": "HANDOFF",
+  "phase": "blackbox-horizon-qualification",
+  "summary": "Horizon mathematical laboratory implemented and published as stacked PR #584, exact head 402544ac. 46 focused Windows tests passed, including browser and 16 new Horizon tests (81 exhaustive paired completion oracle cases inside one test). Python 3.10 canonical replay matched 5f9f7655; source integrity 779 files, 0 errors, 98 unchanged warnings. Original fixture reduced from 12 cases to 5 structural families; latent advantage 0 to 2/5, no independence or adoption. Private combined source c01acc04 preserved StarNet and passed source check and wrong-pin negative. Native combined guarded browser rerun not performed due to RAM below admission floor; public candidate browser passed. No restart, runtime mutation, provider calls, or spending.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#583@74e88db1376de815f693c109d948b4c20f837fa3",
+    "pr:reppiks490/Icarus#584@402544ac403820012770e961d872f6a6f04dc43b",
+    "policy:full-restart-held",
+    "policy:live-execution-disabled"
+  ],
+  "evidence": [
+    "receipt:5f9f76559e3d4d082f7d7f26b4850992e701b009b1211f73c708e5dcf73b5777",
+    "local-only:c01acc04f2a3dba2b3602338c9c1aea3d4c0d67a",
+    "Windows 46 passed; exact Python3.10 replay; integrity 779 files conformant; private guard check passed with negative control"
+  ],
+  "next_action": "Independent review of #584; complete hosted exact-head tests, resolve stacked base after #583 acceptance. Recheck guarded combined browser only with sufficient RAM. Native downstream consumers remain separate work. Preserve rollback and restart hold.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
