@@ -1,0 +1,17 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261208-dashboard-federation-health",
+  "completed_at_utc": "2026-12-08T19:32:00.313436Z",
+  "result": "complete",
+  "summary": "Integrated the Engine monitor and pinned acceptance review across four repositories, restored the coordination board, and strengthened the mission and publication gates. Verified six merges, hosted builds, downloaded evidence and the separate outstanding federation incident.",
+  "evidence": [
+    "Owner Actions #169 and Divine Providence #65 merged. Current task inventory on main https://github.com/reppiks490/divine-providence/actions/runs/48137230095 read 12 repositories, 80 issues and 119 open PRs, including 25 with failing checks. Verified artifact 16202651160 SHA-256 59c7456a7f4598eb118948ad44d19d922e5792356c2ae91162499aadf0a29a15, the pinned native Engine bytes, 2179 hub suite passes and ten contracts; Chromium search, filters, evidence rows and mobile width passed.",
+    "Engine #314 merged 202aab8ed0f9598ea0df3e4bd84a5ccdf2a5a5fc after integrating the companion fixture and same-changeset provenance work. All four new regressions failed before the fix. The focused tests passed. Merged engine tests 48111587902, bilateral contract 48111587979 and monitor 48111701647 succeeded.",
+    "Owner Actions #172 merged 4881e2c71f8dac806496b19ba0b1d1e1fe89a03f after verification of two blocked summary states and preservation of the 1411-line original inventory, blob 69cf5609d2a52846af4aa23c5857b0c704354ec9. Merged board validation and maintenance 48134722980 and 48134722983 succeeded.",
+    "Owner Actions #163 merged 75ae2eaecf07d5f0ebe68a598e1af004fac16d41. Local current-main integration passed 141 unit tests including 41 mission tests; the certificate identified 13 uncertified packages across 202 registered requirements. Main coordination validation 48136173471 and mission register 48136173473 succeeded.",
+    "Icarus #591 merged 3d11976891670c518bcd609fb97116c455bce0a2. The required verify-receipt, PR bilateral check and new review checks passed. Local coverage audit routed 347 files once; 19 targeted tests passed. Main verification 48137217017 and source-integrity 48137217312 succeeded.",
+    "Review runs 48137229948 and 48139037187 on Icarus main both succeeded. The latter reproduced native run 48137216987 attempt 1 on the merged revision. Verified both original artifact digests and both review bundle members byte-for-byte against independent local reconstruction; altered source record and altered acceptance were rejected. Final bundle 16204025342 SHA-256 9c8131da9debfb9477a8616a2d6d7f956e04f59b95da5a19192994bf3bd72187.",
+    "Icarus main native run 48137216987 validated the five-lane bilateral receipt and posted the pinned review handoff. Publication verification still failed at peer_packet_blob_sha. No candidate was published. Engine #300 remains RED. Fixed UTC delivery window ending 2026-12-08T18:53:09Z contained three successful scheduled watchdog runs and one cancelled versus floor 144. Separately, 17 workflow_run triggers succeeded and three were cancelled.",
+    "Merged Icarus main Linux, Windows, Windows Python 3.10 restart, and mobile tests all passed in run 48137217159. Both final pull request and branch test runs 48135647193 and 48135634994 also passed."
+  ]
+}
