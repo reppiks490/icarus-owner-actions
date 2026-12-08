@@ -1,0 +1,12 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261208-mobile-gateway-review",
+  "completed_at_utc": "2026-12-08T16:56:26.592Z",
+  "result": "complete",
+  "summary": "Icarus #576 and #580 merged. All four post-merge test jobs passed, including the Windows engine suite. Native device pairing was outside this CI run.",
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/actions/runs/48106195884",
+    "Exact main SHA ee7b833d4e7480145787b6fa07d4a66d880dac3d. Hosted mobile, engine Linux, Windows Python 3.10 setup, and engine Windows all completed successfully.",
+    "Merged Icarus #576 and #580; issues #558, #561, #563, #565 closed."
+  ]
+}
