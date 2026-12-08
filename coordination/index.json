@@ -2443,11 +2443,17 @@
         "docs/ascendancy/SOURCE_VERIFICATION.md",
         "docs/WSM_D01_RUNTIME_REVIEW.md",
         ".github/workflows/verify.yml",
+        "icarus_engine/federation_acceptance.py",
+        "tests_engine/test_federation_acceptance.py",
         "docs/WSM_D01_ENGINE_REVIEW.md",
         "docs/WSM_D01_REVIEW_REGISTER.md",
         "coordination_fabric/tasks.py",
         "tests/test_coordination_task_inventory.py",
-        "docs/ICARUS_TASK_INVENTORY.md"
+        "docs/ICARUS_TASK_INVENTORY.md",
+        "src/divine_providence/validate.py",
+        "tests/test_validation_scope.py",
+        "docs/VALIDATION.md",
+        ".gitignore"
       ],
       "declared_targets": [
         {
@@ -2471,6 +2477,14 @@
           "repo": "reppiks490/Icarus"
         },
         {
+          "path": "icarus_engine/federation_acceptance.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_federation_acceptance.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
           "path": "docs/WSM_D01_ENGINE_REVIEW.md",
           "repo": "reppiks490/Icarus-engine"
         },
@@ -2489,13 +2503,29 @@
         {
           "path": "docs/ICARUS_TASK_INVENTORY.md",
           "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "src/divine_providence/validate.py",
+          "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": "tests/test_validation_scope.py",
+          "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": "docs/VALIDATION.md",
+          "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": ".gitignore",
+          "repo": "reppiks490/divine-providence"
         }
       ],
       "dependencies": [],
       "goal": "Enforce the Icarus routing budget and deliver scoped WSM-D01 reviews in all three repositories.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-08T06:40:21.016362Z",
-      "latest_summary": "Build a read-only cross-repository GitHub task inventory with head-check status, closing references, HTML and JSON across the named research and system repositories.",
+      "last_event_at_utc": "2026-12-08T06:44:29.354039Z",
+      "latest_summary": "Repair two demonstrated native contract defects: restrict canonical receipt witness counts to integers and separate partial system-hub validation from full-build evidence. Offline contract tests and a full hub validation will qualify the changes.",
       "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "routing-and-donor-review",
@@ -2507,11 +2537,17 @@
         "docs/ascendancy/SOURCE_VERIFICATION.md",
         "docs/WSM_D01_RUNTIME_REVIEW.md",
         ".github/workflows/verify.yml",
+        "icarus_engine/federation_acceptance.py",
+        "tests_engine/test_federation_acceptance.py",
         "docs/WSM_D01_ENGINE_REVIEW.md",
         "docs/WSM_D01_REVIEW_REGISTER.md",
         "coordination_fabric/tasks.py",
         "tests/test_coordination_task_inventory.py",
-        "docs/ICARUS_TASK_INVENTORY.md"
+        "docs/ICARUS_TASK_INVENTORY.md",
+        "src/divine_providence/validate.py",
+        "tests/test_validation_scope.py",
+        "docs/VALIDATION.md",
+        ".gitignore"
       ],
       "reserved_targets": [
         {
@@ -2535,6 +2571,14 @@
           "repo": "reppiks490/Icarus"
         },
         {
+          "path": "icarus_engine/federation_acceptance.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_federation_acceptance.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
           "path": "docs/WSM_D01_ENGINE_REVIEW.md",
           "repo": "reppiks490/Icarus-engine"
         },
@@ -2553,6 +2597,22 @@
         {
           "path": "docs/ICARUS_TASK_INVENTORY.md",
           "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "src/divine_providence/validate.py",
+          "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": "tests/test_validation_scope.py",
+          "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": "docs/VALIDATION.md",
+          "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": ".gitignore",
+          "repo": "reppiks490/divine-providence"
         }
       ],
       "session_id": "codex-20261208-routing-donor-review",
@@ -3126,7 +3186,7 @@
     "stale": 51,
     "terminal": 37
   },
-  "generated_at_utc": "2026-12-08T06:43:17.051601Z",
+  "generated_at_utc": "2026-12-08T06:45:30.818959Z",
   "owner_status": {
     "claude": {
       "active": false,
