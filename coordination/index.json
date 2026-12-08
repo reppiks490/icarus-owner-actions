@@ -2532,16 +2532,15 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#580",
-        "pr:reppiks490/Icarus#576"
+        "github-run:48106195884"
       ],
       "goal": "Review and merge the exact-head mobile gateway fixes for the observed Unicode pairing and Expo push-ticket defects.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-08T16:25:52.002Z",
-      "latest_summary": "Review Icarus #580's Unicode pairing and peer-cap change and #576's Expo ticket accounting at their exact heads; merge only if the patch scope, CI, and GitHub merge state remain sound. Keep the remaining peer throttling and unauthenticated-events coverage gaps visible.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-08T16:28:36.421Z",
+      "latest_summary": "Merged Icarus #576 and #580. Their linked issues #565 and #558 closed automatically. Waiting on exact-main post-merge CI for ee7b833d4e7480145787b6fa07d4a66d880dac3d; continue non-conflicting audit while it runs.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "independent-review-and-merge",
+      "phase": "post-merge-validation",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -3144,7 +3143,7 @@
     "stale": 52,
     "terminal": 39
   },
-  "generated_at_utc": "2026-12-08T16:26:55.296492Z",
+  "generated_at_utc": "2026-12-08T16:28:49.852946Z",
   "owner_status": {
     "claude": {
       "active": false,
