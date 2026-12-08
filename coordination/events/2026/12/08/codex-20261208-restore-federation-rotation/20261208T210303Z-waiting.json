@@ -1,0 +1,84 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T210303Z-waiting",
+  "session_id": "codex-20261208-restore-federation-rotation",
+  "at_utc": "2026-12-08T21:03:03.790557Z",
+  "type": "WAITING",
+  "phase": "merge-and-verify",
+  "summary": "Merged the verified data-refresh repair. Replayed the same live packet that had failed on main against the exact PR merge tree and verified all six historical projections. Await the native merged gate.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/live-engine-federation-gate.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/federation-acceptance-review.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/federation_acceptance_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/federation_heartbeat_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_heartbeat_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/FEDERATION_ACCEPTANCE_REVIEW.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/federation/icarus_engine_acceptance.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/federation/icarus_engine_acceptance_source.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/federation/icarus_engine_acceptance_receipt.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/interrepo-peer-intelligence.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/restored-five-durability-watchdog.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/ensure_watchdog_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_watchdog_delivery_fallback.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_engine/test_peer_export_workflow.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_engine/test_interrepo_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261208-watchdog-heartbeat-fallback.json"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Icarus #594 merge c4ce4eeea712583c2e90ef2dab197470daa26ec8. PR action 48159141808 and required aggregate 48159141524 passed. Native PR artifact 16216955194 proved verified_evidence_refresh on both lanes and historical artifacts."
+  ],
+  "coordination_mode": "independent"
+}
