@@ -2502,8 +2502,35 @@
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "icarus_engine/federation_index.py",
+        "icarus_mobile_gateway/server.py",
+        "icarus_mobile_gateway/push.py",
+        "tests_engine/test_federation_index.py",
+        "tests_engine/test_mobile_browser_observer.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/federation_index.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/push.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_federation_index.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mobile_browser_observer.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
         "pr:reppiks490/Icarus#580",
         "pr:reppiks490/Icarus#576"
@@ -2511,14 +2538,41 @@
       "goal": "Review and merge the exact-head mobile gateway fixes for the observed Unicode pairing and Expo push-ticket defects.",
       "home_repo": "reppiks490/icarus-owner-actions",
       "last_event_at_utc": "2026-12-08T16:25:52.002Z",
-      "latest_summary": "Review and merge the exact-head mobile gateway fixes for the observed Unicode pairing and Expo push-ticket defects.",
-      "latest_type": "REGISTERED",
+      "latest_summary": "Review Icarus #580's Unicode pairing and peer-cap change and #576's Expo ticket accounting at their exact heads; merge only if the patch scope, CI, and GitHub merge state remain sound. Keep the remaining peer throttling and unauthenticated-events coverage gaps visible.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "registered",
+      "phase": "independent-review-and-merge",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "icarus_engine/federation_index.py",
+        "icarus_mobile_gateway/server.py",
+        "icarus_mobile_gateway/push.py",
+        "tests_engine/test_federation_index.py",
+        "tests_engine/test_mobile_browser_observer.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/federation_index.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/push.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_federation_index.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mobile_browser_observer.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261208-mobile-gateway-review",
       "stale": false,
       "status": "active"
@@ -3090,7 +3144,7 @@
     "stale": 52,
     "terminal": 39
   },
-  "generated_at_utc": "2026-12-08T16:26:09.570635Z",
+  "generated_at_utc": "2026-12-08T16:26:32.048929Z",
   "owner_status": {
     "claude": {
       "active": false,
