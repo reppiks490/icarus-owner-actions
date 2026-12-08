@@ -2624,9 +2624,9 @@
       "dependencies": [],
       "goal": "Integrate immutable Engine federation health observations into the cross-repository task inventory and verify the hosted artifact.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-08T18:55:11.332839Z",
-      "latest_summary": "After recovering the board with reviewed #172, qualify the existing publication and mission validation repairs in #163 against the current board, including strict content comparison and main publication. Keep canonical acceptance CI running independently.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-08T18:58:00.466442Z",
+      "latest_summary": "Owner publication and mission gates merged and the coordination board is valid again. Await canonical PR 591 before exercising the new review workflow from main.",
+      "latest_type": "WAITING",
       "model_family": "openai",
       "phase": "merge-and-verify",
       "pr": null,
@@ -2865,6 +2865,146 @@
         }
       ],
       "session_id": "codex-20261208-federation-candidate-idempotence",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "codex/research-dashboard-atlas",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/blackbox.html",
+        "icarus_engine/blackbox-ui.js",
+        "icarus_engine/blackbox-atlas.js",
+        "icarus_engine/blackbox-atlas.css",
+        "icarus_engine/dashboard.html",
+        "icarus_engine/server.py",
+        "icarus_engine/oracle-phase22-summary.json",
+        "icarus_engine/oracle_benchmark_receipt.py",
+        "tests_engine/test_blackbox_atlas.py",
+        "code/phase22_dashboard.py",
+        "code/test_phase22_dashboard.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/blackbox.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-atlas.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-atlas.css",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/oracle-phase22-summary.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/oracle_benchmark_receipt.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_blackbox_atlas.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "code/phase22_dashboard.py",
+          "repo": "reppiks490/icarus-oracle-blackbox"
+        },
+        {
+          "path": "code/test_phase22_dashboard.py",
+          "repo": "reppiks490/icarus-oracle-blackbox"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus#584",
+        "pr:reppiks490/Icarus#583"
+      ],
+      "goal": "Build a research dashboard joining Blackbox cases with Horizon families, RIOS provenance and frozen Oracle benchmark coverage.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-08T19:18:30.297Z",
+      "latest_summary": "Stack a read-only evidence explorer and visual redesign on Horizon #584. Add an aggregate-only Phase XXII producer on an isolated Oracle branch and consume an exact pinned example. Keep frozen windows and all existing execution settings intact.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "implement-dashboard",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/blackbox.html",
+        "icarus_engine/blackbox-ui.js",
+        "icarus_engine/blackbox-atlas.js",
+        "icarus_engine/blackbox-atlas.css",
+        "icarus_engine/dashboard.html",
+        "icarus_engine/server.py",
+        "icarus_engine/oracle-phase22-summary.json",
+        "icarus_engine/oracle_benchmark_receipt.py",
+        "tests_engine/test_blackbox_atlas.py",
+        "code/phase22_dashboard.py",
+        "code/test_phase22_dashboard.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/blackbox.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-atlas.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-atlas.css",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/oracle-phase22-summary.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/oracle_benchmark_receipt.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_blackbox_atlas.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "code/phase22_dashboard.py",
+          "repo": "reppiks490/icarus-oracle-blackbox"
+        },
+        {
+          "path": "code/test_phase22_dashboard.py",
+          "repo": "reppiks490/icarus-oracle-blackbox"
+        }
+      ],
+      "session_id": "codex-20261208-research-dashboard-atlas",
       "stale": false,
       "status": "active"
     },
@@ -3430,12 +3570,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 57,
+    "active": 58,
     "collisions": 0,
     "stale": 51,
     "terminal": 42
   },
-  "generated_at_utc": "2026-12-08T18:57:10.843619Z",
+  "generated_at_utc": "2026-12-08T19:18:57.054687Z",
   "owner_status": {
     "claude": {
       "active": false,
