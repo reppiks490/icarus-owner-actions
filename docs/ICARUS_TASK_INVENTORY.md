@@ -1,0 +1,13 @@
+# Icarus task inventory
+
+Run from the repository root with Python 3.10 or later and an authenticated GitHub CLI. The command reads open issues and PRs across the twelve repositories listed in `coordination_fabric/tasks.py`. The list covers the canonical runtime, Engine, Owner Actions, the system hub, research satellites, and the donor dossier repository. Supply repeated `--repo OWNER/NAME` arguments to choose a different set.
+
+```sh
+python -m coordination_fabric.tasks --json inventory.json --html inventory.html
+```
+
+Open the HTML file locally to search titles, select repositories, and filter by item type or check status. Both files carry the end of the collection interval. JSON also includes its start, exact PR head SHAs, review decisions, and timestamps. Reports contain titles and links visible to the authenticated GitHub account.
+
+Each issue lists open PRs in the selected repositories for which GitHub returned a formal closing reference. A prose mention or an already merged fix can leave an issue with zero linked open PRs. A missing or mismatched head rollup appears as unknown. A check rollup describes CI at the observed head. Review and merge decisions remain separate.
+
+Pagination covers issues, pull requests, and closing references. A repository that fails mid-read appears under errors and is excluded from item counts. The process writes the available results and exits with status 1 when any repository is incomplete. GitHub can change during the collection interval.
