@@ -17,3 +17,7 @@ Pagination covers issues, pull requests, and closing references. A repository th
 Add `--hub-report /path/to/divine-providence/provenance/validation_report.json` to show the measured test counts, compile results, and cross-system contract outcomes beside repository work. The report records the source file's SHA-256 and its own generation time. The optional input is local and the dashboard works offline. The scope comes from the hub's declaration and must agree with the listed systems. Older reports display unspecified scope. Scoped runs retain their omissions. A check marked failed stays visible in the table.
 
 For a failed head, the inventory also reads the named check runs and commit statuses on that exact commit. A failed detail lookup preserves the observed rollup and displays an explicit missing-detail message. Use **View checks** to see the PR's current GitHub check details.
+
+## Include recorded federation health
+
+Pass `--federation-report federation_health.json --engine-commit <full-sha>` with the Engine monitor report from that revision. The dashboard shows the verdict, the time the monitor checked, its reasons, and a link to the exact source. The JSON includes the SHA-256 of the original bytes. A recorded RED or UNKNOWN is a valid observation. An unreadable or inconsistent report is labeled unavailable, and the command retains the task list and exits with status 1. The monitor can retain an earlier observation while its findings stay the same.
