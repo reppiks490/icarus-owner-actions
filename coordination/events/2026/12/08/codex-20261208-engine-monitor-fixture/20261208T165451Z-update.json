@@ -1,0 +1,26 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T165451Z-update",
+  "session_id": "codex-20261208-engine-monitor-fixture",
+  "at_utc": "2026-12-08T16:54:51.778Z",
+  "type": "UPDATE",
+  "phase": "align-monitor-runbook",
+  "summary": "Merged #314 after all eight checks passed. Align the CL Lab runbook with the landed verdict, freshness and delivery contract for #302 and #305.",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/CL_LAB.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#314"
+  ],
+  "evidence": [
+    "#314 head 09edc8c9caa3c5d1c497b319e9d257f6b160ed45, squash 202aab8ed0f9598ea0df3e4bd84a5ccdf2a5a5fc",
+    "Main code emits RED/UNKNOWN/GREEN; documentation still lists DEGRADED."
+  ],
+  "coordination_mode": "independent"
+}
