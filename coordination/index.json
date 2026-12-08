@@ -640,53 +640,11 @@
       "model_family": "openai",
       "phase": "blackbox-horizon-qualification",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/blackbox_horizon.py",
-        "icarus_engine/blackbox-horizon-release.json",
-        "icarus_engine/blackbox.py",
-        "icarus_engine/blackbox-ui.js",
-        "icarus_engine/blackbox.html",
-        "tests_engine/test_blackbox_horizon.py",
-        "tests_engine/test_blackbox_http.py",
-        "docs/icarus/BLACKBOX_HORIZON.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/blackbox_horizon.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox-horizon-release.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox-ui.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_blackbox_horizon.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_blackbox_http.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/BLACKBOX_HORIZON.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2475,6 +2433,158 @@
       "status": "active"
     },
     {
+      "actor": "OpenAI Codex",
+      "branch": "codex/coordination-retention-20261208",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        ".github/workflows/verify-main-tip.yml",
+        "icarus_engine/verify.py",
+        "tests_engine/test_verify_main_tip.py",
+        "docs/ascendancy/SOURCE_VERIFICATION.md",
+        "coordination_fabric/__init__.py",
+        "tests/test_prune_retention.py",
+        "coordination/README.md",
+        "cl_lab/watch.py",
+        "cl_lab/heartbeat_delivery.py",
+        "icarus_engine/federation_watch_policy.py",
+        "tests/test_coordination_prune_retention.py",
+        "tests/test_federation_heartbeat_delivery.py"
+      ],
+      "declared_targets": [
+        {
+          "path": ".github/workflows/verify-main-tip.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/verify.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_verify_main_tip.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/ascendancy/SOURCE_VERIFICATION.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "coordination_fabric/__init__.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_prune_retention.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/README.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "cl_lab/watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "cl_lab/heartbeat_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "icarus_engine/federation_watch_policy.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_coordination_prune_retention.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_federation_heartbeat_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
+      "dependencies": [
+        "github-run:48001700547",
+        "github-run:48001700667",
+        "github-run:48001703406",
+        "github-run:48001696882"
+      ],
+      "goal": "Repair evidence handling in the Icarus main tip check, coordination retention, and Engine federation health.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-08T06:23:18.033363Z",
+      "latest_summary": "Published three draft PRs after 231 local checks. GitHub Actions and review are pending on the published work.",
+      "latest_type": "WAITING",
+      "model_family": "openai",
+      "phase": "draft-pr-verification",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        ".github/workflows/verify-main-tip.yml",
+        "icarus_engine/verify.py",
+        "tests_engine/test_verify_main_tip.py",
+        "docs/ascendancy/SOURCE_VERIFICATION.md",
+        "coordination_fabric/__init__.py",
+        "tests/test_prune_retention.py",
+        "coordination/README.md",
+        "cl_lab/watch.py",
+        "cl_lab/heartbeat_delivery.py",
+        "icarus_engine/federation_watch_policy.py",
+        "tests/test_coordination_prune_retention.py",
+        "tests/test_federation_heartbeat_delivery.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": ".github/workflows/verify-main-tip.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/verify.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_verify_main_tip.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/ascendancy/SOURCE_VERIFICATION.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "coordination_fabric/__init__.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_prune_retention.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/README.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "cl_lab/watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "cl_lab/heartbeat_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "icarus_engine/federation_watch_policy.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_coordination_prune_retention.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_federation_heartbeat_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
+      "session_id": "codex-20261208-federation-evidence-2e76",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "Buffy (Codebuff)",
       "branch": "freebuff/vercel-edge",
       "cooperates_with": [],
@@ -3036,12 +3146,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 51,
+    "active": 52,
     "collisions": 0,
-    "stale": 50,
+    "stale": 51,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-08T02:26:54.821554Z",
+  "generated_at_utc": "2026-12-08T06:23:58.816797Z",
   "owner_status": {
     "claude": {
       "active": false,
