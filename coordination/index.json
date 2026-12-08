@@ -628,16 +628,17 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#583@74e88db1376de815f693c109d948b4c20f837fa3",
+        "pr:reppiks490/Icarus#584@402544ac403820012770e961d872f6a6f04dc43b",
         "policy:full-restart-held",
         "policy:live-execution-disabled"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-08T01:39:00Z",
-      "latest_summary": "Add exact finite-population paired partial identification, scenario minimax regret with unknown-state veto, and causal prequential conformal calibration with delayed outcomes; synthetic-only immutable receipt and native dashboard projection. Preserve earlier science/R5 and frozen Oracle evidence. Separate successor branch, no restart or spending.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-08T01:45:00Z",
+      "latest_summary": "Horizon mathematical laboratory implemented and published as stacked PR #584, exact head 402544ac. 46 focused Windows tests passed, including browser and 16 new Horizon tests (81 exhaustive paired completion oracle cases inside one test). Python 3.10 canonical replay matched 5f9f7655; source integrity 779 files, 0 errors, 98 unchanged warnings. Original fixture reduced from 12 cases to 5 structural families; latent advantage 0 to 2/5, no independence or adoption. Private combined source c01acc04 preserved StarNet and passed source check and wrong-pin negative. Native combined guarded browser rerun not performed due to RAM below admission floor; public candidate browser passed. No restart, runtime mutation, provider calls, or spending.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "blackbox-horizon",
+      "phase": "blackbox-horizon-qualification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -3040,7 +3041,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-08T01:40:06.476909Z",
+  "generated_at_utc": "2026-12-08T01:47:51.815525Z",
   "owner_status": {
     "claude": {
       "active": false,
