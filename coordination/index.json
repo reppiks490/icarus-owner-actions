@@ -585,6 +585,7 @@
       "declared_paths": [
         "icarus_engine/blackbox.py",
         "icarus_engine/blackbox-release.json",
+        "icarus_engine/blackbox-rios-audit.json",
         "icarus_engine/blackbox.html",
         "icarus_engine/blackbox-ui.js",
         "icarus_engine/server.py",
@@ -600,6 +601,10 @@
         },
         {
           "path": "icarus_engine/blackbox-release.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-rios-audit.json",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -632,23 +637,23 @@
         }
       ],
       "dependencies": [
-        "commit:13bb51c280d755bdd518dce73dbba64a2fd37c85",
+        "pr:reppiks490/Icarus#583",
         "pr:reppiks490/icarus-context-ledger#7",
-        "policy:live-execution-disabled",
         "policy:full-restart-held"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-08T00:40:00Z",
-      "latest_summary": "Owner requests expanded Blackbox and RIOS dashboard integration. Build bounded offline mathematical genome and transfer evaluation with immutable published research receipts, authenticated read-only dashboard API, and isolated tests; no live research activation, paid calls, restart, or private StarNet publication.",
+      "last_event_at_utc": "2026-12-08T01:21:13Z",
+      "latest_summary": "Extend existing Blackbox observatory with a genuine isolated R5 retrospective audit receipt. Exact published Blackbox bytes reconstructed and matched Git blob/SHA256; exact 30-file R5 manifest matched; three replay tests passed. Preserve earlier claims; add packaged audit and reproduction script. No runtime activation or private source publication.",
       "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "blackbox-discovery-observatory",
+      "phase": "blackbox-rios-receipt-integration",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
         "icarus_engine/blackbox.py",
         "icarus_engine/blackbox-release.json",
+        "icarus_engine/blackbox-rios-audit.json",
         "icarus_engine/blackbox.html",
         "icarus_engine/blackbox-ui.js",
         "icarus_engine/server.py",
@@ -664,6 +669,10 @@
         },
         {
           "path": "icarus_engine/blackbox-release.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-rios-audit.json",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -3051,7 +3060,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-08T01:08:56.897903Z",
+  "generated_at_utc": "2026-12-08T01:21:37.862866Z",
   "owner_status": {
     "claude": {
       "active": false,
