@@ -1,0 +1,17 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261208-restore-federation-rotation",
+  "completed_at_utc": "2026-12-08T21:15:43.967448Z",
+  "result": "complete",
+  "summary": "Restored live federation acceptance through routine heartbeat and source-verified evidence refreshes. Verified real watchdog fallback reconciliation. GitHub schedule delivery remains below its monitored targets.",
+  "evidence": [
+    "Icarus PR 593 merged to main as 754fecfe9d8f45f46ef79adfa4f454158c61ddc0. Published the canonical acceptance, reconstructed from run 48137216987 attempt 1, together with its verified source record and original bilateral receipt.",
+    "Verified 24 focused acceptance and provenance tests, 78 encoding and comparison checks, routing for 348 files, and the PR and branch test workflows 48151389586 and 48151377271. Replayed the independently downloaded PR receipt 16209119700 against its actual merge tree and the actual Engine Git history, obtaining equivalent_heartbeat. Rejected stale, changed blob, wrong validator and wrong Engine revision variants.",
+    "Canonical main run 48153137776 succeeded; accepted live packet b37b3a97769fb69809eadb900bed2ffd9f75e01f79d4bc89e55465bdf5cb6e83 against reviewed packet 10d961c6935969976fb141d05f26ce90a5a6330d29c673ba662582064e255e08. Main verify 48153137752 and source integrity 48153137687 passed.",
+    "Engine PR 317 merged bf67bbe8d9995cc48b7407a631468666112da8c9; 37 local focused tests and all hosted PR checks passed. Merged Engine tests 48151926717 and bilateral contract 48151926579 passed. Active-run case verified on main in 48151926384.",
+    "The next hosted watchdog check 48154607424 found a real gap and dispatched 48154678511, which ran the ordinary reconciliation on main and passed. The original publisher chain was active and retained its pending successor. Cron delivery remains measured independently.",
+    "Engine monitor 48154953662 succeeded and removed the canonical acceptance failure from issue 300. Its two remaining reasons are scheduled-run shortfalls (0 of the required 2 canonical successes, 3 of the required 144 watchdog successes). Downloaded dashboard 48155249951 artifact 16212531583 matched SHA-256 34fec1eae5ea2dda8e9ff4ec19f3728de5a090e7c142246d9e14b10ab8b74916. Verified the original Engine report, full hub scope, 2179 test passes, ten integration contracts, and mobile dashboard behavior.",
+    "Main follow-up run 48155735379 exposed normal rotates of actual durability receipts and collection snapshots. Icarus #594 merged c4ce4eeea712583c2e90ef2dab197470daa26ec8. Exact PR merge checkout replayed packet 70114dcd6f0e72c91012aec2756e2b48ef90f2d8fdb6f513b9a1eb43e0cd26d9 from artifact 16216955194 with all six source projections verified. Altered reviewed lane identity, eligibility and missing verification all failed local checks.",
+    "Final Icarus main live federation gate 48160706311 succeeded. Native main logged verified_evidence_refresh of lanes and historical artifacts for current packet 2d273f9a56f55c8a10408c3a50fbd0514da60349cf3f1f0acebad9f42767e956. Aggregate verification 48160706546 and source integrity 48160706517 succeeded. Full main Windows passed on #593 and is still running for the workflow-only follow-up."
+  ]
+}
