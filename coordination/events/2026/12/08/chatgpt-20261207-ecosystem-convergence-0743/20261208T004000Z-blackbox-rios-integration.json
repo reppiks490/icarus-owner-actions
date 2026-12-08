@@ -1,0 +1,61 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T004000Z-blackbox-rios-integration",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-08T00:40:00Z",
+  "type": "CLAIM",
+  "phase": "blackbox-discovery-observatory",
+  "summary": "Owner requests expanded Blackbox and RIOS dashboard integration. Build bounded offline mathematical genome and transfer evaluation with immutable published research receipts, authenticated read-only dashboard API, and isolated tests; no live research activation, paid calls, restart, or private StarNet publication.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-release.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/BLACKBOX_OMEGA.md"
+    }
+  ],
+  "dependencies": [
+    "commit:13bb51c280d755bdd518dce73dbba64a2fd37c85",
+    "pr:reppiks490/icarus-context-ledger#7",
+    "policy:live-execution-disabled",
+    "policy:full-restart-held"
+  ],
+  "evidence": [],
+  "next_action": "Implement and test additive source branch, verify receipt pins, then publish for independent/hosted acceptance.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
