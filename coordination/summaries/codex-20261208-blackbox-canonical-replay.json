@@ -1,0 +1,16 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261208-blackbox-canonical-replay",
+  "completed_at_utc": "2026-12-08T16:57:25.022Z",
+  "result": "handoff",
+  "summary": "Published and verified a two-file canonical replay repair in the existing Blackbox / Horizon stack. Recheck hosted CI and merge #590 into the #583 branch before advancing the stack.",
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/590",
+    "Commit 80dd6a60100da3b801afff8c592588ef46eaa276, two paths read back byte-for-byte. Parent 74e88db1376de815f693c109d948b4c20f837fa3. Downstream validation base 402544ac403820012770e961d872f6a6f04dc43b.",
+    "Compared canonical count 4 and 4.0. Old verifier and transfer-family audit accepted both with the original ID. Corrected verifier rejects numeric drift and a recomputed receipt ID.",
+    "Using isolated source files and the Python standard library, ran 22 actual test functions from the two Blackbox test modules. Selected functions used no pytest APIs. Both new cases passed. The complete pytest suite was not run locally. Initial subset snapshot import lacked APEX modules; retrieved exact contracts and ancestry dependencies and reran successfully.",
+    "Blackbox receipt 703e6d52a6d31404803405d9f3d1e41f220a06f95e91102ef9c59512c68ddf0b. Horizon receipt 5f9f76559e3d4d082f7d7f26b4850992e701b009b1211f73c708e5dcf73b5777. R5 audit still displayed REJECTED for the synthetic retrospective replay. Oracle and R5 repository blob IDs independently verified via Ledger.",
+    "GitHub session creation initially hit a concurrent ref update and succeeded on retry. Plan recorded before code mutation; collision list empty.",
+    "Hosted jobs snapshot: 3 success, 25 pending, 0 other at observation."
+  ]
+}
