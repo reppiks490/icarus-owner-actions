@@ -2463,23 +2463,11 @@
       "model_family": "openai",
       "phase": "hosted-ci",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/blackbox.py",
-        "tests_engine/test_blackbox.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/blackbox.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_blackbox.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261208-blackbox-canonical-replay",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2513,23 +2501,11 @@
       "model_family": "openai",
       "phase": "integrated-launch-policy-ci",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_bridge/cli.py",
-        "tests_engine/test_bridge_webhook_allowlist.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_bridge/cli.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_bridge_webhook_allowlist.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261208-bridge-security-convergence",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2601,28 +2577,11 @@
       "model_family": "openai",
       "phase": "integrate-event-inputs",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "cl_lab/watch.py",
-        "tests_cl/test_watch.py",
-        "automation_intelligence/mcp_interface/events/20261208-current-event-scan-inputs.json"
-      ],
-      "reserved_targets": [
-        {
-          "path": "cl_lab/watch.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests_cl/test_watch.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/20261208-current-event-scan-inputs.json",
-          "repo": "reppiks490/Icarus-engine"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261208-event-scan-integration",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2655,22 +2614,139 @@
       "model_family": "openai",
       "phase": "candidate-idempotence",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/federation_acceptance.py",
-        "tests_engine/test_federation_acceptance.py"
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261208-federation-candidate-idempotence",
+      "stale": true,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "codex/research-dashboard-atlas",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/unified_system.py",
+        "icarus_engine/brain.py",
+        "icarus_engine/server.py",
+        "icarus_engine/dashboard.html",
+        "icarus_engine/blackbox.html",
+        "icarus_engine/unified-system.html",
+        "icarus_engine/unified-system.js",
+        "icarus_engine/unified-system.css",
+        "tests_engine/test_unified_system.py",
+        "docs/icarus/UNIFIED_SYSTEM.md"
       ],
-      "reserved_targets": [
+      "declared_targets": [
         {
-          "path": "icarus_engine/federation_acceptance.py",
+          "path": "icarus_engine/unified_system.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_federation_acceptance.py",
+          "path": "icarus_engine/brain.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/unified-system.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/unified-system.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/unified-system.css",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_unified_system.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/UNIFIED_SYSTEM.md",
           "repo": "reppiks490/Icarus"
         }
       ],
-      "session_id": "codex-20261208-federation-candidate-idempotence",
+      "dependencies": [
+        "pr:reppiks490/Icarus#592"
+      ],
+      "goal": "Unify the complete Adaptive Brain subsystem registry, actual observations, explicitly comparable intelligence contributions and Blackbox research evidence in one operational research workspace.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-08T20:00:06.008Z",
+      "latest_summary": "Unify the complete Adaptive Brain subsystem registry, actual observations, explicitly comparable intelligence contributions and Blackbox research evidence in one operational research workspace.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "compose-subsystems",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/unified_system.py",
+        "icarus_engine/brain.py",
+        "icarus_engine/server.py",
+        "icarus_engine/dashboard.html",
+        "icarus_engine/blackbox.html",
+        "icarus_engine/unified-system.html",
+        "icarus_engine/unified-system.js",
+        "icarus_engine/unified-system.css",
+        "tests_engine/test_unified_system.py",
+        "docs/icarus/UNIFIED_SYSTEM.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/unified_system.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/brain.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/unified-system.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/unified-system.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/unified-system.css",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_unified_system.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/UNIFIED_SYSTEM.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261208-unified-subsystem-workspace",
       "stale": false,
       "status": "active"
     },
@@ -3236,12 +3312,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 56,
+    "active": 57,
     "collisions": 0,
-    "stale": 52,
+    "stale": 56,
     "terminal": 44
   },
-  "generated_at_utc": "2026-12-08T19:55:32.654064Z",
+  "generated_at_utc": "2026-12-08T20:00:32.824950Z",
   "owner_status": {
     "claude": {
       "active": false,
