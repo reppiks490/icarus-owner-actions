@@ -1,0 +1,19 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261208-engine-monitor-fixture",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Repair the Engine #314 heartbeat fixture and document its independent provenance gate and federation handoff.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-08T16:35:53.815Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "code-review",
+    "merge"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus-engine#314"
+  ]
+}
