@@ -1,0 +1,19 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261208-federation-evidence-2e76",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Repair evidence handling in the Icarus main tip check, coordination retention, and Engine federation health.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "codex/coordination-retention-20261208",
+  "started_at_utc": "2026-12-08T06:11:36.127292Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "offline-verification"
+  ],
+  "initial_dependencies": [
+    "issue:reppiks490/icarus-owner-actions#151",
+    "issue:reppiks490/Icarus-engine#300"
+  ]
+}
