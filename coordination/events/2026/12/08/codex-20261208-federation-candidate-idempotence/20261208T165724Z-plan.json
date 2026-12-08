@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T165724Z-plan",
+  "session_id": "codex-20261208-federation-candidate-idempotence",
+  "at_utc": "2026-12-08T16:57:24.428Z",
+  "type": "PLAN",
+  "phase": "candidate-idempotence",
+  "summary": "Review candidate persistence when a repeated packet references a locally damaged output. Reuse the published comparison and keep the review handoff gate intact.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/federation_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_acceptance.py"
+    }
+  ],
+  "dependencies": [
+    "issue:reppiks490/Icarus#589"
+  ],
+  "evidence": [
+    "Current main ee7b833; same_identity branch returns False after only identity fields, before checking the candidate's other fields."
+  ],
+  "coordination_mode": "independent"
+}
