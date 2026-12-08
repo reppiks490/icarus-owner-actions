@@ -1,0 +1,35 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T003500Z-dashboard-qualified-cutover-held",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-08T00:35:00Z",
+  "type": "UPDATE",
+  "phase": "desktop-cutover-qualification",
+  "summary": "All five exact #582 hosted workflows passed; merged 13bb51c2. Found actual Windows supervisor and private StarNet overlay absent from main. Preserved old dashboard and integrated overlay in local-only 00227036; rollback c840e87d preserves old exact HTML. Both exact revisions pass strict existing read guard with four aggregate negative controls and actual Python 3.10 adapter import. Combined isolated Edge desktop/mobile StarNet and disarmed MFFU UI passed without errors or writes. Staged next and rollback supervisor variants pass prerequisite checks with unchanged non-pin AST. Active Main 35 and CC2 13 warm, zero observed positions/pending, but all three final observations stale; cannot certify safe cutover. Active supervisor unchanged; no full stopped-state backup or restart, no spend, no execution enablement.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#582",
+    "policy:full-restart-held",
+    "policy:live-execution-disabled"
+  ],
+  "evidence": [
+    "commit:13bb51c280d755bdd518dce73dbba64a2fd37c85",
+    "github-run:47935854263",
+    "github-run:47935854494",
+    "github-run:47935854045",
+    "github-run:47935854502",
+    "github-run:47935854129",
+    "local-only:00227036f804aec80e8375c268a6beb2901d05cb",
+    "local-only:c840e87d7dbdda036ece56ca07ed1a12a1cc1edf",
+    "guard candidate sha256 bb2268a18332c6f36085926c7bba9b6e5d9cd491827588860358605f96b28441",
+    "Combined UI exit 0; desktop/mobile dialog, map, MFFU disarmed, zero errors/non-GETs",
+    "Three current state reads stale; no stop"
+  ],
+  "next_action": "Only proceed with controlled paper-only maintenance once the restart hold is explicitly resolved and state preservation gate permits stopped-engine backup; verify exact combined local release on 8791 afterward. Do not publish private StarNet overlay or local guard/supervisor files.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
