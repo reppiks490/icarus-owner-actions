@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261208T012600Z-blackbox-rios-guarded-handoff",
+  "session_id": "chatgpt-20261207-ecosystem-convergence-0743",
+  "at_utc": "2026-12-08T01:26:00Z",
+  "type": "HANDOFF",
+  "phase": "blackbox-rios-dashboard-qualification",
+  "summary": "Implemented two bounded mathematical primitives, compiler, transfer evaluator, negative-results registry projection, review-only RIOS proposal, actual R5 offline audit and owner-only GET dashboard. Public PR #583 54820ab9 pushed, 16 focused tests passed; actual R5 replay three tests passed; 775 integrity files conformant. Private combined dashboard 66223c32 preserved StarNet and passed exact read guard and real guarded desktop/mobile browser smoke with disarmed MFFU. Hosted source integrity, configuration and intelligence contract passed; remaining hosted gates pending, runtime unchanged.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#583",
+    "policy:full-restart-held",
+    "policy:live-execution-disabled"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#583@54820ab956aeb0f4c817c52cf153d6abe4045559",
+    "audit:9b8cd2405232737293946029089d04f36c36e62c56e11374801c47e2379c629c",
+    "R5 manifest 30 hashes matched; three isolated Linux replay tests passed",
+    "Windows 16 focused tests passed; source integrity zero errors, 98 unchanged warnings; Python 3.10 receipt replay",
+    "local-only:66223c32bcf57c94721dfd9b7625e039b479dc66",
+    "guarded browser exit 0: StarNet, Blackbox, RIOS audit, MFFU disarmed, mobile 390, zero errors/writes"
+  ],
+  "next_action": "Independent review and exact latest hosted green before merge; native Windows RIOS supervision, authenticated live evidence and full historical catalog recovery separate; do not restart or enable research/trading.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
