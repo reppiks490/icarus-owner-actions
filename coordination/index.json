@@ -623,16 +623,15 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#582",
-        "policy:full-restart-held",
         "policy:live-execution-disabled"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-07T22:40:00Z",
-      "latest_summary": "Repaired exact hosted lifecycle assertion, reproduced and corrected actual cinematic pointer rebind after DOM replacement, pushed 5f31588f. Full revised depth contract and source integrity passed locally. Six SQLite snapshots and 43 selected configs verified locally; disposable actual-state rehearsal preserved 10 historical tables and all configs, initialized six pages and disarmed dual journals. Live runtime unchanged; full hosted gates pending.",
+      "last_event_at_utc": "2026-12-08T00:29:00Z",
+      "latest_summary": "PR #582 exact five hosted workflows green; merged at 13bb51c2 and PC candidate fast-forwarded. Actual supervisor is source-pinned to a215 and old running dashboard has a private Pepe/StarNet overlay not present in main. Preserve overlay and qualify local additive candidate and exact guard profiles; no active supervisor modification or stop until rollback and qualification established.",
       "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "dashboard-cutover-qualification",
+      "phase": "desktop-guarded-integration",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -3030,7 +3029,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-07T22:40:14.445533Z",
+  "generated_at_utc": "2026-12-08T00:27:44.348089Z",
   "owner_status": {
     "claude": {
       "active": false,
