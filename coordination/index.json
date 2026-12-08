@@ -583,28 +583,26 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
+        "icarus_engine/blackbox_horizon.py",
+        "icarus_engine/blackbox-horizon-release.json",
         "icarus_engine/blackbox.py",
-        "icarus_engine/blackbox.html",
         "icarus_engine/blackbox-ui.js",
-        "icarus_engine/blackbox_science.py",
-        "icarus_engine/blackbox-science-release.json",
-        "tests_engine/test_blackbox_science.py",
+        "icarus_engine/blackbox.html",
+        "tests_engine/test_blackbox_horizon.py",
         "tests_engine/test_blackbox_http.py",
-        "docs/icarus/BLACKBOX_OMEGA.md",
-        "docs/icarus/BLACKBOX_SCIENCE_PLAN.md",
-        "icarus_engine/blackbox-release.json",
-        "icarus_engine/blackbox-rios-audit.json",
-        "icarus_engine/server.py",
-        "icarus_engine/dashboard.html",
-        "tests_engine/test_blackbox.py"
+        "docs/icarus/BLACKBOX_HORIZON.md"
       ],
       "declared_targets": [
         {
-          "path": "icarus_engine/blackbox.py",
+          "path": "icarus_engine/blackbox_horizon.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/blackbox.html",
+          "path": "icarus_engine/blackbox-horizon-release.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -612,15 +610,11 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/blackbox_science.py",
+          "path": "icarus_engine/blackbox.html",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/blackbox-science-release.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_blackbox_science.py",
+          "path": "tests_engine/test_blackbox_horizon.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -628,71 +622,45 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "docs/icarus/BLACKBOX_OMEGA.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/BLACKBOX_SCIENCE_PLAN.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox-release.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox-rios-audit.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/dashboard.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_blackbox.py",
+          "path": "docs/icarus/BLACKBOX_HORIZON.md",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#583",
+        "pr:reppiks490/Icarus#583@74e88db1376de815f693c109d948b4c20f837fa3",
         "policy:full-restart-held",
         "policy:live-execution-disabled"
       ],
       "goal": "Cross-system exact-head release/evidence review and additive offline acceptance harness; preserve live runtime and no-spend boundaries",
       "home_repo": "reppiks490/icarus-context-ledger",
-      "last_event_at_utc": "2026-12-08T01:33:00Z",
-      "latest_summary": "Implemented Phase XXII-inspired as-of anchors, APEX ancestry with conservative cross-revision/transitive overlap grouping, exact rational sampled adverse-path bounds, and pinned separate dashboard science receipt. Fixed exponential traversal and browser CSP/availability assertions. 30 focused tests passed; Python 3.10 receipt replay matched; source integrity 777 files, 0 errors, 98 unchanged warnings. Published 74e88db1, PR583 mergeable. Private StarNet composition 36f76264 passed strict source guard, real Python3.10 loopback API and Edge desktop/mobile preview; StarNet map, Blackbox, RIOS rejected audit, disarmed MFFU, no browser errors/writes. Staged supervisor prerequisites passed with unchanged active launcher. Latest exact hosted acceptance and stopped-state cutover remain separate; independent review pending, no real market evidence or research activation claimed.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-08T01:39:00Z",
+      "latest_summary": "Add exact finite-population paired partial identification, scenario minimax regret with unknown-state veto, and causal prequential conformal calibration with delayed outcomes; synthetic-only immutable receipt and native dashboard projection. Preserve earlier science/R5 and frozen Oracle evidence. Separate successor branch, no restart or spending.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "blackbox-science-hosted-acceptance",
+      "phase": "blackbox-horizon",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
+        "icarus_engine/blackbox_horizon.py",
+        "icarus_engine/blackbox-horizon-release.json",
         "icarus_engine/blackbox.py",
-        "icarus_engine/blackbox.html",
         "icarus_engine/blackbox-ui.js",
-        "icarus_engine/blackbox_science.py",
-        "icarus_engine/blackbox-science-release.json",
-        "tests_engine/test_blackbox_science.py",
+        "icarus_engine/blackbox.html",
+        "tests_engine/test_blackbox_horizon.py",
         "tests_engine/test_blackbox_http.py",
-        "docs/icarus/BLACKBOX_OMEGA.md",
-        "docs/icarus/BLACKBOX_SCIENCE_PLAN.md",
-        "icarus_engine/blackbox-release.json",
-        "icarus_engine/blackbox-rios-audit.json",
-        "icarus_engine/server.py",
-        "icarus_engine/dashboard.html",
-        "tests_engine/test_blackbox.py"
+        "docs/icarus/BLACKBOX_HORIZON.md"
       ],
       "reserved_targets": [
         {
-          "path": "icarus_engine/blackbox.py",
+          "path": "icarus_engine/blackbox_horizon.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/blackbox.html",
+          "path": "icarus_engine/blackbox-horizon-release.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -700,15 +668,11 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/blackbox_science.py",
+          "path": "icarus_engine/blackbox.html",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/blackbox-science-release.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_blackbox_science.py",
+          "path": "tests_engine/test_blackbox_horizon.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -716,31 +680,7 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "docs/icarus/BLACKBOX_OMEGA.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/BLACKBOX_SCIENCE_PLAN.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox-release.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox-rios-audit.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/dashboard.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_blackbox.py",
+          "path": "docs/icarus/BLACKBOX_HORIZON.md",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -3100,7 +3040,7 @@
     "stale": 50,
     "terminal": 36
   },
-  "generated_at_utc": "2026-12-08T01:35:53.074919Z",
+  "generated_at_utc": "2026-12-08T01:39:38.930729Z",
   "owner_status": {
     "claude": {
       "active": false,
