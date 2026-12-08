@@ -2610,11 +2610,11 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "tests/test_federation_heartbeat_delivery.py"
+        "automation_intelligence/mcp_interface/events/20261208-federation-monitor-run-evidence.json"
       ],
       "declared_targets": [
         {
-          "path": "tests/test_federation_heartbeat_delivery.py",
+          "path": "automation_intelligence/mcp_interface/events/20261208-federation-monitor-run-evidence.json",
           "repo": "reppiks490/Icarus-engine"
         }
       ],
@@ -2623,19 +2623,19 @@
       ],
       "goal": "Repair the Engine #314 heartbeat fixture and document its independent provenance gate and federation handoff.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-08T16:36:06.541Z",
-      "latest_summary": "Update the existing test API response to supply the same origin fields the monitor reads. Investigate the separate MCP provenance failure.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-08T16:36:43.586Z",
+      "latest_summary": "Pushed the heartbeat fixture repair. Add the missing interface event to the same PR for the existing critical watch.py change.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "heartbeat-fixture",
+      "phase": "record-monitor-provenance",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "tests/test_federation_heartbeat_delivery.py"
+        "automation_intelligence/mcp_interface/events/20261208-federation-monitor-run-evidence.json"
       ],
       "reserved_targets": [
         {
-          "path": "tests/test_federation_heartbeat_delivery.py",
+          "path": "automation_intelligence/mcp_interface/events/20261208-federation-monitor-run-evidence.json",
           "repo": "reppiks490/Icarus-engine"
         }
       ],
@@ -3289,7 +3289,7 @@
     "stale": 52,
     "terminal": 39
   },
-  "generated_at_utc": "2026-12-08T16:36:40.135430Z",
+  "generated_at_utc": "2026-12-08T16:36:52.085598Z",
   "owner_status": {
     "claude": {
       "active": false,
