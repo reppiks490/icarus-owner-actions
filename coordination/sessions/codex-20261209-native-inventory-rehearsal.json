@@ -1,0 +1,19 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261209-native-inventory-rehearsal",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Exercise the actual read-only native Icarus II HTTP workbench against the pinned Divine archive with a reproducible offline receipt.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "codex/native-inventory-rehearsal-20261209",
+  "started_at_utc": "2026-12-09T23:40:37.374Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "local-verification"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/icarus-owner-actions#177",
+    "pr:reppiks490/Icarus#607"
+  ]
+}
