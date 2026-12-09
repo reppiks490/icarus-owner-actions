@@ -4415,16 +4415,85 @@
       "branch": "codex/icarus-ii-manifest-release",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "icarus_engine/icarus-ii-catalog.json",
+        "icarus_engine/icarus-ii.html",
+        "icarus_engine/icarus_ii.py",
+        "tests_engine/test_workspace_icarus_ii_evidence.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/icarus-ii-catalog.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus_ii.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_icarus_ii_evidence.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
         "pr:reppiks490/Icarus#607",
         "session:codex-20261209-icarus-ii-evidence-projection"
       ],
       "goal": "Audit and publish revision-bound integration contract source and test evidence in the native and offline Icarus II workbench.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T23:39:59.736Z",
-      "latest_summary": "Audit and publish revision-bound integration contract source and test evidence in the native and offline Icarus II workbench.",
+      "last_event_at_utc": "2026-12-09T23:40:13.142Z",
+      "latest_summary": "Recover the unpublished contract evidence work on an isolated #607-derived branch. Pin source and test routes for evidenced contracts and classify every catalog row. Use the existing workspace test lane without modifying verification routing or server.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "manifest-release",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/icarus-ii-catalog.json",
+        "icarus_engine/icarus-ii.html",
+        "icarus_engine/icarus_ii.py",
+        "tests_engine/test_workspace_icarus_ii_evidence.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/icarus-ii-catalog.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus_ii.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_icarus_ii_evidence.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261209-icarus-ii-manifest-release",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/icarus-owner-actions#178"
+      ],
+      "goal": "Add Divine producer and Icarus consumer premerge callers for the landed offline inventory chain contract.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T23:40:11.896Z",
+      "latest_summary": "Add Divine producer and Icarus consumer premerge callers for the landed offline inventory chain contract.",
       "latest_type": "REGISTERED",
       "model_family": "openai",
       "phase": "registered",
@@ -4432,7 +4501,7 @@
       "reclaimable": false,
       "reserved_paths": [],
       "reserved_targets": [],
-      "session_id": "codex-20261209-icarus-ii-manifest-release",
+      "session_id": "codex-20261209-inventory-impact-callers",
       "stale": false,
       "status": "active"
     },
@@ -5279,12 +5348,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 81,
+    "active": 82,
     "collisions": 0,
     "stale": 66,
     "terminal": 52
   },
-  "generated_at_utc": "2026-12-09T23:40:12.736319Z",
+  "generated_at_utc": "2026-12-09T23:40:25.271558Z",
   "owner_status": {
     "claude": {
       "active": false,
