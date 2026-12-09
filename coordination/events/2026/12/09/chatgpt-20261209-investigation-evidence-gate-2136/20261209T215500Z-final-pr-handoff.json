@@ -1,0 +1,50 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T2155Z-final-pr-handoff",
+  "session_id": "chatgpt-20261209-investigation-evidence-gate-2136",
+  "at_utc": "2026-12-09T21:55:00Z",
+  "type": "HANDOFF",
+  "phase": "draft-pr-ci-pending",
+  "summary": "Extended PR #614 to run browser-side Node contracts under native Python test routing; latest exact head 047b59bf23287aa4a1a39b40f07999f3353e7dfd, draft and mergeable at last inspection. 38 Python and 7 direct Node focused local passes; code source and test files read back from GitHub; no full upstream checkout in this runtime. Created issue #617 with independent trusted receipt verification, owner-authenticated read route, UI integration, full test and Windows/PC release followups. Source-integrity, verify, tests for latest head remain queued/pending. No main merge, broker/provider action, PC deployment or private screenshot.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/research_evidence_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/evidence-admission.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_evidence_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_evidence_admission_js.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/HORIZON_EVIDENCE_ADMISSION_20261209.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#609",
+    "pr:reppiks490/Icarus#602",
+    "issue:reppiks490/Icarus#617",
+    "session:chatgpt-20261209-superpowers-investigation-2108"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#614@047b59bf23287aa4a1a39b40f07999f3353e7dfd",
+    "issue:reppiks490/Icarus#617",
+    "local:pytest-38-passed",
+    "local:node-test-7-passed",
+    "github:collision-empty-20261209T215051Z"
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "next_action": "Review latest GitHub Actions head and full checkout; do not merge until verify receipts green. Independently source-qualify true observation-to-decision provenance before owner-authenticated read route and native dashboard integration. Keep nonexecution boundaries."
+}
