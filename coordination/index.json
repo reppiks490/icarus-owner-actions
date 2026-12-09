@@ -677,17 +677,17 @@
         }
       ],
       "dependencies": [
-        "session:codex-20261209-primary-dashboard-workflow",
+        "pr:reppiks490/Icarus#609@17014362c513321e43618ab1d6aa869e0305c3a4",
         "pr:reppiks490/Icarus#602",
         "pr:reppiks490/Icarus#607"
       ],
       "goal": "Integrate the approved portfolio-first Horizon UI direction through the existing experience extension hooks and document design, contracts, validation and agent handoffs.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T18:16:50Z",
-      "latest_summary": "Owner requested a more beautiful Icarus UI, GitHub documentation for other agents, and explicit integration into the dashboard. Work through existing unreserved experience-ui.js/update/chart/init hooks and experience-ui.css; retain primary dashboard/template ownership and do not republish another session's withheld source. Add shared chart inspection, pinned review comparison context, scoped Horizon visuals and offline validation. New documentation and fixture preview are explicitly synthetic; no live trade, provider, restart or deployment changes.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T18:30:39Z",
+      "latest_summary": "Published draft Icarus #609 with an integrated Horizon observation inspector through existing experience hooks, scoped portfolio visual treatment, independently pinned observed references, strict chart identity checks, 26 passing focused tests, design specification, engineering plan and source-backed synthetic preview. All eight GitHub blobs matched local prepared files. This delivery uses exact public-main experience prefixes; the other dashboard session's withheld source is not included. Graphical/native dashboard verification remains open and is recorded explicitly; runtime deployment is not claimed.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "horizon-dashboard-integration",
+      "phase": "published-dashboard-integration-review",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -4126,7 +4126,7 @@
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T18:30:00.325947Z",
+  "generated_at_utc": "2026-12-09T18:35:52.148149Z",
   "owner_status": {
     "claude": {
       "active": false,
