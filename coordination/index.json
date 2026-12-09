@@ -2734,17 +2734,29 @@
       ],
       "goal": "Connect the frozen Oracle Phase XXII per-date benchmark output to Horizon paired bounds for ON versus PRIOR across 16 opportunities.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T06:11:37.290Z",
-      "latest_summary": "Freeze the date-side population and four-point criterion; accept canonical Oracle detail rows or explicit missing dates and call existing Horizon paired_bounds. Implement CLI and regression tests on main-based isolated branch.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T12:39:09.502Z",
+      "latest_summary": "Resume locally tested B06/I13 CLI and tests on isolated branch. Use canonical main, verify no competing branch, and publish exact producer evidence.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "implement-paired-diagnostic",
+      "phase": "publish-draft",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/phase22_paired.py",
+        "tests_engine/test_phase22_paired.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/phase22_paired.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_phase22_paired.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261209-b06-frozen-paired-cohort",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -2796,8 +2808,7 @@
       "coordination_mode": "independent",
       "declared_paths": [
         "tools/replay_heartbeat_delivery.py",
-        "tests/test_heartbeat_delivery_replay.py",
-        "automation_intelligence/mcp_interface/events/20261209-b15-heartbeat-replay.json"
+        "tests/test_heartbeat_delivery_replay.py"
       ],
       "declared_targets": [
         {
@@ -2807,28 +2818,36 @@
         {
           "path": "tests/test_heartbeat_delivery_replay.py",
           "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/20261209-b15-heartbeat-replay.json",
-          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "dependencies": [
-        "issue:reppiks490/icarus-owner-actions#170"
+        "pr:reppiks490/Icarus-engine#321"
       ],
       "goal": "Implement I37 B15 offline heartbeat history replay with a digest-pinned transcript and production collector.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T06:04:05.003Z",
-      "latest_summary": "B15/I37 draft #321 is ready for review. Six fixture tests passed; two offline reads of the real GitHub sample produced the same 76 publications and 1,212-second max gap. Hosted jobs queued/running.",
-      "latest_type": "HANDOFF",
+      "last_event_at_utc": "2026-12-09T12:39:20.508Z",
+      "latest_summary": "Resumed the B15/I37 session to verify #321 against contemporary main and merge the green candidate.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "heartbeat-replay",
+      "phase": "merge-replay",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "tools/replay_heartbeat_delivery.py",
+        "tests/test_heartbeat_delivery_replay.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "tools/replay_heartbeat_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_heartbeat_delivery_replay.py",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
       "session_id": "codex-20261209-b15-heartbeat-replay",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -2850,6 +2869,7 @@
         "tests/test_watchdog_delivery_fallback.py",
         "tests/test_federation_workflow_delivery.py",
         "tests_cl/test_watch.py",
+        "tests_cl/test_watch_policy.py",
         "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md"
       ],
       "declared_targets": [
@@ -2906,6 +2926,10 @@
           "repo": "reppiks490/Icarus-engine"
         },
         {
+          "path": "tests_cl/test_watch_policy.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
           "path": "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md",
           "repo": "reppiks490/Icarus-engine"
         }
@@ -2913,9 +2937,9 @@
       "dependencies": [],
       "goal": "Restore operational federation delivery and obtain a hosted GREEN verdict while preserving native cron evidence and delivery floors.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T12:28:51.749556Z",
-      "latest_summary": "Recover actual bilateral gate and watchdog delivery through authenticated GitHub Actions. Keep native cron counts separate, keep both numerical floors, and wait for hosted rolling-window evidence before declaring GREEN.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T12:37:02.885015Z",
+      "latest_summary": "Both delivery repairs are in exact-head hosted review. Monitor native cron and verified execution independently. Let the existing peer writer hand off its slot to the post-merge successor without interrupting packet publication.",
+      "latest_type": "WAITING",
       "model_family": "openai",
       "phase": "restore-federation-delivery",
       "pr": null,
@@ -2934,6 +2958,7 @@
         "tests/test_watchdog_delivery_fallback.py",
         "tests/test_federation_workflow_delivery.py",
         "tests_cl/test_watch.py",
+        "tests_cl/test_watch_policy.py",
         "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md"
       ],
       "reserved_targets": [
@@ -2987,6 +3012,10 @@
         },
         {
           "path": "tests_cl/test_watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests_cl/test_watch_policy.py",
           "repo": "reppiks490/Icarus-engine"
         },
         {
@@ -3124,11 +3153,11 @@
       "dependencies": [],
       "goal": "Improve primary Icarus dashboard navigation, selected chart workflow and evidence labels in place.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T12:31:32.577Z",
-      "latest_summary": "Improve primary Icarus dashboard navigation, selected chart workflow and evidence labels in place.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T12:39:11.643Z",
+      "latest_summary": "Implemented and tested the existing primary dashboard workflow locally. Source publication requires explicit approval after automatic review denied upload.",
+      "latest_type": "BLOCKED",
       "model_family": "openai",
-      "phase": "primary-dashboard",
+      "phase": "publication-approval",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -3760,10 +3789,10 @@
   "counts": {
     "active": 65,
     "collisions": 0,
-    "stale": 63,
+    "stale": 61,
     "terminal": 49
   },
-  "generated_at_utc": "2026-12-09T12:32:15.581027Z",
+  "generated_at_utc": "2026-12-09T12:39:40.778880Z",
   "owner_status": {
     "claude": {
       "active": false,
