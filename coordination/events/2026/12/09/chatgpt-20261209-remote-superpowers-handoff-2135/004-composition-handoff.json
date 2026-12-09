@@ -1,0 +1,27 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "004-composition-handoff",
+  "session_id": "chatgpt-20261209-remote-superpowers-handoff-2135",
+  "at_utc": "2026-12-09T21:59:00Z",
+  "type": "HANDOFF",
+  "phase": "read-only-route-composition-acceptance",
+  "summary": "Expanded documentation-only owner-actions draft PR #180 at head 19826e01f7aa23ad6e6334bbed85aa0d89084d69 to six files: original five evidence artifacts plus SERVER_ROUTE_COMPOSITION_ACCEPTANCE.md. The new document maps twelve concrete combined #602/#607 native HTTP acceptance gates with existing source tests, negative authorization/selector cases, workspace/host isolation and explicit nonlive meaning. Read-back verified and PR body updated. No combined server code change/test, owner PC change, live order authority or deployment claimed.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#180@19826e01f7aa23ad6e6334bbed85aa0d89084d69",
+    "pr:reppiks490/Icarus#602",
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/Icarus#615",
+    "session:chatgpt-20261209-superpowers-investigation-2108"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/icarus-owner-actions/pull/180",
+    "https://github.com/reppiks490/icarus-owner-actions/blob/chatgpt/remote-superpowers-handoff-20261209/coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/SERVER_ROUTE_COMPOSITION_ACCEPTANCE.md",
+    "GitHub fetched file and exact byte readback after creation; PR body updated to link new matrix",
+    "PR #607 changed server HTTP routes and tests_engine/test_icarus_ii_http.py; PR #602 changed server HTTP routes and tests_engine/test_unified_system.py"
+  ],
+  "coordination_mode": "independent"
+}
