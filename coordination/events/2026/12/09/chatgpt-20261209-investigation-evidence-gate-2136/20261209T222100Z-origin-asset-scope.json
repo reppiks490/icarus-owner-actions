@@ -1,0 +1,37 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T222100Z-origin-asset-scope",
+  "session_id": "chatgpt-20261209-investigation-evidence-gate-2136",
+  "at_utc": "2026-12-09T22:21:00Z",
+  "type": "UPDATE",
+  "phase": "native-provenance-integration",
+  "summary": "Extend isolated read-only origin-verification UI with nonconflicting experience-ui.css styling, standalone Node tests and pytest routing; actual source integration via experience-ui.js with pinned server-authenticated Blackbox research route. Main source route server.py remains other session's reservation; no edit.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_horizon_evidence_origin_ui.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_horizon_evidence_origin_browser.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#614",
+    "issue:reppiks490/Icarus#617"
+  ],
+  "evidence": [
+    "source:reppiks490/Icarus@55b73b8a3fa2f4b06f952706de96a736204a6570",
+    "local:9-native-origin-Node-tests-passed"
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "next_action": "Publish and test integrated visible native provenance UI; run exact-head CI; preserve unlinked status."
+}
