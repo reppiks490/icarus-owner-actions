@@ -2453,21 +2453,35 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#583",
-        "pr:reppiks490/Icarus#584"
+        "pr:reppiks490/Icarus#584",
+        "pr:reppiks490/Icarus#590",
+        "pr:reppiks490/Icarus#592"
       ],
       "goal": "Qualify canonical Blackbox receipt replay used by the Horizon transfer-family audit.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-08T16:56:56.520Z",
-      "latest_summary": "Opened Icarus #590 on the #583 branch. Checked both files by readback. Local standalone verification and 22 Blackbox/Horizon test functions passed; track hosted Linux/Windows and independent review.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-09T00:50:24.719Z",
+      "latest_summary": "Resume receipt replay work. Merge the verified two-file fix into its observatory parent branch. Check the resulting Horizon and Atlas candidates, and qualify the composite source.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "hosted-ci",
+      "phase": "integrate-verified-replay",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/blackbox.py",
+        "tests_engine/test_blackbox.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/blackbox.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_blackbox.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261208-blackbox-canonical-replay",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -2585,38 +2599,6 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "docs/CL_LAB.md"
-      ],
-      "declared_targets": [
-        {
-          "path": "docs/CL_LAB.md",
-          "repo": "reppiks490/Icarus-engine"
-        }
-      ],
-      "dependencies": [
-        "pr:reppiks490/Icarus-engine#314"
-      ],
-      "goal": "Repair the Engine #314 heartbeat fixture and document its independent provenance gate and federation handoff.",
-      "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-08T16:54:51.778Z",
-      "latest_summary": "Merged #314 after all eight checks passed. Align the CL Lab runbook with the landed verdict, freshness and delivery contract for #302 and #305.",
-      "latest_type": "UPDATE",
-      "model_family": "openai",
-      "phase": "align-monitor-runbook",
-      "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
-      "session_id": "codex-20261208-engine-monitor-fixture",
-      "stale": true,
-      "status": "active"
-    },
-    {
-      "actor": "OpenAI Codex",
-      "branch": "main",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
         "cl_lab/watch.py",
         "tests_cl/test_watch.py",
         "automation_intelligence/mcp_interface/events/20261208-current-event-scan-inputs.json"
@@ -2636,23 +2618,38 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus-engine#301",
-        "pr:reppiks490/Icarus-engine#304",
-        "pr:reppiks490/Icarus-engine#307"
+        "pr:reppiks490/Icarus-engine#318"
       ],
       "goal": "Integrate outstanding Engine monitor event input validation from drafts 301/304 against current main and identify separate corpus work in 307.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-08T16:57:34.457Z",
-      "latest_summary": "Integrate #301/#304 event input checks on current main.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T00:51:24.346Z",
+      "latest_summary": "Opened Engine #318 with current-main event validation, ran the integrated test module, and documented independent findings on #307. Waiting on hosted PR checks.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "integrate-event-inputs",
+      "phase": "verify-integrated-event-scan",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "cl_lab/watch.py",
+        "tests_cl/test_watch.py",
+        "automation_intelligence/mcp_interface/events/20261208-current-event-scan-inputs.json"
+      ],
+      "reserved_targets": [
+        {
+          "path": "cl_lab/watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests_cl/test_watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/20261208-current-event-scan-inputs.json",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
       "session_id": "codex-20261208-event-scan-integration",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -3378,12 +3375,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 58,
+    "active": 57,
     "collisions": 0,
-    "stale": 56,
-    "terminal": 45
+    "stale": 53,
+    "terminal": 46
   },
-  "generated_at_utc": "2026-12-09T00:49:34.441591Z",
+  "generated_at_utc": "2026-12-09T00:51:47.198839Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -4341,6 +4338,32 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261208-divine-inventory-provenance",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/Icarus-engine#314",
+        "pr:reppiks490/Icarus-engine#316"
+      ],
+      "goal": "Repair the Engine #314 heartbeat fixture and document its independent provenance gate and federation handoff.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T00:50:08.283Z",
+      "latest_summary": "Merged #314 and #316 with successful checks. Verified issues #302 and #305 closed. Operational health #300 continues to record scheduled-delivery shortfalls.",
+      "latest_type": "COMPLETE",
+      "model_family": "openai",
+      "phase": "monitor-and-runbook-delivered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261208-engine-monitor-fixture",
       "stale": false,
       "status": "complete"
     },
