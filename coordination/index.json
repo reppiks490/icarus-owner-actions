@@ -2961,7 +2961,8 @@
         "icarus_engine/icarus-ii-catalog.json",
         "icarus_engine/icarus-ii.html",
         "icarus_engine/icarus_ii.py",
-        "tests_engine/test_icarus_ii_evidence.py"
+        "tests_engine/test_workspace_icarus_ii_evidence.py",
+        ".github/workflows/ui-visual-contract.yml"
       ],
       "declared_targets": [
         {
@@ -2977,7 +2978,11 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_icarus_ii_evidence.py",
+          "path": "tests_engine/test_workspace_icarus_ii_evidence.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/ui-visual-contract.yml",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -2986,18 +2991,19 @@
       ],
       "goal": "Expose contract-specific, revision-bound evidence for 50 catalog routes, preserving recorded, draft and merged status.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T18:20:24.927Z",
-      "latest_summary": "Use an isolated workbench-derived branch, classify and pin each contract separately, and render validated source/test provenance in native and offline HTML. Base release and its HTTP test/routing owned separately.",
+      "last_event_at_utc": "2026-12-09T18:23:17.903Z",
+      "latest_summary": "Use the existing workspace test routing prefix. Wire the new contract filter test into the required Chromium command and show an age cue on archived check observations. Root confirmed its workflow edit is complete.",
       "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "audit-and-project-evidence",
+      "phase": "verify-browser-filter",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
         "icarus_engine/icarus-ii-catalog.json",
         "icarus_engine/icarus-ii.html",
         "icarus_engine/icarus_ii.py",
-        "tests_engine/test_icarus_ii_evidence.py"
+        "tests_engine/test_workspace_icarus_ii_evidence.py",
+        ".github/workflows/ui-visual-contract.yml"
       ],
       "reserved_targets": [
         {
@@ -3013,7 +3019,11 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_icarus_ii_evidence.py",
+          "path": "tests_engine/test_workspace_icarus_ii_evidence.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/ui-visual-contract.yml",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -3213,9 +3223,9 @@
       ],
       "goal": "Deliver a stdlib offline laptop rehearsal for the pinned Divine archive and read-only B10 operator output.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T18:20:23.224Z",
-      "latest_summary": "Pin real archive identity, exercise idempotent import and negative cases, serve rendered operator bytes momentarily over loopback, and execute focused tests in a Windows/Linux workflow.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T18:22:58.747Z",
+      "latest_summary": "Exact-source draft is open with three real archive rehearsals and all 16 relevant tests passing locally. Waiting for hosted OS evidence.",
+      "latest_type": "WAITING",
       "model_family": "openai",
       "phase": "offline-rehearsal",
       "pr": null,
@@ -3248,24 +3258,77 @@
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "tests_engine/test_phase22_paired.py",
+        "tests_engine/test_research_phase22_paired.py",
+        "icarus_engine/phase22_paired.py",
+        "icarus_engine/workspace_preview.py",
+        "tests_engine/test_workspace_preview.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "tests_engine/test_phase22_paired.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_research_phase22_paired.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/phase22_paired.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/workspace_preview.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_preview.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
         "pr:reppiks490/Icarus#605",
-        "pr:reppiks490/Icarus#606",
-        "pr:reppiks490/Icarus#608"
+        "pr:reppiks490/Icarus#606"
       ],
       "goal": "Prepare independently verified main-based release candidates for Icarus #605/#606, with Phase 22 routed to research via its test name.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T18:21:21.991Z",
-      "latest_summary": "Prepare independently verified main-based release candidates for Icarus #605/#606, with Phase 22 routed to research via its test name.",
-      "latest_type": "REGISTERED",
+      "last_event_at_utc": "2026-12-09T18:23:35.418Z",
+      "latest_summary": "Both PRs are now independently based on post-#608 main. Their focused tests and native Verify routing passed. Await the two fresh hosted matrices; root controls any merge to main.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "registered",
+      "phase": "independent-release-candidates",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "tests_engine/test_phase22_paired.py",
+        "tests_engine/test_research_phase22_paired.py",
+        "icarus_engine/phase22_paired.py",
+        "icarus_engine/workspace_preview.py",
+        "tests_engine/test_workspace_preview.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "tests_engine/test_phase22_paired.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_research_phase22_paired.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/phase22_paired.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/workspace_preview.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_preview.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261209-phase22-workspace-release",
       "stale": false,
       "status": "active"
@@ -3882,7 +3945,7 @@
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T18:21:30.733622Z",
+  "generated_at_utc": "2026-12-09T18:25:14.782359Z",
   "owner_status": {
     "claude": {
       "active": false,
