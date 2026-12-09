@@ -1,0 +1,64 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T222100Z-origin-assets",
+  "session_id": "chatgpt-20261209-investigation-evidence-gate-2136",
+  "at_utc": "2026-12-09T22:21:00Z",
+  "type": "UPDATE",
+  "phase": "native-source-adoption",
+  "summary": "Implement owner-requested visible native Horizon frozen-source verification without editing server.py/dashboard.html/blackbox files reserved by another session. Add CSS, additive client read-only shared route allowlist, embedded experience UI provenance panel, offline Node tests and Superpowers documentation. Owner-only existing GET /api/blackbox-research is the source verifier; no real observation-to-decision claim issuer exists, remain explicitly UNLINKED.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/workspace-client.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/horizon-evidence-origin-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_horizon_evidence_origin_ui.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_horizon_evidence_origin_browser.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/HORIZON_EVIDENCE_ORIGIN_20261209.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-horizon-evidence-origin-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-horizon-evidence-origin.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#614",
+    "pr:reppiks490/Icarus#609",
+    "issue:reppiks490/Icarus#617",
+    "session:chatgpt-20261209-superpowers-investigation-2108"
+  ],
+  "evidence": [
+    "source:reppiks490/Icarus@55b73b8a3fa2f4b06f952706de96a736204a6570",
+    "owner:Make it exist @Superpowers",
+    "local:9-node-focused-unit-tests-passed"
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "next_action": "Publish and test visible read-only provenance view via existing authenticated Blackbox source, retain UNLINKED portfolio status, pass full hosted tests before any merge. No reserved server/Blackbox modifications."
+}
