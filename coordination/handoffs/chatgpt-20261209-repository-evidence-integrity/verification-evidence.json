@@ -1,0 +1,440 @@
+{
+  "schema_version": "repository-evidence-integrity-delivery-v1",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "observed_at_utc": "2026-12-09 18:48:26 UTC",
+  "delivery_scope": {
+    "inventoried_repositories": 43,
+    "source_repositories_advanced": 6,
+    "new_draft_prs": 5,
+    "existing_draft_prs_refreshed": 2,
+    "all_delivered_prs_still_draft": true,
+    "source_merged_into_default_branches": false
+  },
+  "contributions": [
+    {
+      "repo": "reppiks490/Icarus",
+      "pr": 610,
+      "url": "https://github.com/reppiks490/Icarus/pull/610",
+      "kind": "new_draft",
+      "head": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+      "base": "85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+      "title": "Compare local Verify receipts by revision, environment and executed coverage",
+      "changed_files": 4,
+      "local_validation": {
+        "verify_tests": 142,
+        "focused_comparison_and_evidence_tests": 62,
+        "source_files": 805,
+        "source_integrity_errors": 0,
+        "preexisting_source_warnings": 98,
+        "routed_test_files": 363
+      },
+      "behavior": [
+        "Read-only comparison of supplied chunk receipts with canonical digest and raw input hashes.",
+        "Validate executed counts, per-file coverage, failures, source/optional CI revision and environment cohorts.",
+        "Reject duplicate keys, nonfinite numbers, overflow, oversized inputs and output aliases/hardlinks.",
+        "Never infer full-suite verification from the supplied subset."
+      ],
+      "remaining": "Native verify.py runner/assembler integration belongs to the active composition session; durable regression handoff supplied."
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "pr": 326,
+      "url": "https://github.com/reppiks490/Icarus-engine/pull/326",
+      "kind": "new_draft",
+      "head": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+      "base": "775eb55c28f94fd9b85b3220ffb9842f49b0a168",
+      "title": "Validate all federation events before applying source eligibility",
+      "changed_files": 5,
+      "local_validation": {
+        "focused_tests": 104,
+        "subtests": 3,
+        "default_collected_scanner_and_corpus_tests": 37,
+        "event_files_scanned": 3640,
+        "event_findings": 0,
+        "legacy_git_blob_exemptions": 4
+      },
+      "behavior": [
+        "Validate all event structure before applying source eligibility.",
+        "Require literal nonblank source even when extra envelope fields are relaxed.",
+        "Convert malformed contract shapes into explicit unavailable findings.",
+        "Preserve exact legacy blob exemptions without granting new attribution/authority exemptions."
+      ],
+      "remaining": "Issue #306's receipts/research_runs store coverage is separate; no authoritative schema was invented."
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "pr": 179,
+      "url": "https://github.com/reppiks490/icarus-owner-actions/pull/179",
+      "kind": "new_draft",
+      "head": "6ce4e4525951d6db6ff27633ab4b1b187c591c07",
+      "title": "Reject archive replays when stored evidence has been corrupted",
+      "changed_files": 2,
+      "local_validation": {
+        "full_suite_tests": 158,
+        "focused_tests": 16,
+        "concurrent_imports": 16,
+        "concurrent_connections": 8,
+        "concurrent_blob_rows": 1,
+        "concurrent_import_rows": 1,
+        "sqlite_integrity_check": "ok",
+        "sqlite_foreign_key_findings": 0
+      },
+      "behavior": [
+        "Compare stored archive bytes to verified replay input inside the transaction.",
+        "Validate saved digest/receipt tuple before treating an existing import as successful.",
+        "Reject corruption without overwriting damaged evidence or publishing a new receipt.",
+        "Keep intact replay idempotence and shared-blob import behavior."
+      ]
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "pr": 15,
+      "url": "https://github.com/reppiks490/daedalus-research-os/pull/15",
+      "kind": "new_draft",
+      "head": "c997632aa8f179627076babe4fa348264e3366f1",
+      "base": "2682e24ec4caf8a29a7a002685d3612848c64c06",
+      "title": "Keep unreadable prices and undefined shadow AUC explicitly unmeasured",
+      "changed_files": 4,
+      "local_validation": {
+        "full_suite_tests": 70,
+        "static_audit_files": 32,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      },
+      "behavior": [
+        "Measure OHLC flatness only on complete finite rows and expose sample-scoped measurement counts.",
+        "Use null when price rows are unmeasurable; retain truly measured flatness and valid mechanics signatures.",
+        "Keep empty/single-class shadow AUC null with auc_defined=false.",
+        "Health explicitly warns on unavailable AUC."
+      ],
+      "remaining": "External JSON consumers must preserve nullable measurements; valid measured metrics remain compatible."
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "pr": 16,
+      "url": "https://github.com/reppiks490/daedalus-research-os/pull/16",
+      "kind": "new_draft",
+      "head": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+      "base": "2682e24ec4caf8a29a7a002685d3612848c64c06",
+      "title": "Require measured temporal and ablation evidence for robustness gates",
+      "changed_files": 4,
+      "local_validation": {
+        "full_suite_tests": 84,
+        "static_audit_files": 32,
+        "pre_fix_new_regression_failures": 13,
+        "pre_fix_new_regression_passes": 7,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0,
+        "independent_review": "clear"
+      },
+      "behavior": [
+        "Single-class/empty retained temporal blocks have null AUC and cannot survive.",
+        "Retain unavailable blocks in the denominator, expose counts, and grant no credit to absent segments.",
+        "Use nullable unavailable development base/drop and grant no stability credit without comparisons.",
+        "Explicit missing ablation drop fails promotion while a measured zero drop retains behavior."
+      ],
+      "remaining": "Generic numeric metrics, conservative permutation policy and unrelated omitted-argument defaults intentionally unchanged."
+    },
+    {
+      "repo": "reppiks490/icarus-causal-router",
+      "pr": 12,
+      "url": "https://github.com/reppiks490/icarus-causal-router/pull/12",
+      "kind": "existing_draft_refreshed",
+      "head": "4b62f2601187df59461847b613a2ff303a89492f",
+      "previous_head": "9108fe29f974d598cbc8c4a03ed924ca22ba2657",
+      "integrated_main": "878f8df78e0a872fd29b9c2d35e0393328e71549",
+      "tested_tree": "654f79106a264817be2139521d5b87990dd203e0",
+      "title": "Refresh SQLite fixture cleanup draft with current main",
+      "changed_files": 2,
+      "local_validation": {
+        "old_head_linux_tests": 50,
+        "integrated_linux_tests": 54
+      },
+      "behavior": [
+        "Keep original two-file Windows-compatible SQLite fixture cleanup patch.",
+        "Inherit newer main split-feedback isolation changes through a normal two-parent merge.",
+        "Published tree equals locally tested integration tree; branch updated with expected-head lease."
+      ],
+      "remaining": "Local Linux evidence is distinct from fresh hosted Windows acceptance."
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "pr": 6,
+      "url": "https://github.com/reppiks490/icarus-oracle-blackbox/pull/6",
+      "kind": "existing_draft_refreshed",
+      "head": "8cf4d3fb776ca8969bed9474aaddbd6feac131a4",
+      "previous_head": "dd3201b7e05dba2d5f10aa181386c1f0b07b3882",
+      "integrated_main": "6f394537845e8d44eb3054c5963578f631926048",
+      "tested_tree": "61ac9d2e2e78de65f701483d082cd45687c4348a",
+      "title": "Refresh canonical session-date validation with current main",
+      "changed_files": 2,
+      "local_validation": {
+        "integrated_phase22_tests": 26,
+        "benchmark_bytes": 5659,
+        "benchmark_sha256": "0bc3137cba32183538dcfe80fc90558a3af34751336acba8cf6921009eec39ac",
+        "benchmark_matches_main": true,
+        "original_patch_sha256": "45beec6e9d9045329af903c78629b4719c52c6c01ea1625aafc832835ab83530",
+        "original_patch_unchanged": true
+      },
+      "behavior": [
+        "Reject noncanonical date spellings that otherwise disappear from benchmark key lookup.",
+        "Preserve original patch exactly while retaining newer main tests.",
+        "Published tree equals locally tested integration tree; branch updated with expected-head lease."
+      ],
+      "remaining": "Validation covers checked-in Phase XXII seed only; separate V14 archive and predictive/device acceptance are outside this evidence."
+    }
+  ],
+  "published_bytes_verified_against_tested_sources": true,
+  "hosted_snapshot": "hosted-checks.json",
+  "portfolio_coverage": "portfolio-coverage.json",
+  "daedalus_integration": {
+    "base_revision": "2682e24ec4caf8a29a7a002685d3612848c64c06",
+    "changed_files": {
+      "src/daedalus/adversarial.py": "7a4e3608509b186c005e69d71e07415f358634b15b04086706ebed1b323f472d",
+      "src/daedalus/catalog.py": "9ff0749ac3e94646555ce6fb39b6f3dab8b64600ceb5aafa31ec57fa8a6f826a",
+      "src/daedalus/promotion.py": "38af233fe2acf95168067f0b58e30eb0087b3f00e21ded1830c0b4e098f17f3e",
+      "src/daedalus/shadow.py": "ac1df785022e2400f477bc8e38c67873a9608ff232f4ec9fe01696559f245d73",
+      "tests/test_adversarial.py": "fff66cb244705328dfddd1e08539ff54ed367e6f3d3c0e561d7ccfa6a24eab4b",
+      "tests/test_catalog.py": "d5930d2bc83fe26c3e96c01fe495dc3c5bfd2db8b7de06799dfd6b3e52273fbf",
+      "tests/test_promotion.py": "42c98c75709abbcf6de1f28b5f952032012fa242c685d441cb659ca61db6c0d3",
+      "tests/test_shadow.py": "ac14e0eea99f31c2fa5013f4f14f3a407d7eb532cd52ad9e00266bc0d59a9233"
+    },
+    "combined_patch_sha256": "b846d93f1a55c5be51879acbf0d80e091011eba8c085a2f4b8164a47c1ce815f",
+    "combined_tree": "4c516809e1704f047ad19a4d93755a9f046773b9",
+    "command": [
+      "/workspace/scratch/9ccc4ff9a03c/.daedalus-venv/bin/python",
+      "-W",
+      "error::ResourceWarning",
+      "-m",
+      "pytest",
+      "-q",
+      "--junitxml=/workspace/scratch/9ccc4ff9a03c/daedalus-integration-evidence/integration-junit.xml"
+    ],
+    "completed_at_utc": "2026-12-09T18:46:48.919210+00:00",
+    "duration_seconds": 12.696,
+    "exit_code": 0,
+    "imported_package": "/workspace/scratch/9ccc4ff9a03c/daedalus-integration-20261209/src/daedalus/__init__.py",
+    "junit_path": "/workspace/scratch/9ccc4ff9a03c/daedalus-integration-evidence/integration-junit.xml",
+    "junit_sha256": "9057d1faf27126e188b7e6bddcac80767222eff27b7a3f6486e61f30ce880e4b",
+    "log_path": "/workspace/scratch/9ccc4ff9a03c/daedalus-integration-evidence/integration-pytest.log",
+    "log_sha256": "c42bc1dcf3d10acea1a8ec00930fb77dd0ec47a79a450a1ffd72e07025d063c8",
+    "pr15_patch_sha256": "c34c98e77e7f31a6280d8887209d0700c70bba020f297d6de63046ba20b40843",
+    "published_pr15_head": "c997632aa8f179627076babe4fa348264e3366f1",
+    "python_version": "3.12.16",
+    "repository": "reppiks490/daedalus-research-os",
+    "robustness_patch_sha256": "b9edba92df1ac14acebbc7b04b77417a97011a0ccf5d88cb2ffa8828e097a40b",
+    "schema": "daedalus-composed-drafts-verification/1",
+    "started_at_utc": "2026-12-09T18:46:36.227363+00:00",
+    "test_counts": {
+      "errors": 0,
+      "failures": 0,
+      "passed": 92,
+      "skipped": 0,
+      "tests": 92
+    },
+    "thread_limits": {
+      "BLIS_NUM_THREADS": "1",
+      "LOKY_MAX_CPU_COUNT": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "warnings": "error::ResourceWarning",
+    "worktree": "/workspace/scratch/9ccc4ff9a03c/daedalus-integration-20261209",
+    "published_pr16_head": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292"
+  },
+  "detailed_local_evidence": {
+    "catalog_and_shadow": {
+      "repository": "reppiks490/daedalus-research-os",
+      "branch": "chatgpt/missing-measurement-evidence-20261209",
+      "base_sha": "2682e24ec4caf8a29a7a002685d3612848c64c06",
+      "related_issues": [
+        13,
+        14
+      ],
+      "files": {
+        "src/daedalus/catalog.py": "9ff0749ac3e94646555ce6fb39b6f3dab8b64600ceb5aafa31ec57fa8a6f826a",
+        "src/daedalus/shadow.py": "ac1df785022e2400f477bc8e38c67873a9608ff232f4ec9fe01696559f245d73",
+        "tests/test_catalog.py": "d5930d2bc83fe26c3e96c01fe495dc3c5bfd2db8b7de06799dfd6b3e52273fbf",
+        "tests/test_shadow.py": "ac14e0eea99f31c2fa5013f4f14f3a407d7eb532cd52ad9e00266bc0d59a9233"
+      },
+      "validation": {
+        "junit_suites": [
+          {
+            "name": "pytest",
+            "errors": "0",
+            "failures": "0",
+            "skipped": "0",
+            "tests": "70",
+            "time": "14.705",
+            "timestamp": "2026-12-09T12:31:17.757090-06:00",
+            "hostname": "a56d63f9602e"
+          }
+        ],
+        "junit_sha256": "c5382085c57c75cf839f5962190d6e6bd94b157fc3046b052a63250018074ff8",
+        "audit": "32 source files; syntax/AST and research authority audit passed",
+        "resource_warnings": "escalated to errors"
+      },
+      "baseline_reproductions": [
+        "All unreadable OHLC prices produced zero_range_ratio=1.0 and median_true_range_bps=null.",
+        "Ten settled all-positive outcomes produced auc=0.5 with positive_prevalence=1.0."
+      ],
+      "behavior": [
+        "No complete finite OHLC samples -> zero_range_ratio=null; additive sample measured/unmeasured counts and completeness.",
+        "Partly unmeasured prices are excluded from ratio denominator and remain explicitly counted.",
+        "Valid flat prices retain zero_range_ratio=1.0 and legacy mechanics_signature.",
+        "No observations or single-class outcomes -> auc=null, auc_defined=false.",
+        "Health warns on undefined current/recent AUC and does not interpret it as a measured degradation; two-class AUC unchanged."
+      ],
+      "limitations": [
+        "This repairs shadow reporting only; research metrics/adversarial AUC fallback policies are outside this four-file scope.",
+        "No hosted checks until parent publishes draft.",
+        "No full empirical corpus or owner-device acceptance claimed."
+      ],
+      "git_diff_sha256": "c34c98e77e7f31a6280d8887209d0700c70bba020f297d6de63046ba20b40843"
+    },
+    "robustness": {
+      "repository": "reppiks490/daedalus-research-os",
+      "worktree": "/workspace/scratch/9ccc4ff9a03c/daedalus-robustness",
+      "branch": "chatgpt/unavailable-robustness-evidence-20261209",
+      "base_sha": "2682e24ec4caf8a29a7a002685d3612848c64c06",
+      "claim": {
+        "session": "chatgpt-20261209-repository-evidence-integrity",
+        "event": "008",
+        "owner_actions_commit": "f0163a50b1feea2e325869acbd6e3f61345e4330"
+      },
+      "changed_paths": [
+        "src/daedalus/adversarial.py",
+        "src/daedalus/promotion.py",
+        "tests/test_adversarial.py",
+        "tests/test_promotion.py"
+      ],
+      "diff_sha256": "b9edba92df1ac14acebbc7b04b77417a97011a0ccf5d88cb2ffa8828e097a40b",
+      "files": {
+        "src/daedalus/adversarial.py": {
+          "sha256": "7a4e3608509b186c005e69d71e07415f358634b15b04086706ebed1b323f472d",
+          "git_blob": "8967400f3782ab4b97f3c8ad367ca2c0cf7f52f8"
+        },
+        "src/daedalus/promotion.py": {
+          "sha256": "38af233fe2acf95168067f0b58e30eb0087b3f00e21ded1830c0b4e098f17f3e",
+          "git_blob": "9949dd49f98b75bf397f5f59ba1838d8c65dfc2f"
+        },
+        "tests/test_adversarial.py": {
+          "sha256": "fff66cb244705328dfddd1e08539ff54ed367e6f3d3c0e561d7ccfa6a24eab4b",
+          "git_blob": "08719efaf54354c59ddc36e8429ff21ca8994d5d"
+        },
+        "tests/test_promotion.py": {
+          "sha256": "42c98c75709abbcf6de1f28b5f952032012fa242c685d441cb659ca61db6c0d3",
+          "git_blob": "b359266ec922e97d34cefeb9212c5dbc55dd6833"
+        }
+      },
+      "pre_fix_regressions": {
+        "tests": 20,
+        "failures": 13,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 1.502
+      },
+      "final_complete_suite": {
+        "tests": 84,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 14.515
+      },
+      "static_audit": {
+        "passed": true,
+        "source_files": 32,
+        "source_lines": 5331
+      },
+      "diff_check": "passed",
+      "behavior": {
+        "temporal": "Availability follows finite-probability AND finite-return rows, with null unavailable AUC, explicit row/class/evaluable counts, unavailable segments retained in denominator and unable to survive; no segments contribute zero.",
+        "ablation": "Unevaluable development diagnostic returns nullable base; missing/invalid comparisons have nullable drop and zero stability contribution. Measured zero and finite measured drop remain unchanged.",
+        "promotion": "Explicit unavailable ablation drop fails its enabled gate; report propagation produces temporal and ablation failures without numeric errors.",
+        "compatibility": "Pipeline only passes/serializes nullable values; numerical consumer at promotion guarded. Numeric generic metrics, conservative permutation behavior, and unrelated omitted-argument defaults remain unchanged."
+      },
+      "scope": "Local synthetic regression work; no external writes, data mutation, provider calls or production actions. New regressions perform no model fitting; the existing complete repository test suite uses its existing synthetic fixtures.",
+      "independent_review": "Cleared exact diff by a separate reviewer; nullable consumers traced and independent finite-filter/guard probes passed.",
+      "commands": [
+        "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 /workspace/scratch/9ccc4ff9a03c/.daedalus-venv/bin/python -m pytest -o addopts= -q -W error::ResourceWarning --junitxml=/workspace/scratch/9ccc4ff9a03c/daedalus-robustness-tests.xml",
+        "/workspace/scratch/9ccc4ff9a03c/.daedalus-venv/bin/python scripts/audit.py",
+        "git diff --check"
+      ]
+    },
+    "cinematic": {
+      "repository": "reppiks490/new",
+      "inspected_branch": "feat/cinematic-orchestrator-v1",
+      "head_sha": "9c47b2ac335c57d1f4b133c6e4519285dfb612d5",
+      "default_branch": "claude/effort-status-tjzcfd",
+      "default_branch_intentionally_unmodified": true,
+      "issue_234": "Still open, but body predates merged fix; not a current defect reproduction.",
+      "fix_pr": {
+        "number": 237,
+        "state": "merged",
+        "merged_at": "2026-10-31T15:05:09Z",
+        "merge_sha": "04d490df006cdc0c4c014926d44594b9b57b61ca",
+        "url": "https://github.com/reppiks490/new/pull/237"
+      },
+      "local_validation": {
+        "testsuites": [
+          {
+            "name": "pytest",
+            "errors": "0",
+            "failures": "0",
+            "skipped": "0",
+            "tests": "47",
+            "time": "1.686",
+            "timestamp": "2026-12-09T12:33:38.703402-06:00",
+            "hostname": "a56d63f9602e"
+          }
+        ],
+        "junit_sha256": "00c91460ad58a583b30fd30eef933c4049524c10dd868364dd4e379e549d5e0c",
+        "scope": "Existing local Host policy, strict Bearer scheme and API/media authorization regression modules; synthetic isolated workspace; no exposed service."
+      },
+      "exact_feature_hosted_checks": {
+        "success": 11,
+        "head": "9c47b2ac335c57d1f4b133c6e4519285dfb612d5",
+        "ci_url": "https://github.com/reppiks490/new/actions/runs/41213233306",
+        "includes": [
+          "Python3.11",
+          "Python3.12",
+          "Docker",
+          "private-master-real-media3.11/3.12",
+          "cancellation privacy/race/crossprocess"
+        ]
+      },
+      "instructions": "No AGENTS.md found in inspected branch; central coordination view had no new repository reservations. Latest authoritative continuation is issue228 final comment, not issue234 older body.",
+      "source_sha256": "c64071d5675ea2bef915512f4edd0ed5255e02544058314a7f01dd4fb9aedc06",
+      "git_status": "",
+      "conclusion": "No code fix proposed: both requested historical defects are repaired on the canonical development feature branch and existing tests pass on its exact current head.",
+      "limits": [
+        "No claim of default-branch release or deployment.",
+        "Local tests did not run GPU/model generation, physical mobile playback or public exposure.",
+        "Current hosted check evidence is recorded from GitHub; historical ledger statement that no checks existed on feature merge is now stale."
+      ],
+      "daedalus_compatibility_review": "In-repo zero_range_ratio callers are catalog serialization only. Shadow summaries/health are JSON serialized by CLI; corpus only registers candidate manifests; both numeric AUC comparisons are repaired within health. Full70 tests exercise existing in-repo consumers. External consumers must accept nullable metrics; additive explicit availability fields and stable valid-data mechanics signatures reduce compatibility risk."
+    }
+  },
+  "remaining_gates": [
+    "Pending exact-head hosted jobs on Icarus #610, Daedalus #16 and Causal #12 at recorded snapshot.",
+    "Oracle #6 has no hosted workflow/checks at this revision; checked-in Phase XXII seed validated locally only.",
+    "Native Icarus verify.py runner/assembler defect remains handed off to active composition owner with failing regression patch.",
+    "External consumers of nullable Daedalus metrics must retain unavailable values as unavailable.",
+    "Portfolio-wide metadata inventory and bounded source audits do not establish production/device readiness."
+  ],
+  "native_assembly_handoff": "native-verify-assembly.md",
+  "scope_limits": {
+    "full_portfolio_source_audit": false,
+    "live_device_acceptance": false,
+    "provider_collection": false,
+    "credentials_accessed": false,
+    "broker_execution": false,
+    "deployments": false,
+    "background_monitoring_promised": false
+  }
+}
