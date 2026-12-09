@@ -1,0 +1,24 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "chatgpt-20261209-exosphere-2144",
+  "actor": "ChatGPT",
+  "model_family": "openai",
+  "goal": "Implement and independently verify an isolated ICARUS EXOSPHERE Manifest V3 browser observation extension and reusable gateway SDK, and publish code/tests/handoff as draft PR",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "chatgpt/exosphere-extension-20261209-2144",
+  "started_at_utc": "2026-12-09T21:44:18.846Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "superpowers",
+    "node",
+    "chromium",
+    "offline-tests",
+    "documentation"
+  ],
+  "initial_dependencies": [
+    "policy:no-live-broker-arming",
+    "policy:full-restart-held",
+    "session:chatgpt-20261209-operational-arsenal-1534"
+  ]
+}
