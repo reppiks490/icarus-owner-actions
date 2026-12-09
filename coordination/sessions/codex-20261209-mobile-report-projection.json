@@ -1,0 +1,18 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261209-mobile-report-projection",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Implement B11 I27 optional bounded projection from a local verified B10 operator report into the existing authenticated mobile snapshot cache.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-09T06:08:18.967Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "code-review"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/icarus-owner-actions#176"
+  ]
+}
