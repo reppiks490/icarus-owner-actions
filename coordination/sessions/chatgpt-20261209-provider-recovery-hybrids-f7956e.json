@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "chatgpt-20261209-provider-recovery-hybrids-f7956e",
+  "actor": "ChatGPT",
+  "model_family": "openai",
+  "goal": "Implement verified provider recovery repairs, validate existing access through approved workflows, and research additional hybrid data uses against current consumption paths.",
+  "home_repo": "reppiks490/Icarus-engine",
+  "branch": "chatgpt/provider-recovery-adapters-20261209",
+  "started_at_utc": "2026-12-09T21:25:47Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "python",
+    "provider-diagnostics",
+    "test-driven-development",
+    "primary-source-research"
+  ],
+  "initial_dependencies": [
+    "policy:preserve-provider-secrecy",
+    "policy:no-new-provider-spend",
+    "session:codex-20261209-federation-delivery-recovery"
+  ]
+}

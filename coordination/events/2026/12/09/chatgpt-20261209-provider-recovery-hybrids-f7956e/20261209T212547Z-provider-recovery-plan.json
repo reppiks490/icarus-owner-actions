@@ -1,0 +1,45 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T212547Z-provider-recovery-plan",
+  "session_id": "chatgpt-20261209-provider-recovery-hybrids-f7956e",
+  "at_utc": "2026-12-09T21:25:47Z",
+  "type": "PLAN",
+  "phase": "provider-recovery-and-hybrid-research",
+  "summary": "Owner explicitly requests actual recovery plus deep research into additional hybrid data uses. Repair Icarus provider preflight test against current unchanged authorization clauses; repair confirmed Engine endpoint-specific parsing and exchange binding; use approved bounded provider verification and receipts, preserving account-side blockers. Audit current consumption before proposing new hybrid methods. Existing federation delivery recovery remains a separate active scope. No plaintext credentials, new spend, live broker arming, runtime restart, or model training.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests/test_github_native_provider_credentials.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/provider_exhaustive_collection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_provider_exhaustive_collection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/research/provider-recovery-hybrid-methods-20261209.md"
+    }
+  ],
+  "dependencies": [
+    "session:codex-20261209-federation-delivery-recovery",
+    "policy:no-new-provider-spend"
+  ],
+  "evidence": [
+    "github-run:reppiks490/Icarus:48401669632",
+    "source:reppiks490/Icarus@85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+    "local:preflight baseline 1 failed 41 passed; candidate 43 passed; 26 negative policy mutations rejected",
+    "source:Engine collector blob 173963d230b1e6b810d1ac9cd4a74469b90b0d9c; offline candle and exchange binding defects reproduced"
+  ],
+  "next_action": "Publish reviewed preflight patch on isolated branch for hosted verification; implement Engine regressions and fixes under these narrow targets; evaluate current receipts and source-qualified hybrid research.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
