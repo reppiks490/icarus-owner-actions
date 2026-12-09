@@ -1,0 +1,12 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261209-primary-dashboard-workflow",
+  "completed_at_utc": "2026-12-09T12:39:11.643Z",
+  "result": "blocked",
+  "summary": "Implemented and tested the existing primary dashboard workflow locally. Source publication requires explicit approval after automatic review denied upload.",
+  "evidence": [
+    "Local commit a981e26ca557ac444b549f1955ea6221e9dc140a and verified tree 4a2649beae4a15c336ecde9de2745ef4cd16233a.",
+    "All five native dashboard GET entry points served the correct workspace. 47 direct dashboard contracts passed, 28 Node syntax checks passed, and the selected-chart Node harness passed. Hosted browser cases are authored and pending.",
+    "Automatic approval review blocked source-tree publication without explicit destination authorization. The source remains in the isolated local branch. No remote feature branch or pull request was created."
+  ]
+}
