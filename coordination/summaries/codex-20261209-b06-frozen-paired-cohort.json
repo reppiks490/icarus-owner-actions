@@ -2,7 +2,7 @@
   "schema_version": "icarus-coordination-summary-v2",
   "session_id": "codex-20261209-b06-frozen-paired-cohort",
   "completed_at_utc": "2026-12-09T12:40:40.487Z",
-  "result": "handoff",
+  "result": "blocked",
   "summary": "B06 I13 fixed paired-cohort diagnostic and six tests delivered in #605. All actual CLI scenarios reproduced. I14 and I15 remain separate later work.",
   "evidence": [
     "https://github.com/reppiks490/Icarus/pull/605",

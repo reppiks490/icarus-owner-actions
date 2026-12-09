@@ -1,0 +1,87 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T124156Z-update",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T12:41:56.422615Z",
+  "type": "UPDATE",
+  "phase": "restore-federation-delivery",
+  "summary": "Include the existing peer history integration test in the repair. Hosted logs showed its GitHub fixture returned count-only responses to the new workflow-history query. Supply paginated qualified histories so the original peer coverage assertions still run.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/live-engine-federation-gate.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/federation-gate-clock.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/federation_gate_clock.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_gate_clock.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/interrepo-peer-intelligence.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/cl-federation-watch.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/workflow_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_watch_policy.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/ensure_watchdog_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_watchdog_delivery_fallback.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_federation_workflow_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_federation_heartbeat_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch_policy.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "engine jobs:148302144153 and 148302180659",
+    "86 focused tests pass after exercising realistic history pages",
+    "watchdog latency sample: median 182s p90 285s supports five-minute start spacing rather than adding a five-minute wait after completion",
+    "Board validation dependency restored by correcting the waiting B06 summary enum and moving two B15 raw replay records byte-for-byte to the documented archive directory."
+  ],
+  "coordination_mode": "independent"
+}
