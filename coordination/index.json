@@ -3136,9 +3136,9 @@
       ],
       "goal": "Implement B11 I27 optional bounded projection from a local verified B10 operator report into the existing authenticated mobile snapshot cache.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T12:41:29.835Z",
-      "latest_summary": "Draft #601 now includes the saved UI test via a normal reviewed retry. All five local tests passed and readback matched. Await exact-head hosted CI.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-09T13:28:29.993Z",
+      "latest_summary": "The six-file B11/I27-I28 draft is ready for independent review. All 30 hosted check records passed on head 2ac28dc, including Linux, Windows, mobile and verification receipt. Five local checks passed. Physical-device and graphical-browser validation remain open.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
       "phase": "verify-mobile-operator-ui",
       "pr": null,
@@ -3815,7 +3815,7 @@
     "stale": 58,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T13:14:05.608114Z",
+  "generated_at_utc": "2026-12-09T13:28:44.065472Z",
   "owner_status": {
     "claude": {
       "active": false,
