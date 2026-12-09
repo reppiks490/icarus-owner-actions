@@ -1,0 +1,92 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T233745Z-plan",
+  "session_id": "codex-20261208-icarus-ii-composition",
+  "at_utc": "2026-12-09T23:37:45.658Z",
+  "type": "PLAN",
+  "phase": "green-release-and-rehearsal-ci",
+  "summary": "Review protected merge of verified independent release slices and repair the rehearsal workflow discovery pattern. Native #607 shares active reservations in server.py and verify.py and stays held pending cooperation. Offline work stays isolated from laptop runtime and execution.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/browser_observer.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/report_summary.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mobile_report_observer_ui.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mobile_report_summary.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/phase22_paired.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_phase22_paired.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/workspace_preview.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_preview.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/inventory-rehearsal.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/inventory-impact.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_impact.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/archive_report.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_impact.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/2026-12-08-codex-30-day-worklog.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/Icarus#601",
+    "pr:reppiks490/Icarus#605",
+    "pr:reppiks490/Icarus#606",
+    "pr:reppiks490/icarus-owner-actions#177",
+    "pr:reppiks490/icarus-owner-actions#178"
+  ],
+  "evidence": [
+    "Native Chromium, Verify and Linux/Windows lanes completed on published 792bc028 branch. #601, #605 and #606 are green and do not touch checked main drift.",
+    "#177 Linux and Windows fixture jobs passed. All three repository-wide contract jobs failed on unquoted test discovery pattern coverage."
+  ],
+  "coordination_mode": "independent"
+}
