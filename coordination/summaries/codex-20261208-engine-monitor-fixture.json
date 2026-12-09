@@ -1,0 +1,12 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261208-engine-monitor-fixture",
+  "completed_at_utc": "2026-12-09T00:49:58.978Z",
+  "result": "complete",
+  "summary": "Merged the verified monitor evidence repair and corrected its operator runbook. The health incident remains open for scheduled delivery.",
+  "evidence": [
+    "PR #314: 8 successful checks at 09edc8c9caa3c5d1c497b319e9d257f6b160ed45. Squash 202aab8ed0f9598ea0df3e4bd84a5ccdf2a5a5fc. Main tests run 48111587902 succeeded.",
+    "PR #316: 16 existing offline functions passed against Git blob-verified files; 12 hosted check records passed on ea6a1685c8a33400df2709e7202439fb7febf6e4. Squash e24d07d71bd9efe92e4196281d2e12897f1837fe. Issues #302 and #305 verified closed/completed.",
+    "Engine #300 reported RED in the 20:32 UTC observation with two scheduled-delivery shortfalls (0/2 canonical, 3/144 watchdog)."
+  ]
+}
