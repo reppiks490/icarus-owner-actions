@@ -1,0 +1,42 @@
+name: Inventory chain compatibility
+on: [pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Check out the reviewed dashboard reader
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: reppiks490/Icarus
+          ref: 85a069f6c45273c8a6c2ce350b23a9129d80eb76
+          path: _inventory-consumer
+          sparse-checkout: icarus_engine/icarus_ii.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Select and run compatibility gates
+        env:
+          ICARUS_DASHBOARD_ADAPTER: _inventory-consumer/icarus_engine/icarus_ii.py
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, sys
+          from coordination_fabric.inventory_impact import OWNER, impact
+          paths = []
+          if os.environ["GITHUB_EVENT_NAME"] == "pull_request":
+              raw = subprocess.check_output(["git", "diff", "--no-renames", "--name-only", "-z", "HEAD^1", "HEAD"])
+              paths = [os.fsdecode(p) for p in raw.split(b"\0") if p]
+          plan = impact(OWNER, paths)
+          print(json.dumps(plan, sort_keys=True), flush=True)
+          suites = {"archive": "tests.test_inventory_archive", "ledger": "tests.test_inventory_archive",
+                    "report": "tests.test_archive_report", "dashboard": "tests.test_inventory_impact"}
+          selected = list(dict.fromkeys(suites[g] for g in plan["gates"]))
+          subprocess.run([sys.executable, "-m", "unittest", *selected], check=True)
+          PY
