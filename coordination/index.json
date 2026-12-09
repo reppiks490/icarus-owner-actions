@@ -4412,6 +4412,32 @@
     },
     {
       "actor": "OpenAI Codex",
+      "branch": "codex/icarus-ii-manifest-release",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/Icarus#607",
+        "session:codex-20261209-icarus-ii-evidence-projection"
+      ],
+      "goal": "Audit and publish revision-bound integration contract source and test evidence in the native and offline Icarus II workbench.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T23:39:59.736Z",
+      "latest_summary": "Audit and publish revision-bound integration contract source and test evidence in the native and offline Icarus II workbench.",
+      "latest_type": "REGISTERED",
+      "model_family": "openai",
+      "phase": "registered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261209-icarus-ii-manifest-release",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -5253,12 +5279,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 80,
+    "active": 81,
     "collisions": 0,
     "stale": 66,
     "terminal": 52
   },
-  "generated_at_utc": "2026-12-09T23:38:22.145966Z",
+  "generated_at_utc": "2026-12-09T23:40:12.736319Z",
   "owner_status": {
     "claude": {
       "active": false,

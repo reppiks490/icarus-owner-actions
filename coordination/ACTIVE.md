@@ -1,8 +1,8 @@
 # ICARUS Active Coordination
 
-Generated: `2026-12-09T23:38:22.145966Z`
+Generated: `2026-12-09T23:40:12.736319Z`
 
-Current sessions: **14** · Stale/reclaimable: **66** · Non-terminal total: **80** · Collisions: **0**
+Current sessions: **15** · Stale/reclaimable: **66** · Non-terminal total: **81** · Collisions: **0**
 
 | Session | Phase | Repo / branch | Latest note | Dependencies | Reserved targets |
 |---|---|---|---|---|---|
@@ -71,6 +71,7 @@ Current sessions: **14** · Stale/reclaimable: **66** · Non-terminal total: **8
 | `codex-20261209-b14-contract-compatibility` ⚠️ STALE/RECLAIMABLE | b14-compatibility | `reppiks490/icarus-owner-actions` / `main` | Implement a Git-local CLI to compare pinned producer/consumer contract pairs against identical event blobs and reconcile role-specific outcomes. | issue:reppiks490/icarus-owner-actions#170 | — |
 | `codex-20261209-federation-delivery-recovery` | restore-federation-delivery | `reppiks490/icarus-owner-actions` / `main` | The first qualifying watchdog success after the runner delay completed at 22:44:18 UTC, ending a 3,582-second gap. It can first clear the 24-hour gap check at 22:14:18 UTC on December 10 if delivery stays steady. The checkout repair passed the hosted main verification. Continue watching for an operational GREEN, with native cron reported separately. | — | — |
 | `codex-20261209-icarus-ii-evidence-projection` ⚠️ STALE/RECLAIMABLE | verify-browser-filter | `reppiks490/Icarus` / `codex/icarus-ii-contract-evidence` | Use the existing workspace test routing prefix. Wire the new contract filter test into the required Chromium command and show an age cue on archived check observations. Root confirmed its workflow edit is complete. | pr:reppiks490/Icarus#607 | — |
+| `codex-20261209-icarus-ii-manifest-release` | registered | `reppiks490/Icarus` / `codex/icarus-ii-manifest-release` | Audit and publish revision-bound integration contract source and test evidence in the native and offline Icarus II workbench. | pr:reppiks490/Icarus#607<br>session:codex-20261209-icarus-ii-evidence-projection | — |
 | `codex-20261209-inventory-impact-contract` ⚠️ STALE/RECLAIMABLE | inventory-impact-contract | `reppiks490/icarus-owner-actions` / `main` | Add offline impact routing, conservative fallback, additive report version, fixture contract and pinned consumer check. Runner owns the separate rehearsal. | issue:reppiks490/icarus-owner-actions#170 | — |
 | `codex-20261209-local-inventory-archive` ⚠️ STALE/RECLAIMABLE | offline-archive-report | `reppiks490/icarus-owner-actions` / `main` | Draft stack delivered. Review/merge #174 first, then retarget or restack #176 as required and verify the new integrated head. Existing local and hosted evidence is revision specific. | pr:reppiks490/icarus-owner-actions#174 | — |
 | `codex-20261209-mobile-report-projection` ⚠️ STALE/RECLAIMABLE | verify-mobile-operator-ui | `reppiks490/icarus-owner-actions` / `main` | The six-file B11/I27-I28 draft is ready for independent review. All 30 hosted check records passed on head 2ac28dc, including Linux, Windows, mobile and verification receipt. Five local checks passed. Physical-device and graphical-browser validation remain open. | pr:reppiks490/Icarus#601 | — |
