@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T005124Z-waiting",
+  "session_id": "codex-20261208-event-scan-integration",
+  "at_utc": "2026-12-09T00:51:24.346Z",
+  "type": "WAITING",
+  "phase": "verify-integrated-event-scan",
+  "summary": "Opened Engine #318 with current-main event validation, ran the integrated test module, and documented independent findings on #307. Waiting on hosted PR checks.",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#318"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/pull/318",
+    "Reviewed branch head d2e73e48fe614b8773c96ec1160d130772255ae7 had seven green push checks. All three regression checks failed on the prior main.",
+    "27 offline functions from tests_cl/test_watch.py passed on synthetic merge 5a382d3d43380b85404e175e01c5c6d2f14b173e. Six source and policy inputs matched their Git blob hashes. Standard-library mock and tempfile fixtures used.",
+    "https://github.com/reppiks490/Icarus-engine/pull/307#issuecomment-7536331742"
+  ],
+  "coordination_mode": "independent"
+}
