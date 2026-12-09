@@ -1,0 +1,97 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "007-causal-refresh-claim",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T18:39:00Z",
+  "type": "CLAIM",
+  "phase": "causal-router-draft-refresh",
+  "summary": "Take over only the stale #12 journal-fixture branch refresh, preserving its existing patch and all current main changes. The old draft tested 50 cases; its exact clean current-main merge tested 54. Publish a normal two-parent merge commit onto the existing feature branch with an expected-head lease, then refresh exact-head hosted evidence. No duplicate PR, force push, main merge or router behavior authored in this scope.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine",
+    "reppiks490/daedalus-research-os",
+    "reppiks490/icarus-causal-router"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_event_contract.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_mcp_federation_event_corpus.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/catalog.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_catalog.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/shadow.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_shadow.py"
+    },
+    {
+      "repo": "reppiks490/icarus-causal-router",
+      "path": "tests/test_journal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-causal-router",
+      "path": "tests/test_journal_acceptance.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-causal-router#12",
+    "pr:reppiks490/icarus-causal-router#13",
+    "session:chatgpt-20261203-trading-risk-numeric-qualification"
+  ],
+  "evidence": [
+    "PR12 head9108fe29f974d598cbc8c4a03ed924ca22ba2657; main878f8df78e0a872fd29b9c2d35e0393328e71549.",
+    "GitHub synthetic merge0093237a52d6f26b84f3178370d1748d12061597 tree654f79106a264817be2139521d5b87990dd203e0 passed54 stdlib tests,0 failures/errors/skips.",
+    "Diff against main is still only tests/test_journal.py and tests/test_journal_acceptance.py (9 added,7 removed)."
+  ],
+  "coordination_mode": "independent"
+}
