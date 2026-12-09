@@ -1,0 +1,14 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261209-b05-offline-release-replay",
+  "completed_at_utc": "2026-12-09T05:59:39.555Z",
+  "result": "handoff",
+  "summary": "Standalone offline release replay is implemented and locally verified in draft #597. Await hosted checks and review. No deployment or main merge.",
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/597",
+    "Commit 7544fa0ea3e9f4513bb66f071963cc0a48e901e5. Both text files matched the locally executed copies on GitHub readback.",
+    "python -m unittest discover -s tests_engine -p test_offline_blackbox_release.py: 8/8 pass. Actual CLI exited 0 against pinned revisions Oracle cb897e02072a94ff6a847f1d84d229b33d190585 and Atlas d4df5cd032ec3e68599efc09d8a2d84fe9996390.",
+    "Oracle exact_bytes true: 2,433 bytes, SHA-256 af388e65de28dbc02b7f68dde5d8e46b493f44bd20315345cb304ae4d05acc34. Regenerated Horizon 5f9f76559e3d4d082f7d7f26b4850992e701b009b1211f73c708e5dcf73b5777 matched the pinned package and parent 703e6d52a6d31404803405d9f3d1e41f220a06f95e91102ef9c59512c68ddf0b; RIOS archive verified, historical verdict REJECTED, no reconstruction or process recovery attempted.",
+    "Fresh hosted checks queued and running when source readback completed."
+  ]
+}
