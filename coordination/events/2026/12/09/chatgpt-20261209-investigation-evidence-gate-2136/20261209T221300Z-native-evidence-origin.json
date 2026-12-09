@@ -1,0 +1,76 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T221300Z-native-evidence-origin",
+  "session_id": "chatgpt-20261209-investigation-evidence-gate-2136",
+  "at_utc": "2026-12-09T22:13:00Z",
+  "type": "UPDATE",
+  "phase": "native-provenance-integration",
+  "summary": "Owner says 'Make it exist'. Extend isolated PR #614 with a backend-origin trust path bound to the exact pinned native Horizon research receipt and a native UI read-only source-verification view using already-authenticated /api/blackbox-research. Preserve explicit unlinked observation until producer has exact independent claim evidence. Avoid all active investigation server.py/dashboard.html/blackbox paths; no broker/provider operation and no owner-PC deploy.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/research_evidence_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/evidence-admission.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_evidence_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_evidence_admission_js.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/horizon_evidence_origin.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_horizon_evidence_origin.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/workspace-client.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_horizon_evidence_browser.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-horizon-evidence-origin-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-horizon-evidence-origin.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/HORIZON_EVIDENCE_ORIGIN_20261209.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#614",
+    "pr:reppiks490/Icarus#609",
+    "issue:reppiks490/Icarus#617",
+    "session:chatgpt-20261209-superpowers-investigation-2108"
+  ],
+  "evidence": [
+    "owner:Make it exist @Superpowers",
+    "source:reppiks490/Icarus@55b73b8a3fa2f4b06f952706de96a736204a6570",
+    "pr:reppiks490/Icarus#614@e56018ced9de9ffcc6a6a4688094d1409383c9e3"
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "next_action": "Design and test authentic release-origin provenance producer, read-only native view against current owner-only Blackbox API, publish updated PR+tests+handoff. No edit to reserved server.py/dashboard.html; leave real unlinked if evidence is absent."
+}
