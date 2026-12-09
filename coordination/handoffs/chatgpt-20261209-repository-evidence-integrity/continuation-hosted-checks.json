@@ -1,0 +1,3977 @@
+{
+  "schema": "icarus-hosted-checks-delivery/1",
+  "assembly_started_utc": "2026-12-09 19:22:05 UTC",
+  "assembly_completed_utc": "2026-12-09 19:25:40 UTC",
+  "final_pr_metadata_observation": {
+    "start_utc": "2026-12-09 19:22:05 UTC",
+    "end_utc": "2026-12-09 19:22:07 UTC",
+    "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+  },
+  "scope": "Assembled per-head evidence for twelve delivered PRs. All twelve PR heads/states were read once in the final pass. Only repaired UMBRA and the remaining Divine Windows job/run were refreshed. Other completed jobs reuse timestamped earlier observations. The workflow inventory was not globally re-polled. Pending jobs are not treated as passed.",
+  "all_prs_open_draft": true,
+  "all_exact_heads_match": true,
+  "all_run_and_job_heads_match": true,
+  "all_pagination_complete": true,
+  "counts_by_event": {
+    "pull_request": {
+      "success": 85,
+      "failure": 0,
+      "queued": 0,
+      "in_progress": 1,
+      "skipped": 9,
+      "other": 0
+    },
+    "push": {
+      "success": 13,
+      "failure": 0,
+      "queued": 0,
+      "in_progress": 0,
+      "skipped": 0,
+      "other": 0
+    }
+  },
+  "workflow_runs_total": 19,
+  "instantiated_jobs_total": 108,
+  "actual_failure_jobs": [],
+  "pending_jobs": [
+    {
+      "repository": "reppiks490/divine-providence",
+      "pr": 61,
+      "run_id": 48381015986,
+      "event": "pull_request",
+      "job_id": 148578703320,
+      "name": "windows-collector",
+      "status": "in_progress",
+      "conclusion": null,
+      "head_sha": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+      "url": "https://github.com/reppiks490/divine-providence/actions/runs/48381015986/job/148578703320",
+      "started_at": "2026-12-09T19:02:21Z",
+      "completed_at": null,
+      "failed_steps": [],
+      "observation": {
+        "start_utc": "2026-12-09 19:22:05 UTC",
+        "end_utc": "2026-12-09 19:22:07 UTC",
+        "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+      },
+      "prior_observations": [
+        {
+          "status": "in_progress",
+          "conclusion": null,
+          "started_at": "2026-12-09T19:02:21Z",
+          "completed_at": null,
+          "observation": {
+            "start_utc": "2026-12-09 19:10:31 UTC",
+            "end_utc": "2026-12-09 19:13:16 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+          }
+        },
+        {
+          "status": "in_progress",
+          "conclusion": null,
+          "started_at": "2026-12-09T19:02:21Z",
+          "completed_at": null,
+          "observation": {
+            "start_utc": "2026-12-09 19:15:39 UTC",
+            "end_utc": "2026-12-09 19:15:51 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-pending-followup.json"
+          }
+        },
+        {
+          "status": "in_progress",
+          "conclusion": null,
+          "started_at": "2026-12-09T19:02:21Z",
+          "completed_at": null,
+          "observation": {
+            "start_utc": "2026-12-09 19:20:06 UTC",
+            "end_utc": "2026-12-09 19:20:10 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+          }
+        }
+      ]
+    }
+  ],
+  "expected_skips": [
+    {
+      "repository": "reppiks490/daedalus-research-os",
+      "pr": 15,
+      "run_id": 48375247480,
+      "event": "pull_request",
+      "job_id": 148558078470,
+      "name": "Scheduled assurance gate + evidence",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+      "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148558078470",
+      "started_at": "2026-12-09T18:33:24Z",
+      "completed_at": "2026-12-09T18:33:24Z",
+      "failed_steps": [],
+      "skip_expected": true,
+      "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+      "observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      }
+    },
+    {
+      "repository": "reppiks490/daedalus-research-os",
+      "pr": 15,
+      "run_id": 48375247480,
+      "event": "pull_request",
+      "job_id": 148558078858,
+      "name": "Daily deterministic drift check",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+      "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148558078858",
+      "started_at": "2026-12-09T18:33:24Z",
+      "completed_at": "2026-12-09T18:33:24Z",
+      "failed_steps": [],
+      "skip_expected": true,
+      "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+      "observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      }
+    },
+    {
+      "repository": "reppiks490/daedalus-research-os",
+      "pr": 16,
+      "run_id": 48377880834,
+      "event": "pull_request",
+      "job_id": 148567488066,
+      "name": "Daily deterministic drift check",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+      "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834/job/148567488066",
+      "started_at": "2026-12-09T18:46:27Z",
+      "completed_at": "2026-12-09T18:46:26Z",
+      "failed_steps": [],
+      "skip_expected": true,
+      "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+      "observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      }
+    },
+    {
+      "repository": "reppiks490/daedalus-research-os",
+      "pr": 16,
+      "run_id": 48377880834,
+      "event": "pull_request",
+      "job_id": 148567490071,
+      "name": "Scheduled assurance gate + evidence",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+      "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834/job/148567490071",
+      "started_at": "2026-12-09T18:46:27Z",
+      "completed_at": "2026-12-09T18:46:26Z",
+      "failed_steps": [],
+      "skip_expected": true,
+      "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+      "observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      }
+    },
+    {
+      "repository": "reppiks490/icarus-causal-router",
+      "pr": 12,
+      "run_id": 48376501003,
+      "event": "pull_request",
+      "job_id": 148562560457,
+      "name": "Daily deterministic drift check",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+      "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562560457",
+      "started_at": "2026-12-09T18:39:36Z",
+      "completed_at": "2026-12-09T18:39:36Z",
+      "failed_steps": [],
+      "skip_expected": true,
+      "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+      "observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      }
+    },
+    {
+      "repository": "reppiks490/icarus-causal-router",
+      "pr": 12,
+      "run_id": 48376501003,
+      "event": "pull_request",
+      "job_id": 148562561238,
+      "name": "Scheduled assurance gate + evidence",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+      "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562561238",
+      "started_at": "2026-12-09T18:39:36Z",
+      "completed_at": "2026-12-09T18:39:36Z",
+      "failed_steps": [],
+      "skip_expected": true,
+      "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+      "observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      }
+    },
+    {
+      "repository": "reppiks490/aion-parallax-research",
+      "pr": 14,
+      "run_id": 48381634554,
+      "event": "pull_request",
+      "job_id": 148580916868,
+      "name": "Daily deterministic drift check",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "a8a50c307017a45950f0f2e9890459f5695f78d5",
+      "url": "https://github.com/reppiks490/aion-parallax-research/actions/runs/48381634554/job/148580916868",
+      "started_at": "2026-12-09T19:05:12Z",
+      "completed_at": "2026-12-09T19:05:11Z",
+      "failed_steps": [],
+      "skip_expected": true,
+      "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+      "observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      }
+    },
+    {
+      "repository": "reppiks490/aion-parallax-research",
+      "pr": 14,
+      "run_id": 48381634554,
+      "event": "pull_request",
+      "job_id": 148580918255,
+      "name": "Scheduled assurance gate + evidence",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "a8a50c307017a45950f0f2e9890459f5695f78d5",
+      "url": "https://github.com/reppiks490/aion-parallax-research/actions/runs/48381634554/job/148580918255",
+      "started_at": "2026-12-09T19:05:12Z",
+      "completed_at": "2026-12-09T19:05:11Z",
+      "failed_steps": [],
+      "skip_expected": true,
+      "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+      "observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      }
+    },
+    {
+      "repository": "reppiks490/divine-providence",
+      "pr": 61,
+      "run_id": 48381015986,
+      "event": "pull_request",
+      "job_id": 148580141392,
+      "name": "publish",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+      "url": "https://github.com/reppiks490/divine-providence/actions/runs/48381015986/job/148580141392",
+      "started_at": "2026-12-09T19:04:07Z",
+      "completed_at": "2026-12-09T19:04:07Z",
+      "failed_steps": [],
+      "skip_expected": true,
+      "skip_reason": "Expected: publish requires refs/heads/main and a non-pull_request push, schedule, or workflow_dispatch event.",
+      "observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      }
+    }
+  ],
+  "unexpected_skips": [],
+  "historical_superseded_head_failures": [
+    {
+      "repository": "reppiks490/umbra-sovereign-worlds",
+      "pr": 25,
+      "head_sha": "16d0cc697c6a7d96501166ca02e693c499cbc300",
+      "run_id": 48382237748,
+      "job_id": 148583082992,
+      "observed_window": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "status": "superseded_by_repaired_head",
+      "current_head_failure": false,
+      "cause": "APT could not locate several requested font packages and fonts-freefont-ttf had no installation candidate; browser dependency installation exited 100, causing the workflow step to exit 1.",
+      "evidence_snapshot": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json",
+      "log_path": "/workspace/scratch/9ccc4ff9a03c/umbra-browser-failure-phase2.log",
+      "repaired_head": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+      "repaired_run_id": 48384564012,
+      "repaired_run_conclusion": "success"
+    }
+  ],
+  "preserved_observation_sources": [
+    {
+      "path": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json",
+      "sha256": "49c8967bc0e44afba574b8d1d83530c960466753f5ddf0560d367b9062751ca6",
+      "snapshot_started_utc": "2026-12-09 19:10:31 UTC",
+      "snapshot_completed_utc": "2026-12-09 19:13:16 UTC",
+      "historical_snapshot_preserved": true
+    },
+    {
+      "path": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-pending-followup.json",
+      "sha256": "10a3a5571f86751b48264af7a8dc1c2f1dc0ad4149ef164e3b9015901702390b",
+      "snapshot_started_utc": "2026-12-09 19:15:39 UTC",
+      "snapshot_completed_utc": "2026-12-09 19:15:51 UTC",
+      "historical_snapshot_preserved": true
+    },
+    {
+      "path": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json",
+      "sha256": "eaef15675467a1f84111ada7d629f450d1540a2d4350b8d213236a7d3e7fd148",
+      "snapshot_started_utc": "2026-12-09 19:20:06 UTC",
+      "snapshot_completed_utc": "2026-12-09 19:20:37 UTC",
+      "historical_snapshot_preserved": true
+    }
+  ],
+  "umbra_hosted_qualification": {
+    "schema": "umbra-hosted-qualification/1",
+    "state_observed_utc": "2026-12-09 19:22:07 UTC",
+    "first_logs_observed_utc": "2026-12-09 19:22:34 UTC",
+    "logs_recovered_to_files_utc": "2026-12-09 19:24:34 UTC",
+    "repository": "reppiks490/umbra-sovereign-worlds",
+    "pr": 25,
+    "head_sha": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+    "head_tree": "e2916f0b3e10d85568079006bff65c65b2c1231a",
+    "run_id": 48384564012,
+    "run_url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012",
+    "run_conclusion": "success",
+    "successful_jobs": 13,
+    "checkout": {
+      "commit": "4a682035b18b9bdb4b0bc5eda684cccf51271dcd",
+      "parents": [
+        "b18d8a1a68a46f634b7daf035ed07ff579b275e1",
+        "9f7dfe3c1171681dcd35e209e5064d7546bcd558"
+      ],
+      "tree": "e2916f0b3e10d85568079006bff65c65b2c1231a",
+      "contains_requested_head": true,
+      "tree_equals_published_head_tree": true,
+      "source": "Git commit API read in final pass; checkout SHA independently recorded in all browser/shard logs."
+    },
+    "browser": {
+      "job_id": 148591408192,
+      "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591408192",
+      "status": "completed",
+      "conclusion": "success",
+      "completed_at": "2026-12-09T19:20:46Z",
+      "runner_image": "ubuntu-24.04",
+      "python_version": "3.12.16",
+      "playwright_version": "1.65.3",
+      "installed_managed_chromium": {
+        "chrome_for_testing_version": "159.0.8154.6",
+        "playwright_revision": "1255",
+        "cache_directory": "/home/runner/.cache/ms-playwright/chromium-1255",
+        "headless_shell_directory": "/home/runner/.cache/ms-playwright/chromium_headless_shell-1255"
+      },
+      "executed_commands": [
+        "python tests/smoke.py",
+        "python tests/served_smoke.py"
+      ],
+      "inline_smoke_executed_and_passed": true,
+      "served_smoke_executed_and_passed": true,
+      "pass_messages": [
+        "PASS viewport=1440x900 turn=2, world pop=465, experiment=-48, overflow=0",
+        "PASS viewport=390x844 turn=2, world pop=465, experiment=-48, overflow=0",
+        "PASS viewport=768x1024 turn=2, world pop=465, experiment=-48, overflow=0",
+        "PASS reduced-motion mobile lens=climate, zero JS errors and overflow",
+        "PASS served ESM + real Worker: COMPLETE \u00b7 DETERMINISTIC \u00b7 NO REAL-WORLD VALIDATION, workers=1",
+        "PASS real Worker negative protocol response",
+        "PASS silent Worker watchdog and termination",
+        "PASS served ESM + forced fallback phone: COMPLETE \u00b7 DETERMINISTIC \u00b7 NO REAL-WORLD VALIDATION"
+      ],
+      "log_path": "/workspace/scratch/9ccc4ff9a03c/umbra-browser-final.log",
+      "log_sha256": "ae4d96ed80c433e8b69c4f487d59a07ae2d69768b7c17b3c4ba14a775eb32be2",
+      "log_bytes": 44960
+    },
+    "advanced_synthetic_execution": {
+      "shard_count": 10,
+      "distinct_shards": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passed": 5000,
+      "failed": 0,
+      "expected": 5000,
+      "result_basis": "Executed JSON summaries extracted individually from all ten completed shard logs, not inferred from workflow name or catalog.",
+      "real_world_validation": false,
+      "production_authorized": false,
+      "shards": [
+        {
+          "job_id": 148591546027,
+          "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591546027",
+          "executed_summary": {
+            "schema": "umbra.synthetic.advanced-shard.v1",
+            "shard": 0,
+            "totalShards": 10,
+            "passed": 500,
+            "failed": 0,
+            "expected": 500,
+            "failures": [],
+            "aggregateDigest": "ea58d25bdb06684fbbcc467452b4c153363c65229325419588e5f07ac26036e7",
+            "claims": {
+              "realWorldValidation": false,
+              "productionAuthorized": false
+            }
+          },
+          "log_path": "/workspace/scratch/9ccc4ff9a03c/umbra-advanced-shard-0-final.log",
+          "log_sha256": "b9065a8549e3304f96fa533b0e92abc22926357f372e04d1ffe7ba913122584a",
+          "log_bytes": 15254
+        },
+        {
+          "job_id": 148591545732,
+          "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545732",
+          "executed_summary": {
+            "schema": "umbra.synthetic.advanced-shard.v1",
+            "shard": 1,
+            "totalShards": 10,
+            "passed": 500,
+            "failed": 0,
+            "expected": 500,
+            "failures": [],
+            "aggregateDigest": "1f1a5d83e6388d960f2296fc95849984b5fa0859730b1d09cd38f8881f68866f",
+            "claims": {
+              "realWorldValidation": false,
+              "productionAuthorized": false
+            }
+          },
+          "log_path": "/workspace/scratch/9ccc4ff9a03c/umbra-advanced-shard-1-final.log",
+          "log_sha256": "f9ec61dafe6883ad7e1ff4ac8bd9baf0845b99705ee29e8d44f6abe5f306dc64",
+          "log_bytes": 15251
+        },
+        {
+          "job_id": 148591545939,
+          "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545939",
+          "executed_summary": {
+            "schema": "umbra.synthetic.advanced-shard.v1",
+            "shard": 2,
+            "totalShards": 10,
+            "passed": 500,
+            "failed": 0,
+            "expected": 500,
+            "failures": [],
+            "aggregateDigest": "4308ae9847c5acd0f8be42307b5ca79f0ddd93e51ff5f041932eaa83bb1abf84",
+            "claims": {
+              "realWorldValidation": false,
+              "productionAuthorized": false
+            }
+          },
+          "log_path": "/workspace/scratch/9ccc4ff9a03c/umbra-advanced-shard-2-final.log",
+          "log_sha256": "0db021c23f9ea0f53d3a0e58fc5bb4fed8c52deeb9584c4806d6fc35b9d483c7",
+          "log_bytes": 15254
+        },
+        {
+          "job_id": 148591545761,
+          "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545761",
+          "executed_summary": {
+            "schema": "umbra.synthetic.advanced-shard.v1",
+            "shard": 3,
+            "totalShards": 10,
+            "passed": 500,
+            "failed": 0,
+            "expected": 500,
+            "failures": [],
+            "aggregateDigest": "58d88e0edcd5ccf8aabfd08de1a5e4b61b547227f02027819065e35aa1055281",
+            "claims": {
+              "realWorldValidation": false,
+              "productionAuthorized": false
+            }
+          },
+          "log_path": "/workspace/scratch/9ccc4ff9a03c/umbra-advanced-shard-3-final.log",
+          "log_sha256": "29c7aa736977d9aabdd51ab4acb0c7329bcb69171ba7a6aeb886344df185aeb6",
+          "log_bytes": 15252
+        },
+        {
+          "job_id": 148591545756,
+          "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545756",
+          "executed_summary": {
+            "schema": "umbra.synthetic.advanced-shard.v1",
+            "shard": 4,
+            "totalShards": 10,
+            "passed": 500,
+            "failed": 0,
+            "expected": 500,
+            "failures": [],
+            "aggregateDigest": "714a154d55878f18038884d1507e2f3f9c13e9da37b4c91728c2279224f366b9",
+            "claims": {
+              "realWorldValidation": false,
+              "productionAuthorized": false
+            }
+          },
+          "log_path": "/workspace/scratch/9ccc4ff9a03c/umbra-advanced-shard-4-final.log",
+          "log_sha256": "6f821d9965757eae32e6eb8d6e12ce277db48b340f135e6bfb997703bb8aa022",
+          "log_bytes": 15254
+        },
+        {
+          "job_id": 148591545878,
+          "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545878",
+          "executed_summary": {
+            "schema": "umbra.synthetic.advanced-shard.v1",
+            "shard": 5,
+            "totalShards": 10,
+            "passed": 500,
+            "failed": 0,
+            "expected": 500,
+            "failures": [],
+            "aggregateDigest": "e9e389317404847d6301a8d350f2c7fc237605f740de16b83852d78f05a0a334",
+            "claims": {
+              "realWorldValidation": false,
+              "productionAuthorized": false
+            }
+          },
+          "log_path": "/workspace/scratch/9ccc4ff9a03c/umbra-advanced-shard-5-final.log",
+          "log_sha256": "693e2673232e4001e80a67e1b786251015f99aa484ab3268dbf27f118d80d2c4",
+          "log_bytes": 15254
+        },
+        {
+          "job_id": 148591545970,
+          "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545970",
+          "executed_summary": {
+            "schema": "umbra.synthetic.advanced-shard.v1",
+            "shard": 6,
+            "totalShards": 10,
+            "passed": 500,
+            "failed": 0,
+            "expected": 500,
+            "failures": [],
+            "aggregateDigest": "bd20b09db5eab95b2eb73525f75fa1b4d522c4f1baabbdce829eecf5921d7309",
+            "claims": {
+              "realWorldValidation": false,
+              "productionAuthorized": false
+            }
+          },
+          "log_path": "/workspace/scratch/9ccc4ff9a03c/umbra-advanced-shard-6-final.log",
+          "log_sha256": "922565ba666e6b433f96e1109cce90d1973a4fcbbe841904562ff25a1776acd7",
+          "log_bytes": 15251
+        },
+        {
+          "job_id": 148591545946,
+          "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545946",
+          "executed_summary": {
+            "schema": "umbra.synthetic.advanced-shard.v1",
+            "shard": 7,
+            "totalShards": 10,
+            "passed": 500,
+            "failed": 0,
+            "expected": 500,
+            "failures": [],
+            "aggregateDigest": "63d2da2375927c7b991340bcdcde3969ddf53245138787c3899ade3973fc213f",
+            "claims": {
+              "realWorldValidation": false,
+              "productionAuthorized": false
+            }
+          },
+          "log_path": "/workspace/scratch/9ccc4ff9a03c/umbra-advanced-shard-7-final.log",
+          "log_sha256": "70091b6280ad55e49ced25351d15b87b8891d693fdbf4e5c256116a3199212c6",
+          "log_bytes": 15252
+        },
+        {
+          "job_id": 148591545781,
+          "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545781",
+          "executed_summary": {
+            "schema": "umbra.synthetic.advanced-shard.v1",
+            "shard": 8,
+            "totalShards": 10,
+            "passed": 500,
+            "failed": 0,
+            "expected": 500,
+            "failures": [],
+            "aggregateDigest": "1a86e7d7bf22f5e0216db918fc9d01a86693e61805d6a035927938c329652978",
+            "claims": {
+              "realWorldValidation": false,
+              "productionAuthorized": false
+            }
+          },
+          "log_path": "/workspace/scratch/9ccc4ff9a03c/umbra-advanced-shard-8-final.log",
+          "log_sha256": "03b0c0fee4f699319d22a84267b66fdef0200e9ead68fa2670fdbb42008fbb60",
+          "log_bytes": 15252
+        },
+        {
+          "job_id": 148591545938,
+          "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545938",
+          "executed_summary": {
+            "schema": "umbra.synthetic.advanced-shard.v1",
+            "shard": 9,
+            "totalShards": 10,
+            "passed": 500,
+            "failed": 0,
+            "expected": 500,
+            "failures": [],
+            "aggregateDigest": "adab185d7ab4b2e6f833d845984a5cf8469a7124dae9928950d4d01a8c802299",
+            "claims": {
+              "realWorldValidation": false,
+              "productionAuthorized": false
+            }
+          },
+          "log_path": "/workspace/scratch/9ccc4ff9a03c/umbra-advanced-shard-9-final.log",
+          "log_sha256": "d8a8c982c11e817791cb2aea8081451671c8bd4961870d89663cf8bd3e468eed",
+          "log_bytes": 15259
+        }
+      ]
+    },
+    "historical_failure": {
+      "head_sha": "16d0cc697c6a7d96501166ca02e693c499cbc300",
+      "run_id": 48382237748,
+      "job_id": 148583082992,
+      "cause": "Playwright dependency installation on Ubuntu 26.04 could not resolve requested font packages.",
+      "superseded": true,
+      "current_head_failure": false,
+      "log_path": "/workspace/scratch/9ccc4ff9a03c/umbra-browser-failure-phase2.log"
+    },
+    "recovery_note": "A shared runtime replacement occurred after final status/log reads and before persistence. Completed immutable job logs were retrieved again solely to save them. PR/run/job statuses were not re-polled.",
+    "scope": "The repaired published tree passed browser installation, both smoke scripts, and 5000 synthetic cases. No real-world validation or production authorization is claimed."
+  },
+  "builds_hosted_qualification": {
+    "path": "/workspace/scratch/9ccc4ff9a03c/builds-hosted-verification.json",
+    "sha256": "2fe571b952ac73d406f0949a5f176831a4f56b3f03db56b99f73d16568cff67b",
+    "full_suite": {
+      "command": "python -m pytest -q",
+      "working_directory": "myriad-omega-source",
+      "passed": 93,
+      "skipped": 3,
+      "failed": 0,
+      "errors": 0,
+      "total_reported_outcomes": 96,
+      "seconds": 7.55,
+      "summary": "93 passed, 3 skipped in 7.55s",
+      "skip_details": "The quiet pytest output records the three skips but does not identify their individual test names or reasons."
+    },
+    "release_guard": {
+      "command": "python integration_guard.py --require-ready",
+      "expected_exit_code": 2,
+      "observed_assertions_passed": true,
+      "status": "BLOCKED",
+      "passed_gates": 1,
+      "total_gates": 13,
+      "automatic_merge_allowed": false,
+      "repositories_modified": false,
+      "output": "verified source-only release lock: 1 / 13",
+      "interpretation": "The successful CI check proves the source-only release lock remains enforced; it does not authorize release or merge."
+    },
+    "ownership_smoke": [
+      {
+        "head": "HEAD_A",
+        "path": "docs/PHASE_V15.md",
+        "status": "PASS",
+        "allowed": true,
+        "unassigned_or_conflicting": []
+      },
+      {
+        "head": "HEAD_B",
+        "path": "training/independent_eval.py",
+        "status": "PASS",
+        "allowed": true,
+        "unassigned_or_conflicting": []
+      },
+      {
+        "head": "HEAD_C",
+        "path": "provider_budget.py",
+        "status": "PASS",
+        "allowed": true,
+        "unassigned_or_conflicting": []
+      }
+    ],
+    "local_safetensors_gap_resolved_by_hosted_run": true
+  },
+  "recovery_note": "The shared functions runtime was replaced after final responses and before persistence. Final status outcomes were reconstructed from the returned tool observations and the saved 19:20 job inventory; completed UMBRA logs alone were re-retrieved to preserve them. No PR, run, or pending-job status was re-polled.",
+  "remote_mutations": [],
+  "repositories": [
+    {
+      "repository": "reppiks490/Icarus",
+      "pr": 610,
+      "requested_head": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+      "current_head": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+      "head_branch": "chatgpt/verify-execution-evidence-20261209",
+      "base_branch": "main",
+      "base_sha": "85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+      "pr_url": "https://github.com/reppiks490/Icarus/pull/610",
+      "pr_title": "Compare local Verify receipts by revision, environment and executed coverage",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 5,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 25,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        },
+        "push": {
+          "success": 5,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48375642544,
+          "name": "source-integrity",
+          "event": "pull_request",
+          "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:46:15Z",
+          "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642544",
+          "workflow_path": ".github/workflows/source-integrity.yml",
+          "jobs_total_count": 1,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148559472556,
+              "name": "integrity",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642544/job/148559472556",
+              "started_at": "2026-12-09T18:45:46Z",
+              "completed_at": "2026-12-09T18:46:14Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:10:31 UTC",
+            "end_utc": "2026-12-09 19:13:16 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+          },
+          "job_counts": {
+            "success": 1,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 0,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        },
+        {
+          "run_id": 48375642477,
+          "name": "tests",
+          "event": "pull_request",
+          "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T19:15:59Z",
+          "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642477",
+          "workflow_path": ".github/workflows/test.yml",
+          "jobs_total_count": 4,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148559472978,
+              "name": "engine-windows-python310-restart-setup",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642477/job/148559472978",
+              "started_at": "2026-12-09T18:48:11Z",
+              "completed_at": "2026-12-09T18:50:09Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148559473608,
+              "name": "engine-windows",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642477/job/148559473608",
+              "started_at": "2026-12-09T18:49:55Z",
+              "completed_at": "2026-12-09T19:15:58Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:20:06 UTC",
+                "end_utc": "2026-12-09 19:20:10 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+              },
+              "prior_observations": [
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T18:49:55Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:10:31 UTC",
+                    "end_utc": "2026-12-09 19:13:16 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+                  }
+                },
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T18:49:55Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:15:39 UTC",
+                    "end_utc": "2026-12-09 19:15:51 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-pending-followup.json"
+                  }
+                }
+              ]
+            },
+            {
+              "job_id": 148559473655,
+              "name": "mobile",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642477/job/148559473655",
+              "started_at": "2026-12-09T18:53:51Z",
+              "completed_at": "2026-12-09T18:54:38Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148559473681,
+              "name": "engine",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642477/job/148559473681",
+              "started_at": "2026-12-09T18:54:11Z",
+              "completed_at": "2026-12-09T19:06:35Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:20:06 UTC",
+            "end_utc": "2026-12-09 19:20:10 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+          },
+          "prior_run_observations": [
+            {
+              "status": "in_progress",
+              "conclusion": null,
+              "updated_at": "2026-12-09T18:54:12Z",
+              "run_attempt": 1,
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "status": "in_progress",
+              "conclusion": null,
+              "updated_at": "2026-12-09T18:54:12Z",
+              "run_attempt": 1,
+              "observation": {
+                "start_utc": "2026-12-09 19:15:39 UTC",
+                "end_utc": "2026-12-09 19:15:51 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-pending-followup.json"
+              }
+            }
+          ],
+          "created_at": "2026-12-09T18:35:18Z",
+          "run_started_at": "2026-12-09T18:35:18Z",
+          "job_counts": {
+            "success": 4,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 0,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        },
+        {
+          "run_id": 48375642566,
+          "name": "verify",
+          "event": "pull_request",
+          "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T19:07:18Z",
+          "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566",
+          "workflow_path": ".github/workflows/verify.yml",
+          "jobs_total_count": 20,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148559472637,
+              "name": "plan",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148559472637",
+              "started_at": "2026-12-09T18:52:50Z",
+              "completed_at": "2026-12-09T18:52:56Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572154753,
+              "name": "chunk / omnigenesis",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572154753",
+              "started_at": "2026-12-09T18:54:29Z",
+              "completed_at": "2026-12-09T18:55:19Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572154761,
+              "name": "chunk / engine",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572154761",
+              "started_at": "2026-12-09T18:59:27Z",
+              "completed_at": "2026-12-09T19:00:53Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572154786,
+              "name": "chunk / contracts",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572154786",
+              "started_at": "2026-12-09T18:59:28Z",
+              "completed_at": "2026-12-09T19:00:15Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572154801,
+              "name": "chunk / omnivision",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572154801",
+              "started_at": "2026-12-09T19:00:51Z",
+              "completed_at": "2026-12-09T19:02:15Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572154802,
+              "name": "chunk / core",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572154802",
+              "started_at": "2026-12-09T18:59:19Z",
+              "completed_at": "2026-12-09T19:01:55Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572154808,
+              "name": "chunk / ascendancy",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572154808",
+              "started_at": "2026-12-09T19:01:11Z",
+              "completed_at": "2026-12-09T19:02:24Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572154847,
+              "name": "chunk / external",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572154847",
+              "started_at": "2026-12-09T18:59:48Z",
+              "completed_at": "2026-12-09T19:00:34Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572154851,
+              "name": "chunk / research",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572154851",
+              "started_at": "2026-12-09T19:00:21Z",
+              "completed_at": "2026-12-09T19:01:10Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572154852,
+              "name": "chunk / apex",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572154852",
+              "started_at": "2026-12-09T18:55:04Z",
+              "completed_at": "2026-12-09T18:55:51Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572154865,
+              "name": "chunk / intelligence",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572154865",
+              "started_at": "2026-12-09T18:57:51Z",
+              "completed_at": "2026-12-09T18:58:31Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572154888,
+              "name": "chunk / world",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572154888",
+              "started_at": "2026-12-09T19:01:39Z",
+              "completed_at": "2026-12-09T19:02:21Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572154894,
+              "name": "chunk / futures",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572154894",
+              "started_at": "2026-12-09T18:58:43Z",
+              "completed_at": "2026-12-09T18:59:33Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572154948,
+              "name": "chunk / runtime",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572154948",
+              "started_at": "2026-12-09T18:55:44Z",
+              "completed_at": "2026-12-09T18:58:36Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572154963,
+              "name": "chunk / mffu",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572154963",
+              "started_at": "2026-12-09T19:00:51Z",
+              "completed_at": "2026-12-09T19:01:38Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572155004,
+              "name": "chunk / workspace",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572155004",
+              "started_at": "2026-12-09T19:01:49Z",
+              "completed_at": "2026-12-09T19:07:03Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572155019,
+              "name": "chunk / discovery",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572155019",
+              "started_at": "2026-12-09T19:01:13Z",
+              "completed_at": "2026-12-09T19:01:51Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572155022,
+              "name": "chunk / integrity",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572155022",
+              "started_at": "2026-12-09T19:01:36Z",
+              "completed_at": "2026-12-09T19:01:51Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148572155030,
+              "name": "chunk / handoffs",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148572155030",
+              "started_at": "2026-12-09T19:00:13Z",
+              "completed_at": "2026-12-09T19:00:33Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148582259918,
+              "name": "verify-receipt",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148582259918",
+              "started_at": "2026-12-09T19:07:06Z",
+              "completed_at": "2026-12-09T19:07:18Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:10:31 UTC",
+            "end_utc": "2026-12-09 19:13:16 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+          },
+          "job_counts": {
+            "success": 20,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 0,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        },
+        {
+          "run_id": 48375622923,
+          "name": "source-integrity",
+          "event": "push",
+          "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:41:15Z",
+          "url": "https://github.com/reppiks490/Icarus/actions/runs/48375622923",
+          "workflow_path": ".github/workflows/source-integrity.yml",
+          "jobs_total_count": 1,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148559405843,
+              "name": "integrity",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375622923/job/148559405843",
+              "started_at": "2026-12-09T18:41:00Z",
+              "completed_at": "2026-12-09T18:41:15Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:10:31 UTC",
+            "end_utc": "2026-12-09 19:13:16 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+          },
+          "job_counts": {
+            "success": 1,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 0,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        },
+        {
+          "run_id": 48375622969,
+          "name": "tests",
+          "event": "push",
+          "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+          "status": "in_progress",
+          "conclusion": null,
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:53:14Z",
+          "url": "https://github.com/reppiks490/Icarus/actions/runs/48375622969",
+          "workflow_path": ".github/workflows/test.yml",
+          "jobs_total_count": 4,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148559406191,
+              "name": "engine",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375622969/job/148559406191",
+              "started_at": "2026-12-09T18:44:06Z",
+              "completed_at": "2026-12-09T18:53:48Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148559406523,
+              "name": "engine-windows",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375622969/job/148559406523",
+              "started_at": "2026-12-09T18:44:23Z",
+              "completed_at": "2026-12-09T19:15:47Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:15:39 UTC",
+                "end_utc": "2026-12-09 19:15:51 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-pending-followup.json"
+              },
+              "prior_observations": [
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T18:44:23Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:10:31 UTC",
+                    "end_utc": "2026-12-09 19:13:16 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+                  }
+                }
+              ]
+            },
+            {
+              "job_id": 148559406804,
+              "name": "engine-windows-python310-restart-setup",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375622969/job/148559406804",
+              "started_at": "2026-12-09T18:48:34Z",
+              "completed_at": "2026-12-09T18:49:52Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148559407141,
+              "name": "mobile",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375622969/job/148559407141",
+              "started_at": "2026-12-09T18:53:14Z",
+              "completed_at": "2026-12-09T18:54:01Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:15:39 UTC",
+            "end_utc": "2026-12-09 19:15:51 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-pending-followup.json"
+          },
+          "prior_run_observations": [
+            {
+              "status": "in_progress",
+              "conclusion": null,
+              "updated_at": "2026-12-09T18:53:14Z",
+              "run_attempt": 1,
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "created_at": "2026-12-09T18:35:13Z",
+          "run_started_at": "2026-12-09T18:35:13Z",
+          "job_counts": {
+            "success": 4,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 0,
+            "other": 0
+          },
+          "all_jobs_completed": true,
+          "observation_note": "All jobs are completed in the later job observation. The older run metadata status is preserved without a further run-status poll."
+        }
+      ],
+      "pr_state_head_observation": {
+        "start_utc": "2026-12-09 19:22:05 UTC",
+        "end_utc": "2026-12-09 19:22:07 UTC",
+        "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+      },
+      "branch_base_title_metadata_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "workflow_inventory_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "hosted_evidence_state": "passed"
+    },
+    {
+      "repository": "reppiks490/Icarus-engine",
+      "pr": 326,
+      "requested_head": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+      "current_head": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+      "head_branch": "chatgpt/federation-event-validation-20261209",
+      "base_branch": "main",
+      "base_sha": "775eb55c28f94fd9b85b3220ffb9842f49b0a168",
+      "pr_url": "https://github.com/reppiks490/Icarus-engine/pull/326",
+      "pr_title": "Validate all federation events before applying source eligibility",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 4,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 7,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        },
+        "push": {
+          "success": 7,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48375144712,
+          "name": "brain-federation-contract",
+          "event": "pull_request",
+          "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:35:25Z",
+          "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144712",
+          "workflow_path": ".github/workflows/brain-federation-contract.yml",
+          "jobs_total_count": 1,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148557714117,
+              "name": "Validate bilateral Brain federation contract",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144712/job/148557714117",
+              "started_at": "2026-12-09T18:35:01Z",
+              "completed_at": "2026-12-09T18:35:25Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:10:31 UTC",
+            "end_utc": "2026-12-09 19:13:16 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+          },
+          "job_counts": {
+            "success": 1,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 0,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        },
+        {
+          "run_id": 48375144627,
+          "name": "tests",
+          "event": "pull_request",
+          "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:46:04Z",
+          "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144627",
+          "workflow_path": ".github/workflows/tests.yml",
+          "jobs_total_count": 6,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148557724698,
+              "name": "MCP interface provenance contract",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144627/job/148557724698",
+              "started_at": "2026-12-09T18:35:28Z",
+              "completed_at": "2026-12-09T18:38:15Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148557725097,
+              "name": "every CLI path",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144627/job/148557725097",
+              "started_at": "2026-12-09T18:40:29Z",
+              "completed_at": "2026-12-09T18:40:48Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148557725165,
+              "name": "pytest (py3.13)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144627/job/148557725165",
+              "started_at": "2026-12-09T18:44:31Z",
+              "completed_at": "2026-12-09T18:46:03Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148557725299,
+              "name": "pytest (py3.12)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144627/job/148557725299",
+              "started_at": "2026-12-09T18:43:14Z",
+              "completed_at": "2026-12-09T18:44:27Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148557725346,
+              "name": "pytest (py3.11)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144627/job/148557725346",
+              "started_at": "2026-12-09T18:42:59Z",
+              "completed_at": "2026-12-09T18:44:18Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148557725456,
+              "name": "core runs with zero dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144627/job/148557725456",
+              "started_at": "2026-12-09T18:45:06Z",
+              "completed_at": "2026-12-09T18:45:22Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:10:31 UTC",
+            "end_utc": "2026-12-09 19:13:16 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+          },
+          "job_counts": {
+            "success": 6,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 0,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        },
+        {
+          "run_id": 48375119896,
+          "name": "tests",
+          "event": "push",
+          "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:52:43Z",
+          "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375119896",
+          "workflow_path": ".github/workflows/tests.yml",
+          "jobs_total_count": 6,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148557627849,
+              "name": "every CLI path",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375119896/job/148557627849",
+              "started_at": "2026-12-09T18:42:24Z",
+              "completed_at": "2026-12-09T18:42:41Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148557628308,
+              "name": "pytest (py3.13)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375119896/job/148557628308",
+              "started_at": "2026-12-09T18:48:55Z",
+              "completed_at": "2026-12-09T18:50:03Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148557628317,
+              "name": "MCP interface provenance contract",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375119896/job/148557628317",
+              "started_at": "2026-12-09T18:46:20Z",
+              "completed_at": "2026-12-09T18:51:26Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148557628354,
+              "name": "pytest (py3.11)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375119896/job/148557628354",
+              "started_at": "2026-12-09T18:50:34Z",
+              "completed_at": "2026-12-09T18:52:03Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148557628462,
+              "name": "core runs with zero dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375119896/job/148557628462",
+              "started_at": "2026-12-09T18:46:14Z",
+              "completed_at": "2026-12-09T18:46:26Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148557628534,
+              "name": "pytest (py3.12)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375119896/job/148557628534",
+              "started_at": "2026-12-09T18:51:23Z",
+              "completed_at": "2026-12-09T18:52:43Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:10:31 UTC",
+            "end_utc": "2026-12-09 19:13:16 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+          },
+          "job_counts": {
+            "success": 6,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 0,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        },
+        {
+          "run_id": 48375119476,
+          "name": "brain-federation-contract",
+          "event": "push",
+          "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:38:21Z",
+          "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375119476",
+          "workflow_path": ".github/workflows/brain-federation-contract.yml",
+          "jobs_total_count": 1,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148557626871,
+              "name": "Validate bilateral Brain federation contract",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375119476/job/148557626871",
+              "started_at": "2026-12-09T18:37:56Z",
+              "completed_at": "2026-12-09T18:38:21Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:10:31 UTC",
+            "end_utc": "2026-12-09 19:13:16 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+          },
+          "job_counts": {
+            "success": 1,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 0,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        }
+      ],
+      "pr_state_head_observation": {
+        "start_utc": "2026-12-09 19:22:05 UTC",
+        "end_utc": "2026-12-09 19:22:07 UTC",
+        "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+      },
+      "branch_base_title_metadata_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "workflow_inventory_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "hosted_evidence_state": "passed"
+    },
+    {
+      "repository": "reppiks490/icarus-owner-actions",
+      "pr": 179,
+      "requested_head": "6ce4e4525951d6db6ff27633ab4b1b187c591c07",
+      "current_head": "6ce4e4525951d6db6ff27633ab4b1b187c591c07",
+      "head_branch": "chatgpt/archive-replay-integrity-20261209",
+      "base_branch": "main",
+      "base_sha": "bea5602a356e46534c85a036ed0e0d22e8283016",
+      "pr_url": "https://github.com/reppiks490/icarus-owner-actions/pull/179",
+      "pr_title": "Reject archive replays when stored evidence has been corrupted",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 1,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 3,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48374465598,
+          "name": "coordination-fabric",
+          "event": "pull_request",
+          "head_sha": "6ce4e4525951d6db6ff27633ab4b1b187c591c07",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:34:46Z",
+          "url": "https://github.com/reppiks490/icarus-owner-actions/actions/runs/48374465598",
+          "workflow_path": ".github/workflows/coordination-fabric.yml",
+          "jobs_total_count": 3,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148555333145,
+              "name": "contract (3.11)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "6ce4e4525951d6db6ff27633ab4b1b187c591c07",
+              "url": "https://github.com/reppiks490/icarus-owner-actions/actions/runs/48374465598/job/148555333145",
+              "started_at": "2026-12-09T18:32:27Z",
+              "completed_at": "2026-12-09T18:32:36Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148555333820,
+              "name": "contract (3.13)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "6ce4e4525951d6db6ff27633ab4b1b187c591c07",
+              "url": "https://github.com/reppiks490/icarus-owner-actions/actions/runs/48374465598/job/148555333820",
+              "started_at": "2026-12-09T18:32:55Z",
+              "completed_at": "2026-12-09T18:33:02Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148555333853,
+              "name": "contract (3.12)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "6ce4e4525951d6db6ff27633ab4b1b187c591c07",
+              "url": "https://github.com/reppiks490/icarus-owner-actions/actions/runs/48374465598/job/148555333853",
+              "started_at": "2026-12-09T18:34:38Z",
+              "completed_at": "2026-12-09T18:34:45Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:10:31 UTC",
+            "end_utc": "2026-12-09 19:13:16 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+          },
+          "job_counts": {
+            "success": 3,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 0,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        }
+      ],
+      "pr_state_head_observation": {
+        "start_utc": "2026-12-09 19:22:05 UTC",
+        "end_utc": "2026-12-09 19:22:07 UTC",
+        "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+      },
+      "branch_base_title_metadata_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "workflow_inventory_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "hosted_evidence_state": "passed"
+    },
+    {
+      "repository": "reppiks490/daedalus-research-os",
+      "pr": 15,
+      "requested_head": "c997632aa8f179627076babe4fa348264e3366f1",
+      "current_head": "c997632aa8f179627076babe4fa348264e3366f1",
+      "head_branch": "chatgpt/missing-measurement-evidence-20261209",
+      "base_branch": "main",
+      "base_sha": "2682e24ec4caf8a29a7a002685d3612848c64c06",
+      "pr_url": "https://github.com/reppiks490/daedalus-research-os/pull/15",
+      "pr_title": "Keep unreadable prices and undefined shadow AUC explicitly unmeasured",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 1,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 5,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 2,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48375247480,
+          "name": "DAEDALUS research assurance",
+          "event": "pull_request",
+          "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:47:06Z",
+          "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480",
+          "workflow_path": ".github/workflows/assurance.yml",
+          "jobs_total_count": 7,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148558074980,
+              "name": "Build + install package artifact",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148558074980",
+              "started_at": "2026-12-09T18:36:56Z",
+              "completed_at": "2026-12-09T18:37:22Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148558075655,
+              "name": "Static audit + coverage floor",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148558075655",
+              "started_at": "2026-12-09T18:42:44Z",
+              "completed_at": "2026-12-09T18:43:52Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148558075689,
+              "name": "Tests / Python 3.11",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148558075689",
+              "started_at": "2026-12-09T18:40:26Z",
+              "completed_at": "2026-12-09T18:40:58Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148558075693,
+              "name": "Tests / Python 3.12",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148558075693",
+              "started_at": "2026-12-09T18:38:28Z",
+              "completed_at": "2026-12-09T18:39:19Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148558078470,
+              "name": "Scheduled assurance gate + evidence",
+              "status": "completed",
+              "conclusion": "skipped",
+              "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148558078470",
+              "started_at": "2026-12-09T18:33:24Z",
+              "completed_at": "2026-12-09T18:33:24Z",
+              "failed_steps": [],
+              "skip_expected": true,
+              "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148558078858,
+              "name": "Daily deterministic drift check",
+              "status": "completed",
+              "conclusion": "skipped",
+              "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148558078858",
+              "started_at": "2026-12-09T18:33:24Z",
+              "completed_at": "2026-12-09T18:33:24Z",
+              "failed_steps": [],
+              "skip_expected": true,
+              "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148565631810,
+              "name": "Assurance gate + evidence",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148565631810",
+              "started_at": "2026-12-09T18:47:02Z",
+              "completed_at": "2026-12-09T18:47:06Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:10:31 UTC",
+            "end_utc": "2026-12-09 19:13:16 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+          },
+          "job_counts": {
+            "success": 5,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 2,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        }
+      ],
+      "pr_state_head_observation": {
+        "start_utc": "2026-12-09 19:22:05 UTC",
+        "end_utc": "2026-12-09 19:22:07 UTC",
+        "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+      },
+      "branch_base_title_metadata_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "workflow_inventory_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "hosted_evidence_state": "passed_with_expected_skips"
+    },
+    {
+      "repository": "reppiks490/daedalus-research-os",
+      "pr": 16,
+      "requested_head": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+      "current_head": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+      "head_branch": "chatgpt/unavailable-robustness-evidence-20261209",
+      "base_branch": "main",
+      "base_sha": "2682e24ec4caf8a29a7a002685d3612848c64c06",
+      "pr_url": "https://github.com/reppiks490/daedalus-research-os/pull/16",
+      "pr_title": "Require measured temporal and ablation evidence for robustness gates",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 1,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 5,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 2,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48377880834,
+          "name": "DAEDALUS research assurance",
+          "event": "pull_request",
+          "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:53:12Z",
+          "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834",
+          "workflow_path": ".github/workflows/assurance.yml",
+          "jobs_total_count": 7,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148567485539,
+              "name": "Static audit + coverage floor",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834/job/148567485539",
+              "started_at": "2026-12-09T18:47:51Z",
+              "completed_at": "2026-12-09T18:48:52Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148567485946,
+              "name": "Tests / Python 3.11",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834/job/148567485946",
+              "started_at": "2026-12-09T18:48:03Z",
+              "completed_at": "2026-12-09T18:48:30Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148567486059,
+              "name": "Build + install package artifact",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834/job/148567486059",
+              "started_at": "2026-12-09T18:48:14Z",
+              "completed_at": "2026-12-09T18:48:45Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148567486389,
+              "name": "Tests / Python 3.12",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834/job/148567486389",
+              "started_at": "2026-12-09T18:51:11Z",
+              "completed_at": "2026-12-09T18:51:50Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148567488066,
+              "name": "Daily deterministic drift check",
+              "status": "completed",
+              "conclusion": "skipped",
+              "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834/job/148567488066",
+              "started_at": "2026-12-09T18:46:27Z",
+              "completed_at": "2026-12-09T18:46:26Z",
+              "failed_steps": [],
+              "skip_expected": true,
+              "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148567490071,
+              "name": "Scheduled assurance gate + evidence",
+              "status": "completed",
+              "conclusion": "skipped",
+              "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834/job/148567490071",
+              "started_at": "2026-12-09T18:46:27Z",
+              "completed_at": "2026-12-09T18:46:26Z",
+              "failed_steps": [],
+              "skip_expected": true,
+              "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148571360502,
+              "name": "Assurance gate + evidence",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834/job/148571360502",
+              "started_at": "2026-12-09T18:53:00Z",
+              "completed_at": "2026-12-09T18:53:11Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:10:31 UTC",
+            "end_utc": "2026-12-09 19:13:16 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+          },
+          "job_counts": {
+            "success": 5,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 2,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        }
+      ],
+      "pr_state_head_observation": {
+        "start_utc": "2026-12-09 19:22:05 UTC",
+        "end_utc": "2026-12-09 19:22:07 UTC",
+        "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+      },
+      "branch_base_title_metadata_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "workflow_inventory_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "hosted_evidence_state": "passed_with_expected_skips"
+    },
+    {
+      "repository": "reppiks490/icarus-causal-router",
+      "pr": 12,
+      "requested_head": "4b62f2601187df59461847b613a2ff303a89492f",
+      "current_head": "4b62f2601187df59461847b613a2ff303a89492f",
+      "head_branch": "chatgpt/windows-journal-fixtures-20261203",
+      "base_branch": "main",
+      "base_sha": "878f8df78e0a872fd29b9c2d35e0393328e71549",
+      "pr_url": "https://github.com/reppiks490/icarus-causal-router/pull/12",
+      "pr_title": "Close SQLite journal regression fixtures on Windows",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 1,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 7,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 2,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48376501003,
+          "name": "ICARUS causal-router assurance",
+          "event": "pull_request",
+          "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:48:08Z",
+          "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003",
+          "workflow_path": ".github/workflows/assurance.yml",
+          "jobs_total_count": 9,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148562557802,
+              "name": "Determinism + research-authority firewall",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562557802",
+              "started_at": "2026-12-09T18:41:42Z",
+              "completed_at": "2026-12-09T18:42:02Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148562558282,
+              "name": "Tests / Python 3.12",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562558282",
+              "started_at": "2026-12-09T18:46:29Z",
+              "completed_at": "2026-12-09T18:46:42Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148562558289,
+              "name": "Build + install package artifact",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562558289",
+              "started_at": "2026-12-09T18:46:29Z",
+              "completed_at": "2026-12-09T18:46:42Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148562558349,
+              "name": "Tests / Python 3.11",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562558349",
+              "started_at": "2026-12-09T18:46:45Z",
+              "completed_at": "2026-12-09T18:46:58Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148562558404,
+              "name": "Tests / Python 3.10",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562558404",
+              "started_at": "2026-12-09T18:46:45Z",
+              "completed_at": "2026-12-09T18:47:01Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148562558430,
+              "name": "Tests / Python 3.13",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562558430",
+              "started_at": "2026-12-09T18:47:01Z",
+              "completed_at": "2026-12-09T18:47:13Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148562560457,
+              "name": "Daily deterministic drift check",
+              "status": "completed",
+              "conclusion": "skipped",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562560457",
+              "started_at": "2026-12-09T18:39:36Z",
+              "completed_at": "2026-12-09T18:39:36Z",
+              "failed_steps": [],
+              "skip_expected": true,
+              "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148562561238,
+              "name": "Scheduled assurance gate + evidence",
+              "status": "completed",
+              "conclusion": "skipped",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562561238",
+              "started_at": "2026-12-09T18:39:36Z",
+              "completed_at": "2026-12-09T18:39:36Z",
+              "failed_steps": [],
+              "skip_expected": true,
+              "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148568054460,
+              "name": "Assurance gate + evidence",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148568054460",
+              "started_at": "2026-12-09T18:48:03Z",
+              "completed_at": "2026-12-09T18:48:08Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:10:31 UTC",
+            "end_utc": "2026-12-09 19:13:16 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+          },
+          "job_counts": {
+            "success": 7,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 2,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        }
+      ],
+      "pr_state_head_observation": {
+        "start_utc": "2026-12-09 19:22:05 UTC",
+        "end_utc": "2026-12-09 19:22:07 UTC",
+        "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+      },
+      "branch_base_title_metadata_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "workflow_inventory_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "hosted_evidence_state": "passed_with_expected_skips"
+    },
+    {
+      "repository": "reppiks490/icarus-oracle-blackbox",
+      "pr": 6,
+      "requested_head": "8cf4d3fb776ca8969bed9474aaddbd6feac131a4",
+      "current_head": "8cf4d3fb776ca8969bed9474aaddbd6feac131a4",
+      "head_branch": "dot/phase22-canonical-session-date-20261208",
+      "base_branch": "main",
+      "base_sha": "6f394537845e8d44eb3054c5963578f631926048",
+      "pr_url": "https://github.com/reppiks490/icarus-oracle-blackbox/pull/6",
+      "pr_title": "Reject noncanonical dates in the Phase XXII benchmark fixture loader",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 0,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {},
+      "runs": [],
+      "no_workflow_note": "No exact-head workflow instantiated; this existing PR has no hosted workflow. This is not a passing hosted test claim.",
+      "pr_state_head_observation": {
+        "start_utc": "2026-12-09 19:22:05 UTC",
+        "end_utc": "2026-12-09 19:22:07 UTC",
+        "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+      },
+      "branch_base_title_metadata_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "workflow_inventory_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "hosted_evidence_state": "no_hosted_workflow"
+    },
+    {
+      "repository": "reppiks490/icarus-oracle-blackbox",
+      "pr": 8,
+      "requested_head": "1b4294c19e1007d87439cdb103aa5952855e9832",
+      "current_head": "1b4294c19e1007d87439cdb103aa5952855e9832",
+      "head_branch": "chatgpt/offline-phase22-seed-ci-20261209",
+      "base_branch": "main",
+      "base_sha": "6f394537845e8d44eb3054c5963578f631926048",
+      "pr_url": "https://github.com/reppiks490/icarus-oracle-blackbox/pull/8",
+      "pr_title": "Verify the frozen Phase XXII seed in Linux and Windows CI",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 1,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 4,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48380772744,
+          "name": "phase22-seed",
+          "event": "pull_request",
+          "head_sha": "1b4294c19e1007d87439cdb103aa5952855e9832",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T19:02:24Z",
+          "url": "https://github.com/reppiks490/icarus-oracle-blackbox/actions/runs/48380772744",
+          "workflow_path": ".github/workflows/phase22-seed.yml",
+          "jobs_total_count": 4,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148577846443,
+              "name": "Phase XXII seed / ubuntu-latest / Python 3.13",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "1b4294c19e1007d87439cdb103aa5952855e9832",
+              "url": "https://github.com/reppiks490/icarus-oracle-blackbox/actions/runs/48380772744/job/148577846443",
+              "started_at": "2026-12-09T19:01:27Z",
+              "completed_at": "2026-12-09T19:01:33Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148577847024,
+              "name": "Phase XXII seed / ubuntu-latest / Python 3.12",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "1b4294c19e1007d87439cdb103aa5952855e9832",
+              "url": "https://github.com/reppiks490/icarus-oracle-blackbox/actions/runs/48380772744/job/148577847024",
+              "started_at": "2026-12-09T19:01:41Z",
+              "completed_at": "2026-12-09T19:01:48Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148577847029,
+              "name": "Phase XXII seed / windows-latest / Python 3.12",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "1b4294c19e1007d87439cdb103aa5952855e9832",
+              "url": "https://github.com/reppiks490/icarus-oracle-blackbox/actions/runs/48380772744/job/148577847029",
+              "started_at": "2026-12-09T19:02:06Z",
+              "completed_at": "2026-12-09T19:02:23Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148577847242,
+              "name": "Phase XXII seed / ubuntu-latest / Python 3.11",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "1b4294c19e1007d87439cdb103aa5952855e9832",
+              "url": "https://github.com/reppiks490/icarus-oracle-blackbox/actions/runs/48380772744/job/148577847242",
+              "started_at": "2026-12-09T19:02:05Z",
+              "completed_at": "2026-12-09T19:02:22Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:10:31 UTC",
+            "end_utc": "2026-12-09 19:13:16 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+          },
+          "job_counts": {
+            "success": 4,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 0,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        }
+      ],
+      "pr_state_head_observation": {
+        "start_utc": "2026-12-09 19:22:05 UTC",
+        "end_utc": "2026-12-09 19:22:07 UTC",
+        "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+      },
+      "branch_base_title_metadata_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "workflow_inventory_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "hosted_evidence_state": "passed"
+    },
+    {
+      "repository": "reppiks490/aion-parallax-research",
+      "pr": 14,
+      "requested_head": "a8a50c307017a45950f0f2e9890459f5695f78d5",
+      "current_head": "a8a50c307017a45950f0f2e9890459f5695f78d5",
+      "head_branch": "chatgpt/consistent-repair-snapshot-20261209",
+      "base_branch": "main",
+      "base_sha": "341388e8efa6902a5416f46d5f52724ba964f65f",
+      "pr_url": "https://github.com/reppiks490/aion-parallax-research/pull/14",
+      "pr_title": "Read repair plans from one consistent database snapshot",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 1,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 7,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 2,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48381634554,
+          "name": "AION / PARALLAX assurance",
+          "event": "pull_request",
+          "head_sha": "a8a50c307017a45950f0f2e9890459f5695f78d5",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T19:05:43Z",
+          "url": "https://github.com/reppiks490/aion-parallax-research/actions/runs/48381634554",
+          "workflow_path": ".github/workflows/parallax-tests.yml",
+          "jobs_total_count": 9,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148580913462,
+              "name": "Contracts + cockpit syntax",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a8a50c307017a45950f0f2e9890459f5695f78d5",
+              "url": "https://github.com/reppiks490/aion-parallax-research/actions/runs/48381634554/job/148580913462",
+              "started_at": "2026-12-09T19:05:14Z",
+              "completed_at": "2026-12-09T19:05:29Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148580913467,
+              "name": "Unit / Python 3.11",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a8a50c307017a45950f0f2e9890459f5695f78d5",
+              "url": "https://github.com/reppiks490/aion-parallax-research/actions/runs/48381634554/job/148580913467",
+              "started_at": "2026-12-09T19:05:14Z",
+              "completed_at": "2026-12-09T19:05:28Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148580913511,
+              "name": "Synthetic replay + evidence firewall",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a8a50c307017a45950f0f2e9890459f5695f78d5",
+              "url": "https://github.com/reppiks490/aion-parallax-research/actions/runs/48381634554/job/148580913511",
+              "started_at": "2026-12-09T19:05:14Z",
+              "completed_at": "2026-12-09T19:05:24Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148580913640,
+              "name": "Unit / Python 3.13",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a8a50c307017a45950f0f2e9890459f5695f78d5",
+              "url": "https://github.com/reppiks490/aion-parallax-research/actions/runs/48381634554/job/148580913640",
+              "started_at": "2026-12-09T19:05:15Z",
+              "completed_at": "2026-12-09T19:05:35Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148580913703,
+              "name": "Build + installed CLI contract",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a8a50c307017a45950f0f2e9890459f5695f78d5",
+              "url": "https://github.com/reppiks490/aion-parallax-research/actions/runs/48381634554/job/148580913703",
+              "started_at": "2026-12-09T19:05:14Z",
+              "completed_at": "2026-12-09T19:05:26Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148580913713,
+              "name": "Unit / Python 3.12",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a8a50c307017a45950f0f2e9890459f5695f78d5",
+              "url": "https://github.com/reppiks490/aion-parallax-research/actions/runs/48381634554/job/148580913713",
+              "started_at": "2026-12-09T19:05:15Z",
+              "completed_at": "2026-12-09T19:05:30Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148580916868,
+              "name": "Daily deterministic drift check",
+              "status": "completed",
+              "conclusion": "skipped",
+              "head_sha": "a8a50c307017a45950f0f2e9890459f5695f78d5",
+              "url": "https://github.com/reppiks490/aion-parallax-research/actions/runs/48381634554/job/148580916868",
+              "started_at": "2026-12-09T19:05:12Z",
+              "completed_at": "2026-12-09T19:05:11Z",
+              "failed_steps": [],
+              "skip_expected": true,
+              "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148580918255,
+              "name": "Scheduled assurance gate + evidence",
+              "status": "completed",
+              "conclusion": "skipped",
+              "head_sha": "a8a50c307017a45950f0f2e9890459f5695f78d5",
+              "url": "https://github.com/reppiks490/aion-parallax-research/actions/runs/48381634554/job/148580918255",
+              "started_at": "2026-12-09T19:05:12Z",
+              "completed_at": "2026-12-09T19:05:11Z",
+              "failed_steps": [],
+              "skip_expected": true,
+              "skip_reason": "Expected: job is restricted to schedule events; this run is pull_request.",
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148581201358,
+              "name": "Assurance gate + evidence",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a8a50c307017a45950f0f2e9890459f5695f78d5",
+              "url": "https://github.com/reppiks490/aion-parallax-research/actions/runs/48381634554/job/148581201358",
+              "started_at": "2026-12-09T19:05:37Z",
+              "completed_at": "2026-12-09T19:05:42Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:10:31 UTC",
+            "end_utc": "2026-12-09 19:13:16 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+          },
+          "job_counts": {
+            "success": 7,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 2,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        }
+      ],
+      "pr_state_head_observation": {
+        "start_utc": "2026-12-09 19:22:05 UTC",
+        "end_utc": "2026-12-09 19:22:07 UTC",
+        "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+      },
+      "branch_base_title_metadata_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "workflow_inventory_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "hosted_evidence_state": "passed_with_expected_skips"
+    },
+    {
+      "repository": "reppiks490/divine-providence",
+      "pr": 61,
+      "requested_head": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+      "current_head": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+      "head_branch": "codex/icarus-loopback-client-20261026",
+      "base_branch": "main",
+      "base_sha": "cf2b64820a6b8f9ff8c042731bc908aacea0d40f",
+      "pr_url": "https://github.com/reppiks490/divine-providence/pull/61",
+      "pr_title": "Keep engine credentials on loopback and refuse proxy or redirect hops",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 2,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 9,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 1,
+          "skipped": 1,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48381015986,
+          "name": "ICARUS Observatory",
+          "event": "pull_request",
+          "head_sha": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+          "status": "in_progress",
+          "conclusion": null,
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T19:02:21Z",
+          "url": "https://github.com/reppiks490/divine-providence/actions/runs/48381015986",
+          "workflow_path": ".github/workflows/icarus-observatory.yml",
+          "jobs_total_count": 3,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148578702666,
+              "name": "collect",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+              "url": "https://github.com/reppiks490/divine-providence/actions/runs/48381015986/job/148578702666",
+              "started_at": "2026-12-09T19:02:13Z",
+              "completed_at": "2026-12-09T19:04:06Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148578703320,
+              "name": "windows-collector",
+              "status": "in_progress",
+              "conclusion": null,
+              "head_sha": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+              "url": "https://github.com/reppiks490/divine-providence/actions/runs/48381015986/job/148578703320",
+              "started_at": "2026-12-09T19:02:21Z",
+              "completed_at": null,
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:22:05 UTC",
+                "end_utc": "2026-12-09 19:22:07 UTC",
+                "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+              },
+              "prior_observations": [
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T19:02:21Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:10:31 UTC",
+                    "end_utc": "2026-12-09 19:13:16 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+                  }
+                },
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T19:02:21Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:15:39 UTC",
+                    "end_utc": "2026-12-09 19:15:51 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-pending-followup.json"
+                  }
+                },
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T19:02:21Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:20:06 UTC",
+                    "end_utc": "2026-12-09 19:20:10 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+                  }
+                }
+              ]
+            },
+            {
+              "job_id": 148580141392,
+              "name": "publish",
+              "status": "completed",
+              "conclusion": "skipped",
+              "head_sha": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+              "url": "https://github.com/reppiks490/divine-providence/actions/runs/48381015986/job/148580141392",
+              "started_at": "2026-12-09T19:04:07Z",
+              "completed_at": "2026-12-09T19:04:07Z",
+              "failed_steps": [],
+              "skip_expected": true,
+              "skip_reason": "Expected: publish requires refs/heads/main and a non-pull_request push, schedule, or workflow_dispatch event.",
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:22:05 UTC",
+            "end_utc": "2026-12-09 19:22:07 UTC",
+            "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+          },
+          "prior_run_observations": [
+            {
+              "status": "in_progress",
+              "conclusion": null,
+              "updated_at": "2026-12-09T19:02:21Z",
+              "run_attempt": 1,
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "status": "in_progress",
+              "conclusion": null,
+              "updated_at": "2026-12-09T19:02:21Z",
+              "run_attempt": 1,
+              "observation": {
+                "start_utc": "2026-12-09 19:15:39 UTC",
+                "end_utc": "2026-12-09 19:15:51 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-pending-followup.json"
+              }
+            },
+            {
+              "status": "in_progress",
+              "conclusion": null,
+              "updated_at": "2026-12-09T19:02:21Z",
+              "run_attempt": 1,
+              "observation": {
+                "start_utc": "2026-12-09 19:20:06 UTC",
+                "end_utc": "2026-12-09 19:20:10 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+              }
+            }
+          ],
+          "created_at": "2026-12-09T19:02:06Z",
+          "run_started_at": "2026-12-09T19:02:06Z",
+          "job_counts": {
+            "success": 1,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 1,
+            "skipped": 1,
+            "other": 0
+          },
+          "all_jobs_completed": false
+        },
+        {
+          "run_id": 48381016006,
+          "name": "subsystem-evolution-tests",
+          "event": "pull_request",
+          "head_sha": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T19:03:26Z",
+          "url": "https://github.com/reppiks490/divine-providence/actions/runs/48381016006",
+          "workflow_path": ".github/workflows/subsystem-evolution-tests.yml",
+          "jobs_total_count": 8,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148578702084,
+              "name": "intelligence-fabric",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+              "url": "https://github.com/reppiks490/divine-providence/actions/runs/48381016006/job/148578702084",
+              "started_at": "2026-12-09T19:02:18Z",
+              "completed_at": "2026-12-09T19:03:25Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148578702573,
+              "name": "causal-subsystems (windows-latest, athena)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+              "url": "https://github.com/reppiks490/divine-providence/actions/runs/48381016006/job/148578702573",
+              "started_at": "2026-12-09T19:02:26Z",
+              "completed_at": "2026-12-09T19:03:04Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148578702590,
+              "name": "causal-subsystems (windows-latest, argus)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+              "url": "https://github.com/reppiks490/divine-providence/actions/runs/48381016006/job/148578702590",
+              "started_at": "2026-12-09T19:02:30Z",
+              "completed_at": "2026-12-09T19:03:21Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148578702657,
+              "name": "full-system-validation",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+              "url": "https://github.com/reppiks490/divine-providence/actions/runs/48381016006/job/148578702657",
+              "started_at": "2026-12-09T19:02:24Z",
+              "completed_at": "2026-12-09T19:03:21Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148578702700,
+              "name": "causal-subsystems (ubuntu-latest, argus)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+              "url": "https://github.com/reppiks490/divine-providence/actions/runs/48381016006/job/148578702700",
+              "started_at": "2026-12-09T19:02:27Z",
+              "completed_at": "2026-12-09T19:02:45Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148578702939,
+              "name": "causal-subsystems (ubuntu-latest, aion)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+              "url": "https://github.com/reppiks490/divine-providence/actions/runs/48381016006/job/148578702939",
+              "started_at": "2026-12-09T19:02:31Z",
+              "completed_at": "2026-12-09T19:02:43Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148578703018,
+              "name": "causal-subsystems (windows-latest, aion)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+              "url": "https://github.com/reppiks490/divine-providence/actions/runs/48381016006/job/148578703018",
+              "started_at": "2026-12-09T19:02:35Z",
+              "completed_at": "2026-12-09T19:03:20Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            },
+            {
+              "job_id": 148578703184,
+              "name": "causal-subsystems (ubuntu-latest, athena)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "99dc05365e7530cd182ca5f2bedd9149088812cd",
+              "url": "https://github.com/reppiks490/divine-providence/actions/runs/48381016006/job/148578703184",
+              "started_at": "2026-12-09T19:02:44Z",
+              "completed_at": "2026-12-09T19:03:03Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:10:31 UTC",
+            "end_utc": "2026-12-09 19:13:16 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+          },
+          "job_counts": {
+            "success": 8,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 0,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        }
+      ],
+      "pr_state_head_observation": {
+        "start_utc": "2026-12-09 19:22:05 UTC",
+        "end_utc": "2026-12-09 19:22:07 UTC",
+        "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+      },
+      "branch_base_title_metadata_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "workflow_inventory_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "hosted_evidence_state": "pending"
+    },
+    {
+      "repository": "reppiks490/umbra-sovereign-worlds",
+      "pr": 25,
+      "requested_head": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+      "current_head": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+      "head_branch": "integration/um-106-verified-core-20261124",
+      "base_branch": "main",
+      "base_sha": "b18d8a1a68a46f634b7daf035ed07ff579b275e1",
+      "pr_url": "https://github.com/reppiks490/umbra-sovereign-worlds/pull/25",
+      "pr_title": "UM-106: reconcile six UMBRA core research and verification lanes",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 1,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 13,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48384564012,
+          "name": "UMBRA advanced 5000 synthetic workflow qualification",
+          "event": "pull_request",
+          "head_sha": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012",
+          "workflow_path": ".github/workflows/umbra-advanced-5000-ci.yml",
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:22:05 UTC",
+            "end_utc": "2026-12-09 19:22:07 UTC",
+            "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+          },
+          "prior_run_observations": [
+            {
+              "status": "in_progress",
+              "conclusion": null,
+              "updated_at": "2026-12-09T19:20:04Z",
+              "observation": {
+                "start_utc": "2026-12-09 19:20:06 UTC",
+                "end_utc": "2026-12-09 19:20:10 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+              }
+            }
+          ],
+          "jobs_total_count": 13,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148591407647,
+              "name": "catalog",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+              "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591407647",
+              "started_at": "2026-12-09T19:19:51Z",
+              "completed_at": "2026-12-09T19:19:59Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:22:05 UTC",
+                "end_utc": "2026-12-09 19:22:07 UTC",
+                "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+              },
+              "prior_observations": [
+                {
+                  "status": "completed",
+                  "conclusion": "success",
+                  "started_at": "2026-12-09T19:19:51Z",
+                  "completed_at": "2026-12-09T19:19:59Z",
+                  "observation": {
+                    "start_utc": "2026-12-09 19:20:06 UTC",
+                    "end_utc": "2026-12-09 19:20:10 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+                  }
+                }
+              ]
+            },
+            {
+              "job_id": 148591408192,
+              "name": "core_verification / browser",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+              "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591408192",
+              "started_at": "2026-12-09T19:19:51Z",
+              "completed_at": "2026-12-09T19:20:46Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:22:05 UTC",
+                "end_utc": "2026-12-09 19:22:07 UTC",
+                "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+              },
+              "prior_observations": [
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T19:19:51Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:20:06 UTC",
+                    "end_utc": "2026-12-09 19:20:10 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+                  }
+                }
+              ]
+            },
+            {
+              "job_id": 148591408336,
+              "name": "core_verification / unit",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+              "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591408336",
+              "started_at": "2026-12-09T19:19:51Z",
+              "completed_at": "2026-12-09T19:20:03Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:22:05 UTC",
+                "end_utc": "2026-12-09 19:22:07 UTC",
+                "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+              },
+              "prior_observations": [
+                {
+                  "status": "completed",
+                  "conclusion": "success",
+                  "started_at": "2026-12-09T19:19:51Z",
+                  "completed_at": "2026-12-09T19:20:03Z",
+                  "observation": {
+                    "start_utc": "2026-12-09 19:20:06 UTC",
+                    "end_utc": "2026-12-09 19:20:10 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+                  }
+                }
+              ]
+            },
+            {
+              "job_id": 148591545732,
+              "name": "experiment (1)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+              "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545732",
+              "started_at": "2026-12-09T19:20:02Z",
+              "completed_at": "2026-12-09T19:20:14Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:22:05 UTC",
+                "end_utc": "2026-12-09 19:22:07 UTC",
+                "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+              },
+              "prior_observations": [
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T19:20:02Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:20:06 UTC",
+                    "end_utc": "2026-12-09 19:20:10 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+                  }
+                }
+              ]
+            },
+            {
+              "job_id": 148591545756,
+              "name": "experiment (4)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+              "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545756",
+              "started_at": "2026-12-09T19:20:03Z",
+              "completed_at": "2026-12-09T19:20:17Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:22:05 UTC",
+                "end_utc": "2026-12-09 19:22:07 UTC",
+                "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+              },
+              "prior_observations": [
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T19:20:03Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:20:06 UTC",
+                    "end_utc": "2026-12-09 19:20:10 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+                  }
+                }
+              ]
+            },
+            {
+              "job_id": 148591545761,
+              "name": "experiment (3)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+              "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545761",
+              "started_at": "2026-12-09T19:20:02Z",
+              "completed_at": "2026-12-09T19:20:13Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:22:05 UTC",
+                "end_utc": "2026-12-09 19:22:07 UTC",
+                "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+              },
+              "prior_observations": [
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T19:20:02Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:20:06 UTC",
+                    "end_utc": "2026-12-09 19:20:10 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+                  }
+                }
+              ]
+            },
+            {
+              "job_id": 148591545781,
+              "name": "experiment (8)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+              "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545781",
+              "started_at": "2026-12-09T19:20:02Z",
+              "completed_at": "2026-12-09T19:20:20Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:22:05 UTC",
+                "end_utc": "2026-12-09 19:22:07 UTC",
+                "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+              },
+              "prior_observations": [
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T19:20:02Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:20:06 UTC",
+                    "end_utc": "2026-12-09 19:20:10 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+                  }
+                }
+              ]
+            },
+            {
+              "job_id": 148591545878,
+              "name": "experiment (5)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+              "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545878",
+              "started_at": "2026-12-09T19:20:03Z",
+              "completed_at": "2026-12-09T19:20:17Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:22:05 UTC",
+                "end_utc": "2026-12-09 19:22:07 UTC",
+                "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+              },
+              "prior_observations": [
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T19:20:03Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:20:06 UTC",
+                    "end_utc": "2026-12-09 19:20:10 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+                  }
+                }
+              ]
+            },
+            {
+              "job_id": 148591545938,
+              "name": "experiment (9)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+              "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545938",
+              "started_at": "2026-12-09T19:20:02Z",
+              "completed_at": "2026-12-09T19:20:19Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:22:05 UTC",
+                "end_utc": "2026-12-09 19:22:07 UTC",
+                "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+              },
+              "prior_observations": [
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T19:20:02Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:20:06 UTC",
+                    "end_utc": "2026-12-09 19:20:10 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+                  }
+                }
+              ]
+            },
+            {
+              "job_id": 148591545939,
+              "name": "experiment (2)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+              "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545939",
+              "started_at": "2026-12-09T19:20:03Z",
+              "completed_at": "2026-12-09T19:20:15Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:22:05 UTC",
+                "end_utc": "2026-12-09 19:22:07 UTC",
+                "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+              },
+              "prior_observations": [
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T19:20:03Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:20:06 UTC",
+                    "end_utc": "2026-12-09 19:20:10 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+                  }
+                }
+              ]
+            },
+            {
+              "job_id": 148591545946,
+              "name": "experiment (7)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+              "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545946",
+              "started_at": "2026-12-09T19:20:03Z",
+              "completed_at": "2026-12-09T19:20:20Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:22:05 UTC",
+                "end_utc": "2026-12-09 19:22:07 UTC",
+                "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+              },
+              "prior_observations": [
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T19:20:03Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:20:06 UTC",
+                    "end_utc": "2026-12-09 19:20:10 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+                  }
+                }
+              ]
+            },
+            {
+              "job_id": 148591545970,
+              "name": "experiment (6)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+              "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591545970",
+              "started_at": "2026-12-09T19:20:03Z",
+              "completed_at": "2026-12-09T19:20:21Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:22:05 UTC",
+                "end_utc": "2026-12-09 19:22:07 UTC",
+                "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+              },
+              "prior_observations": [
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T19:20:03Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:20:06 UTC",
+                    "end_utc": "2026-12-09 19:20:10 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+                  }
+                }
+              ]
+            },
+            {
+              "job_id": 148591546027,
+              "name": "experiment (0)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "9f7dfe3c1171681dcd35e209e5064d7546bcd558",
+              "url": "https://github.com/reppiks490/umbra-sovereign-worlds/actions/runs/48384564012/job/148591546027",
+              "started_at": "2026-12-09T19:20:03Z",
+              "completed_at": "2026-12-09T19:20:13Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:22:05 UTC",
+                "end_utc": "2026-12-09 19:22:07 UTC",
+                "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+              },
+              "prior_observations": [
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T19:20:03Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:20:06 UTC",
+                    "end_utc": "2026-12-09 19:20:10 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+                  }
+                }
+              ]
+            }
+          ],
+          "job_counts": {
+            "success": 13,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 0,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        }
+      ],
+      "pr_state_head_observation": {
+        "start_utc": "2026-12-09 19:22:05 UTC",
+        "end_utc": "2026-12-09 19:22:07 UTC",
+        "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+      },
+      "branch_base_title_metadata_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "workflow_inventory_observation": {
+        "start_utc": "2026-12-09 19:20:06 UTC",
+        "end_utc": "2026-12-09 19:20:10 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-final-followup.json"
+      },
+      "hosted_qualification_evidence": "/workspace/scratch/9ccc4ff9a03c/umbra-hosted-verification.json",
+      "tested_merge_commit": "4a682035b18b9bdb4b0bc5eda684cccf51271dcd",
+      "tested_tree": "e2916f0b3e10d85568079006bff65c65b2c1231a",
+      "published_head_tree": "e2916f0b3e10d85568079006bff65c65b2c1231a",
+      "hosted_evidence_state": "passed"
+    },
+    {
+      "repository": "reppiks490/builds",
+      "pr": 6,
+      "requested_head": "4e462231e1fd3b91fc8172f277c8edcc985ab7a6",
+      "current_head": "4e462231e1fd3b91fc8172f277c8edcc985ab7a6",
+      "head_branch": "agent/myriad-head-c-runtime",
+      "base_branch": "agent/myriad-head-a-coordination",
+      "base_sha": "7f8b3b909460504d97942f08df669090b347a3e6",
+      "pr_url": "https://github.com/reppiks490/builds/pull/6",
+      "pr_title": "[MYRIAD HEAD C] Bound model requests and verify persistent quotas across processes",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 1,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "push": {
+          "success": 1,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48382591225,
+          "name": "MYRIAD \u03a9 \u2014 isolated three-head source CI",
+          "event": "push",
+          "head_sha": "4e462231e1fd3b91fc8172f277c8edcc985ab7a6",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T19:11:30Z",
+          "url": "https://github.com/reppiks490/builds/actions/runs/48382591225",
+          "workflow_path": ".github/workflows/myriad-v15-three-head-ci.yml",
+          "jobs_total_count": 1,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs_per_page": 25,
+          "jobs": [
+            {
+              "job_id": 148584374083,
+              "name": "source-only-verification",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "4e462231e1fd3b91fc8172f277c8edcc985ab7a6",
+              "url": "https://github.com/reppiks490/builds/actions/runs/48382591225/job/148584374083",
+              "started_at": "2026-12-09T19:10:03Z",
+              "completed_at": "2026-12-09T19:11:30Z",
+              "failed_steps": [],
+              "observation": {
+                "start_utc": "2026-12-09 19:15:39 UTC",
+                "end_utc": "2026-12-09 19:15:51 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-pending-followup.json"
+              },
+              "prior_observations": [
+                {
+                  "status": "in_progress",
+                  "conclusion": null,
+                  "started_at": "2026-12-09T19:10:03Z",
+                  "completed_at": null,
+                  "observation": {
+                    "start_utc": "2026-12-09 19:10:31 UTC",
+                    "end_utc": "2026-12-09 19:13:16 UTC",
+                    "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+                  }
+                }
+              ]
+            }
+          ],
+          "run_metadata_observation": {
+            "start_utc": "2026-12-09 19:15:39 UTC",
+            "end_utc": "2026-12-09 19:15:51 UTC",
+            "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2-pending-followup.json"
+          },
+          "prior_run_observations": [
+            {
+              "status": "in_progress",
+              "conclusion": null,
+              "updated_at": "2026-12-09T19:10:04Z",
+              "run_attempt": 1,
+              "observation": {
+                "start_utc": "2026-12-09 19:10:31 UTC",
+                "end_utc": "2026-12-09 19:13:16 UTC",
+                "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+              }
+            }
+          ],
+          "created_at": "2026-12-09T19:09:59Z",
+          "run_started_at": "2026-12-09T19:09:59Z",
+          "job_counts": {
+            "success": 1,
+            "failure": 0,
+            "queued": 0,
+            "in_progress": 0,
+            "skipped": 0,
+            "other": 0
+          },
+          "all_jobs_completed": true
+        }
+      ],
+      "workflow_expectation": "The existing source workflow is push-triggered for the three agent branches. Its push run has instantiated; there is no pull_request run.",
+      "pr_state_head_observation": {
+        "start_utc": "2026-12-09 19:22:05 UTC",
+        "end_utc": "2026-12-09 19:22:07 UTC",
+        "source": "Final single-pass PR/run/job responses; preserved in tool transcript before shared runtime replacement"
+      },
+      "branch_base_title_metadata_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "workflow_inventory_observation": {
+        "start_utc": "2026-12-09 19:10:31 UTC",
+        "end_utc": "2026-12-09 19:13:16 UTC",
+        "source": "/workspace/scratch/9ccc4ff9a03c/hosted-checks-phase2.json"
+      },
+      "hosted_qualification_evidence": "/workspace/scratch/9ccc4ff9a03c/builds-hosted-verification.json",
+      "hosted_evidence_state": "passed"
+    }
+  ]
+}

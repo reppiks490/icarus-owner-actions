@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T19:25:18Z",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine",
+    "reppiks490/aion-parallax-research",
+    "reppiks490/builds",
+    "reppiks490/daedalus-research-os",
+    "reppiks490/divine-providence",
+    "reppiks490/icarus-causal-router",
+    "reppiks490/icarus-oracle-blackbox",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/umbra-sovereign-worlds"
+  ],
+  "coordination_mode": "independent",
+  "event_id": "022-release-continuation-source-reservations",
+  "type": "RELEASE",
+  "phase": "continuation-delivery",
+  "summary": "Release all twenty-six continuation source reservations after publishing and verifying the bounded changes. The reviewed source is available in its existing/new draft branches. Remaining external integration, native assembler and Windows system gates are explicit in the handoff.",
+  "targets": [],
+  "dependencies": [],
+  "evidence": [
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/continuation-report.md",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/continuation-verification.json",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/continuation-hosted-checks.json",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/portfolio-metadata-refresh.json"
+  ]
+}

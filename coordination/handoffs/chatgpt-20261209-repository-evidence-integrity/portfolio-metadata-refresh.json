@@ -1,0 +1,313 @@
+{
+  "schema": "repository-metadata-refresh/1",
+  "recorded_at_utc": "2026-12-09T19:15:57Z",
+  "names_added": [],
+  "names_removed": [],
+  "count": 43,
+  "source": "GitHub connector list_repositories; page size100, offset0; returned43",
+  "repositories": [
+    {
+      "repository": "reppiks490/Icarus",
+      "url": "https://github.com/reppiks490/Icarus",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/Icarus-engine",
+      "url": "https://github.com/reppiks490/Icarus-engine",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/multi-level-csv",
+      "url": "https://github.com/reppiks490/multi-level-csv",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/csv-data-multi-chart-type",
+      "url": "https://github.com/reppiks490/csv-data-multi-chart-type",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/more-instructions-for-sol-and-astra-effort-swapping",
+      "url": "https://github.com/reppiks490/more-instructions-for-sol-and-astra-effort-swapping",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/new",
+      "url": "https://github.com/reppiks490/new",
+      "default_branch": "claude/effort-status-tjzcfd",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/icarus-owner-actions",
+      "url": "https://github.com/reppiks490/icarus-owner-actions",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/daedalus-research-os",
+      "url": "https://github.com/reppiks490/daedalus-research-os",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/aion-parallax-research",
+      "url": "https://github.com/reppiks490/aion-parallax-research",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/icarus-csv-evidence-lab",
+      "url": "https://github.com/reppiks490/icarus-csv-evidence-lab",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/icarus-causal-router",
+      "url": "https://github.com/reppiks490/icarus-causal-router",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/all-of-the-build-as-they-are-as-of-2-13am-9-26-2026",
+      "url": "https://github.com/reppiks490/all-of-the-build-as-they-are-as-of-2-13am-9-26-2026",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/builds",
+      "url": "https://github.com/reppiks490/builds",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/divine-providence",
+      "url": "https://github.com/reppiks490/divine-providence",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/skills-expand-your-team-with-copilot",
+      "url": "https://github.com/reppiks490/skills-expand-your-team-with-copilot",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/skills-scale-institutional-knowledge-using-copilot-spaces",
+      "url": "https://github.com/reppiks490/skills-scale-institutional-knowledge-using-copilot-spaces",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/big-contracts-tracker",
+      "url": "https://github.com/reppiks490/big-contracts-tracker",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/ideas-reality",
+      "url": "https://github.com/reppiks490/ideas-reality",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/stacks-on-stacks",
+      "url": "https://github.com/reppiks490/stacks-on-stacks",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/cash-flow-",
+      "url": "https://github.com/reppiks490/cash-flow-",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/Reconstructing-MBP-10-data-from-MBO-data",
+      "url": "https://github.com/reppiks490/Reconstructing-MBP-10-data-from-MBO-data",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/orderbook",
+      "url": "https://github.com/reppiks490/orderbook",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/torq-cme",
+      "url": "https://github.com/reppiks490/torq-cme",
+      "default_branch": "master",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/awesome-public-datasets",
+      "url": "https://github.com/reppiks490/awesome-public-datasets",
+      "default_branch": "master",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/datasets-links-collection",
+      "url": "https://github.com/reppiks490/datasets-links-collection",
+      "default_branch": "master",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/s-and-p-500-companies",
+      "url": "https://github.com/reppiks490/s-and-p-500-companies",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/publicbodies",
+      "url": "https://github.com/reppiks490/publicbodies",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/oil-prices",
+      "url": "https://github.com/reppiks490/oil-prices",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/exchange-rates",
+      "url": "https://github.com/reppiks490/exchange-rates",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/awesome-public-real-time-datasets",
+      "url": "https://github.com/reppiks490/awesome-public-real-time-datasets",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/big-contracts-bucket",
+      "url": "https://github.com/reppiks490/big-contracts-bucket",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/contracts-status-bucket-2026",
+      "url": "https://github.com/reppiks490/contracts-status-bucket-2026",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/ruflo",
+      "url": "https://github.com/reppiks490/ruflo",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/Clawd-Code",
+      "url": "https://github.com/reppiks490/Clawd-Code",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/large-business-contracts-tracker-2026",
+      "url": "https://github.com/reppiks490/large-business-contracts-tracker-2026",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/federal-contracts-data-bucket",
+      "url": "https://github.com/reppiks490/federal-contracts-data-bucket",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/supervision",
+      "url": "https://github.com/reppiks490/supervision",
+      "default_branch": "develop",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/pytorch-lightning",
+      "url": "https://github.com/reppiks490/pytorch-lightning",
+      "default_branch": "master",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/torchmetrics",
+      "url": "https://github.com/reppiks490/torchmetrics",
+      "default_branch": "master",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/umbra-sovereign-worlds",
+      "url": "https://github.com/reppiks490/umbra-sovereign-worlds",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/big-contracts-data-bucket-nov2026",
+      "url": "https://github.com/reppiks490/big-contracts-data-bucket-nov2026",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/icarus-oracle-blackbox",
+      "url": "https://github.com/reppiks490/icarus-oracle-blackbox",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "repository": "reppiks490/icarus-context-ledger",
+      "url": "https://github.com/reppiks490/icarus-context-ledger",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public"
+    }
+  ],
+  "qualification": "Repository metadata inventory only; review depths and code evidence are separate."
+}
+
