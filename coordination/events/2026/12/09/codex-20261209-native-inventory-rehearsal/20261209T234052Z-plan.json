@@ -1,0 +1,42 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T234052Z-plan",
+  "session_id": "codex-20261209-native-inventory-rehearsal",
+  "at_utc": "2026-12-09T23:40:52.371Z",
+  "type": "PLAN",
+  "phase": "native-offline-rehearsal",
+  "summary": "Add an optional revision-pinned, sandboxed native workbench HTTP probe to the offline inventory rehearsal on a separate stacked branch. Confirm owner and viewer projections plus missing, malformed and changed-head evidence without touching Icarus code or owner devices.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/native_inventory_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_native_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/inventory-native-rehearsal.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/NATIVE_INVENTORY_REHEARSAL.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#177",
+    "pr:reppiks490/Icarus#607"
+  ],
+  "evidence": [
+    "#177 branch a11656a38 and #607 native workbench 792bc028 confirmed."
+  ],
+  "coordination_mode": "independent"
+}
