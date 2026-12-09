@@ -1,0 +1,24 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "chatgpt-20261209-operational-arsenal-1534",
+  "actor": "ChatGPT",
+  "model_family": "openai",
+  "goal": "Publish full ICARUS Operational Arsenal design and implement isolated permission-scoped application/workflow worker prototype plus tests; hand off runnable source and limitations to the federation.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "chatgpt/operational-arsenal-20261209",
+  "started_at_utc": "2026-12-09T21:34:00Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "superpowers",
+    "python",
+    "browser-extension",
+    "offline-tests",
+    "documentation"
+  ],
+  "initial_dependencies": [
+    "spec:ICARUS-Operational-Arsenal-Blueprint.md",
+    "policy:execution_authorized_false",
+    "policy:full-restart-held"
+  ]
+}
