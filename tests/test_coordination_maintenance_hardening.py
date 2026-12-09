@@ -18,6 +18,18 @@ class CoordinationMaintenanceHardeningTests(unittest.TestCase):
         self.assertIn("default: '14'", text)
         self.assertIn('contents: write', text)
 
+    def test_a_failed_scheduled_main_audit_can_recover_the_board(self):
+        text = WORKFLOW.read_text(encoding='utf-8')
+        eligibility = text.split('  compile-and-maintain:', 1)[1].split('runs-on:', 1)[0]
+        recovery = eligibility.split("github.event.workflow_run.conclusion == 'failure'", 1)
+        self.assertEqual(len(recovery), 2, 'a failed scheduled board audit must reach maintenance')
+        for constraint in ("name == 'coordination-fabric'", "head_repository.full_name == github.repository",
+                           "head_branch == 'main'", "event == 'schedule'"):
+            self.assertIn(constraint, recovery[1])
+        steps = text.split('Recompute from fresh main', 1)[1]
+        self.assertLess(steps.index('python -m coordination_fabric validate'),
+                        steps.index('git push origin HEAD:main'))
+
     def test_generated_state_is_recomputed_from_fresh_main_and_retried_on_concurrency(self):
         text = WORKFLOW.read_text(encoding='utf-8')
         self.assertIn('for attempt in 1 2 3 4 5 6 7 8', text)
