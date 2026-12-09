@@ -1,0 +1,37 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T063958Z-waiting",
+  "session_id": "codex-20261209-active-build-completion",
+  "at_utc": "2026-12-09T06:39:58.871526Z",
+  "type": "WAITING",
+  "phase": "merge-and-verify",
+  "summary": "The post-Bridge Icarus main matrix succeeded on Linux, Windows, mobile, and the Windows Python 3.10 setup path. The browser-only fixture repair is published as a draft with both local Chromium evidence and mandatory hosted visual verification. Waiting on the remaining aggregate and visual jobs.",
+  "repos": [
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus",
+    "reppiks490/icarus-oracle-blackbox",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_command_center_routes.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/ui-visual-contract.yml"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "github:reppiks490/Icarus/actions/runs/48241881393 success at 700ab60e07152e24ceb5a9e411f6df730c665cd0",
+    "runs:48241881365 and 48241881401 success",
+    "run:48241881468 aggregate-pending",
+    "pr:reppiks490/Icarus#603 head:56d00cf3689b15cd7cd86a423b2cf89a9e4b3fa8 35 focused tests passed plus required-browser smoke before publication",
+    "run:48245463792 ui-visual-contract",
+    "workbench:reppiks490/Icarus#599 head:c12a0df942b3c35c6307f46af83cb5180eb87d77; passed 7 tests and Chromium replay of 2 exact archived checks",
+    "workbench-html-sha256:79869d63e89660cc04a88a464b1f017479711954dd41d75fef8ff898ef5a3e72",
+    "local broad sweep:5583 passed and 55 skipped; MCP v2, XGBoost and Databento unavailable locally; obsolete browser assertion reproduced on Atlas and current tip"
+  ],
+  "coordination_mode": "independent"
+}
