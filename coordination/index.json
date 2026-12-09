@@ -762,9 +762,9 @@
       ],
       "goal": "Implement verified provider recovery repairs, validate existing access through approved workflows, and research additional hybrid data uses against current consumption paths.",
       "home_repo": "reppiks490/Icarus-engine",
-      "last_event_at_utc": "2026-12-09T21:25:47Z",
-      "latest_summary": "Owner explicitly requests actual recovery plus deep research into additional hybrid data uses. Repair Icarus provider preflight test against current unchanged authorization clauses; repair confirmed Engine endpoint-specific parsing and exchange binding; use approved bounded provider verification and receipts, preserving account-side blockers. Audit current consumption before proposing new hybrid methods. Existing federation delivery recovery remains a separate active scope. No plaintext credentials, new spend, live broker arming, runtime restart, or model training.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T21:30:11Z",
+      "latest_summary": "Published Icarus PR 611 at 759e7f01004bbd2861197f75987bd8ff413f554f: restores current authorization-contract preflight without changing AGENTS.md. Source-integrity passed; hosted verify/tests running. Engine repair reproduced 25 new regression failures, baseline 33 tests passed, now implementing endpoint-aware Bybit candle decoding and exchange entity binding with narrowly revalidated cached jobs. Current-use audit finds latest aggregate 58,985 rows but zero numeric research_features; dashboard separately pinned to October corpus. Requested bounded existing native-access Finnhub refresh via workflow job 148281986572 (accepted, run 48297876403 attempt2); Unusual Whales refresh must wait for that run to finish before its job can rerun.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "provider-recovery-and-hybrid-research",
       "pr": null,
@@ -4188,7 +4188,7 @@
     "stale": 66,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:26:47.582790Z",
+  "generated_at_utc": "2026-12-09T21:30:59.523758Z",
   "owner_status": {
     "claude": {
       "active": false,
