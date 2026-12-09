@@ -1,0 +1,104 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "017-divine-and-umbra-integration-claim",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T18:57:35Z",
+  "type": "CLAIM",
+  "phase": "qualified-existing-draft-integrations",
+  "summary": "Claim three original Divine #61 paths for a normal current-main refresh using the independently tested integration tree, preserving newer provenance fixes. Claim ten UMBRA #25 integration paths to incorporate #51's full-state exact replay correction, preserve all current lanes, add an actual unsampled-divergence regression and update required knowledge records. Keep existing PRs and branches; no new source-main merge, deployment or provider/runtime action.",
+  "repos": [
+    "reppiks490/icarus-oracle-blackbox",
+    "reppiks490/aion-parallax-research",
+    "reppiks490/divine-providence",
+    "reppiks490/umbra-sovereign-worlds"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": ".github/workflows/phase22-seed.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": "code/test_phase22_reproducibility.py"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "aion/repair.py"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "tests/test_legacy_representation_keys.py"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "docs/CURRENT.md"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "docs/REPAIR_BACKLOG.md"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "src/divine_providence/engine.py"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "tests/test_engine_transport_guard.py"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "tests/test_hub.py"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "scripts/umbra_advanced_lab.mjs"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "tests/advanced-exact-replay-cli.test.mjs"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/AUDIT.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/HANDOFF.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/MODEL_CARD.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/PROTOCOL.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/ROADMAP.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/VERIFICATION.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/UM106_CORE_INTEGRATION_20261124.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/divine-providence#61",
+    "pr:reppiks490/umbra-sovereign-worlds#25",
+    "pr:reppiks490/umbra-sovereign-worlds#51"
+  ],
+  "evidence": [
+    "Divine current main cf2b64820a6b8f9ff8c042731bc908aacea0d40f fails all12 transport guard regressions. Integrated tree f6448c501c4cf4905e850875b2cc05d9151f5f0c passes14 focused tests; original3-path patch byte-identical. GitHub synthetic merge ref is stale and will not be used.",
+    "UMBRA #25 f6778bc26fbf786ec0a3310d7721a320fcf3dafb has the exact same advanced-lab and independent-runner blobs as #51's parent8d56d6420d9ced1bb6945a88c106707f2daa8df6. Its exact-replay case still compares only sampled summaries; #51 f457eec7a73de531a43d2b3072fbe382eddab2c9 supplies the existing full-state correction.",
+    "Fresh local coordination projection at18:57:15Z reports zero collisions and no UMBRA or Divine source reservations."
+  ],
+  "coordination_mode": "independent"
+}
