@@ -1,0 +1,80 @@
+diff --git a/tests_engine/test_verify_gate_integrity.py b/tests_engine/test_verify_gate_integrity.py
+index 0a82a0c..80d966f 100644
+--- a/tests_engine/test_verify_gate_integrity.py
++++ b/tests_engine/test_verify_gate_integrity.py
+@@ -93,6 +93,23 @@ def test_a_chunk_that_really_runs_its_tests_still_passes(tmp_path):
+     assert receipt["executed"]["files"]["tests_engine/test_real.py"]["tests"] == 1
+ 
+ 
++def test_a_zero_exit_cannot_overrule_a_junit_failure(tmp_path):
++    root = tmp_path / "tree"
++    _write(root, "conftest.py", "def pytest_sessionfinish(session):\n    session.exitstatus = 0\n")
++    _write(
++        root,
++        "tests_engine/test_mixed.py",
++        DOCSTRING + "def test_ok():\n    assert True\n\ndef test_bad():\n    assert False\n",
++    )
++
++    receipt = _run(root, ["tests_engine/test_mixed.py"], tmp_path)
++
++    assert receipt["commands"][0]["exit_code"] == 0
++    assert receipt["executed"]["failed"] == 1
++    assert receipt["status"] == "failed"
++    assert "failed" in receipt["failure_reason"]
++
++
+ # --------------------------------------------------------------------------- #553
+ # --------------------------------------------------------------------------- #551
+ 
+@@ -123,6 +140,15 @@ def _part(directory, name, **overrides):
+         "tmp_dir": None,
+     }
+     payload.update(overrides)
++    if payload["files"] and "executed" not in overrides:
++        counts = {"tests": 1, "passed": 1, "skipped": 0, "failed": 0}
++        payload["executed"] = {
++            "tests": len(payload["files"]),
++            "passed": len(payload["files"]),
++            "skipped": 0,
++            "failed": 0,
++            "files": {name: dict(counts) for name in payload["files"]},
++        }
+     write_receipt(receipt_path(directory, name), payload)
+ 
+ 
+@@ -174,6 +200,35 @@ def test_a_command_with_no_argv_cannot_back_a_claim(tmp_path):
+     )
+ 
+ 
++@pytest.mark.parametrize("defect", ["absent", "omitted_file", "recorded_failure", "bad_count"])
++def test_assembly_rechecks_execution_evidence_even_with_a_valid_digest(tmp_path, defect):
++    files = ["tests_engine/test_a.py", "tests_engine/test_b.py"]
++    row = {"tests": 1, "passed": 1, "skipped": 0, "failed": 0}
++    executed = {"tests": 2, "passed": 2, "skipped": 0, "failed": 0,
++                "files": {name: dict(row) for name in files}}
++    if defect == "absent":
++        executed = None
++    elif defect == "omitted_file":
++        executed["files"].pop(files[1])
++        executed.update(tests=1, passed=1)
++    elif defect == "recorded_failure":
++        executed["files"][files[1]].update(passed=0, failed=1)
++        executed.update(passed=1, failed=1)
++    else:
++        executed["passed"] = True
++
++    code, assembled = _assembled(
++        tmp_path,
++        files=files,
++        commands=[{"label": "pytest", "argv": ["python", "-m", "pytest", *files],
++                   "status": "passed", "exit_code": 0}],
++        executed=executed,
++    )
++
++    assert code == 1, assembled["verdict"]
++    assert assembled["verdict"]["problems"]
++
++
+ def test_a_part_whose_github_sha_disagrees_with_its_commit_is_rejected(tmp_path):
+     code, assembled = _assembled(tmp_path, commit="a" * 40, github_sha="b" * 40)
+ 
