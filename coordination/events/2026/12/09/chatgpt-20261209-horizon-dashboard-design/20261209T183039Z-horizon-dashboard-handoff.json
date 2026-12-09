@@ -1,0 +1,28 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T183039Z-horizon-dashboard-handoff",
+  "session_id": "chatgpt-20261209-horizon-dashboard-design",
+  "at_utc": "2026-12-09T18:30:39Z",
+  "type": "HANDOFF",
+  "phase": "published-dashboard-integration-review",
+  "summary": "Published draft Icarus #609 with an integrated Horizon observation inspector through existing experience hooks, scoped portfolio visual treatment, independently pinned observed references, strict chart identity checks, 26 passing focused tests, design specification, engineering plan and source-backed synthetic preview. All eight GitHub blobs matched local prepared files. This delivery uses exact public-main experience prefixes; the other dashboard session's withheld source is not included. Graphical/native dashboard verification remains open and is recorded explicitly; runtime deployment is not claimed.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#609@17014362c513321e43618ab1d6aa869e0305c3a4",
+    "pr:reppiks490/Icarus#602",
+    "pr:reppiks490/Icarus#607"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/609",
+    "https://github.com/reppiks490/Icarus/blob/17014362c513321e43618ab1d6aa869e0305c3a4/docs/ui/horizon-observatory-20261209/README.md",
+    "https://github.com/reppiks490/Icarus/blob/17014362c513321e43618ab1d6aa869e0305c3a4/docs/ui/horizon-observatory-20261209/validation.json",
+    "local:26-semantic-tests-passed; node-syntax-passed; whitespace-passed; 8-remote-blob-matches"
+  ],
+  "next_action": "Review #609 and run exact-head native graphical tests on Main/CC1–CC4, light/dark/world themes, mobile widths, source expiry and optional native selection linkage. Coordinate future evidence joins and replay with #602; mathematical views and production adoption remain separately qualified work. Paths are released for an explicit follow-on claim.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
