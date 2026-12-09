@@ -682,16 +682,16 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#609@5f65af4d705750c480a7c868c57a02564b9204f7",
-        "github-run:48402265115"
+        "pr:reppiks490/Icarus#609@b5534631b9df9d6a384d80976130b552bf72bfce",
+        "external:qualified-owner-pc-dashboard-access"
       ],
       "goal": "Integrate the approved portfolio-first Horizon UI direction through the existing experience extension hooks and document design, contracts, validation and agent handoffs.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T21:12:40Z",
-      "latest_summary": "Actual native screenshots from successful exact-head UI workflow48402265115 reveal a material layout issue: full-width equity leaves original c3 Portfolio and Engine cards isolated with blank grid space. Root inspected native1440 screenshot; mobile Horizon itself stacks cleanly. Repair by placing the native summary cards together before the full-width equity/Horizon area, with DOM and visual order aligned. Also correct no-observations change label. Add geometry and empty-state assertions to the published-main workspace browser test, starting only from exact public5f65af4 file; do not include the other session's withheld local test source. All33 non-Windows checks on5f65af4 passed; Windows checks remain running, but merge is now held for these concrete visual repairs.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-09T21:17:00Z",
+      "latest_summary": "Published native composition and empty-state repair at b5534631b9df9d6a384d80976130b552bf72bfce. Portfolio/Engine now pair before equity/Horizon in DOM and visual order and stack on mobile. Added39lines to exact public browser-test baseline, covering geometry, viewport fit and empty-state labeling in the existing ten Main/CC desktop/mobile scenarios.31 focused contracts and syntax checks passed; all8updated GitHub blobs matched preparedfiles. Await fresh hosted checks and inspect actual corrected screenshots before normal source merge. Owner-PC adoption remains separately qualified and unobserved.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "native-screenshot-integration-repair",
+      "phase": "corrected-native-layout-verification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -774,7 +774,9 @@
         "tests_engine/test_research_horizon_graphics.py",
         "tests_engine/test_research_horizon_trace.py",
         "docs/ui/investigation-bridge-20261209",
-        "tests_engine/test_research_investigation_http.py"
+        "tests_engine/test_research_investigation_http.py",
+        "icarus_engine/investigation-bridge.js",
+        ".gitattributes"
       ],
       "declared_targets": [
         {
@@ -844,6 +846,14 @@
         {
           "path": "tests_engine/test_research_investigation_http.py",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/investigation-bridge.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".gitattributes",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
@@ -852,8 +862,8 @@
       ],
       "goal": "Integrate shared observation context, qualified evidence inspection and four interactive Horizon mathematical views in the existing Icarus dashboard.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T21:12:26Z",
-      "latest_summary": "Superpowers is now connected and its development/review/verification workflow is active. Exact-main isolated worktree and three disjoint implementation partitions are underway. Add a separately owned native HTTP/browser integration test file to avoid concurrent test-file edits.",
+      "last_event_at_utc": "2026-12-09T21:16:56Z",
+      "latest_summary": "Extend isolated native integration with a dedicated bounded observation-navigation bridge and a narrow LF attribute for the frozen trace, preserving exact evidence bytes on Windows. No additional runtime service or dependency.",
       "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "implementation",
@@ -876,7 +886,9 @@
         "tests_engine/test_research_horizon_graphics.py",
         "tests_engine/test_research_horizon_trace.py",
         "docs/ui/investigation-bridge-20261209",
-        "tests_engine/test_research_investigation_http.py"
+        "tests_engine/test_research_investigation_http.py",
+        "icarus_engine/investigation-bridge.js",
+        ".gitattributes"
       ],
       "reserved_targets": [
         {
@@ -945,6 +957,14 @@
         },
         {
           "path": "tests_engine/test_research_investigation_http.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/investigation-bridge.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".gitattributes",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -4238,7 +4258,7 @@
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:13:27.888915Z",
+  "generated_at_utc": "2026-12-09T21:17:24.951123Z",
   "owner_status": {
     "claude": {
       "active": false,
