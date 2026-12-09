@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T234334Z-waiting",
+  "session_id": "codex-20261209-icarus-ii-manifest-release",
+  "at_utc": "2026-12-09T23:43:34.909Z",
+  "type": "WAITING",
+  "phase": "manifest-native-release-dependency",
+  "summary": "Published isolated four-file draft. Waiting for #607 native release and hosted verification. The existing browser-only check was not run locally.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#607",
+    "session:codex-20261209-icarus-ii-evidence-projection",
+    "pr:reppiks490/Icarus#625"
+  ],
+  "evidence": [
+    "Icarus #625 head 20df7df186cd57e56231e3d54627463a65a8d499, Git tree d27ac02392096cfe258cc835ce95670b62cbe25d",
+    "15 local focused tests passed and one Chromium-only case skipped. All 50 contract states are explicit, with 18 merged evidence references and 32 blueprint-only rows."
+  ],
+  "coordination_mode": "independent"
+}
