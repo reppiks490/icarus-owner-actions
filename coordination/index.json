@@ -819,7 +819,9 @@
         "docs/research/provider-recovery-hybrid-methods-20261209.md",
         "config/provider_catalog_supplement.json",
         "config/provider_endpoint_catalog.json",
-        "tests/test_provider_bybit_catalog.py"
+        "tests/test_provider_bybit_catalog.py",
+        "automation_intelligence/mcp_interface/events/provider-recovery-adapters-20261209-f7956e.json",
+        "automation_intelligence/mcp_interface/events/provider-bybit-catalog-20261209-f7956e.json"
       ],
       "declared_targets": [
         {
@@ -849,6 +851,14 @@
         {
           "path": "tests/test_provider_bybit_catalog.py",
           "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/provider-recovery-adapters-20261209-f7956e.json",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/provider-bybit-catalog-20261209-f7956e.json",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "dependencies": [
@@ -857,9 +867,9 @@
       ],
       "goal": "Implement verified provider recovery repairs, validate existing access through approved workflows, and research additional hybrid data uses against current consumption paths.",
       "home_repo": "reppiks490/Icarus-engine",
-      "last_event_at_utc": "2026-12-09T21:36:11Z",
-      "latest_summary": "Deep recovery audit confirms current Bybit catalog has unsupported category combinations, missing required intervalTime/period, option ticker OR-identity constraint, and a category-free insurance endpoint. Extend this session's narrow claim to both catalog JSONs and a dedicated catalog-contract test. Repairs must respect active-operation selection and cached job migration: deleting catalog rows alone cannot retire persisted operations. Independent review of the initial Engine candle/exchange patch also identified semantic OHLC and optional-vs-required entity cases; these will be corrected before publication. No runner geography change or new paid access is authorized.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T21:36:39Z",
+      "latest_summary": "Icarus PR611 merged at4f4acd840ffd6aa4e38cc0ce7625779744f41d7f after hosted verify-receipt and source-integrity passed; separate broad platform tests remain in progress. Fresh provider push run48410900092 queued. Finnhub native attempt2 at21:32:44Z still BLOCKED_AUTHENTICATION with credential present; UW attempt3 in progress. Initial Engine adapter repair independently reviewed with no blocking findings:93tests pass,8actual catalog descriptors and36malformed-page controls checked. Add two unique same-changeset MCP evidence paths required by repository CI. Timestamp correction: the prior catalog-scope event's21:36:11Z was a clerical future timestamp; its actual commit preceded21:34:17Z. Its target claims and evidence are unchanged.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "provider-recovery-and-hybrid-research",
       "pr": null,
@@ -871,7 +881,9 @@
         "docs/research/provider-recovery-hybrid-methods-20261209.md",
         "config/provider_catalog_supplement.json",
         "config/provider_endpoint_catalog.json",
-        "tests/test_provider_bybit_catalog.py"
+        "tests/test_provider_bybit_catalog.py",
+        "automation_intelligence/mcp_interface/events/provider-recovery-adapters-20261209-f7956e.json",
+        "automation_intelligence/mcp_interface/events/provider-bybit-catalog-20261209-f7956e.json"
       ],
       "reserved_targets": [
         {
@@ -900,6 +912,14 @@
         },
         {
           "path": "tests/test_provider_bybit_catalog.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/provider-recovery-adapters-20261209-f7956e.json",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/provider-bybit-catalog-20261209-f7956e.json",
           "repo": "reppiks490/Icarus-engine"
         }
       ],
@@ -1299,8 +1319,40 @@
       "branch": "chatgpt/synthesis-instruments-20261209",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "icarus_engine/synthesis",
+        "tests_engine/test_synthesis_slice.py",
+        "docs/superpowers/specs/2026-12-09-synthesis-instrumentation-design.md",
+        "docs/superpowers/plans/2026-12-09-synthesis-instrumentation.md",
+        "docs/icarus/SYNTHESIS_HANDOFF.md",
+        "docs/icarus/SYNTHESIS_RESEARCH.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/synthesis",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_synthesis_slice.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-09-synthesis-instrumentation-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-synthesis-instrumentation.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/SYNTHESIS_HANDOFF.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/SYNTHESIS_RESEARCH.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
         "policy:zero-additional-spend",
         "policy:live-execution-disabled",
@@ -1310,14 +1362,46 @@
       "goal": "Develop and publish additive, offline synthetic ICARUS Synthesis instrument-selection kernel, rigorous checks, integration contracts and reproducible agent handoff without competing with APEX/ORACLE/PROMETHEUS or touching runtime/dashboard.",
       "home_repo": "reppiks490/Icarus",
       "last_event_at_utc": "2026-12-09T21:35:00Z",
-      "latest_summary": "Develop and publish additive, offline synthetic ICARUS Synthesis instrument-selection kernel, rigorous checks, integration contracts and reproducible agent handoff without competing with APEX/ORACLE/PROMETHEUS or touching runtime/dashboard.",
-      "latest_type": "REGISTERED",
+      "latest_summary": "Add isolated zero-cost synthetic Synthesis kernel with private evaluator, typed compatibility, discriminating probe selection, calibrated adapter, counterexample minimization, content-addressed receipts, tests, design/plan/research/handoff docs on a separate draft PR. No existing engine, UI, orders, provider, scheduler, or deployment edits; independent reviewers required.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "registered",
+      "phase": "implementation",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "icarus_engine/synthesis",
+        "tests_engine/test_synthesis_slice.py",
+        "docs/superpowers/specs/2026-12-09-synthesis-instrumentation-design.md",
+        "docs/superpowers/plans/2026-12-09-synthesis-instrumentation.md",
+        "docs/icarus/SYNTHESIS_HANDOFF.md",
+        "docs/icarus/SYNTHESIS_RESEARCH.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/synthesis",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_synthesis_slice.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-09-synthesis-instrumentation-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-synthesis-instrumentation.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/SYNTHESIS_HANDOFF.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/SYNTHESIS_RESEARCH.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "chatgpt-20261209-synthesis-instruments-2135",
       "stale": false,
       "status": "active"
@@ -4409,7 +4493,7 @@
     "stale": 66,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:36:16.267071Z",
+  "generated_at_utc": "2026-12-09T21:37:27.527279Z",
   "owner_status": {
     "claude": {
       "active": false,
