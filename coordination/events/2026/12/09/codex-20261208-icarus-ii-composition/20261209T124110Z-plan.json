@@ -1,0 +1,45 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T124110Z-plan",
+  "session_id": "codex-20261208-icarus-ii-composition",
+  "at_utc": "2026-12-09T12:41:10.735Z",
+  "type": "PLAN",
+  "phase": "native-composition-workbench",
+  "summary": "Serve the landed packaged workbench from the actual engine and link it from the existing Main/CC Subsystems view. Add safe owner-only projection of an explicitly configured archived report, preserving the static page if evidence is unavailable.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/subsystem-connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus_ii.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_icarus_ii_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md"
+    }
+  ],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "evidence": [
+    "#599 merged at 94c7ffa4c091bd979cf3a46fd54ec0dc5c9a9798 and #600 merged at 422b1cf24e37b6d42c3d981dcfad8087dda02a0f. Dashboard HTML reservation is avoided; #602 candidate diff does not touch Subsystems JS."
+  ],
+  "coordination_mode": "independent"
+}
