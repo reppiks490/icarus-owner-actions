@@ -1,15 +1,20 @@
 {
   "schema_version": "icarus-coordination-summary-v2",
   "session_id": "codex-20261209-b15-heartbeat-replay",
-  "completed_at_utc": "2026-12-09T06:04:20.853Z",
-  "result": "blocked",
-  "summary": "B15/I37 offline delivery-history replay is implemented and locally verified in draft Engine #321. The exact public metadata sample is archived for offline recheck. Hosted PR checks were queued/running at handoff.",
+  "completed_at_utc": "2026-12-09T12:43:23.402Z",
+  "result": "complete",
+  "summary": "Engine #321 landed on main. Fourteen PR/push check records passed before merge and six offline tests passed against the landed source. The merged collector reproduced two pinned 24-hour heartbeat histories. Post-merge bilateral and durability-watchdog runs passed; the exact-main test matrix was queued at this checkpoint.",
   "evidence": [
     "https://github.com/reppiks490/Icarus-engine/pull/321",
     "https://github.com/reppiks490/icarus-owner-actions/blob/8303881349d75b6f56b3dafe4ea847e1c19a1599/coordination/evidence/2026-12-09-b15-heartbeat-transcript.json",
     "Six fixture tests passed; two offline public-sample invocations produced identical reports. No full federation-health verdict is inferred.",
     "Input SHA-256 fd6b10b11eb8cc71131afbf215fd3e94d0710ddb64e7c2813fdb5449fb21adbd",
     "Result SHA-256 db4c90a99534798235bd2c70c34c3c2711a724b663b177a4e65c1a757041127b",
-    "B14 #319 also verified on exact head, 14 successful hosted checks and three selected real events: https://github.com/reppiks490/Icarus-engine/pull/319#issuecomment-7541995563"
+    "B14 #319 also verified on exact head, 14 successful hosted checks and three selected real events: https://github.com/reppiks490/Icarus-engine/pull/319#issuecomment-7541995563",
+    "https://github.com/reppiks490/Icarus-engine/commit/ca33bffd5efb330518ca0f78572912b04f0f9c0f",
+    "https://github.com/reppiks490/Icarus-engine/pull/321#issuecomment-7551303587",
+    "https://github.com/reppiks490/icarus-owner-actions/blob/d18e99a6e2d71e392f7c13fbda39bbe7e86c7560/coordination/evidence/2026-12-09-b15-merged-window-comparison.json",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48303989879",
+    "Each of the two 24-hour histories had 76 publications, with 55 in common and 21 entering and leaving the window. Maximum gap 1212s then 1214s. The separate #300 operational health report still had scheduled delivery shortfalls at 12:28 UTC."
   ]
 }
