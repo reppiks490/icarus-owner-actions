@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T171446Z-waiting",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T17:14:46.179230Z",
+  "type": "WAITING",
+  "phase": "restore-federation-delivery",
+  "summary": "Verified the first canonical clock completed, the bot-authenticated successor took over, and that successor queued the next clock. The latest bot-hosted assessment records 2 of 2 canonical successes and 92 of 144 watchdog successes. The last watchdog interval exceeding 30 minutes can clear the rolling window at 13:47:35 UTC on December 10 if delivery remains steady. Native GitHub cron is independently RED. Keep watching for a hosted operational GREEN with no reasons.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/actions/runs/48308320989",
+    "https://github.com/reppiks490/Icarus/actions/runs/48308883983",
+    "https://github.com/reppiks490/Icarus/actions/runs/48357823700",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48358954927",
+    "https://github.com/reppiks490/Icarus-engine/issues/300"
+  ],
+  "coordination_mode": "independent"
+}
