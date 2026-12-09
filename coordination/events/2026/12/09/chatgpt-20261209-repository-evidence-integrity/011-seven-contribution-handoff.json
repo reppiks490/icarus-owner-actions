@@ -1,0 +1,123 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T18:51:52Z",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine",
+    "reppiks490/daedalus-research-os",
+    "reppiks490/icarus-causal-router",
+    "reppiks490/icarus-oracle-blackbox"
+  ],
+  "coordination_mode": "independent",
+  "event_id": "011-seven-contribution-handoff",
+  "type": "HANDOFF",
+  "phase": "published-source-and-portfolio-evidence",
+  "summary": "Deliver seven open draft contributions at verified published heads across six repositories, five new and two refreshed. Durable report records all 43 repository inventory coverage, bounded review depth, independent code review, local regressions, hosted snapshot, composed Daedalus 92-test result, and the separate native Verify assembler handoff. Independent report consistency review clear; all four published handoff artifacts read back byte-identical.",
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_event_contract.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_mcp_federation_event_corpus.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/catalog.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_catalog.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/shadow.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_shadow.py"
+    },
+    {
+      "repo": "reppiks490/icarus-causal-router",
+      "path": "tests/test_journal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-causal-router",
+      "path": "tests/test_journal_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/adversarial.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/promotion.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_adversarial.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_promotion.py"
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": "code/phase22_benchmark.py"
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": "code/test_phase22_benchmark.py"
+    }
+  ],
+  "dependencies": [
+    "ci:pending-published-heads",
+    "handoff:codex-20261208-icarus-ii-composition"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/icarus-owner-actions/blob/cd3ca852e1fdb820a76732a8af70fe6e2c39fb02/coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/repository-work-report.md",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/verification-evidence.json",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/hosted-checks.json",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/portfolio-coverage.json",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/native-verify-assembly.md"
+  ]
+}
