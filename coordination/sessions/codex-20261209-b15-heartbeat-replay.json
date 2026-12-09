@@ -1,0 +1,19 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261209-b15-heartbeat-replay",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Implement I37 B15 offline heartbeat history replay with a digest-pinned transcript and production collector.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-09T06:00:11.242Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "python",
+    "tests"
+  ],
+  "initial_dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ]
+}
