@@ -1,0 +1,31 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T061137Z-plan",
+  "session_id": "codex-20261209-b06-frozen-paired-cohort",
+  "at_utc": "2026-12-09T06:11:37.290Z",
+  "type": "PLAN",
+  "phase": "implement-paired-diagnostic",
+  "summary": "Freeze the date-side population and four-point criterion; accept canonical Oracle detail rows or explicit missing dates and call existing Horizon paired_bounds. Implement CLI and regression tests on main-based isolated branch.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/phase22_paired.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_phase22_paired.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#592",
+    "pr:reppiks490/icarus-oracle-blackbox#7"
+  ],
+  "evidence": [
+    "e5379a35826eaa6d312d0e1a64cb974c97f80f65",
+    "Oracle #7 exact producer view cb897e02072a94ff6a847f1d84d229b33d190585, eight full detail-row digests computed from its real evaluator."
+  ],
+  "coordination_mode": "independent"
+}
