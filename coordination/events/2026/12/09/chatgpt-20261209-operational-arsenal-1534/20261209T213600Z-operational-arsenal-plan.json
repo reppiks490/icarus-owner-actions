@@ -1,0 +1,51 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T213600Z-operational-arsenal-plan",
+  "session_id": "chatgpt-20261209-operational-arsenal-1534",
+  "at_utc": "2026-12-09T21:36:00Z",
+  "type": "PLAN",
+  "phase": "isolated-operational-foundation",
+  "summary": "Owner requests GitHub documentation of the operational arsenal and substantial Superpowers-led building. Build only a new isolated package and tests; design covers executable app operations, grant scopes, durable mission steps, deterministic workflow compiler, browser companion wiring and a local fixture app. No native dashboard/server edits, no deploy/restart, no broker/trading authority or provider spend. Publish a draft PR and a precise handoff.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_operational_arsenal",
+    "tests_operational_arsenal",
+    "docs/superpowers/specs/2026-12-09-operational-arsenal-design.md",
+    "docs/superpowers/plans/2026-12-09-operational-arsenal.md",
+    "docs/icarus/OPERATIONAL_ARSENAL_HANDOFF.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_operational_arsenal"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_operational_arsenal"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-operational-arsenal-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-operational-arsenal.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/OPERATIONAL_ARSENAL_HANDOFF.md"
+    }
+  ],
+  "dependencies": [
+    "policy:full-restart-held",
+    "policy:live-broker-arming-disabled"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/blob/85a069f6c45273c8a6c2ce350b23a9129d80eb76/icarus_engine/intelligence_gateway.py"
+  ],
+  "next_action": "Create an isolated branch, implement and test new files, publish draft PR with design, plan, working code and agent handoff.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
