@@ -732,7 +732,13 @@
         "cl_lab/watch.py",
         "tests/test_mcp_federation_event_corpus.py",
         "tests_cl/test_watch.py",
-        "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json"
+        "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json",
+        "icarus_engine/verify_compare.py",
+        "tests_engine/test_verify_compare.py",
+        "src/daedalus/catalog.py",
+        "tests/test_catalog.py",
+        "src/daedalus/shadow.py",
+        "tests/test_shadow.py"
       ],
       "declared_targets": [
         {
@@ -770,19 +776,44 @@
         {
           "path": "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json",
           "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "icarus_engine/verify_compare.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_verify_compare.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "src/daedalus/catalog.py",
+          "repo": "reppiks490/daedalus-research-os"
+        },
+        {
+          "path": "tests/test_catalog.py",
+          "repo": "reppiks490/daedalus-research-os"
+        },
+        {
+          "path": "src/daedalus/shadow.py",
+          "repo": "reppiks490/daedalus-research-os"
+        },
+        {
+          "path": "tests/test_shadow.py",
+          "repo": "reppiks490/daedalus-research-os"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus-engine#307",
+        "pr:reppiks490/icarus-owner-actions#179",
+        "pr:reppiks490/icarus-oracle-blackbox#6",
         "session:codex-20261208-icarus-ii-composition"
       ],
       "goal": "Continue repository work with independently verified fixes for incomplete/failed Verify evidence and corrupted archive replay; review newly active work without duplicating reserved paths.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T18:27:59Z",
-      "latest_summary": "Add one unique Engine MCP source-provenance witness required by that repository's material-change gate. Remaining scope unchanged; Verify routing/assembly remains released to the composition session.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-09T18:29:53Z",
+      "latest_summary": "Archive corruption repair published as draft #179; waiting for exact-head hosted contract checks while continuing I47 receipt comparison, Engine event contract integration and Daedalus missing-measurement repairs. Oracle #6 receives independent read-only qualification; active workbench/rehearsal branches remain with their owners.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "cross-repository-evidence-integrity",
+      "phase": "hosted-archive-verification-and-parallel-repair",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -794,7 +825,13 @@
         "cl_lab/watch.py",
         "tests/test_mcp_federation_event_corpus.py",
         "tests_cl/test_watch.py",
-        "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json"
+        "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json",
+        "icarus_engine/verify_compare.py",
+        "tests_engine/test_verify_compare.py",
+        "src/daedalus/catalog.py",
+        "tests/test_catalog.py",
+        "src/daedalus/shadow.py",
+        "tests/test_shadow.py"
       ],
       "reserved_targets": [
         {
@@ -832,6 +869,30 @@
         {
           "path": "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json",
           "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "icarus_engine/verify_compare.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_verify_compare.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "src/daedalus/catalog.py",
+          "repo": "reppiks490/daedalus-research-os"
+        },
+        {
+          "path": "tests/test_catalog.py",
+          "repo": "reppiks490/daedalus-research-os"
+        },
+        {
+          "path": "src/daedalus/shadow.py",
+          "repo": "reppiks490/daedalus-research-os"
+        },
+        {
+          "path": "tests/test_shadow.py",
+          "repo": "reppiks490/daedalus-research-os"
         }
       ],
       "session_id": "chatgpt-20261209-repository-evidence-integrity",
@@ -4065,7 +4126,7 @@
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T18:28:15.181859Z",
+  "generated_at_utc": "2026-12-09T18:30:00.325947Z",
   "owner_status": {
     "claude": {
       "active": false,
