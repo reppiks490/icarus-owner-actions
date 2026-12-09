@@ -1,0 +1,132 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "019-umbra-browser-ci-repair-claim",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T19:14:57Z",
+  "type": "CLAIM",
+  "phase": "umbra-hosted-browser-repair",
+  "summary": "Repair the concrete browser installation failure in UMBRA PR #25 without removing its browser gate. Pin only the browser job to Ubuntu 24.04, use the Chromium installed by Playwright, and preserve every smoke assertion. Extend the existing integration claim for four CI/test files; record the observed failure and bounded repair in the already reserved knowledge documents.",
+  "repos": [
+    "reppiks490/icarus-oracle-blackbox",
+    "reppiks490/aion-parallax-research",
+    "reppiks490/divine-providence",
+    "reppiks490/umbra-sovereign-worlds",
+    "reppiks490/builds"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": ".github/workflows/phase22-seed.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": "code/test_phase22_reproducibility.py"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "aion/repair.py"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "tests/test_legacy_representation_keys.py"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "docs/CURRENT.md"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "docs/REPAIR_BACKLOG.md"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "src/divine_providence/engine.py"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "tests/test_engine_transport_guard.py"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "tests/test_hub.py"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "scripts/umbra_advanced_lab.mjs"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "tests/advanced-exact-replay-cli.test.mjs"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/AUDIT.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/HANDOFF.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/MODEL_CARD.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/PROTOCOL.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/ROADMAP.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/VERIFICATION.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/UM106_CORE_INTEGRATION_20261124.md"
+    },
+    {
+      "repo": "reppiks490/builds",
+      "path": "myriad-omega-source/fabric.py"
+    },
+    {
+      "repo": "reppiks490/builds",
+      "path": "myriad-omega-source/provider_budget.py"
+    },
+    {
+      "repo": "reppiks490/builds",
+      "path": "myriad-omega-source/tests/test_provider_budget.py"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": ".github/workflows/unit.yml"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "tests/ci-contract.test.mjs"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "tests/smoke.py"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "tests/served_smoke.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/umbra-sovereign-worlds#25"
+  ],
+  "evidence": [
+    "Exact published head 16d0cc697c6a7d96501166ca02e693c499cbc300; hosted run 48382237748, browser job 148583082992 failed installing operating-system fonts on Ubuntu 26.04.1 before any browser assertions ran.",
+    "All other 12 jobs passed, including the core unit job and ten advanced experiment shards. No gate weakening or synthetic browser pass.",
+    "Official GitHub runner-image documentation identifies ubuntu-24.04 as available. Official Playwright CI documentation prescribes installation of the matching managed browser and OS dependencies.",
+    "Fresh coordination compile at 2026-12-09T19:14:53Z: zero collisions; 754 events validated."
+  ],
+  "coordination_mode": "independent"
+}
