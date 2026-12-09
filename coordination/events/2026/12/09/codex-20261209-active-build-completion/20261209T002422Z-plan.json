@@ -1,0 +1,27 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T002422Z-plan",
+  "session_id": "codex-20261209-active-build-completion",
+  "at_utc": "2026-12-09T00:24:22.592749Z",
+  "type": "PLAN",
+  "phase": "merge-and-verify",
+  "summary": "Reproduce and repair the audit-worker shutdown race behind the failing Atlas Windows build using an isolated main branch. Validate the research dashboard branch at the repaired revision while monitoring active Engine runs.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/access_control.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_access_control.py"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Native Windows failure 48143218992 job 147750374161. Atlas #592 current head 32d6f139809add625b1e46fd3bd559c2d9bdf255; its diff does not touch the failing access audit code."
+  ],
+  "coordination_mode": "independent"
+}
