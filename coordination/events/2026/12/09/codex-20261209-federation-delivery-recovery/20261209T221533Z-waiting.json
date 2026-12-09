@@ -1,0 +1,34 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T221533Z-waiting",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T22:15:33.209943Z",
+  "type": "WAITING",
+  "phase": "restore-federation-delivery",
+  "summary": "Canceled the stalled watchdog during read-only checkout. The active peer writer automatically queued a replacement, but GitHub has yet to assign a runner and the live gap has crossed the configured 30-minute limit. The checkout timeout repair has 97 local passing tests and is waiting for 14 hosted checks.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/restored-five-durability-watchdog.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_restored_five_workflow_contract.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261209-bound-watchdog-checkout.json"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48412879250",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48416727660",
+    "https://github.com/reppiks490/Icarus-engine/pull/328"
+  ],
+  "coordination_mode": "independent"
+}
