@@ -2,7 +2,7 @@
   "schema_version": "icarus-coordination-summary-v2",
   "session_id": "codex-20261208-event-scan-integration",
   "completed_at_utc": "2026-12-09T00:52:30.046Z",
-  "result": "handoff",
+  "result": "blocked",
   "summary": "Delivered the current-main merge candidate for attributable event, peer-packet and event contract input handling. Integrated offline verification complete. Hosted PR checks and merge remain pending at this checkpoint.",
   "evidence": [
     "https://github.com/reppiks490/Icarus-engine/pull/318",
