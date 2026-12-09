@@ -729,6 +729,76 @@
     },
     {
       "actor": "ChatGPT",
+      "branch": "chatgpt/provider-recovery-adapters-20261209",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "tests/test_github_native_provider_credentials.py",
+        "tools/provider_exhaustive_collection.py",
+        "tests/test_provider_exhaustive_collection.py",
+        "docs/research/provider-recovery-hybrid-methods-20261209.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "tests/test_github_native_provider_credentials.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/provider_exhaustive_collection.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_provider_exhaustive_collection.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "docs/research/provider-recovery-hybrid-methods-20261209.md",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
+      "dependencies": [
+        "session:codex-20261209-federation-delivery-recovery",
+        "policy:no-new-provider-spend"
+      ],
+      "goal": "Implement verified provider recovery repairs, validate existing access through approved workflows, and research additional hybrid data uses against current consumption paths.",
+      "home_repo": "reppiks490/Icarus-engine",
+      "last_event_at_utc": "2026-12-09T21:25:47Z",
+      "latest_summary": "Owner explicitly requests actual recovery plus deep research into additional hybrid data uses. Repair Icarus provider preflight test against current unchanged authorization clauses; repair confirmed Engine endpoint-specific parsing and exchange binding; use approved bounded provider verification and receipts, preserving account-side blockers. Audit current consumption before proposing new hybrid methods. Existing federation delivery recovery remains a separate active scope. No plaintext credentials, new spend, live broker arming, runtime restart, or model training.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "provider-recovery-and-hybrid-research",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "tests/test_github_native_provider_credentials.py",
+        "tools/provider_exhaustive_collection.py",
+        "tests/test_provider_exhaustive_collection.py",
+        "docs/research/provider-recovery-hybrid-methods-20261209.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "tests/test_github_native_provider_credentials.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/provider_exhaustive_collection.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_provider_exhaustive_collection.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "docs/research/provider-recovery-hybrid-methods-20261209.md",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
+      "session_id": "chatgpt-20261209-provider-recovery-hybrids-f7956e",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "ChatGPT",
       "branch": "chatgpt/archive-replay-integrity-20261209",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -3070,58 +3140,11 @@
       "model_family": "openai",
       "phase": "research-informed-release",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/verify.py",
-        "tests_engine/test_icarus_ii_http.py",
-        "icarus_mobile_gateway/browser_observer.py",
-        "icarus_mobile_gateway/cli.py",
-        "icarus_mobile_gateway/report_summary.py",
-        "icarus_mobile_gateway/server.py",
-        "tests_engine/test_mobile_report_observer_ui.py",
-        "tests_engine/test_mobile_report_summary.py",
-        "coordination/handoffs/2026-12-08-codex-30-day-worklog.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/verify.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_icarus_ii_http.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_mobile_gateway/browser_observer.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_mobile_gateway/cli.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_mobile_gateway/report_summary.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_mobile_gateway/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mobile_report_observer_ui.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mobile_report_summary.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "coordination/handoffs/2026-12-08-codex-30-day-worklog.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261208-icarus-ii-composition",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -3252,8 +3275,8 @@
       "dependencies": [],
       "goal": "Restore operational federation delivery and obtain a hosted GREEN verdict while preserving native cron evidence and delivery floors.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T19:05:09.453889Z",
-      "latest_summary": "The Engine writer completed its window and handed off to the queued successor. The successor published a fresh peer packet, queued a new bot successor, and launched a successful hosted assessment and watchdog fallback. The hosted verdict is still RED at 2 of 2 canonical and 109 of 144 watchdog successes. Live history has 110 after the latest watchdog completion. The last overlong watchdog interval can clear at 13:47:35 UTC on December 10 if delivery holds. Native cron remains independently RED.",
+      "last_event_at_utc": "2026-12-09T21:20:40.105908Z",
+      "latest_summary": "Second automatic canonical fallback fully passed the bilateral and protected acceptance jobs following the second clock rollover. Its successor remains queued. Hosted assessment credits 3 qualifying canonical successes and 128 watchdog successes. The earlier canonical gap can first clear after 23:31:05 UTC on December 9. The earlier watchdog gap can first clear after 13:47:35 UTC on December 10 if delivery holds. Keep monitoring for operational GREEN and independently record native cron.",
       "latest_type": "WAITING",
       "model_family": "openai",
       "phase": "restore-federation-delivery",
@@ -3310,38 +3333,11 @@
       "model_family": "openai",
       "phase": "verify-browser-filter",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/icarus-ii-catalog.json",
-        "icarus_engine/icarus-ii.html",
-        "icarus_engine/icarus_ii.py",
-        "tests_engine/test_workspace_icarus_ii_evidence.py",
-        ".github/workflows/ui-visual-contract.yml"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/icarus-ii-catalog.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus-ii.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus_ii.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workspace_icarus_ii_evidence.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/ui-visual-contract.yml",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261209-icarus-ii-evidence-projection",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -3384,33 +3380,11 @@
       "model_family": "openai",
       "phase": "inventory-impact-contract",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "coordination_fabric/inventory_impact.py",
-        "coordination_fabric/archive_report.py",
-        "tests/test_inventory_impact.py",
-        ".github/workflows/inventory-impact.yml"
-      ],
-      "reserved_targets": [
-        {
-          "path": "coordination_fabric/inventory_impact.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "coordination_fabric/archive_report.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "tests/test_inventory_impact.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": ".github/workflows/inventory-impact.yml",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261209-inventory-impact-contract",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -3542,28 +3516,11 @@
       "model_family": "openai",
       "phase": "offline-rehearsal",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "coordination_fabric/inventory_rehearsal.py",
-        "tests/test_inventory_rehearsal.py",
-        ".github/workflows/inventory-rehearsal.yml"
-      ],
-      "reserved_targets": [
-        {
-          "path": "coordination_fabric/inventory_rehearsal.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "tests/test_inventory_rehearsal.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": ".github/workflows/inventory-rehearsal.yml",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261209-offline-inventory-rehearsal",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -3612,38 +3569,11 @@
       "model_family": "openai",
       "phase": "independent-release-candidates",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "tests_engine/test_phase22_paired.py",
-        "tests_engine/test_research_phase22_paired.py",
-        "icarus_engine/phase22_paired.py",
-        "icarus_engine/workspace_preview.py",
-        "tests_engine/test_workspace_preview.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "tests_engine/test_phase22_paired.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_research_phase22_paired.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/phase22_paired.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/workspace_preview.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workspace_preview.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261209-phase22-workspace-release",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -4253,12 +4183,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 71,
+    "active": 72,
     "collisions": 0,
-    "stale": 61,
+    "stale": 66,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:18:20.131634Z",
+  "generated_at_utc": "2026-12-09T21:26:26.787317Z",
   "owner_status": {
     "claude": {
       "active": false,
