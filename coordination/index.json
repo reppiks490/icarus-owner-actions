@@ -648,6 +648,77 @@
       "status": "active"
     },
     {
+      "actor": "ChatGPT",
+      "branch": "chatgpt/horizon-observatory-20261209",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/experience-ui.js",
+        "icarus_engine/experience-ui.css",
+        "tests_engine/test_horizon_experience.py",
+        "docs/ui/horizon-observatory-20261209"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/experience-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/experience-ui.css",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_horizon_experience.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/ui/horizon-observatory-20261209",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "session:codex-20261209-primary-dashboard-workflow",
+        "pr:reppiks490/Icarus#602",
+        "pr:reppiks490/Icarus#607"
+      ],
+      "goal": "Integrate the approved portfolio-first Horizon UI direction through the existing experience extension hooks and document design, contracts, validation and agent handoffs.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T18:16:50Z",
+      "latest_summary": "Owner requested a more beautiful Icarus UI, GitHub documentation for other agents, and explicit integration into the dashboard. Work through existing unreserved experience-ui.js/update/chart/init hooks and experience-ui.css; retain primary dashboard/template ownership and do not republish another session's withheld source. Add shared chart inspection, pinned review comparison context, scoped Horizon visuals and offline validation. New documentation and fixture preview are explicitly synthetic; no live trade, provider, restart or deployment changes.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "horizon-dashboard-integration",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/experience-ui.js",
+        "icarus_engine/experience-ui.css",
+        "tests_engine/test_horizon_experience.py",
+        "docs/ui/horizon-observatory-20261209"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/experience-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/experience-ui.css",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_horizon_experience.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/ui/horizon-observatory-20261209",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "chatgpt-20261209-horizon-dashboard-design",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "Codebuff",
       "branch": "codebuff/peer-heartbeat-20261203",
       "cooperates_with": [],
@@ -2674,48 +2745,11 @@
       "model_family": "openai",
       "phase": "native-workbench-visual-gate",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        ".github/workflows/ui-visual-contract.yml",
-        "icarus_engine/server.py",
-        "icarus_engine/subsystem-connections-ui.js",
-        "icarus_engine/icarus-ii.html",
-        "icarus_engine/icarus_ii.py",
-        "tests_engine/test_icarus_ii_http.py",
-        "docs/icarus/ICARUS_II_BUILD_PROGRAM.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": ".github/workflows/ui-visual-contract.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/subsystem-connections-ui.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus-ii.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus_ii.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_icarus_ii_http.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261208-icarus-ii-composition",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2787,23 +2821,11 @@
       "model_family": "openai",
       "phase": "hosted-checks",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/phase22_paired.py",
-        "tests_engine/test_phase22_paired.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/phase22_paired.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_phase22_paired.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261209-b06-frozen-paired-cohort",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2853,204 +2875,20 @@
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [
-        ".github/workflows/live-engine-federation-gate.yml",
-        ".github/workflows/federation-gate-clock.yml",
-        "tools/federation_gate_clock.py",
-        "tests_engine/test_federation_gate_clock.py",
-        ".github/workflows/interrepo-peer-intelligence.yml",
-        ".github/workflows/cl-federation-watch.yml",
-        "cl_lab/watch.py",
-        "cl_lab/workflow_delivery.py",
-        "icarus_engine/federation_watch_policy.py",
-        "tools/ensure_watchdog_delivery.py",
-        "tests/test_watchdog_delivery_fallback.py",
-        "tests/test_federation_workflow_delivery.py",
-        "tests/test_federation_heartbeat_delivery.py",
-        "tests_cl/test_watch.py",
-        "tests_cl/test_watch_policy.py",
-        "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md",
-        "automation_intelligence/mcp_interface/events/20261209-federation-automatic-delivery-repair.json",
-        "automation_intelligence/mcp_interface/events/20261209-qualify-upstream-watchdog-delivery.json"
-      ],
-      "declared_targets": [
-        {
-          "path": ".github/workflows/live-engine-federation-gate.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/federation-gate-clock.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tools/federation_gate_clock.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_federation_gate_clock.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/interrepo-peer-intelligence.yml",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": ".github/workflows/cl-federation-watch.yml",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "cl_lab/watch.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "cl_lab/workflow_delivery.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "icarus_engine/federation_watch_policy.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tools/ensure_watchdog_delivery.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_watchdog_delivery_fallback.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_federation_workflow_delivery.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_federation_heartbeat_delivery.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests_cl/test_watch.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests_cl/test_watch_policy.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/20261209-federation-automatic-delivery-repair.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/20261209-qualify-upstream-watchdog-delivery.json",
-          "repo": "reppiks490/Icarus-engine"
-        }
-      ],
+      "declared_paths": [],
+      "declared_targets": [],
       "dependencies": [],
       "goal": "Restore operational federation delivery and obtain a hosted GREEN verdict while preserving native cron evidence and delivery floors.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T13:06:49.153166Z",
-      "latest_summary": "The hosted assessment proved the new schema and revealed a delivery classification gap. The watchdog dispatcher correctly deferred to successful upstream-triggered reconciliation. Count that exact committed automatic route as a distinct operational category while keeping native cron and direct manual execution separate.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-09T17:14:46.179230Z",
+      "latest_summary": "Verified the first canonical clock completed, the bot-authenticated successor took over, and that successor queued the next clock. The latest bot-hosted assessment records 2 of 2 canonical successes and 92 of 144 watchdog successes. The last watchdog interval exceeding 30 minutes can clear the rolling window at 13:47:35 UTC on December 10 if delivery remains steady. Native GitHub cron is independently RED. Keep watching for a hosted operational GREEN with no reasons.",
+      "latest_type": "WAITING",
       "model_family": "openai",
       "phase": "restore-federation-delivery",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [
-        ".github/workflows/live-engine-federation-gate.yml",
-        ".github/workflows/federation-gate-clock.yml",
-        "tools/federation_gate_clock.py",
-        "tests_engine/test_federation_gate_clock.py",
-        ".github/workflows/interrepo-peer-intelligence.yml",
-        ".github/workflows/cl-federation-watch.yml",
-        "cl_lab/watch.py",
-        "cl_lab/workflow_delivery.py",
-        "icarus_engine/federation_watch_policy.py",
-        "tools/ensure_watchdog_delivery.py",
-        "tests/test_watchdog_delivery_fallback.py",
-        "tests/test_federation_workflow_delivery.py",
-        "tests/test_federation_heartbeat_delivery.py",
-        "tests_cl/test_watch.py",
-        "tests_cl/test_watch_policy.py",
-        "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md",
-        "automation_intelligence/mcp_interface/events/20261209-federation-automatic-delivery-repair.json",
-        "automation_intelligence/mcp_interface/events/20261209-qualify-upstream-watchdog-delivery.json"
-      ],
-      "reserved_targets": [
-        {
-          "path": ".github/workflows/live-engine-federation-gate.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/federation-gate-clock.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tools/federation_gate_clock.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_federation_gate_clock.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/interrepo-peer-intelligence.yml",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": ".github/workflows/cl-federation-watch.yml",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "cl_lab/watch.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "cl_lab/workflow_delivery.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "icarus_engine/federation_watch_policy.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tools/ensure_watchdog_delivery.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_watchdog_delivery_fallback.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_federation_workflow_delivery.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_federation_heartbeat_delivery.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests_cl/test_watch.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests_cl/test_watch_policy.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/20261209-federation-automatic-delivery-repair.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/20261209-qualify-upstream-watchdog-delivery.json",
-          "repo": "reppiks490/Icarus-engine"
-        }
-      ],
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261209-federation-delivery-recovery",
       "stale": false,
       "status": "active"
@@ -3142,43 +2980,11 @@
       "model_family": "openai",
       "phase": "verify-mobile-operator-ui",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_mobile_gateway/report_summary.py",
-        "icarus_mobile_gateway/server.py",
-        "icarus_mobile_gateway/cli.py",
-        "tests_engine/test_mobile_report_summary.py",
-        "icarus_mobile_gateway/browser_observer.py",
-        "tests_engine/test_mobile_report_observer_ui.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_mobile_gateway/report_summary.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_mobile_gateway/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_mobile_gateway/cli.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mobile_report_summary.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_mobile_gateway/browser_observer.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mobile_report_observer_ui.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261209-mobile-report-projection",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -3219,33 +3025,11 @@
       "model_family": "openai",
       "phase": "publication-approval",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/dashboard.html",
-        "icarus_engine/reference-choreography.css",
-        "tests_engine/test_dashboard_js.py",
-        "tests_engine/test_workspace_dashboard_browser.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/dashboard.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/reference-choreography.css",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_dashboard_js.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workspace_dashboard_browser.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261209-primary-dashboard-workflow",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -3810,12 +3594,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 63,
+    "active": 64,
     "collisions": 0,
-    "stale": 58,
+    "stale": 62,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T13:30:03.406229Z",
+  "generated_at_utc": "2026-12-09T18:17:07.207748Z",
   "owner_status": {
     "claude": {
       "active": false,
