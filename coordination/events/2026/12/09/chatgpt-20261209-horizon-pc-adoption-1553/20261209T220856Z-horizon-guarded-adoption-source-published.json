@@ -1,0 +1,32 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T220856Z-horizon-guarded-adoption-source-published",
+  "session_id": "chatgpt-20261209-horizon-pc-adoption-1553",
+  "at_utc": "2026-12-09T22:08:56Z",
+  "type": "WAITING",
+  "phase": "source-published-hosted-ci-and-private-pc-gate",
+  "summary": "Horizon guarded local PC adopter implemented on Icarus PR #620. Source script, 18-test synthetic localhost regression suite (17 local passes and 1 source fixture skip), operator runbook and Superpowers plan published. Two documented rollback defects were discovered by failing tests and corrected: receipt finalization failures now restore originals, and failed restore readback recovers the installed revision or reports an unrecovered state. New exact-head hosted CI pending. Private owner PC still not accessed; no dashboard deploy, process restart or broker action. Continue qualification; do not mark live adoption complete.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#620@d0396f1db9912f7ef13f3061f39d739cb1f400dd",
+    "external:owner-PC-qualified-local-runtime",
+    "policy:full-restart-held",
+    "policy:live-broker-arming-disabled"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/620",
+    "https://github.com/reppiks490/Icarus/blob/chatgpt/horizon-pc-adoption-20261209/scripts/adopt_horizon_ui.py",
+    "https://github.com/reppiks490/Icarus/blob/chatgpt/horizon-pc-adoption-20261209/tests_engine/test_workspace_horizon_adoption.py",
+    "https://github.com/reppiks490/Icarus/blob/chatgpt/horizon-pc-adoption-20261209/docs/ui/horizon-observatory-20261209/PC_ADOPTION_TOOL.md",
+    "local:python3-unittest-18-ran-17-passed-1-skipped-python3.13.5",
+    "local:git-hash-object:adopter=e09e418b03142eca643aebe14ffe1576cc7a34e1;tests=01068da2f87f5de3c3f09ee5afbcec1bd36ffc31"
+  ],
+  "next_action": "Wait for GitHub exact-head CI (actively check), repair source issues if proven, then merge guarded PR and publish readback. A separate PC-capable agent must qualify serving path and perform real installation and visual checks; no direct PC control channel has been established.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
