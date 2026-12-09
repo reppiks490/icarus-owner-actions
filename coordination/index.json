@@ -723,8 +723,20 @@
       "branch": "chatgpt/archive-replay-integrity-20261209",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        ".github/workflows/phase22-seed.yml",
+        "code/test_phase22_reproducibility.py"
+      ],
+      "declared_targets": [
+        {
+          "path": ".github/workflows/phase22-seed.yml",
+          "repo": "reppiks490/icarus-oracle-blackbox"
+        },
+        {
+          "path": "code/test_phase22_reproducibility.py",
+          "repo": "reppiks490/icarus-oracle-blackbox"
+        }
+      ],
       "dependencies": [
         "ci:reppiks490/Icarus#610",
         "ci:reppiks490/daedalus-research-os#16",
@@ -733,16 +745,87 @@
       ],
       "goal": "Continue repository work with independently verified fixes for incomplete/failed Verify evidence and corrupted archive replay; review newly active work without duplicating reserved paths.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T18:51:52Z",
-      "latest_summary": "Source delivery and local verification are complete for this bounded batch. As of 18:48:26Z, Engine #326, Owner #179 and Daedalus #15 have all applicable PR jobs passed; Icarus #610, Daedalus #16 and the Causal #12 aggregate gate remain pending. Oracle #6 has no hosted workflow/checks and is locally verified only. Native Verify assembler integration remains assigned to the active composition session with exact regression handoff. No source paths remain reserved; no full-portfolio or live-device completion claim.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-09T18:55:23Z",
+      "latest_summary": "Claim a separate current-main draft for the missing Oracle checked-in Phase XXII seed validation lane. Add a read-only, bounded Python 3.11/3.12/3.13 workflow and a frozen benchmark fresh-process reproducibility regression. Preserve existing date-fix draft #6 and all production/data files; validate composition separately. No cron, dependencies installed, provider access, V14 archive or predictive acceptance claims.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "delivered-drafts-awaiting-hosted-and-integration-gates",
+      "phase": "oracle-offline-seed-ci",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        ".github/workflows/phase22-seed.yml",
+        "code/test_phase22_reproducibility.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": ".github/workflows/phase22-seed.yml",
+          "repo": "reppiks490/icarus-oracle-blackbox"
+        },
+        {
+          "path": "code/test_phase22_reproducibility.py",
+          "repo": "reppiks490/icarus-oracle-blackbox"
+        }
+      ],
       "session_id": "chatgpt-20261209-repository-evidence-integrity",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "ChatGPT",
+      "branch": "chatgpt/state-coordination-authority-20261209",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "ICARUS_STATE.md",
+        "tests/test_state_coordination_contract.py",
+        "docs/superpowers/plans/2026-12-09-state-coordination-authority.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "ICARUS_STATE.md",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_state_coordination_contract.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-state-coordination-authority.md",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
+      "dependencies": [
+        "policy:live-broker-arming-disabled"
+      ],
+      "goal": "Superpowers six-workstream ICARUS mission: repair stale authoritative state-document coordination instructions with a regression test, without modifying running Engine or active work.",
+      "home_repo": "reppiks490/Icarus-engine",
+      "last_event_at_utc": "2026-12-09T18:54:00Z",
+      "latest_summary": "Repair verified stale ICARUS_STATE.md ownership and coordination instructions (currently directs bots to historical Claude/ChatGPT boards) by routing current work to the canonical owner-actions bus. Preserve 2026-10-16 research facts as historically dated evidence, live broker disarmed, provider secrecy and fail-closed rules. Add a focused regression test and documented plan; work on isolated branch, no merge/restart/trading changes.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "repair-state-coordination-authority",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "ICARUS_STATE.md",
+        "tests/test_state_coordination_contract.py",
+        "docs/superpowers/plans/2026-12-09-state-coordination-authority.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "ICARUS_STATE.md",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_state_coordination_contract.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-state-coordination-authority.md",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
+      "session_id": "chatgpt-20261209-superpowers-sixfold-repair-1853",
       "stale": false,
       "status": "active"
     },
@@ -3968,12 +4051,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 69,
+    "active": 70,
     "collisions": 0,
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T18:54:03.777429Z",
+  "generated_at_utc": "2026-12-09T18:55:36.114566Z",
   "owner_status": {
     "claude": {
       "active": false,
