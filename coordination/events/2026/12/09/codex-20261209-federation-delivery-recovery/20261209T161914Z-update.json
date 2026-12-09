@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T161914Z-update",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T16:19:14.905995Z",
+  "type": "UPDATE",
+  "phase": "restore-federation-delivery",
+  "summary": "The same-repository canonical clock dispatched the first bot-authenticated fallback at 16:07:56 UTC. Both the bilateral gate and protected acceptance succeeded. The new Engine assessment counted that run and now records two qualified canonical successes and 82 qualifying watchdog successes. Native cron remains independently RED.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/actions/runs/48345093602",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48347226091",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48346204847"
+  ],
+  "coordination_mode": "independent"
+}
