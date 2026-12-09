@@ -719,6 +719,126 @@
       "status": "active"
     },
     {
+      "actor": "ChatGPT",
+      "branch": "chatgpt/archive-replay-integrity-20261209",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/verify_evidence.py",
+        "tests_engine/test_verify_evidence.py",
+        "coordination_fabric/inventory_archive.py",
+        "tests/test_inventory_archive.py",
+        "icarus_engine/federation_event_contract.py",
+        "cl_lab/watch.py",
+        "tests/test_mcp_federation_event_corpus.py",
+        "tests_cl/test_watch.py",
+        "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/verify_evidence.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_verify_evidence.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "coordination_fabric/inventory_archive.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_inventory_archive.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "icarus_engine/federation_event_contract.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "cl_lab/watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_mcp_federation_event_corpus.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests_cl/test_watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus-engine#307",
+        "session:codex-20261208-icarus-ii-composition"
+      ],
+      "goal": "Continue repository work with independently verified fixes for incomplete/failed Verify evidence and corrupted archive replay; review newly active work without duplicating reserved paths.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T18:27:59Z",
+      "latest_summary": "Add one unique Engine MCP source-provenance witness required by that repository's material-change gate. Remaining scope unchanged; Verify routing/assembly remains released to the composition session.",
+      "latest_type": "UPDATE",
+      "model_family": "openai",
+      "phase": "cross-repository-evidence-integrity",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/verify_evidence.py",
+        "tests_engine/test_verify_evidence.py",
+        "coordination_fabric/inventory_archive.py",
+        "tests/test_inventory_archive.py",
+        "icarus_engine/federation_event_contract.py",
+        "cl_lab/watch.py",
+        "tests/test_mcp_federation_event_corpus.py",
+        "tests_cl/test_watch.py",
+        "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/verify_evidence.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_verify_evidence.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "coordination_fabric/inventory_archive.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_inventory_archive.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "icarus_engine/federation_event_contract.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "cl_lab/watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_mcp_federation_event_corpus.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests_cl/test_watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
+      "session_id": "chatgpt-20261209-repository-evidence-integrity",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "Codebuff",
       "branch": "codebuff/peer-heartbeat-20261203",
       "cooperates_with": [],
@@ -3940,12 +4060,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 68,
+    "active": 69,
     "collisions": 0,
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T18:25:14.782359Z",
+  "generated_at_utc": "2026-12-09T18:28:15.181859Z",
   "owner_status": {
     "claude": {
       "active": false,
