@@ -4123,20 +4123,17 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#607",
-        "pr:reppiks490/Icarus#601",
-        "pr:reppiks490/Icarus#605",
-        "pr:reppiks490/Icarus#606",
-        "pr:reppiks490/icarus-owner-actions#177",
-        "pr:reppiks490/icarus-owner-actions#178"
+        "session:chatgpt-20261209-superpowers-investigation-2108",
+        "session:chatgpt-20261209-provider-recovery-hybrids-f7956e",
+        "pr:reppiks490/Icarus#607"
       ],
       "goal": "Publish 20 build blueprints and 50 integration contracts, then deliver the dependency catalog to the shared Icarus dashboard.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T23:40:22.583Z",
-      "latest_summary": "Independent Icarus release slices and the Owner Actions contract are merged. The rehearsal's restored workflow pattern passed 158 local tests, then hosted Windows, Linux and all three contract jobs. Review the rehearsal feature files against the newly landed report schema.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-09T23:42:08.807Z",
+      "latest_summary": "Native Icarus II #607 is green on the published head and the staged composition passed the local routing audit and focused suite. This session needs explicit shared-path coordination or a release before refreshing or merging server.py and verify.py changes.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "integrate-green-rehearsal",
+      "phase": "native-workbench-reservation-check",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5467,7 +5464,7 @@
     "stale": 66,
     "terminal": 52
   },
-  "generated_at_utc": "2026-12-09T23:41:56.867809Z",
+  "generated_at_utc": "2026-12-09T23:42:22.581334Z",
   "owner_status": {
     "claude": {
       "active": false,
