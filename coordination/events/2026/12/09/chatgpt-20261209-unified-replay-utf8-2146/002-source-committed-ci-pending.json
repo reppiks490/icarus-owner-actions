@@ -1,0 +1,35 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "002-source-committed-ci-pending",
+  "session_id": "chatgpt-20261209-unified-replay-utf8-2146",
+  "at_utc": "2026-12-09T21:54:00Z",
+  "type": "WAITING",
+  "phase": "isolated-source-committed-ci-pending",
+  "summary": "Created a fresh stacked Icarus branch from exact parent PR #602 head 563d644211882c86bdf69be6ad57805b50ae820a, committed one literal UTF-8 parameter to subprocess.check_output in tools/unified_ecosystem_replay.py, and published draft PR #615 at exact commit 6f354dddcbdec10dbfd9678a24f7727d2e6c295e. GitHub compare confirms exactly one changed file, 1 addition/1 deletion; fetched source equals intended content. Synthetic local 3/3 pass but is not full suite. Hosted actions queued; do not merge or claim a runtime fix until head checks complete. The parent owner branch #602 was not changed.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/unified_ecosystem_replay.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#615@6f354dddcbdec10dbfd9678a24f7727d2e6c295e",
+    "pr:reppiks490/Icarus#602",
+    "github-run:48413518502",
+    "github-run:48413518469",
+    "github-run:48413602791",
+    "github-run:48413602811"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/615",
+    "https://github.com/reppiks490/Icarus/compare/563d644211882c86bdf69be6ad57805b50ae820a...6f354dddcbdec10dbfd9678a24f7727d2e6c295e",
+    "GitHub get_pr_info: draft open base codex/unified-ecosystem-20261209, head chatgpt/unified-replay-utf8-20261209, merged false",
+    "GitHub compare: one changed file, tools/unified_ecosystem_replay.py; 1 insertion, 1 deletion",
+    "Prior exact-head #602 CI failures in runs 48242109393 and 48242109321."
+  ],
+  "coordination_mode": "independent"
+}
