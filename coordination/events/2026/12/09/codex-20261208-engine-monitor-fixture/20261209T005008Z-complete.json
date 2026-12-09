@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T005008Z-complete",
+  "session_id": "codex-20261208-engine-monitor-fixture",
+  "at_utc": "2026-12-09T00:50:08.283Z",
+  "type": "COMPLETE",
+  "phase": "monitor-and-runbook-delivered",
+  "summary": "Merged #314 and #316 with successful checks. Verified issues #302 and #305 closed. Operational health #300 continues to record scheduled-delivery shortfalls.",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "evidence": [
+    "202aab8ed0f9598ea0df3e4bd84a5ccdf2a5a5fc",
+    "e24d07d71bd9efe92e4196281d2e12897f1837fe",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48111587902"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#314",
+    "pr:reppiks490/Icarus-engine#316"
+  ],
+  "coordination_mode": "independent"
+}
