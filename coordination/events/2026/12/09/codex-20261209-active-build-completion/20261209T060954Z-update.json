@@ -1,0 +1,37 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T060954Z-update",
+  "session_id": "codex-20261209-active-build-completion",
+  "at_utc": "2026-12-09T06:09:54.163030Z",
+  "type": "UPDATE",
+  "phase": "merge-and-verify",
+  "summary": "Verified two additional Icarus II draft builds with the supplied Arsenal map, including the Chromium acceptance missing from the composition workbench and an offline audit of the current invocation routes. Also reproduced the archived B15 heartbeat replay and imported the hosted dashboard twice into one idempotent local archive.",
+  "repos": [
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus",
+    "reppiks490/icarus-oracle-blackbox",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/coordination-maintenance.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_coordination_maintenance_hardening.py"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "pr:reppiks490/Icarus#599 head:1525e07af2dcc22262c0477ca3472f40285b50ec 6 tests and Chromium interaction, keyboard focus, and 320/390/768/1440px passed with zero external requests; HTML SHA256:91ed720c86b4a9231a3a6f47063b2870dd458f01001995894061b0dc89c5ca34",
+    "pr:reppiks490/Icarus#600 head:c8fd6c3e011bc1fac84fc81d92555259164b4d2a 3 tests and real attachment audit passed; verified GitHub, local Playwright and Superpowers",
+    "pr:reppiks490/Icarus-engine#321 head:4e5bfd9d4b4ea13e6b76fe883be4b61ed79001fd 6 tests and two equal replays from relocated transcript, result SHA256:db4c90a99534798235bd2c70c34c3c2711a724b663b177a4e65c1a757041127b",
+    "pr:reppiks490/icarus-owner-actions#174 actual Divine artifact:16252594756 verified and imported twice as one blob and one receipt",
+    "pr:reppiks490/Icarus#597 head:7544fa0ea3e9f4513bb66f071963cc0a48e901e5 8 tests and actual producer and consumer replay passed",
+    "run:48236950947 success",
+    "run:48236944439 success",
+    "run:48237679844 success"
+  ],
+  "coordination_mode": "independent"
+}
