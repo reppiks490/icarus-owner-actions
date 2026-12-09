@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T060200Z-plan",
+  "session_id": "codex-20261208-icarus-ii-composition",
+  "at_utc": "2026-12-09T06:02:00.309Z",
+  "type": "PLAN",
+  "phase": "arsenal-invocation-audit",
+  "summary": "Add a local parser and route-observation report for the supplied Arsenal inventory format. It reports capabilities without running a command or embedding the source attachment.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/arsenal_inventory.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_arsenal_inventory.py"
+    }
+  ],
+  "evidence": [
+    "Actual input inventory parsed in managed shell. A reusable implementation will preserve historical declarations and current route observations separately."
+  ],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "coordination_mode": "independent"
+}
