@@ -1,0 +1,42 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T182317Z-plan",
+  "session_id": "codex-20261209-icarus-ii-evidence-projection",
+  "at_utc": "2026-12-09T18:23:17.903Z",
+  "type": "PLAN",
+  "phase": "verify-browser-filter",
+  "summary": "Use the existing workspace test routing prefix. Wire the new contract filter test into the required Chromium command and show an age cue on archived check observations. Root confirmed its workflow edit is complete.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii-catalog.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus_ii.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_icarus_ii_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/ui-visual-contract.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#607"
+  ],
+  "evidence": [
+    "792bc0281b8aa6dbc94b0d7b2039edf70b7de393",
+    "Only workspace-prefixed test, native workbench and existing Chromium job are touched."
+  ],
+  "coordination_mode": "independent"
+}
