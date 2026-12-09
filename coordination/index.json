@@ -2532,53 +2532,11 @@
       "model_family": "openai",
       "phase": "bridge-verified-for-readiness",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_bridge/cli.py",
-        "icarus_bridge/config.py",
-        "icarus_bridge/models.py",
-        "icarus_bridge/webhook.py",
-        "tests_engine/test_bridge_composed_read_path.py",
-        "tests_engine/test_bridge_public_read_surface.py",
-        "tests_engine/test_bridge_webhook_allowlist.py",
-        "tests_engine/test_bridge_webhook_secret.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_bridge/cli.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_bridge/config.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_bridge/models.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_bridge/webhook.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_bridge_composed_read_path.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_bridge_public_read_surface.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_bridge_webhook_allowlist.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_bridge_webhook_secret.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261208-bridge-security-convergence",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2706,38 +2664,11 @@
       "model_family": "openai",
       "phase": "bind-operator-report-to-catalog",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
-        "icarus_engine/icarus_ii.py",
-        "icarus_engine/icarus-ii.html",
-        "icarus_engine/icarus-ii-catalog.json",
-        "tests_engine/test_icarus_ii.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus_ii.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus-ii.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus-ii-catalog.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_icarus_ii.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261208-icarus-ii-composition",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2771,23 +2702,11 @@
       "model_family": "openai",
       "phase": "hosted-verification",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "tools/research/verify_blackbox_release.py",
-        "tests_engine/test_offline_blackbox_release.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "tools/research/verify_blackbox_release.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_offline_blackbox_release.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261209-b05-offline-release-replay",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2821,23 +2740,11 @@
       "model_family": "openai",
       "phase": "implement-paired-diagnostic",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/phase22_paired.py",
-        "tests_engine/test_phase22_paired.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/phase22_paired.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_phase22_paired.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261209-b06-frozen-paired-cohort",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2917,28 +2824,11 @@
       "model_family": "openai",
       "phase": "heartbeat-replay",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "tools/replay_heartbeat_delivery.py",
-        "tests/test_heartbeat_delivery_replay.py",
-        "automation_intelligence/mcp_interface/events/20261209-b15-heartbeat-replay.json"
-      ],
-      "reserved_targets": [
-        {
-          "path": "tools/replay_heartbeat_delivery.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_heartbeat_delivery_replay.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/20261209-b15-heartbeat-replay.json",
-          "repo": "reppiks490/Icarus-engine"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261209-b15-heartbeat-replay",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -2971,23 +2861,11 @@
       "model_family": "openai",
       "phase": "offline-archive-report",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "coordination_fabric/archive_report.py",
-        "tests/test_archive_report.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "coordination_fabric/archive_report.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "tests/test_archive_report.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261209-local-inventory-archive",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -3040,43 +2918,11 @@
       "model_family": "openai",
       "phase": "mobile-report-projection",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_mobile_gateway/report_summary.py",
-        "icarus_mobile_gateway/server.py",
-        "icarus_mobile_gateway/cli.py",
-        "tests_engine/test_mobile_report_summary.py",
-        "icarus_mobile_gateway/browser_observer.py",
-        "tests_engine/test_mobile_report_observer_ui.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_mobile_gateway/report_summary.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_mobile_gateway/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_mobile_gateway/cli.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mobile_report_summary.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_mobile_gateway/browser_observer.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mobile_report_observer_ui.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261209-mobile-report-projection",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -3109,23 +2955,11 @@
       "model_family": "openai",
       "phase": "workspace-input-preview",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/workspace_preview.py",
-        "tests_engine/test_workspace_preview.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/workspace_preview.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workspace_preview.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261209-workspace-input-preview",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -3692,10 +3526,10 @@
   "counts": {
     "active": 63,
     "collisions": 0,
-    "stale": 55,
+    "stale": 63,
     "terminal": 49
   },
-  "generated_at_utc": "2026-12-09T07:07:47.421380Z",
+  "generated_at_utc": "2026-12-09T11:45:12.025457Z",
   "owner_status": {
     "claude": {
       "active": false,
