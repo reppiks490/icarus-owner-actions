@@ -2869,7 +2869,8 @@
         "tests/test_federation_heartbeat_delivery.py",
         "tests_cl/test_watch.py",
         "tests_cl/test_watch_policy.py",
-        "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md"
+        "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md",
+        "automation_intelligence/mcp_interface/events/20261209-federation-automatic-delivery-repair.json"
       ],
       "declared_targets": [
         {
@@ -2935,13 +2936,17 @@
         {
           "path": "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md",
           "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/20261209-federation-automatic-delivery-repair.json",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "dependencies": [],
       "goal": "Restore operational federation delivery and obtain a hosted GREEN verdict while preserving native cron evidence and delivery floors.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T12:41:56.422615Z",
-      "latest_summary": "Include the existing peer history integration test in the repair. Hosted logs showed its GitHub fixture returned count-only responses to the new workflow-history query. Supply paginated qualified histories so the original peer coverage assertions still run.",
+      "last_event_at_utc": "2026-12-09T12:54:39.509827Z",
+      "latest_summary": "Add the required same-changeset MCP provenance event for the critical federation workflow edits. Publish the actual review state and preserve the control-plane execution lock.",
       "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "restore-federation-delivery",
@@ -2963,7 +2968,8 @@
         "tests/test_federation_heartbeat_delivery.py",
         "tests_cl/test_watch.py",
         "tests_cl/test_watch_policy.py",
-        "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md"
+        "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md",
+        "automation_intelligence/mcp_interface/events/20261209-federation-automatic-delivery-repair.json"
       ],
       "reserved_targets": [
         {
@@ -3028,6 +3034,10 @@
         },
         {
           "path": "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/20261209-federation-automatic-delivery-repair.json",
           "repo": "reppiks490/Icarus-engine"
         }
       ],
@@ -3795,7 +3805,7 @@
     "stale": 58,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T12:52:24.848645Z",
+  "generated_at_utc": "2026-12-09T12:58:24.824335Z",
   "owner_status": {
     "claude": {
       "active": false,
