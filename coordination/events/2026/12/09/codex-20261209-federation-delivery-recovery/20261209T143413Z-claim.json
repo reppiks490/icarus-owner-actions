@@ -1,0 +1,33 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T143413Z-claim",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T14:34:13.203303Z",
+  "type": "CLAIM",
+  "phase": "restore-federation-delivery",
+  "summary": "Correct an observed omission in the GitHub Actions status-filtered run history. Apply the existing qualification rules to bounded full history and add a regression for nonterminal and unsuccessful entries.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/workflow_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_federation_workflow_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261209-audit-workflow-history-status.json"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48323342738",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48324213995"
+  ],
+  "coordination_mode": "independent"
+}
