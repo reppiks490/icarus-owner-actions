@@ -1,0 +1,52 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T211700Z-horizon-corrected-native-ci",
+  "session_id": "chatgpt-20261209-horizon-dashboard-design",
+  "at_utc": "2026-12-09T21:17:00Z",
+  "type": "WAITING",
+  "phase": "corrected-native-layout-verification",
+  "summary": "Published native composition and empty-state repair at b5534631b9df9d6a384d80976130b552bf72bfce. Portfolio/Engine now pair before equity/Horizon in DOM and visual order and stack on mobile. Added39lines to exact public browser-test baseline, covering geometry, viewport fit and empty-state labeling in the existing ten Main/CC desktop/mobile scenarios.31 focused contracts and syntax checks passed; all8updated GitHub blobs matched preparedfiles. Await fresh hosted checks and inspect actual corrected screenshots before normal source merge. Owner-PC adoption remains separately qualified and unobserved.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/experience-ui.js",
+    "icarus_engine/experience-ui.css",
+    "tests_engine/test_workspace_horizon_experience.py",
+    "tests_engine/test_workspace_dashboard_browser.py",
+    "docs/ui/horizon-observatory-20261209"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_horizon_experience.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_dashboard_browser.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ui/horizon-observatory-20261209"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#609@b5534631b9df9d6a384d80976130b552bf72bfce",
+    "external:qualified-owner-pc-dashboard-access"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/commit/b5534631b9df9d6a384d80976130b552bf72bfce",
+    "https://github.com/reppiks490/Icarus/blob/b5534631b9df9d6a384d80976130b552bf72bfce/docs/ui/horizon-observatory-20261209/validation.json"
+  ],
+  "next_action": "Inspect new exact-head native screenshots, resolve any concrete failures, and merge through normal guarded PR API after validation. Keep running-PC adoption explicitly separate.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
