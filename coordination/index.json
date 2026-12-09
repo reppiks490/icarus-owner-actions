@@ -656,6 +656,8 @@
         "icarus_engine/experience-ui.js",
         "icarus_engine/experience-ui.css",
         "tests_engine/test_horizon_experience.py",
+        "tests_engine/test_workspace_horizon_experience.py",
+        "tests_engine/test_dashboard_horizon_experience.py",
         "docs/ui/horizon-observatory-20261209"
       ],
       "declared_targets": [
@@ -672,28 +674,36 @@
           "repo": "reppiks490/Icarus"
         },
         {
+          "path": "tests_engine/test_workspace_horizon_experience.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_dashboard_horizon_experience.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
           "path": "docs/ui/horizon-observatory-20261209",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#609@17014362c513321e43618ab1d6aa869e0305c3a4",
-        "pr:reppiks490/Icarus#602",
-        "pr:reppiks490/Icarus#607"
+        "pr:reppiks490/Icarus#609@17014362c513321e43618ab1d6aa869e0305c3a4"
       ],
       "goal": "Integrate the approved portfolio-first Horizon UI direction through the existing experience extension hooks and document design, contracts, validation and agent handoffs.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T18:30:39Z",
-      "latest_summary": "Published draft Icarus #609 with an integrated Horizon observation inspector through existing experience hooks, scoped portfolio visual treatment, independently pinned observed references, strict chart identity checks, 26 passing focused tests, design specification, engineering plan and source-backed synthetic preview. All eight GitHub blobs matched local prepared files. This delivery uses exact public-main experience prefixes; the other dashboard session's withheld source is not included. Graphical/native dashboard verification remains open and is recorded explicitly; runtime deployment is not claimed.",
-      "latest_type": "HANDOFF",
+      "last_event_at_utc": "2026-12-09T20:46:51Z",
+      "latest_summary": "Owner explicitly requests integration into dashboard after draft #609 delivery. Resume this session to correct the new Horizon test file's Verify routing, independently audit native integration, obtain green exact-head CI, and land the bounded dashboard change through the normal PR merge path. Three hosted source/visual/browser workflows already passed; tests/verify failures identify catch-all routing budget exceeded by one new test. Existing runtime restart hold remains respected; no deployment or broker operation is included.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "published-dashboard-integration-review",
+      "phase": "dashboard-main-integration",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
         "icarus_engine/experience-ui.js",
         "icarus_engine/experience-ui.css",
         "tests_engine/test_horizon_experience.py",
+        "tests_engine/test_workspace_horizon_experience.py",
+        "tests_engine/test_dashboard_horizon_experience.py",
         "docs/ui/horizon-observatory-20261209"
       ],
       "reserved_targets": [
@@ -707,6 +717,14 @@
         },
         {
           "path": "tests_engine/test_horizon_experience.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_horizon_experience.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_dashboard_horizon_experience.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -4029,7 +4047,7 @@
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T19:28:05.824345Z",
+  "generated_at_utc": "2026-12-09T20:47:10.660608Z",
   "owner_status": {
     "claude": {
       "active": false,
