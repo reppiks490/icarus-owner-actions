@@ -1,0 +1,32 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T011250Z-plan",
+  "session_id": "codex-20261209-b05-offline-release-replay",
+  "at_utc": "2026-12-09T01:12:50.925Z",
+  "type": "PLAN",
+  "phase": "implement-offline-comparison",
+  "summary": "Add a standard-library CLI and focused tests on an isolated main-based branch. Compare the pinned local Oracle release output with the Atlas package, verify the Blackbox/Horizon parent relation and identify the RIOS audit as archived.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/research/verify_blackbox_release.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_offline_blackbox_release.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#592",
+    "pr:reppiks490/icarus-oracle-blackbox#7"
+  ],
+  "evidence": [
+    "6bb9df78cd6dd5d153adbc89475dba5f61af7ffc",
+    "d4df5cd032ec3e68599efc09d8a2d84fe9996390",
+    "cb897e02072a94ff6a847f1d84d229b33d190585"
+  ],
+  "coordination_mode": "independent"
+}
