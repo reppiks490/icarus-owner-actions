@@ -1,0 +1,89 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T211226Z-integration-test-scope",
+  "session_id": "chatgpt-20261209-superpowers-investigation-2108",
+  "at_utc": "2026-12-09T21:12:26Z",
+  "type": "UPDATE",
+  "phase": "implementation",
+  "summary": "Superpowers is now connected and its development/review/verification workflow is active. Exact-main isolated worktree and three disjoint implementation partitions are underway. Add a separately owned native HTTP/browser integration test file to avoid concurrent test-file edits.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/investigation-state.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/investigation-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/investigation-ui.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-horizon-views.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-horizon-views.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox_horizon_trace.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-horizon-trace.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_investigation.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_horizon_graphics.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_horizon_trace.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ui/investigation-bridge-20261209"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_investigation_http.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#609",
+    "pr:reppiks490/Icarus#602"
+  ],
+  "next_action": "Root integrates native routes/lifecycle while workers implement pinned trace, shared observation context and four graphics.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
