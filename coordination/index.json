@@ -745,7 +745,11 @@
         "docs/UM106_CORE_INTEGRATION_20261124.md",
         "myriad-omega-source/fabric.py",
         "myriad-omega-source/provider_budget.py",
-        "myriad-omega-source/tests/test_provider_budget.py"
+        "myriad-omega-source/tests/test_provider_budget.py",
+        ".github/workflows/unit.yml",
+        "tests/ci-contract.test.mjs",
+        "tests/smoke.py",
+        "tests/served_smoke.py"
       ],
       "declared_targets": [
         {
@@ -835,18 +839,34 @@
         {
           "path": "myriad-omega-source/tests/test_provider_budget.py",
           "repo": "reppiks490/builds"
+        },
+        {
+          "path": ".github/workflows/unit.yml",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "tests/ci-contract.test.mjs",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "tests/smoke.py",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "tests/served_smoke.py",
+          "repo": "reppiks490/umbra-sovereign-worlds"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/builds#6"
+        "pr:reppiks490/umbra-sovereign-worlds#25"
       ],
       "goal": "Continue repository work with independently verified fixes for incomplete/failed Verify evidence and corrupted archive replay; review newly active work without duplicating reserved paths.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T19:07:18Z",
-      "latest_summary": "Claim the original three paths for a current-canonical-branch refresh of builds PR #6. Preserve its existing HEAD A target, original runtime/budget validation patch and newer coordination documentation. Use the freshly qualified tree, never the stale cached synthetic merge. Existing release lock remains blocked; no source-main merge, provider/model operation or Codex automation.",
+      "last_event_at_utc": "2026-12-09T19:14:57Z",
+      "latest_summary": "Repair the concrete browser installation failure in UMBRA PR #25 without removing its browser gate. Pin only the browser job to Ubuntu 24.04, use the Chromium installed by Playwright, and preserve every smoke assertion. Extend the existing integration claim for four CI/test files; record the observed failure and bounded repair in the already reserved knowledge documents.",
       "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "myriad-canonical-branch-qualification",
+      "phase": "umbra-hosted-browser-repair",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -871,7 +891,11 @@
         "docs/UM106_CORE_INTEGRATION_20261124.md",
         "myriad-omega-source/fabric.py",
         "myriad-omega-source/provider_budget.py",
-        "myriad-omega-source/tests/test_provider_budget.py"
+        "myriad-omega-source/tests/test_provider_budget.py",
+        ".github/workflows/unit.yml",
+        "tests/ci-contract.test.mjs",
+        "tests/smoke.py",
+        "tests/served_smoke.py"
       ],
       "reserved_targets": [
         {
@@ -961,6 +985,22 @@
         {
           "path": "myriad-omega-source/tests/test_provider_budget.py",
           "repo": "reppiks490/builds"
+        },
+        {
+          "path": ".github/workflows/unit.yml",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "tests/ci-contract.test.mjs",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "tests/smoke.py",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "tests/served_smoke.py",
+          "repo": "reppiks490/umbra-sovereign-worlds"
         }
       ],
       "session_id": "chatgpt-20261209-repository-evidence-integrity",
@@ -4253,7 +4293,7 @@
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T19:07:53.139150Z",
+  "generated_at_utc": "2026-12-09T19:15:20.974542Z",
   "owner_status": {
     "claude": {
       "active": false,
