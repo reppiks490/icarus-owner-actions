@@ -2,7 +2,7 @@
   "schema_version": "icarus-coordination-summary-v2",
   "session_id": "codex-20261209-b05-offline-release-replay",
   "completed_at_utc": "2026-12-09T05:59:39.555Z",
-  "result": "handoff",
+  "result": "blocked",
   "summary": "Standalone offline release replay is implemented and locally verified in draft #597. Await hosted checks and review. No deployment or main merge.",
   "evidence": [
     "https://github.com/reppiks490/Icarus/pull/597",
