@@ -1,0 +1,38 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T060832Z-plan",
+  "session_id": "codex-20261209-mobile-report-projection",
+  "at_utc": "2026-12-09T06:08:32.664Z",
+  "type": "PLAN",
+  "phase": "mobile-report-projection",
+  "summary": "Add a disabled-by-default report argument and project six-repository coverage, independently dated Engine verdict and public artifact id inside the existing authenticated snapshot/events cache. Avoid input free text and raw inventory fields.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/report_summary.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mobile_report_summary.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#176"
+  ],
+  "evidence": [
+    "Icarus main e5379a35826eaa6d312d0e1a64cb974c97f80f65",
+    "B10 historical offline report JSON SHA256 70d543e2939ded2c3881d9bbd0e6227737aef7f1eed6065d3916ced58f11ad15."
+  ],
+  "coordination_mode": "independent"
+}
