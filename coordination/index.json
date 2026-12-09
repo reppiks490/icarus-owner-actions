@@ -4716,11 +4716,11 @@
       ],
       "goal": "Exercise the actual read-only native Icarus II HTTP workbench against the pinned Divine archive with a reproducible offline receipt.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T23:46:25.818Z",
-      "latest_summary": "Ubuntu CI showed that sparse partial checkout omitted a promised Git object required by the strictly offline archive. Reproduced from a clean clone, separated online Git object hydration from offline testing, and disabled matrix fail-fast. Waiting for the revised hosted gates.",
+      "last_event_at_utc": "2026-12-09T23:50:55.601Z",
+      "latest_summary": "Hosted Linux passed the hydrated native fixture. The Windows child diagnostic identified absent America/New_York IANA data in the isolated Python process. Forward only local tzdata files and acquire the existing dependency separately in hosted Windows before the offline test. Await exact revised matrix.",
       "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "native-rehearsal-hydrated-ci",
+      "phase": "native-rehearsal-windows-timezone",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5458,7 +5458,7 @@
     "stale": 66,
     "terminal": 52
   },
-  "generated_at_utc": "2026-12-09T23:50:55.324434Z",
+  "generated_at_utc": "2026-12-09T23:52:03.824400Z",
   "owner_status": {
     "claude": {
       "active": false,
