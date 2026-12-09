@@ -1,0 +1,70 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T224200Z-native-pr623-handoff",
+  "session_id": "chatgpt-20261209-investigation-evidence-gate-2136",
+  "at_utc": "2026-12-09T22:42:00Z",
+  "type": "HANDOFF",
+  "phase": "native-pr-ci-pending",
+  "summary": "User 'Make it exist': published draft PR #623 exact head 35b83424c0eea2af0a6f073bc5b6db47ba342361 atop post-#609 merged main. Native Horizon Observation panel now installs a visible Verify frozen source read-only control, using existing owner-authenticated GET /api/blackbox-research via five-workspace shared client. Source backend validates immutable packaged Blackbox/Horizon synthetic research receipts; display pins exact original receipt identifiers and source ancestry and never infers an equity-to-decision link. Active server.py/dashboard.html/Blackbox graphics/trace reservations untouched. Tests: local 12 passing Node/one skip (full source client absent), local 1 passing Pytest/one skip (full native snapshot absent). CI exact-head queued, do not claim all-green. No private screenshot, live broker activity, provider spend, main merge or PC deployment.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/horizon-evidence-origin-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/workspace-client.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_horizon_evidence_origin_ui.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_horizon_evidence_origin.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/HORIZON_NATIVE_EVIDENCE_ORIGIN_20261209.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-horizon-native-source-origin-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-horizon-native-source-origin.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#614",
+    "issue:reppiks490/Icarus#617",
+    "session:chatgpt-20261209-superpowers-investigation-2108"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#623@35b83424c0eea2af0a6f073bc5b6db47ba342361",
+    "source:reppiks490/Icarus@55b73b8a3fa2f4b06f952706de96a736204a6570",
+    "local:node-12-passed-1-skipped",
+    "local:pytest-1-passed-1-skipped",
+    "github:collision-zero-20261209T224120Z",
+    "github:verify-run-48422923223-queued",
+    "github:tests-run-48422923257-queued",
+    "github:source-integrity-run-48422923221-queued",
+    "github:ui-visual-contract-run-48422923210-queued",
+    "github:dashboard-scroll-browser-run-48422923229-queued"
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "next_action": "Inspect hosted full checkout exact-head CI and browser acceptance; on failures fix within source-reserved paths after coordination. Keep draft pending review. No PC deployment authority; source merge does not deploy. Independent decision-to-equity receipt producer still absent; issue #617 owns this future research contract."
+}
