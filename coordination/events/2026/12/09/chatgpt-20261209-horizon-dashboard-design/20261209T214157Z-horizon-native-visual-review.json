@@ -1,0 +1,54 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T214157Z-horizon-native-visual-review",
+  "session_id": "chatgpt-20261209-horizon-dashboard-design",
+  "at_utc": "2026-12-09T21:41:57Z",
+  "type": "WAITING",
+  "phase": "native-visual-review-passed-browser-retry",
+  "summary": "Reviewed corrected exact-head native CI screenshots: Main and CC1 desktop pair Portfolio/Engine before full-width equity and Horizon; Main 390px stacks the summaries and contains Horizon controls/reference panels. Empty-series labels read Unavailable / No observed samples. All 35 other current head checks have passed, including both Windows engine jobs; UI browser attempt 2 remains in progress. Main advanced through independent PR611, limited to the provider-credential test's authorization wording. Verify combined merge tree before closing source integration. Owner-PC adoption remains unobserved and requires a PC-capable agent.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/experience-ui.js",
+    "icarus_engine/experience-ui.css",
+    "tests_engine/test_workspace_horizon_experience.py",
+    "tests_engine/test_workspace_dashboard_browser.py",
+    "docs/ui/horizon-observatory-20261209"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_horizon_experience.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_dashboard_browser.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ui/horizon-observatory-20261209"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#609@b5534631b9df9d6a384d80976130b552bf72bfce",
+    "github-run:48407199651",
+    "external:qualified-owner-pc-dashboard-access"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/actions/runs/48407199651/attempts/2",
+    "https://github.com/reppiks490/Icarus/actions/runs/48407199574",
+    "github-artifact:reppiks490/Icarus#16336668352@sha256:dc2a6bec83c27a9d8a5b86a17d474cde8e0115e73ac8380ae2dec50c908a8be3"
+  ],
+  "next_action": "Await successful browser retry, merge PR609 through the guarded normal path, verify the combined source tree, and leave the exact runtime adoption handoff with source reservations released.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
