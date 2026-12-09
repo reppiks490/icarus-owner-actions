@@ -4716,11 +4716,11 @@
       ],
       "goal": "Exercise the actual read-only native Icarus II HTTP workbench against the pinned Divine archive with a reproducible offline receipt.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T23:44:09.595Z",
-      "latest_summary": "Published isolated native inventory rehearsal after two matching real-artifact Linux receipts. Waiting for hosted Linux and Windows fixture jobs before merge; no physical run.",
+      "last_event_at_utc": "2026-12-09T23:46:25.818Z",
+      "latest_summary": "Ubuntu CI showed that sparse partial checkout omitted a promised Git object required by the strictly offline archive. Reproduced from a clean clone, separated online Git object hydration from offline testing, and disabled matrix fail-fast. Waiting for the revised hosted gates.",
       "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "native-rehearsal-hosted-ci",
+      "phase": "native-rehearsal-hydrated-ci",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5458,7 +5458,7 @@
     "stale": 66,
     "terminal": 52
   },
-  "generated_at_utc": "2026-12-09T23:46:24.316016Z",
+  "generated_at_utc": "2026-12-09T23:48:30.285856Z",
   "owner_status": {
     "claude": {
       "active": false,
