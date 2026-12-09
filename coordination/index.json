@@ -683,15 +683,17 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#609@b5534631b9df9d6a384d80976130b552bf72bfce",
+        "github-run:48407199651",
+        "github-run:48407199574",
         "external:qualified-owner-pc-dashboard-access"
       ],
       "goal": "Integrate the approved portfolio-first Horizon UI direction through the existing experience extension hooks and document design, contracts, validation and agent handoffs.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T21:17:00Z",
-      "latest_summary": "Published native composition and empty-state repair at b5534631b9df9d6a384d80976130b552bf72bfce. Portfolio/Engine now pair before equity/Horizon in DOM and visual order and stack on mobile. Added39lines to exact public browser-test baseline, covering geometry, viewport fit and empty-state labeling in the existing ten Main/CC desktop/mobile scenarios.31 focused contracts and syntax checks passed; all8updated GitHub blobs matched preparedfiles. Await fresh hosted checks and inspect actual corrected screenshots before normal source merge. Owner-PC adoption remains separately qualified and unobserved.",
+      "last_event_at_utc": "2026-12-09T21:37:53Z",
+      "latest_summary": "Corrected-head native workspace browser stage passed, including ten Main/CC desktop/mobile geometry and empty-state cases; retained artifacts contain corrected native screenshots. The UI browser job was cancelled around its20-minute limit during later world checks after apt dependency installation consumed approximately11minutes. No source assertion failure was reported. Root reran only browser job148672591243 at unchanged headb5534631; other33checks passed and two Windows checks still run. Actual screenshot review continues; main merge remains held until successful current browser validation.",
       "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "corrected-native-layout-verification",
+      "phase": "native-browser-environment-retry",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -724,6 +726,32 @@
         }
       ],
       "session_id": "chatgpt-20261209-horizon-dashboard-design",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "ChatGPT",
+      "branch": "chatgpt/investigation-evidence-gate-20261209",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/Icarus#609",
+        "session:chatgpt-20261209-superpowers-investigation-2108"
+      ],
+      "goal": "Build an offline, read-only, evidence-qualified observation-to-research link and frozen-comparison admission gate with tests, design/plan and durable agent handoff; do not collide with active Horizon UI/trace owners.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T21:36:32Z",
+      "latest_summary": "Build an offline, read-only, evidence-qualified observation-to-research link and frozen-comparison admission gate with tests, design/plan and durable agent handoff; do not collide with active Horizon UI/trace owners.",
+      "latest_type": "REGISTERED",
+      "model_family": "openai",
+      "phase": "registered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "chatgpt-20261209-investigation-evidence-gate-2136",
       "stale": false,
       "status": "active"
     },
@@ -4488,12 +4516,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 75,
+    "active": 76,
     "collisions": 0,
     "stale": 66,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:37:27.527279Z",
+  "generated_at_utc": "2026-12-09T21:38:42.041065Z",
   "owner_status": {
     "claude": {
       "active": false,
