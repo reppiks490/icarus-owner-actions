@@ -2930,23 +2930,47 @@
       "branch": "codex/b05-offline-research-release-replay",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "tools/research/verify_blackbox_release.py",
+        "tests_engine/test_offline_blackbox_release.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "tools/research/verify_blackbox_release.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_offline_blackbox_release.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
         "pr:reppiks490/Icarus#592",
         "pr:reppiks490/icarus-oracle-blackbox#7"
       ],
       "goal": "Build B05 offline verified release comparator for Oracle and the Atlas research artifacts.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T01:12:34.525Z",
-      "latest_summary": "Build B05 offline verified release comparator for Oracle and the Atlas research artifacts.",
-      "latest_type": "REGISTERED",
+      "last_event_at_utc": "2026-12-09T01:12:50.925Z",
+      "latest_summary": "Add a standard-library CLI and focused tests on an isolated main-based branch. Compare the pinned local Oracle release output with the Atlas package, verify the Blackbox/Horizon parent relation and identify the RIOS audit as archived.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "registered",
+      "phase": "implement-offline-comparison",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "tools/research/verify_blackbox_release.py",
+        "tests_engine/test_offline_blackbox_release.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "tools/research/verify_blackbox_release.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_offline_blackbox_release.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261209-b05-offline-release-replay",
       "stale": false,
       "status": "active"
@@ -3054,6 +3078,55 @@
         }
       ],
       "session_id": "codex-20261209-local-inventory-archive",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "codex/ii-reproducible-source-archive",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "tools/source_archive.py",
+        "tests_engine/test_source_archive.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "tools/source_archive.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_source_archive.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "issue:reppiks490/icarus-owner-actions#170"
+      ],
+      "goal": "Deliver I42 exact-commit deterministic local source archive and replayable receipt as a draft PR.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T01:13:05.730Z",
+      "latest_summary": "Implement a local immutable-commit source export with replay verification using Git-native tar archives. The historical Actions export packages selected branch handoffs, and remains independently useful.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "source-archive",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "tools/source_archive.py",
+        "tests_engine/test_source_archive.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "tools/source_archive.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_source_archive.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261209-reproducible-source-archive",
       "stale": false,
       "status": "active"
     },
@@ -3619,12 +3692,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 61,
+    "active": 62,
     "collisions": 0,
     "stale": 52,
     "terminal": 46
   },
-  "generated_at_utc": "2026-12-09T01:12:43.793810Z",
+  "generated_at_utc": "2026-12-09T01:13:41.164206Z",
   "owner_status": {
     "claude": {
       "active": false,
