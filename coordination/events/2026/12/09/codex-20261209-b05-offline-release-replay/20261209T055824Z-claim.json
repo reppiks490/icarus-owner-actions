@@ -1,0 +1,31 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T055824Z-claim",
+  "session_id": "codex-20261209-b05-offline-release-replay",
+  "at_utc": "2026-12-09T05:58:24.104Z",
+  "type": "CLAIM",
+  "phase": "publish-draft",
+  "summary": "Publish the completed, locally verified two-file release replay tool against current main. Neither target path nor proposed branch exists on GitHub.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/research/verify_blackbox_release.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_offline_blackbox_release.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#592",
+    "pr:reppiks490/icarus-oracle-blackbox#7"
+  ],
+  "evidence": [
+    "405d1a024073b32c3f4531fc90c5461ac6dee002",
+    "Original PLAN 20261209T011250Z-plan; eight tests passed; real producer replay matched the Atlas package."
+  ],
+  "coordination_mode": "independent"
+}
