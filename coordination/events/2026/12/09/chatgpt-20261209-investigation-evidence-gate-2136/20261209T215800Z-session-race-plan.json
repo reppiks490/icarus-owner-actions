@@ -1,0 +1,37 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T215800Z-session-race-plan",
+  "session_id": "chatgpt-20261209-investigation-evidence-gate-2136",
+  "at_utc": "2026-12-09T21:58:00Z",
+  "type": "UPDATE",
+  "phase": "hardening",
+  "summary": "Harden previously claimed client evidence admission module with an isolated request generation controller. Prevent stale async backend replies or exceptions from resurrecting research links following workspace/epoch/config/session/cursor changes or explicit logout/reset. Test-first Node cases, then publish branch-only changes; no existing UI/server wiring or expansion to another active session's files.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/evidence-admission.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_evidence_admission_js.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/HORIZON_EVIDENCE_ADMISSION_20261209.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#614",
+    "pr:reppiks490/Icarus#609",
+    "session:chatgpt-20261209-superpowers-investigation-2108"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#614@047b59bf23287aa4a1a39b40f07999f3353e7dfd"
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "next_action": "Write failing race/clear test, implement minimal controller, verify Python + Node tests, document exact head."
+}
