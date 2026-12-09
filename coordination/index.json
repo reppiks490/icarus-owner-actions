@@ -4504,17 +4504,12 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        ".github/workflows/inventory-consumer-contract.yml",
-        ".github/workflows/icarus-task-inventory.yml"
+        ".github/workflows/inventory-consumer-contract.yml"
       ],
       "declared_targets": [
         {
           "path": ".github/workflows/inventory-consumer-contract.yml",
           "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/icarus-task-inventory.yml",
-          "repo": "reppiks490/divine-providence"
         }
       ],
       "dependencies": [
@@ -4524,25 +4519,20 @@
       ],
       "goal": "Add Divine producer and Icarus consumer premerge callers for the landed offline inventory chain contract.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T23:43:22.341Z",
-      "latest_summary": "Published the Core candidate adapter premerge workflow and Divine producer archive verification. Both use immutable Owner Actions and dashboard dependencies. The Core contract job passed. Awaiting remaining Core checks and Divine's own uploaded-artifact run.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-09T23:45:05.620Z",
+      "latest_summary": "Divine producer verification landed after the pipeline checked the same run's uploaded ZIP. Core's new focused gate passed. Core still awaits the standard pull-request test matrix.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "hosted-inventory-contract-checks",
+      "phase": "landed-divine-waiting-core",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        ".github/workflows/inventory-consumer-contract.yml",
-        ".github/workflows/icarus-task-inventory.yml"
+        ".github/workflows/inventory-consumer-contract.yml"
       ],
       "reserved_targets": [
         {
           "path": ".github/workflows/inventory-consumer-contract.yml",
           "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/icarus-task-inventory.yml",
-          "repo": "reppiks490/divine-providence"
         }
       ],
       "session_id": "codex-20261209-inventory-impact-callers",
@@ -5468,7 +5458,7 @@
     "stale": 66,
     "terminal": 52
   },
-  "generated_at_utc": "2026-12-09T23:44:21.327172Z",
+  "generated_at_utc": "2026-12-09T23:46:24.316016Z",
   "owner_status": {
     "claude": {
       "active": false,
