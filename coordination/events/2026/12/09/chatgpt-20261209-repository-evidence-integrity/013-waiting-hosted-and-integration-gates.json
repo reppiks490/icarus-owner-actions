@@ -1,0 +1,32 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T18:51:52Z",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine",
+    "reppiks490/daedalus-research-os",
+    "reppiks490/icarus-causal-router",
+    "reppiks490/icarus-oracle-blackbox"
+  ],
+  "coordination_mode": "independent",
+  "event_id": "013-waiting-hosted-and-integration-gates",
+  "type": "WAITING",
+  "phase": "delivered-drafts-awaiting-hosted-and-integration-gates",
+  "summary": "Source delivery and local verification are complete for this bounded batch. As of 18:48:26Z, Engine #326, Owner #179 and Daedalus #15 have all applicable PR jobs passed; Icarus #610, Daedalus #16 and the Causal #12 aggregate gate remain pending. Oracle #6 has no hosted workflow/checks and is locally verified only. Native Verify assembler integration remains assigned to the active composition session with exact regression handoff. No source paths remain reserved; no full-portfolio or live-device completion claim.",
+  "targets": [],
+  "dependencies": [
+    "ci:reppiks490/Icarus#610",
+    "ci:reppiks490/daedalus-research-os#16",
+    "ci:reppiks490/icarus-causal-router#12",
+    "handoff:codex-20261208-icarus-ii-composition"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/icarus-owner-actions/blob/cd3ca852e1fdb820a76732a8af70fe6e2c39fb02/coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/repository-work-report.md",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/verification-evidence.json",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/hosted-checks.json",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/portfolio-coverage.json",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/native-verify-assembly.md"
+  ]
+}
