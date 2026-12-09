@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T141903Z-release",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T14:19:03.519724Z",
+  "type": "RELEASE",
+  "phase": "restore-federation-delivery",
+  "summary": "Routing repair merged and verified on canonical main. Release the routing path reservation.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/608",
+    "https://github.com/reppiks490/Icarus/actions/runs/48320824387",
+    "https://github.com/reppiks490/Icarus/actions/runs/48322047242"
+  ],
+  "coordination_mode": "independent"
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T141903Z-waiting",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T14:19:03.727016Z",
+  "type": "WAITING",
+  "phase": "restore-federation-delivery",
+  "summary": "The new Engine peer writer published a fresh packet, queued a successor, and requested a successful hosted assessment. The last observed transition produced a 1,817-second watchdog completion gap. The 24-hour window can first clear that gap at 13:47:35 UTC on December 10 if ongoing delivery holds.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48318110118",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48320559831",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48321091590",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48315769215",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48320523573"
+  ],
+  "coordination_mode": "independent"
+}
