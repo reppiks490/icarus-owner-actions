@@ -786,7 +786,8 @@
         "tests_engine/test_workspace_investigation.py",
         "tests_engine/test_research_horizon_graphics.py",
         "tests_engine/test_research_horizon_trace.py",
-        "docs/ui/investigation-bridge-20261209"
+        "docs/ui/investigation-bridge-20261209",
+        "tests_engine/test_research_investigation_http.py"
       ],
       "declared_targets": [
         {
@@ -852,6 +853,10 @@
         {
           "path": "docs/ui/investigation-bridge-20261209",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_research_investigation_http.py",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
@@ -860,9 +865,9 @@
       ],
       "goal": "Integrate shared observation context, qualified evidence inspection and four interactive Horizon mathematical views in the existing Icarus dashboard.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T21:08:10Z",
-      "latest_summary": "Owner authorized immediate implementation. Add shared observation context and an explicit receipt-link contract, qualified frozen Horizon input trace, four interactive mathematical graphics and native dashboard/Blackbox integration. Preserve unlinked equity observations until a producer relation exists; maintain synthetic/research authority and existing owner-only read routes. Existing Horizon experience assets remain the other session's scope.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T21:12:26Z",
+      "latest_summary": "Superpowers is now connected and its development/review/verification workflow is active. Exact-main isolated worktree and three disjoint implementation partitions are underway. Add a separately owned native HTTP/browser integration test file to avoid concurrent test-file edits.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "implementation",
       "pr": null,
@@ -883,7 +888,8 @@
         "tests_engine/test_workspace_investigation.py",
         "tests_engine/test_research_horizon_graphics.py",
         "tests_engine/test_research_horizon_trace.py",
-        "docs/ui/investigation-bridge-20261209"
+        "docs/ui/investigation-bridge-20261209",
+        "tests_engine/test_research_investigation_http.py"
       ],
       "reserved_targets": [
         {
@@ -948,6 +954,10 @@
         },
         {
           "path": "docs/ui/investigation-bridge-20261209",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_research_investigation_http.py",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -4241,7 +4251,7 @@
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:09:46.505950Z",
+  "generated_at_utc": "2026-12-09T21:12:40.372679Z",
   "owner_status": {
     "claude": {
       "active": false,
