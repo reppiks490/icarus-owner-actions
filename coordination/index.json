@@ -729,6 +729,86 @@
     },
     {
       "actor": "ChatGPT",
+      "branch": "chatgpt/operational-arsenal-20261209",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_operational_arsenal",
+        "tests_operational_arsenal",
+        "docs/superpowers/specs/2026-12-09-operational-arsenal-design.md",
+        "docs/superpowers/plans/2026-12-09-operational-arsenal.md",
+        "docs/icarus/OPERATIONAL_ARSENAL_HANDOFF.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_operational_arsenal",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_operational_arsenal",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-09-operational-arsenal-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-operational-arsenal.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/OPERATIONAL_ARSENAL_HANDOFF.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "policy:full-restart-held",
+        "policy:live-broker-arming-disabled"
+      ],
+      "goal": "Publish full ICARUS Operational Arsenal design and implement isolated permission-scoped application/workflow worker prototype plus tests; hand off runnable source and limitations to the federation.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T21:36:00Z",
+      "latest_summary": "Owner requests GitHub documentation of the operational arsenal and substantial Superpowers-led building. Build only a new isolated package and tests; design covers executable app operations, grant scopes, durable mission steps, deterministic workflow compiler, browser companion wiring and a local fixture app. No native dashboard/server edits, no deploy/restart, no broker/trading authority or provider spend. Publish a draft PR and a precise handoff.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "isolated-operational-foundation",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_operational_arsenal",
+        "tests_operational_arsenal",
+        "docs/superpowers/specs/2026-12-09-operational-arsenal-design.md",
+        "docs/superpowers/plans/2026-12-09-operational-arsenal.md",
+        "docs/icarus/OPERATIONAL_ARSENAL_HANDOFF.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_operational_arsenal",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_operational_arsenal",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-09-operational-arsenal-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-operational-arsenal.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/OPERATIONAL_ARSENAL_HANDOFF.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "chatgpt-20261209-operational-arsenal-1534",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "ChatGPT",
       "branch": "chatgpt/provider-recovery-adapters-20261209",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -1211,6 +1291,34 @@
         }
       ],
       "session_id": "chatgpt-20261209-superpowers-sixfold-repair-1853",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "ChatGPT",
+      "branch": "chatgpt/synthesis-instruments-20261209",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "policy:zero-additional-spend",
+        "policy:live-execution-disabled",
+        "pr:reppiks490/Icarus#602",
+        "charter:reppiks490/icarus-context-ledger:dispatch/RIOS_CHARTER.md"
+      ],
+      "goal": "Develop and publish additive, offline synthetic ICARUS Synthesis instrument-selection kernel, rigorous checks, integration contracts and reproducible agent handoff without competing with APEX/ORACLE/PROMETHEUS or touching runtime/dashboard.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T21:35:00Z",
+      "latest_summary": "Develop and publish additive, offline synthetic ICARUS Synthesis instrument-selection kernel, rigorous checks, integration contracts and reproducible agent handoff without competing with APEX/ORACLE/PROMETHEUS or touching runtime/dashboard.",
+      "latest_type": "REGISTERED",
+      "model_family": "openai",
+      "phase": "registered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "chatgpt-20261209-synthesis-instruments-2135",
       "stale": false,
       "status": "active"
     },
@@ -4296,12 +4404,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 73,
+    "active": 75,
     "collisions": 0,
     "stale": 66,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:35:46.961909Z",
+  "generated_at_utc": "2026-12-09T21:36:16.267071Z",
   "owner_status": {
     "claude": {
       "active": false,
