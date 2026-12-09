@@ -1,0 +1,52 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "001-plan",
+  "session_id": "chatgpt-20261209-merge-rehearsal-f47b7",
+  "at_utc": "2026-12-09T22:10:00Z",
+  "type": "PLAN",
+  "phase": "isolated-offline-merge-rehearsal",
+  "summary": "Implement deterministic, strict offline multi-PR source-composition rehearsal in standalone files: tests-first Python standard-library CLI, temporary local bare Git object store (no source repo mutation), exact pinned full-SHA inputs, merge-tree conflict detection, explicit assertion gates, content-addressed receipts, CI and Superpowers spec/plan/agent handoff. Test clean/conflict/tampered/malformed cases in disposable synthetic repos. No live runtime, owner-PC restart, broker arming, provider collection, main merge, or reserved source edits.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_merge_rehearsal"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_merge_rehearsal"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-merge-rehearsal-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-merge-rehearsal.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/ICARUS_MERGE_REHEARSAL_20261209.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/merge-rehearsal-verify.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#602",
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/Icarus#615",
+    "policy:full-restart-held",
+    "policy:live-broker-arming-disabled"
+  ],
+  "evidence": [
+    "As of latest check compiled collision list empty, no active target reservation in selected isolated files.",
+    "Main source SHA 55b73b8a3fa2f4b06f952706de96a736204a6570.",
+    "Portability: current system Python 3.13, pytest 9.0, Git 2.47.3; will not claim 3.10 compatibility without hosted verification."
+  ],
+  "coordination_mode": "independent"
+}
