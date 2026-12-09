@@ -1,0 +1,47 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "016-aion-read-snapshot-claim",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T18:56:03Z",
+  "type": "CLAIM",
+  "phase": "aion-consistent-repair-plan-snapshot",
+  "summary": "Claim the independently reproduced AION repair-planner read-snapshot defect on a separate current-main draft. The planner currently combines independently committed SELECT results and can report a state that never existed. Use one explicit read transaction on its existing read-only connection, preserve interface/scientific rules, add deterministic concurrent-writer and cleanup regressions, and update required CURRENT/backlog records.",
+  "repos": [
+    "reppiks490/icarus-oracle-blackbox",
+    "reppiks490/aion-parallax-research"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": ".github/workflows/phase22-seed.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": "code/test_phase22_reproducibility.py"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "aion/repair.py"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "tests/test_legacy_representation_keys.py"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "docs/CURRENT.md"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "docs/REPAIR_BACKLOG.md"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "AION main 341388e8efa6902a5416f46d5f52724ba964f65f; no existing AION PR at inspection; source unchanged for reproduction.",
+    "Temporary synthetic WAL ledger: before writer predictions0/settlements0; after writer predictions1/settlements1; planner returned predictions0/settlements1. Writer issued and settled a valid forecast between the planner's reads.",
+    "docs/REPAIR_BACKLOG.md already identifies snapshot consistency as item5; required docs/CURRENT.md will record the exact repair and test scope.",
+    "Agent checked current repository instructions and central reservations: no conflicting AION repair/test/docs reservations."
+  ],
+  "coordination_mode": "independent"
+}
