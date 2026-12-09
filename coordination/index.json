@@ -723,257 +723,25 @@
       "branch": "chatgpt/archive-replay-integrity-20261209",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [
-        "icarus_engine/verify_evidence.py",
-        "tests_engine/test_verify_evidence.py",
-        "coordination_fabric/inventory_archive.py",
-        "tests/test_inventory_archive.py",
-        "icarus_engine/federation_event_contract.py",
-        "cl_lab/watch.py",
-        "tests/test_mcp_federation_event_corpus.py",
-        "tests_cl/test_watch.py",
-        "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json",
-        "icarus_engine/verify_compare.py",
-        "tests_engine/test_verify_compare.py",
-        "src/daedalus/catalog.py",
-        "tests/test_catalog.py",
-        "src/daedalus/shadow.py",
-        "tests/test_shadow.py",
-        "tests/test_journal.py",
-        "tests/test_journal_acceptance.py",
-        "src/daedalus/adversarial.py",
-        "src/daedalus/promotion.py",
-        "tests/test_adversarial.py",
-        "tests/test_promotion.py",
-        "code/phase22_benchmark.py",
-        "code/test_phase22_benchmark.py"
-      ],
-      "declared_targets": [
-        {
-          "path": "icarus_engine/verify_evidence.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_verify_evidence.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "coordination_fabric/inventory_archive.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "tests/test_inventory_archive.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "icarus_engine/federation_event_contract.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "cl_lab/watch.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_mcp_federation_event_corpus.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests_cl/test_watch.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "icarus_engine/verify_compare.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_verify_compare.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "src/daedalus/catalog.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "tests/test_catalog.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "src/daedalus/shadow.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "tests/test_shadow.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "tests/test_journal.py",
-          "repo": "reppiks490/icarus-causal-router"
-        },
-        {
-          "path": "tests/test_journal_acceptance.py",
-          "repo": "reppiks490/icarus-causal-router"
-        },
-        {
-          "path": "src/daedalus/adversarial.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "src/daedalus/promotion.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "tests/test_adversarial.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "tests/test_promotion.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "code/phase22_benchmark.py",
-          "repo": "reppiks490/icarus-oracle-blackbox"
-        },
-        {
-          "path": "code/test_phase22_benchmark.py",
-          "repo": "reppiks490/icarus-oracle-blackbox"
-        }
-      ],
+      "declared_paths": [],
+      "declared_targets": [],
       "dependencies": [
-        "ci:pending-published-heads",
+        "ci:reppiks490/Icarus#610",
+        "ci:reppiks490/daedalus-research-os#16",
+        "ci:reppiks490/icarus-causal-router#12",
         "handoff:codex-20261208-icarus-ii-composition"
       ],
       "goal": "Continue repository work with independently verified fixes for incomplete/failed Verify evidence and corrupted archive replay; review newly active work without duplicating reserved paths.",
       "home_repo": "reppiks490/icarus-owner-actions",
       "last_event_at_utc": "2026-12-09T18:51:52Z",
-      "latest_summary": "Deliver seven open draft contributions at verified published heads across six repositories, five new and two refreshed. Durable report records all 43 repository inventory coverage, bounded review depth, independent code review, local regressions, hosted snapshot, composed Daedalus 92-test result, and the separate native Verify assembler handoff. Independent report consistency review clear; all four published handoff artifacts read back byte-identical.",
-      "latest_type": "HANDOFF",
+      "latest_summary": "Source delivery and local verification are complete for this bounded batch. As of 18:48:26Z, Engine #326, Owner #179 and Daedalus #15 have all applicable PR jobs passed; Icarus #610, Daedalus #16 and the Causal #12 aggregate gate remain pending. Oracle #6 has no hosted workflow/checks and is locally verified only. Native Verify assembler integration remains assigned to the active composition session with exact regression handoff. No source paths remain reserved; no full-portfolio or live-device completion claim.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "published-source-and-portfolio-evidence",
+      "phase": "delivered-drafts-awaiting-hosted-and-integration-gates",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/verify_evidence.py",
-        "tests_engine/test_verify_evidence.py",
-        "coordination_fabric/inventory_archive.py",
-        "tests/test_inventory_archive.py",
-        "icarus_engine/federation_event_contract.py",
-        "cl_lab/watch.py",
-        "tests/test_mcp_federation_event_corpus.py",
-        "tests_cl/test_watch.py",
-        "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json",
-        "icarus_engine/verify_compare.py",
-        "tests_engine/test_verify_compare.py",
-        "src/daedalus/catalog.py",
-        "tests/test_catalog.py",
-        "src/daedalus/shadow.py",
-        "tests/test_shadow.py",
-        "tests/test_journal.py",
-        "tests/test_journal_acceptance.py",
-        "src/daedalus/adversarial.py",
-        "src/daedalus/promotion.py",
-        "tests/test_adversarial.py",
-        "tests/test_promotion.py",
-        "code/phase22_benchmark.py",
-        "code/test_phase22_benchmark.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/verify_evidence.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_verify_evidence.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "coordination_fabric/inventory_archive.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "tests/test_inventory_archive.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "icarus_engine/federation_event_contract.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "cl_lab/watch.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_mcp_federation_event_corpus.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests_cl/test_watch.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "icarus_engine/verify_compare.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_verify_compare.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "src/daedalus/catalog.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "tests/test_catalog.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "src/daedalus/shadow.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "tests/test_shadow.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "tests/test_journal.py",
-          "repo": "reppiks490/icarus-causal-router"
-        },
-        {
-          "path": "tests/test_journal_acceptance.py",
-          "repo": "reppiks490/icarus-causal-router"
-        },
-        {
-          "path": "src/daedalus/adversarial.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "src/daedalus/promotion.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "tests/test_adversarial.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "tests/test_promotion.py",
-          "repo": "reppiks490/daedalus-research-os"
-        },
-        {
-          "path": "code/phase22_benchmark.py",
-          "repo": "reppiks490/icarus-oracle-blackbox"
-        },
-        {
-          "path": "code/test_phase22_benchmark.py",
-          "repo": "reppiks490/icarus-oracle-blackbox"
-        }
-      ],
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261209-repository-evidence-integrity",
       "stale": false,
       "status": "active"
@@ -4205,7 +3973,7 @@
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T18:52:20.997562Z",
+  "generated_at_utc": "2026-12-09T18:54:03.777429Z",
   "owner_status": {
     "claude": {
       "active": false,
