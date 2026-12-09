@@ -2477,7 +2477,13 @@
       "coordination_mode": "independent",
       "declared_paths": [
         "icarus_bridge/cli.py",
-        "tests_engine/test_bridge_webhook_allowlist.py"
+        "icarus_bridge/config.py",
+        "icarus_bridge/models.py",
+        "icarus_bridge/webhook.py",
+        "tests_engine/test_bridge_composed_read_path.py",
+        "tests_engine/test_bridge_public_read_surface.py",
+        "tests_engine/test_bridge_webhook_allowlist.py",
+        "tests_engine/test_bridge_webhook_secret.py"
       ],
       "declared_targets": [
         {
@@ -2485,27 +2491,92 @@
           "repo": "reppiks490/Icarus"
         },
         {
+          "path": "icarus_bridge/config.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_bridge/models.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_bridge/webhook.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_composed_read_path.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_public_read_surface.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
           "path": "tests_engine/test_bridge_webhook_allowlist.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_webhook_secret.py",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#545",
-        "github-run:48112091517"
+        "pr:reppiks490/Icarus#545"
       ],
       "goal": "Review the composed ICARUS bridge security candidate, reconcile its newer regression issues, and merge the verified fix set.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-08T16:57:16.346Z",
-      "latest_summary": "Corrected launcher trust policy on #545. Read back the integrated source and published revision-specific evidence in the PR. Awaiting hosted Linux and Windows jobs on the updated candidate.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-09T00:48:57.028Z",
+      "latest_summary": "The test and verification workflows passed for the previous combined revision. Refresh the draft against the current main revision and run the same gates.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "integrated-launch-policy-ci",
+      "phase": "verify-current-bridge-base",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_bridge/cli.py",
+        "icarus_bridge/config.py",
+        "icarus_bridge/models.py",
+        "icarus_bridge/webhook.py",
+        "tests_engine/test_bridge_composed_read_path.py",
+        "tests_engine/test_bridge_public_read_surface.py",
+        "tests_engine/test_bridge_webhook_allowlist.py",
+        "tests_engine/test_bridge_webhook_secret.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_bridge/cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_bridge/config.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_bridge/models.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_bridge/webhook.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_composed_read_path.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_public_read_surface.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_webhook_allowlist.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_webhook_secret.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261208-bridge-security-convergence",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -2696,6 +2767,53 @@
       "reserved_targets": [],
       "session_id": "codex-20261208-unified-subsystem-workspace",
       "stale": true,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/access_control.py",
+        "tests_engine/test_access_control.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/access_control.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_access_control.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [],
+      "goal": "Complete active hosted builds, including the Windows audit shutdown regression affecting the research dashboard stack.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T00:26:57.456606Z",
+      "latest_summary": "The Windows shutdown bug is fixed in both the research stack and an isolated main pull request. Wait for hosted verification. Scheduled CL lab and watchdog reconciliation finished successfully, and the peer producer published a current packet with its successor queued.",
+      "latest_type": "WAITING",
+      "model_family": "openai",
+      "phase": "merge-and-verify",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/access_control.py",
+        "tests_engine/test_access_control.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/access_control.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_access_control.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261209-active-build-completion",
+      "stale": false,
       "status": "active"
     },
     {
@@ -3260,12 +3378,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 57,
+    "active": 58,
     "collisions": 0,
-    "stale": 57,
+    "stale": 56,
     "terminal": 45
   },
-  "generated_at_utc": "2026-12-09T00:19:39.922693Z",
+  "generated_at_utc": "2026-12-09T00:49:34.441591Z",
   "owner_status": {
     "claude": {
       "active": false,
