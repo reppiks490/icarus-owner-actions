@@ -1,0 +1,42 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T235055Z-waiting-timezone",
+  "session_id": "codex-20261209-native-inventory-rehearsal",
+  "at_utc": "2026-12-09T23:50:55.601Z",
+  "type": "WAITING",
+  "phase": "native-rehearsal-windows-timezone",
+  "summary": "Hosted Linux passed the hydrated native fixture. The Windows child diagnostic identified absent America/New_York IANA data in the isolated Python process. Forward only local tzdata files and acquire the existing dependency separately in hosted Windows before the offline test. Await exact revised matrix.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/native_inventory_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_native_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/inventory-native-rehearsal.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/NATIVE_INVENTORY_REHEARSAL.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#177",
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/icarus-owner-actions#181"
+  ],
+  "evidence": [
+    "pr:reppiks490/icarus-owner-actions#181@613479b3c778282327948d74ae0b604353af7a1b",
+    "github-run:48433608786",
+    "github-run:48434082029",
+    "Verified isolated -I -S zone lookup with tzdata file path and ran 165 local tests with one unrelated skip."
+  ],
+  "coordination_mode": "independent"
+}
