@@ -1,0 +1,22 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T124129Z-waiting",
+  "session_id": "codex-20261209-mobile-report-projection",
+  "at_utc": "2026-12-09T12:41:29.835Z",
+  "type": "WAITING",
+  "phase": "verify-mobile-operator-ui",
+  "summary": "Draft #601 now includes the saved UI test via a normal reviewed retry. All five local tests passed and readback matched. Await exact-head hosted CI.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#601"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/601/checks",
+    "head 2ac28dc469c6eacfd018450a003f98f940a843e4",
+    "UI fixture SHA-256 ae717d195770312518c221d06267f1b834bdfca5619ddacda52b03a46210d82a. Node DOM/fetch harness and real loopback pairing/revocation were exercised; physical device and graphical browser acceptance remain unverified."
+  ],
+  "coordination_mode": "independent"
+}
