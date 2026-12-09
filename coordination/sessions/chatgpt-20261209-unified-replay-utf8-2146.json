@@ -1,0 +1,22 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "chatgpt-20261209-unified-replay-utf8-2146",
+  "actor": "ChatGPT",
+  "model_family": "openai",
+  "goal": "Repair #602 exact-head literal UTF-8 source policy failure on isolated stacked branch and verify GitHub CI, without touching the owner's PC or live runtime",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "chatgpt/unified-replay-utf8-20261209",
+  "started_at_utc": "2026-12-09T21:46:00Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "python",
+    "offline-tests",
+    "superpowers",
+    "documentation"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#602",
+    "pr:reppiks490/icarus-owner-actions#180"
+  ]
+}
