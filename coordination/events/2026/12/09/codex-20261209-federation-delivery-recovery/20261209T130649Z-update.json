@@ -1,0 +1,97 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T130649Z-update",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T13:06:49.153166Z",
+  "type": "UPDATE",
+  "phase": "restore-federation-delivery",
+  "summary": "The hosted assessment proved the new schema and revealed a delivery classification gap. The watchdog dispatcher correctly deferred to successful upstream-triggered reconciliation. Count that exact committed automatic route as a distinct operational category while keeping native cron and direct manual execution separate.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/live-engine-federation-gate.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/federation-gate-clock.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/federation_gate_clock.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_gate_clock.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/interrepo-peer-intelligence.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/cl-federation-watch.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/workflow_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_watch_policy.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/ensure_watchdog_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_watchdog_delivery_fallback.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_federation_workflow_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_federation_heartbeat_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch_policy.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261209-federation-automatic-delivery-repair.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261209-qualify-upstream-watchdog-delivery.json"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Engine #322 merged 14845d8a99fb1dcb9826d570f91adca7da06f1e7",
+    "Icarus #604 merged c64d8046df446d58160321ec257ab2872e369044",
+    "monitor:48308247163 success, operational RED",
+    "watchdog:48305152710 workflow_run completed success on main at 12:56:27 UTC",
+    "canonical clock:48308320989 queued",
+    "upgraded peer successor:48308246671 queued behind healthy existing writer"
+  ],
+  "coordination_mode": "independent"
+}
