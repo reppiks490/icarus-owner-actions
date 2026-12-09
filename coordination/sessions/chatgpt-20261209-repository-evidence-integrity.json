@@ -1,0 +1,19 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "actor": "ChatGPT",
+  "model_family": "openai",
+  "goal": "Continue repository work with independently verified fixes for incomplete/failed Verify evidence and corrupted archive replay; review newly active work without duplicating reserved paths.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "chatgpt/archive-replay-integrity-20261209",
+  "started_at_utc": "2026-12-09T18:26:24Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "local-verification",
+    "parallel-code-review"
+  ],
+  "initial_dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ]
+}

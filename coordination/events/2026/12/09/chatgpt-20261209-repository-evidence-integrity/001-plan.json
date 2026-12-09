@@ -1,0 +1,49 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "001-plan",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T18:26:24Z",
+  "type": "PLAN",
+  "phase": "evidence-integrity-repair",
+  "summary": "Independent current-main audit found Verify assembly can accept missing or mixed failed execution evidence, and archive duplicate-import returns success without rechecking stored original bytes. Repair only these narrow existing producer/validator boundaries with regression evidence on isolated draft branches. Active dashboard, evidence-manifest, Phase22/config-release, inventory-impact and rehearsal reservations are excluded. Delegated local Verify implementation belongs to this single session.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_gate_integrity.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_archive.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/icarus-owner-actions#177",
+    "pr:reppiks490/icarus-owner-actions#178"
+  ],
+  "evidence": [
+    "Icarus inspected at 85a069f6c45273c8a6c2ce350b23a9129d80eb76; owner-actions inspected at c89ac7eccc52d0d9a08c1a0cebb69f1bac57eb11",
+    "No active collisions in compiled view read at 2026-12-09T18:21:30Z. No source modifications made before this PLAN."
+  ],
+  "coordination_mode": "independent"
+}
