@@ -1,0 +1,27 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T002657Z-waiting",
+  "session_id": "codex-20261209-active-build-completion",
+  "at_utc": "2026-12-09T00:26:57.456606Z",
+  "type": "WAITING",
+  "phase": "merge-and-verify",
+  "summary": "The Windows shutdown bug is fixed in both the research stack and an isolated main pull request. Wait for hosted verification. Scheduled CL lab and watchdog reconciliation finished successfully, and the peer producer published a current packet with its successor queued.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/access_control.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_access_control.py"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Existing Atlas branch updated from 32d6f139 to ad1dbf25 by fast-forward. Main PR #595 a1430865. Red regression reproduced before the fix; 86 upstream checks and all 16 exact Atlas focused and Chromium checks passed. Oracle producer #7 at cb897e02 ran 25 tests and emitted identical bytes (SHA-256 af388e65de28dbc02b7f68dde5d8e46b493f44bd20315345cb304ae4d05acc34). Engine 48194669862 and 48195134936 succeeded."
+  ],
+  "coordination_mode": "independent"
+}
