@@ -1,0 +1,31 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T123909Z-claim",
+  "session_id": "codex-20261209-b06-frozen-paired-cohort",
+  "at_utc": "2026-12-09T12:39:09.502Z",
+  "type": "CLAIM",
+  "phase": "publish-draft",
+  "summary": "Resume locally tested B06/I13 CLI and tests on isolated branch. Use canonical main, verify no competing branch, and publish exact producer evidence.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/phase22_paired.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_phase22_paired.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#592",
+    "pr:reppiks490/icarus-oracle-blackbox#7"
+  ],
+  "evidence": [
+    "700ab60e07152e24ceb5a9e411f6df730c665cd0",
+    "Existing PLAN; six tests and three real Oracle scenarios passed."
+  ],
+  "coordination_mode": "independent"
+}
