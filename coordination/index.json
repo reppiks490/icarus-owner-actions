@@ -2870,7 +2870,8 @@
         "tests_cl/test_watch.py",
         "tests_cl/test_watch_policy.py",
         "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md",
-        "automation_intelligence/mcp_interface/events/20261209-federation-automatic-delivery-repair.json"
+        "automation_intelligence/mcp_interface/events/20261209-federation-automatic-delivery-repair.json",
+        "automation_intelligence/mcp_interface/events/20261209-qualify-upstream-watchdog-delivery.json"
       ],
       "declared_targets": [
         {
@@ -2940,13 +2941,17 @@
         {
           "path": "automation_intelligence/mcp_interface/events/20261209-federation-automatic-delivery-repair.json",
           "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/20261209-qualify-upstream-watchdog-delivery.json",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "dependencies": [],
       "goal": "Restore operational federation delivery and obtain a hosted GREEN verdict while preserving native cron evidence and delivery floors.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T12:54:39.509827Z",
-      "latest_summary": "Add the required same-changeset MCP provenance event for the critical federation workflow edits. Publish the actual review state and preserve the control-plane execution lock.",
+      "last_event_at_utc": "2026-12-09T13:06:49.153166Z",
+      "latest_summary": "The hosted assessment proved the new schema and revealed a delivery classification gap. The watchdog dispatcher correctly deferred to successful upstream-triggered reconciliation. Count that exact committed automatic route as a distinct operational category while keeping native cron and direct manual execution separate.",
       "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "restore-federation-delivery",
@@ -2969,7 +2974,8 @@
         "tests_cl/test_watch.py",
         "tests_cl/test_watch_policy.py",
         "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md",
-        "automation_intelligence/mcp_interface/events/20261209-federation-automatic-delivery-repair.json"
+        "automation_intelligence/mcp_interface/events/20261209-federation-automatic-delivery-repair.json",
+        "automation_intelligence/mcp_interface/events/20261209-qualify-upstream-watchdog-delivery.json"
       ],
       "reserved_targets": [
         {
@@ -3038,6 +3044,10 @@
         },
         {
           "path": "automation_intelligence/mcp_interface/events/20261209-federation-automatic-delivery-repair.json",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/20261209-qualify-upstream-watchdog-delivery.json",
           "repo": "reppiks490/Icarus-engine"
         }
       ],
@@ -3805,7 +3815,7 @@
     "stale": 58,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T13:06:44.986943Z",
+  "generated_at_utc": "2026-12-09T13:07:12.082173Z",
   "owner_status": {
     "claude": {
       "active": false,
