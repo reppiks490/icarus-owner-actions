@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261209-b05-offline-release-replay",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Build B05 offline verified release comparator for Oracle and the Atlas research artifacts.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/b05-offline-research-release-replay",
+  "started_at_utc": "2026-12-09T01:12:34.525Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "implementation",
+    "testing"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#592",
+    "pr:reppiks490/icarus-oracle-blackbox#7"
+  ]
+}
