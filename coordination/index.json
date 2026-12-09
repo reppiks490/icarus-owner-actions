@@ -2522,21 +2522,63 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#545"
+        "issue:reppiks490/icarus-owner-actions#170"
       ],
       "goal": "Review the composed ICARUS bridge security candidate, reconcile its newer regression issues, and merge the verified fix set.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T00:51:54.853Z",
-      "latest_summary": "Refreshed #545 against main and matched all eight bridge blobs to the passing integrated artifact. Hosted gates queued on current combined head.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-09T06:11:45.128Z",
+      "latest_summary": "The refreshed bridge revision passed all hosted checks. Review the clean merge state against current main and preserve the exact verification record.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "verify-updated-bridge",
+      "phase": "bridge-verified-for-readiness",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_bridge/cli.py",
+        "icarus_bridge/config.py",
+        "icarus_bridge/models.py",
+        "icarus_bridge/webhook.py",
+        "tests_engine/test_bridge_composed_read_path.py",
+        "tests_engine/test_bridge_public_read_surface.py",
+        "tests_engine/test_bridge_webhook_allowlist.py",
+        "tests_engine/test_bridge_webhook_secret.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_bridge/cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_bridge/config.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_bridge/models.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_bridge/webhook.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_composed_read_path.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_public_read_surface.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_webhook_allowlist.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_bridge_webhook_secret.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261208-bridge-security-convergence",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -2956,6 +2998,56 @@
     },
     {
       "actor": "OpenAI Codex",
+      "branch": "codex/b06-frozen-oracle-paired-cohort",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/phase22_paired.py",
+        "tests_engine/test_phase22_paired.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/phase22_paired.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_phase22_paired.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus#592",
+        "pr:reppiks490/icarus-oracle-blackbox#7"
+      ],
+      "goal": "Connect the frozen Oracle Phase XXII per-date benchmark output to Horizon paired bounds for ON versus PRIOR across 16 opportunities.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T06:11:37.290Z",
+      "latest_summary": "Freeze the date-side population and four-point criterion; accept canonical Oracle detail rows or explicit missing dates and call existing Horizon paired_bounds. Implement CLI and regression tests on main-based isolated branch.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "implement-paired-diagnostic",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/phase22_paired.py",
+        "tests_engine/test_phase22_paired.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/phase22_paired.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_phase22_paired.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261209-b06-frozen-paired-cohort",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -3113,7 +3205,9 @@
         "icarus_mobile_gateway/report_summary.py",
         "icarus_mobile_gateway/server.py",
         "icarus_mobile_gateway/cli.py",
-        "tests_engine/test_mobile_report_summary.py"
+        "tests_engine/test_mobile_report_summary.py",
+        "icarus_mobile_gateway/browser_observer.py",
+        "tests_engine/test_mobile_report_observer_ui.py"
       ],
       "declared_targets": [
         {
@@ -3131,6 +3225,14 @@
         {
           "path": "tests_engine/test_mobile_report_summary.py",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/browser_observer.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mobile_report_observer_ui.py",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
@@ -3138,9 +3240,9 @@
       ],
       "goal": "Implement B11 I27 optional bounded projection from a local verified B10 operator report into the existing authenticated mobile snapshot cache.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T06:08:32.664Z",
-      "latest_summary": "Add a disabled-by-default report argument and project six-repository coverage, independently dated Engine verdict and public artifact id inside the existing authenticated snapshot/events cache. Avoid input free text and raw inventory fields.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T06:11:33.496Z",
+      "latest_summary": "Extend #601 with B11/I28 presentation on the existing observation page. Use only the snapshot already read by the paired browser, and clear previous values on stale/unknown/error or disconnect. Verify against local Chromium.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "mobile-report-projection",
       "pr": null,
@@ -3149,7 +3251,9 @@
         "icarus_mobile_gateway/report_summary.py",
         "icarus_mobile_gateway/server.py",
         "icarus_mobile_gateway/cli.py",
-        "tests_engine/test_mobile_report_summary.py"
+        "tests_engine/test_mobile_report_summary.py",
+        "icarus_mobile_gateway/browser_observer.py",
+        "tests_engine/test_mobile_report_observer_ui.py"
       ],
       "reserved_targets": [
         {
@@ -3167,9 +3271,66 @@
         {
           "path": "tests_engine/test_mobile_report_summary.py",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/browser_observer.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mobile_report_observer_ui.py",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "session_id": "codex-20261209-mobile-report-projection",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "codex/ii-workspace-input-preview",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/workspace_preview.py",
+        "tests_engine/test_workspace_preview.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/workspace_preview.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_preview.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "issue:reppiks490/icarus-owner-actions#170"
+      ],
+      "goal": "Implement B02/I04 offline typed inheritance comparison with existing workspace and runtime validators.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T06:12:09.042Z",
+      "latest_summary": "Implement comparison-only CLI for explicitly supplied workspace snapshots and a detached settings context; delegate input resolution and validation to the existing runtime. Check source precedence, revision collisions and explicit false/zero.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "workspace-input-preview",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/workspace_preview.py",
+        "tests_engine/test_workspace_preview.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/workspace_preview.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_preview.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261209-workspace-input-preview",
       "stale": false,
       "status": "active"
     },
@@ -3735,12 +3896,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 63,
+    "active": 65,
     "collisions": 0,
-    "stale": 56,
+    "stale": 55,
     "terminal": 47
   },
-  "generated_at_utc": "2026-12-09T06:10:42.646865Z",
+  "generated_at_utc": "2026-12-09T06:13:35.962297Z",
   "owner_status": {
     "claude": {
       "active": false,
