@@ -1,0 +1,13 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261209-b14-contract-compatibility",
+  "completed_at_utc": "2026-12-09T06:04:34.901Z",
+  "result": "complete",
+  "summary": "Delivered the requested B14 draft implementation, six local tests, fourteen successful hosted checks and a real three-record pinned comparison. No production or deployment change.",
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/pull/319",
+    "https://github.com/reppiks490/Icarus-engine/pull/319#issuecomment-7541995563",
+    "Head d5c87156212ccb5b17254415ee96f52e2d1022d1",
+    "Whole CLI report SHA-256 1ff49f00a453e64aa394d6e58d8e6ae8319cf7d8cc18a4d60e71800f53cbcb99. Reversing selection order preserved output."
+  ]
+}
