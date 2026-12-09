@@ -689,17 +689,17 @@
       "dependencies": [
         "pr:reppiks490/Icarus#609@5f65af4d705750c480a7c868c57a02564b9204f7",
         "github-run:48402265180",
-        "github-run:48402265138",
-        "github-run:48402265234",
-        "github-run:48402265412"
+        "github-run:48402265115",
+        "github-run:48402265412",
+        "external:qualified-owner-pc-dashboard-access"
       ],
       "goal": "Integrate the approved portfolio-first Horizon UI direction through the existing experience extension hooks and document design, contracts, validation and agent handoffs.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T20:51:04Z",
-      "latest_summary": "Published follow-up 5f65af4 with workspace test routing repair, stale drawdown interval invalidation, reference-clear event and runtime adoption handoff. Independent review found and verified the interval defect; 31 focused contracts now pass. Exact published Verify routing with remote file inventory restores core72 to71 without changing budgets. Seven updated GitHub blobs matched prepared files. PR609 is ready for review; fresh hosted matrix is running. Owner request authorizes normal main integration after gates; actual private PC adoption remains unobserved and this session has no connected PC control capability.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-09T21:02:18Z",
+      "latest_summary": "Horizon #609 exact head5f65af4 now passes Verify including all18 groups, ui-visual-contract real Chromium, dashboard scrolling, source-integrity and four-portfolio performance. Full Linux/Windows engine jobs still run; root retains normal merge responsibility. A PC-capable agent may independently qualify the actual running dashboard source, served asset hashes and Blackbox/Chronofold route compatibility using RUNTIME_ADOPTION.md. This session has no connected owner-PC control capability and has made no runtime update. Reviewed server reads experience assets per request, so a qualified frontend-only update can avoid an engine restart; historical runtime pin is not current-machine proof.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "exact-head-ci-before-merge",
+      "phase": "main-integration-ci-and-pc-adoption-handoff",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -4051,7 +4051,7 @@
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T20:53:36.021739Z",
+  "generated_at_utc": "2026-12-09T21:02:36.613625Z",
   "owner_status": {
     "claude": {
       "active": false,
