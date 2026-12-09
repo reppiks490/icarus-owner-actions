@@ -1,0 +1,22 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T005154Z-waiting",
+  "session_id": "codex-20261208-bridge-security-convergence",
+  "at_utc": "2026-12-09T00:51:54.853Z",
+  "type": "WAITING",
+  "phase": "verify-updated-bridge",
+  "summary": "Refreshed #545 against main and matched all eight bridge blobs to the passing integrated artifact. Hosted gates queued on current combined head.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "evidence": [
+    "4b9da00c35fb9e83718e1d90ffb9e337fc16876a",
+    "https://github.com/reppiks490/Icarus/actions/runs/48199467009",
+    "https://github.com/reppiks490/Icarus/actions/runs/48199467037"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#545"
+  ],
+  "coordination_mode": "independent"
+}
