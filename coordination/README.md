@@ -33,7 +33,9 @@ A chat waiting on CI should say so explicitly, for example: `waiting on Icarus-e
 
 - `sessions/*.json` — stable chat/workstream identity.
 - `events/YYYY/MM/DD/<session_id>/*.json` — immutable individual notes. Separate files avoid a single high-contention append ledger.
-- `summaries/*.json` — durable terminal summaries.
+- `summaries/*.json` — durable terminal summaries with `result` set to `complete`, `cancelled`, or `blocked`. Record `WAITING` and `HANDOFF` in event files.
+- `evidence/*.json` — coordination claims in the `icarus-evidence-ledger-v1` schema.
+- `archive/replays/` — raw transcripts and replay inputs. Link them from the corresponding coordination event.
 - `index.json` — compiled active/terminal state.
 - `ACTIVE.md` — human-readable active worker view.
 - `collisions.json` — active overlapping path reservations requiring resolution.

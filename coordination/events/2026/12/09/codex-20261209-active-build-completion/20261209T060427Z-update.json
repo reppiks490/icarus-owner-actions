@@ -1,0 +1,33 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T060427Z-update",
+  "session_id": "codex-20261209-active-build-completion",
+  "at_utc": "2026-12-09T06:04:27.789081Z",
+  "type": "UPDATE",
+  "phase": "merge-and-verify",
+  "summary": "Move the B15 public heartbeat replay transcript out of the validated claims ledger. Preserve its original bytes, document allowed record types, and release the merged Icarus source paths for the workspace session. Correct the concurrently published B15 summary result to blocked while its draft checks are pending.",
+  "repos": [
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus",
+    "reppiks490/icarus-oracle-blackbox",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/coordination-maintenance.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_coordination_maintenance_hardening.py"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "source:owner-actions:8303881349d75b6f56b3dafe4ea847e1c19a1599",
+    "archive:coordination/archive/replays/2026-12-09-b15-heartbeat-transcript.json sha256:fd6b10b11eb8cc71131afbf215fd3e94d0710ddb64e7c2813fdb5449fb21adbd",
+    "B15 replay session and transcript content are preserved.",
+    "owner-main:ff29b73 introduced B15 summary with invalid handoff result; immutable prior links remain valid"
+  ],
+  "coordination_mode": "independent"
+}

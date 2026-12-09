@@ -2,7 +2,7 @@
   "schema_version": "icarus-coordination-summary-v2",
   "session_id": "codex-20261209-b15-heartbeat-replay",
   "completed_at_utc": "2026-12-09T06:04:20.853Z",
-  "result": "handoff",
+  "result": "blocked",
   "summary": "B15/I37 offline delivery-history replay is implemented and locally verified in draft Engine #321. The exact public metadata sample is archived for offline recheck. Hosted PR checks were queued/running at handoff.",
   "evidence": [
     "https://github.com/reppiks490/Icarus-engine/pull/321",
