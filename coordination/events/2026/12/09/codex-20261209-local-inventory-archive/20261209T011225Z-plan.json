@@ -1,0 +1,27 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T011225Z-plan",
+  "session_id": "codex-20261209-local-inventory-archive",
+  "at_utc": "2026-12-09T01:12:25.435Z",
+  "type": "PLAN",
+  "phase": "offline-archive",
+  "summary": "Add an offline stdlib importer for bounded Divine archives with verified digest, source-bound Engine data, atomic storage and replay checks. Test retries, bad inputs and the real archived artifact.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_archive.py"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Owner Actions base 04642ad919d9449499af4a998a9175e18f01bd47; Divine hosted run 48112040645 artifact 16190802518."
+  ],
+  "coordination_mode": "independent"
+}
