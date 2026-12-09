@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "002-published-handoff",
+  "session_id": "chatgpt-20261209-remote-superpowers-handoff-2135",
+  "at_utc": "2026-12-09T21:53:00Z",
+  "type": "HANDOFF",
+  "phase": "draft-publication-verified",
+  "summary": "Published owner-actions documentation-only draft PR #180 (head f5bfe5f834867ea0180e99245f6ebc4fcf5de25d). Exact GitHub comparison: five added handoff files, no source/runtime changes. All five files read back from branch. Isolated synthetic patch verifier 3/3 pass; full Icarus CI and owner-PC/Observatory visual audit not claimed. A separate narrow #602 correction is published as Icarus stacked draft PR #615; not merged or production-qualified.",
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#180@f5bfe5f834867ea0180e99245f6ebc4fcf5de25d",
+    "pr:reppiks490/Icarus#615@6f354dddcbdec10dbfd9678a24f7727d2e6c295e",
+    "pr:reppiks490/Icarus#602",
+    "pr:reppiks490/Icarus#607",
+    "session:chatgpt-20261209-unified-replay-utf8-2146"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/icarus-owner-actions/pull/180",
+    "https://github.com/reppiks490/icarus-owner-actions/blob/chatgpt/remote-superpowers-handoff-20261209/coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/README.md",
+    "Source comparison main...remote-superpowers-handoff at verification: 5 added handoff files; zero existing source files",
+    "Local isolated verify_patch.py 3/3 OK; four ZIP files matched bytes",
+    "No owner PC/visual runtime acceptance, no merged Icarus source fix"
+  ],
+  "coordination_mode": "independent"
+}
