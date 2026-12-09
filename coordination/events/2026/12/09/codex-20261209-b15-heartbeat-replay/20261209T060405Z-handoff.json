@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261209-b15-heartbeat-replay",
+  "event_id": "20261209T060405Z-handoff",
+  "at_utc": "2026-12-09T06:04:05.003Z",
+  "type": "HANDOFF",
+  "phase": "heartbeat-replay",
+  "summary": "B15/I37 draft #321 is ready for review. Six fixture tests passed; two offline reads of the real GitHub sample produced the same 76 publications and 1,212-second max gap. Hosted jobs queued/running.",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/pull/321",
+    "4e5bfd9d4b4ea13e6b76fe883be4b61ed79001fd",
+    "https://github.com/reppiks490/icarus-owner-actions/blob/8303881349d75b6f56b3dafe4ea847e1c19a1599/coordination/evidence/2026-12-09-b15-heartbeat-transcript.json",
+    "B14 #319 real-corpus follow-up https://github.com/reppiks490/Icarus-engine/pull/319#issuecomment-7541995563"
+  ],
+  "coordination_mode": "independent"
+}
