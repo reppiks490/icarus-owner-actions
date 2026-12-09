@@ -1,0 +1,42 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T182135Z-plan",
+  "session_id": "codex-20261209-phase22-workspace-release",
+  "at_utc": "2026-12-09T18:21:35.021Z",
+  "type": "PLAN",
+  "phase": "independent-release-candidates",
+  "summary": "Keep original PRs and their scope, bring each two-file candidate onto the current main, and rename only the Phase 22 test into the existing research route. Root retains the Verify router and handles release merges.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_phase22_paired.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_phase22_paired.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/phase22_paired.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/workspace_preview.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_preview.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#605",
+    "pr:reppiks490/Icarus#606"
+  ],
+  "evidence": [
+    "Current main 85a069f6c45273c8a6c2ce350b23a9129d80eb76 includes #608. Current old heads 2f94eff298b9764ded36c846d3d3efb0399a2bdd and c79e48568c5104c4b112de2881ae687c4e7cc24e. Their checked synthetic base revisions differ from main."
+  ],
+  "coordination_mode": "independent"
+}
