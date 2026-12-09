@@ -97,7 +97,8 @@ def report_for(database, artifact_id, previous=None):
             summary["changes"] = (differences(current, items_by_key(baseline))
                                   if baseline is not None and repo not in prior["errors"] else None)
         repositories[repo] = summary
-    return {"observed_through": data["finishedAt"], "artifact": receipt, "baseline_artifact_id": previous,
+    return {"schema_version": "icarus-operator-report-v1",
+            "observed_through": data["finishedAt"], "artifact": receipt, "baseline_artifact_id": previous,
             "repositories": repositories, "federation": data.get("federationEvidence"),
             "federation_error": data.get("federationError"), "hub": data.get("hubEvidence"),
             "hub_error": data.get("hubError"), "owner_authority": "unobserved in inventory artifact"}
