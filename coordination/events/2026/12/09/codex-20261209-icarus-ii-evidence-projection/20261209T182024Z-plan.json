@@ -1,0 +1,38 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T182024Z-plan",
+  "session_id": "codex-20261209-icarus-ii-evidence-projection",
+  "at_utc": "2026-12-09T18:20:24.927Z",
+  "type": "PLAN",
+  "phase": "audit-and-project-evidence",
+  "summary": "Use an isolated workbench-derived branch, classify and pin each contract separately, and render validated source/test provenance in native and offline HTML. Base release and its HTTP test/routing owned separately.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii-catalog.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus_ii.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_icarus_ii_evidence.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#607"
+  ],
+  "evidence": [
+    "29fa7a2307118dbb5696c69ae2e5957b2dd6a436",
+    "Stale/reclaimable composition session listed no overlapping live claims; root reserved router and HTTP test only."
+  ],
+  "coordination_mode": "independent"
+}
