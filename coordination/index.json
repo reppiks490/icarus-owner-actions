@@ -767,6 +767,196 @@
     },
     {
       "actor": "ChatGPT",
+      "branch": "chatgpt/investigation-horizon-20261209",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/investigation-state.js",
+        "icarus_engine/investigation-ui.js",
+        "icarus_engine/investigation-ui.css",
+        "icarus_engine/blackbox-horizon-views.js",
+        "icarus_engine/blackbox-horizon-views.css",
+        "icarus_engine/blackbox_horizon_trace.py",
+        "icarus_engine/blackbox-horizon-trace.json",
+        "icarus_engine/blackbox.html",
+        "icarus_engine/blackbox-ui.js",
+        "icarus_engine/blackbox.py",
+        "icarus_engine/dashboard.html",
+        "icarus_engine/server.py",
+        "tests_engine/test_workspace_investigation.py",
+        "tests_engine/test_research_horizon_graphics.py",
+        "tests_engine/test_research_horizon_trace.py",
+        "docs/ui/investigation-bridge-20261209"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/investigation-state.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/investigation-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/investigation-ui.css",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-horizon-views.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-horizon-views.css",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox_horizon_trace.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-horizon-trace.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_investigation.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_research_horizon_graphics.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_research_horizon_trace.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/ui/investigation-bridge-20261209",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus#609",
+        "pr:reppiks490/Icarus#602"
+      ],
+      "goal": "Integrate shared observation context, qualified evidence inspection and four interactive Horizon mathematical views in the existing Icarus dashboard.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T21:08:10Z",
+      "latest_summary": "Owner authorized immediate implementation. Add shared observation context and an explicit receipt-link contract, qualified frozen Horizon input trace, four interactive mathematical graphics and native dashboard/Blackbox integration. Preserve unlinked equity observations until a producer relation exists; maintain synthetic/research authority and existing owner-only read routes. Existing Horizon experience assets remain the other session's scope.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "implementation",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/investigation-state.js",
+        "icarus_engine/investigation-ui.js",
+        "icarus_engine/investigation-ui.css",
+        "icarus_engine/blackbox-horizon-views.js",
+        "icarus_engine/blackbox-horizon-views.css",
+        "icarus_engine/blackbox_horizon_trace.py",
+        "icarus_engine/blackbox-horizon-trace.json",
+        "icarus_engine/blackbox.html",
+        "icarus_engine/blackbox-ui.js",
+        "icarus_engine/blackbox.py",
+        "icarus_engine/dashboard.html",
+        "icarus_engine/server.py",
+        "tests_engine/test_workspace_investigation.py",
+        "tests_engine/test_research_horizon_graphics.py",
+        "tests_engine/test_research_horizon_trace.py",
+        "docs/ui/investigation-bridge-20261209"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/investigation-state.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/investigation-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/investigation-ui.css",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-horizon-views.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-horizon-views.css",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox_horizon_trace.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-horizon-trace.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/blackbox.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_investigation.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_research_horizon_graphics.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_research_horizon_trace.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/ui/investigation-bridge-20261209",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "chatgpt-20261209-superpowers-investigation-2108",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "ChatGPT",
       "branch": "chatgpt/state-coordination-authority-20261209",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -4046,12 +4236,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 70,
+    "active": 71,
     "collisions": 0,
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:02:57.263580Z",
+  "generated_at_utc": "2026-12-09T21:09:27.508644Z",
   "owner_status": {
     "claude": {
       "active": false,
