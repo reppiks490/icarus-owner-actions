@@ -1,0 +1,24 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T061425Z-complete",
+  "session_id": "codex-20261208-unified-subsystem-workspace",
+  "at_utc": "2026-12-09T06:14:25.741Z",
+  "type": "COMPLETE",
+  "phase": "review-branch-delivered",
+  "summary": "Delivered the unified subsystem workspace, native replay, and timing ablation in draft Icarus PR #602. Local verification complete. Browser rendering and hosted checks remain pending.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#592"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/602 @ 563d644211882c86bdf69be6ad57805b50ae820a",
+    "Published tree c41d6f8fbc2366f56086ceda8e29a2a909a66702 matches the staged source.",
+    "Eight focused tests passed. Native replay matched byte for byte, with 48 frozen opportunities, nine sensitivity cells and four isolated timing runs. Receipt 5694aa12e1c74e69bef77dde0718fcc4e5f8819b2825b4dbcbf53b0e057f40de. Integrity: 794 files, 0 errors, 98 unchanged warnings.",
+    "The unified workspace covers the 53 registry entries plus six research components. The HTTP tests verified owner and viewer gates, packaged receipt checking, historical cutoffs, conflicting claims and fault states. A Node DOM harness verified the interactive state with the current response.",
+    "Cloud browser could not access the isolated preview. Hosted PR checks queued at observation. Atlas #592 was previously merged. Main advanced in separate bridge paths and GitHub reports this draft mergeable. No runtime publication."
+  ],
+  "coordination_mode": "independent"
+}
