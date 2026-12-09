@@ -1,0 +1,12 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261209-reproducible-source-archive",
+  "completed_at_utc": "2026-12-09T05:59:55.231Z",
+  "result": "complete",
+  "summary": "Delivered deterministic Git source export and replayable receipt as a focused draft. Full appliance packaging and laptop benchmarks remain future work.",
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/598",
+    "The tested head is 36007a1f89cbc8e24c00f9f13bf08aa5a5160e4c, based on 405d1a024073b32c3f4531fc90c5461ac6dee002. Two files changed.",
+    "Three local real-Git tests passed. Remote blob hashes matched the tested copies. Hosted checks were queued at publication."
+  ]
+}
