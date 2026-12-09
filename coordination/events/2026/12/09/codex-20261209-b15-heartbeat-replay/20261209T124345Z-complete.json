@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261209-b15-heartbeat-replay",
+  "event_id": "20261209T124345Z-complete",
+  "at_utc": "2026-12-09T12:43:45.572Z",
+  "type": "COMPLETE",
+  "phase": "merge-replay",
+  "summary": "Merged and verified the B15 replay change. Published two reproducible rolling-window studies and the exact post-merge CI status; full federation health remains separately tracked in #300.",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#321"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/commit/ca33bffd5efb330518ca0f78572912b04f0f9c0f",
+    "https://github.com/reppiks490/icarus-owner-actions/commit/d18e99a6e2d71e392f7c13fbda39bbe7e86c7560",
+    "https://github.com/reppiks490/icarus-owner-actions/commit/b7c82be3f52f7396652e255090b976d6aaef22a6",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48303989879"
+  ],
+  "coordination_mode": "independent"
+}
