@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T055850Z-plan",
+  "session_id": "codex-20261209-local-inventory-archive",
+  "at_utc": "2026-12-09T05:58:50.879Z",
+  "type": "PLAN",
+  "phase": "offline-archive-report",
+  "summary": "B09 draft #174 was rechecked on its exact head, all 3 hosted matrix checks passed. Extend this session with B10's offline six-repository report from a specified imported artifact, preserving missing coverage and separating engineering evidence from owner authority.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/archive_report.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_archive_report.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#174"
+  ],
+  "evidence": [
+    "B09 head 74891e907333243229f91874475086b6b9474467; 8 new plus 8 existing local reader tests passed, verified artifact 16190802518. Existing CLI collects live GitHub data and cannot read B09 SQLite imports.",
+    "https://github.com/reppiks490/icarus-owner-actions/pull/174/checks"
+  ],
+  "coordination_mode": "independent"
+}
