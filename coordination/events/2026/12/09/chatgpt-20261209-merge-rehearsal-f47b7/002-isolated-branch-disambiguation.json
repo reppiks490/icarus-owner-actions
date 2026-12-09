@@ -1,0 +1,53 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "002-isolated-branch-disambiguation",
+  "session_id": "chatgpt-20261209-merge-rehearsal-f47b7",
+  "at_utc": "2026-12-09T22:21:00Z",
+  "type": "UPDATE",
+  "phase": "isolated-source-publication",
+  "summary": "The initially named chatgpt/merge-rehearsal-20261209 branch already existed at the exact main commit, apparently from another concurrent actor. To prevent racing or overwriting it, this independent tested implementation is assigned the collision-free branch chatgpt/merge-rehearsal-work-f47b7, base 55b73b8a3fa2f4b06f952706de96a736204a6570. Existing main and other branch left untouched. Local read-only source suite 28/28 passes; 10-file source publication payload SHA-verified byte-for-byte. Pending PR/hosted checks.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_merge_rehearsal"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_merge_rehearsal"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-merge-rehearsal-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-merge-rehearsal.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/ICARUS_MERGE_REHEARSAL_20261209.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/ICARUS_MERGE_REHEARSAL_CASE_20261209.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/merge-rehearsal-verify.yml"
+    }
+  ],
+  "dependencies": [
+    "policy:full-restart-held",
+    "policy:live-broker-arming-disabled",
+    "pr:reppiks490/Icarus#615"
+  ],
+  "evidence": [
+    "Local Python3.13.5 Git2.47.3 unittest 28 cases pass, all package .py compiled, pinned JSON valid",
+    "Source payload: 10 files, 53,675 UTF-8 bytes, all SHA256 and byte count checks passed"
+  ],
+  "coordination_mode": "independent"
+}
