@@ -1200,11 +1200,11 @@
       ],
       "goal": "Implement verified provider recovery repairs, validate existing access through approved workflows, and research additional hybrid data uses against current consumption paths.",
       "home_repo": "reppiks490/Icarus-engine",
-      "last_event_at_utc": "2026-12-09T21:42:26Z",
-      "latest_summary": "The fresh Icarus provider run passed all 11 preflights and produced receipts, then all direct-main publication steps failed GH006 because protected main requires verify-receipt. Recovered all 11 source artifacts and verified GitHub SHA256 digests. Intrinio made one request to /companies and returned HTTP401; Alpaca/Quiver/Tickstream still lack credentials; other preferred Engine providers remain separate. Extend scope to publish those exact redacted receipts through a normal verified PR and replace the invalid direct-push step with a complete source-bound review-candidate artifact matching canonical federation publication practice. No branch protection, credential, or auto-approval changes.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T21:52:03Z",
+      "latest_summary": "Engine PR327 revised at64e4b28ddbeae26ea133a333ba496edd4170e777 after hosted CI revealed a real supplemental rows-hook regression; RED reproduced and106 independent compatibility checks now pass. Exact11 provider receipt recovery is PR613. Read-only complete review-candidate publication repair is PR616, with21 tests and actual producer fixtures passing independently. Hosted checks are queued/running; no merge claimed for these three candidates. Fresh Finnhub, Unusual Whales and Intrinio probes all remain authentication blocked. The35-operation Bybit category contract and cache-safe admission/migration unit is under implementation; seven-day denied cooldowns remain unchanged.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "provider-recovery-and-hybrid-research",
+      "phase": "hosted-verification-and-catalog-repair",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -1430,19 +1430,19 @@
         }
       ],
       "dependencies": [
+        "pr:reppiks490/icarus-owner-actions#180@f5bfe5f834867ea0180e99245f6ebc4fcf5de25d",
+        "pr:reppiks490/Icarus#615@6f354dddcbdec10dbfd9678a24f7727d2e6c295e",
         "pr:reppiks490/Icarus#602",
         "pr:reppiks490/Icarus#607",
-        "pr:reppiks490/Icarus#609",
-        "session:chatgpt-20261209-superpowers-investigation-2108",
-        "session:chatgpt-20261209-horizon-dashboard-design"
+        "session:chatgpt-20261209-unified-replay-utf8-2146"
       ],
       "goal": "Publish a source-qualified, read-only GitHub integration and CI-recovery handoff from the December 9 Icarus remote audit, with a tested synthetic UTF-8 patch candidate and next-agent instructions; no Icarus source modification.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T21:35:00Z",
-      "latest_summary": "Document completed read-only Icarus ecosystem review, blocked Observatory visual audit, exact-head 8-PR CI and collision matrix, verified #602 encoding failure, isolated three-check patch candidate, evidence boundaries and claimable follow-up. Publish an isolated documentation PR and a central-bus handoff. Do not edit Icarus source or active UI/engine paths.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T21:53:00Z",
+      "latest_summary": "Published owner-actions documentation-only draft PR #180 (head f5bfe5f834867ea0180e99245f6ebc4fcf5de25d). Exact GitHub comparison: five added handoff files, no source/runtime changes. All five files read back from branch. Isolated synthetic patch verifier 3/3 pass; full Icarus CI and owner-PC/Observatory visual audit not claimed. A separate narrow #602 correction is published as Icarus stacked draft PR #615; not merged or production-qualified.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "documentation-only-publication",
+      "phase": "draft-publication-verified",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -1758,28 +1758,11 @@
       "model_family": "openai",
       "phase": "repair-state-coordination-authority",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "ICARUS_STATE.md",
-        "tests/test_state_coordination_contract.py",
-        "docs/superpowers/plans/2026-12-09-state-coordination-authority.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "ICARUS_STATE.md",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_state_coordination_contract.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "docs/superpowers/plans/2026-12-09-state-coordination-authority.md",
-          "repo": "reppiks490/Icarus-engine"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261209-superpowers-sixfold-repair-1853",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -1889,17 +1872,20 @@
         }
       ],
       "dependencies": [
+        "pr:reppiks490/Icarus#615@6f354dddcbdec10dbfd9678a24f7727d2e6c295e",
         "pr:reppiks490/Icarus#602",
-        "pr:reppiks490/icarus-owner-actions#180",
-        "policy:live-execution-disabled"
+        "github-run:48413518502",
+        "github-run:48413518469",
+        "github-run:48413602791",
+        "github-run:48413602811"
       ],
       "goal": "Repair #602 exact-head literal UTF-8 source policy failure on isolated stacked branch and verify GitHub CI, without touching the owner's PC or live runtime",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T21:47:00Z",
-      "latest_summary": "Observed CI failure at exact #602 head: tests_engine/test_source_text_encoding.py::test_production_tree_pins_literal_utf8 rejects subprocess.check_output(text=True) in tools/unified_ecosystem_replay.py:48. Create isolated branch from #602 head 563d644211882c86bdf69be6ad57805b50ae820a and change only literal encoding='utf-8' at that call. Run available CI and document results. No updates to #602 branch or runtime, tests, server, dashboard, main, provider access or execution.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T21:54:00Z",
+      "latest_summary": "Created a fresh stacked Icarus branch from exact parent PR #602 head 563d644211882c86bdf69be6ad57805b50ae820a, committed one literal UTF-8 parameter to subprocess.check_output in tools/unified_ecosystem_replay.py, and published draft PR #615 at exact commit 6f354dddcbdec10dbfd9678a24f7727d2e6c295e. GitHub compare confirms exactly one changed file, 1 addition/1 deletion; fetched source equals intended content. Synthetic local 3/3 pass but is not full suite. Hosted actions queued; do not merge or claim a runtime fix until head checks complete. The parent owner branch #602 was not changed.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "isolated-utf8-regression-repair",
+      "phase": "isolated-source-committed-ci-pending",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -4999,10 +4985,10 @@
   "counts": {
     "active": 79,
     "collisions": 0,
-    "stale": 66,
+    "stale": 67,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:50:51.785014Z",
+  "generated_at_utc": "2026-12-09T21:54:49.117223Z",
   "owner_status": {
     "claude": {
       "active": false,
