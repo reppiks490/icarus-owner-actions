@@ -649,6 +649,33 @@
     },
     {
       "actor": "ChatGPT",
+      "branch": "chatgpt/discovery-engine-reference-handoff-20261209",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "policy:full-restart-held",
+        "policy:live-broker-arming-disabled",
+        "source:library-discovery-design-plan-reference-lab"
+      ],
+      "goal": "Publish the existing ICARUS Discovery Engine architecture, implementation plan, executable reference laboratory and evaluated results on an isolated GitHub branch, with agent-readable resumption instructions and review PR.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T21:41:50Z",
+      "latest_summary": "Publish the existing ICARUS Discovery Engine architecture, implementation plan, executable reference laboratory and evaluated results on an isolated GitHub branch, with agent-readable resumption instructions and review PR.",
+      "latest_type": "REGISTERED",
+      "model_family": "openai",
+      "phase": "registered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "chatgpt-20261209-discovery-engine-publish-2141",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "ChatGPT",
       "branch": "chatgpt/horizon-observatory-20261209",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -684,16 +711,15 @@
       "dependencies": [
         "pr:reppiks490/Icarus#609@b5534631b9df9d6a384d80976130b552bf72bfce",
         "github-run:48407199651",
-        "github-run:48407199574",
         "external:qualified-owner-pc-dashboard-access"
       ],
       "goal": "Integrate the approved portfolio-first Horizon UI direction through the existing experience extension hooks and document design, contracts, validation and agent handoffs.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T21:37:53Z",
-      "latest_summary": "Corrected-head native workspace browser stage passed, including ten Main/CC desktop/mobile geometry and empty-state cases; retained artifacts contain corrected native screenshots. The UI browser job was cancelled around its20-minute limit during later world checks after apt dependency installation consumed approximately11minutes. No source assertion failure was reported. Root reran only browser job148672591243 at unchanged headb5534631; other33checks passed and two Windows checks still run. Actual screenshot review continues; main merge remains held until successful current browser validation.",
+      "last_event_at_utc": "2026-12-09T21:41:57Z",
+      "latest_summary": "Reviewed corrected exact-head native CI screenshots: Main and CC1 desktop pair Portfolio/Engine before full-width equity and Horizon; Main 390px stacks the summaries and contains Horizon controls/reference panels. Empty-series labels read Unavailable / No observed samples. All 35 other current head checks have passed, including both Windows engine jobs; UI browser attempt 2 remains in progress. Main advanced through independent PR611, limited to the provider-credential test's authorization wording. Verify combined merge tree before closing source integration. Owner-PC adoption remains unobserved and requires a PC-capable agent.",
       "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "native-browser-environment-retry",
+      "phase": "native-visual-review-passed-browser-retry",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -924,7 +950,34 @@
         "config/provider_endpoint_catalog.json",
         "tests/test_provider_bybit_catalog.py",
         "automation_intelligence/mcp_interface/events/provider-recovery-adapters-20261209-f7956e.json",
-        "automation_intelligence/mcp_interface/events/provider-bybit-catalog-20261209-f7956e.json"
+        "automation_intelligence/mcp_interface/events/provider-bybit-catalog-20261209-f7956e.json",
+        ".github/workflows/provider-exhaustive-collection.yml",
+        "tools/provider_publication_bundle.py",
+        "tests/test_provider_publication_bundle.py",
+        "automation_intelligence/mcp_interface/events/provider-recovery-publication-20261209-f7956e.json",
+        "automation_intelligence/mcp_interface/events/provider-receipts-recovered-48410900092-1.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-massive/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/massive.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-twelve/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/twelve.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-fmp/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/fmp.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-eodhd/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/eodhd.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tiingo/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/tiingo.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-intrinio/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/intrinio.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-quiver/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/quiver.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-fred/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/fred.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-alpaca/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/alpaca.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-bybit/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/bybit.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tickstream/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/tickstream.json"
       ],
       "declared_targets": [
         {
@@ -962,6 +1015,114 @@
         {
           "path": "automation_intelligence/mcp_interface/events/provider-bybit-catalog-20261209-f7956e.json",
           "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": ".github/workflows/provider-exhaustive-collection.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/provider_publication_bundle.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests/test_provider_publication_bundle.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/provider-recovery-publication-20261209-f7956e.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/provider-receipts-recovered-48410900092-1.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-massive/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/massive.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-twelve/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/twelve.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-fmp/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/fmp.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-eodhd/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/eodhd.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tiingo/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/tiingo.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-intrinio/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/intrinio.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-quiver/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/quiver.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-fred/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/fred.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-alpaca/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/alpaca.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-bybit/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/bybit.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tickstream/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/tickstream.json",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
@@ -970,9 +1131,9 @@
       ],
       "goal": "Implement verified provider recovery repairs, validate existing access through approved workflows, and research additional hybrid data uses against current consumption paths.",
       "home_repo": "reppiks490/Icarus-engine",
-      "last_event_at_utc": "2026-12-09T21:36:39Z",
-      "latest_summary": "Icarus PR611 merged at4f4acd840ffd6aa4e38cc0ce7625779744f41d7f after hosted verify-receipt and source-integrity passed; separate broad platform tests remain in progress. Fresh provider push run48410900092 queued. Finnhub native attempt2 at21:32:44Z still BLOCKED_AUTHENTICATION with credential present; UW attempt3 in progress. Initial Engine adapter repair independently reviewed with no blocking findings:93tests pass,8actual catalog descriptors and36malformed-page controls checked. Add two unique same-changeset MCP evidence paths required by repository CI. Timestamp correction: the prior catalog-scope event's21:36:11Z was a clerical future timestamp; its actual commit preceded21:34:17Z. Its target claims and evidence are unchanged.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-09T21:42:26Z",
+      "latest_summary": "The fresh Icarus provider run passed all 11 preflights and produced receipts, then all direct-main publication steps failed GH006 because protected main requires verify-receipt. Recovered all 11 source artifacts and verified GitHub SHA256 digests. Intrinio made one request to /companies and returned HTTP401; Alpaca/Quiver/Tickstream still lack credentials; other preferred Engine providers remain separate. Extend scope to publish those exact redacted receipts through a normal verified PR and replace the invalid direct-push step with a complete source-bound review-candidate artifact matching canonical federation publication practice. No branch protection, credential, or auto-approval changes.",
+      "latest_type": "PLAN",
       "model_family": "openai",
       "phase": "provider-recovery-and-hybrid-research",
       "pr": null,
@@ -986,7 +1147,34 @@
         "config/provider_endpoint_catalog.json",
         "tests/test_provider_bybit_catalog.py",
         "automation_intelligence/mcp_interface/events/provider-recovery-adapters-20261209-f7956e.json",
-        "automation_intelligence/mcp_interface/events/provider-bybit-catalog-20261209-f7956e.json"
+        "automation_intelligence/mcp_interface/events/provider-bybit-catalog-20261209-f7956e.json",
+        ".github/workflows/provider-exhaustive-collection.yml",
+        "tools/provider_publication_bundle.py",
+        "tests/test_provider_publication_bundle.py",
+        "automation_intelligence/mcp_interface/events/provider-recovery-publication-20261209-f7956e.json",
+        "automation_intelligence/mcp_interface/events/provider-receipts-recovered-48410900092-1.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-massive/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/massive.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-twelve/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/twelve.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-fmp/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/fmp.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-eodhd/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/eodhd.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tiingo/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/tiingo.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-intrinio/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/intrinio.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-quiver/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/quiver.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-fred/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/fred.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-alpaca/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/alpaca.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-bybit/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/bybit.json",
+        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tickstream/receipt.json",
+        "automation_intelligence/provider_collection_v1/latest/tickstream.json"
       ],
       "reserved_targets": [
         {
@@ -1024,6 +1212,114 @@
         {
           "path": "automation_intelligence/mcp_interface/events/provider-bybit-catalog-20261209-f7956e.json",
           "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": ".github/workflows/provider-exhaustive-collection.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/provider_publication_bundle.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests/test_provider_publication_bundle.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/provider-recovery-publication-20261209-f7956e.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/provider-receipts-recovered-48410900092-1.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-massive/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/massive.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-twelve/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/twelve.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-fmp/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/fmp.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-eodhd/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/eodhd.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tiingo/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/tiingo.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-intrinio/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/intrinio.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-quiver/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/quiver.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-fred/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/fred.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-alpaca/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/alpaca.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-bybit/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/bybit.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tickstream/receipt.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "automation_intelligence/provider_collection_v1/latest/tickstream.json",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "session_id": "chatgpt-20261209-provider-recovery-hybrids-f7956e",
@@ -4591,12 +4887,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 76,
+    "active": 77,
     "collisions": 0,
     "stale": 66,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:41:53.043386Z",
+  "generated_at_utc": "2026-12-09T21:43:40.512400Z",
   "owner_status": {
     "claude": {
       "active": false,
