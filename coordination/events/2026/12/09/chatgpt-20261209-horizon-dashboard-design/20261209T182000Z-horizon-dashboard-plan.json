@@ -1,0 +1,44 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T182000Z-horizon-dashboard-plan",
+  "session_id": "chatgpt-20261209-horizon-dashboard-design",
+  "at_utc": "2026-12-09T18:16:50Z",
+  "type": "PLAN",
+  "phase": "horizon-dashboard-integration",
+  "summary": "Owner requested a more beautiful Icarus UI, GitHub documentation for other agents, and explicit integration into the dashboard. Work through existing unreserved experience-ui.js/update/chart/init hooks and experience-ui.css; retain primary dashboard/template ownership and do not republish another session's withheld source. Add shared chart inspection, pinned review comparison context, scoped Horizon visuals and offline validation. New documentation and fixture preview are explicitly synthetic; no live trade, provider, restart or deployment changes.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_horizon_experience.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ui/horizon-observatory-20261209"
+    }
+  ],
+  "dependencies": [
+    "session:codex-20261209-primary-dashboard-workflow",
+    "pr:reppiks490/Icarus#602",
+    "pr:reppiks490/Icarus#607"
+  ],
+  "evidence": [
+    "user:document-on-github-and-integrate-dashboard",
+    "base:reppiks490/Icarus@85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+    "coordination:ACTIVE-generated-2026-12-09T13:30:03.406229Z; no listed overlap for selected paths"
+  ],
+  "next_action": "Implement in an isolated checkout through existing experience hooks; preserve all runtime controls, authoritative accounting, missing-data states and research-only boundaries. Publish an exact-source PR and canonical handoff when verified.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
