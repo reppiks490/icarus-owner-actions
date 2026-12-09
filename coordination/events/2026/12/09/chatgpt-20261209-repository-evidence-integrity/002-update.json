@@ -1,0 +1,58 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "002-update",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T18:27:40Z",
+  "type": "UPDATE",
+  "phase": "cross-repository-evidence-integrity",
+  "summary": "Fresh local compile exposed the composition session's renewed verify.py reservation before source publication; immediately release verify.py and gate_integrity test scope. Continue independent verify_evidence.py strict-result validation and archive replay byte integrity. Add current-main Engine event-validator integration with strict source typing and malformed-contract fail-closed regressions, independently reviewing draft #307. No changes to actively reserved dashboard/mobile/routing/rehearsal/impact files.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_event_contract.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_mcp_federation_event_corpus.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    }
+  ],
+  "dependencies": [
+    "session:codex-20261208-icarus-ii-composition",
+    "pr:reppiks490/Icarus-engine#307",
+    "issue:reppiks490/Icarus-engine#306"
+  ],
+  "evidence": [
+    "Read-only reproduction: Icarus assemble returns passed for absent execution evidence, missing claimed files, or a mixed pass/failure receipt. Runtime and standalone validators also accept mixed outcomes.",
+    "Engine #307 independent exact-blob review: missing source under relaxed fields and object source accepted; malformed event_validation/accepted_sources/required_fields throw rather than classify."
+  ],
+  "coordination_mode": "independent"
+}
