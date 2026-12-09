@@ -1,0 +1,31 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T005146Z-waiting",
+  "session_id": "codex-20261208-federation-candidate-idempotence",
+  "at_utc": "2026-12-09T00:51:46.836Z",
+  "type": "WAITING",
+  "phase": "verify-repeat-candidate",
+  "summary": "Verified offline candidate repair and published draft #596 after checking the branch. Hosted verification is running.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/federation_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_acceptance.py"
+    }
+  ],
+  "evidence": [
+    "6cfb2f5c9af1a71074015300d5e94a9812db956f. Previously persisted code but no PR; published #596 successfully.",
+    "Offline evidence: incorrect stored lane count correctly fails, valid repeat remains byte-for-byte stable, and new packet writes a new candidate."
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#596",
+    "issue:reppiks490/Icarus#589"
+  ],
+  "coordination_mode": "independent"
+}
