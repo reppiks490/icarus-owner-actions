@@ -1,8 +1,8 @@
 # ICARUS Active Coordination
 
-Generated: `2026-12-09T23:40:36.624736Z`
+Generated: `2026-12-09T23:40:46.311576Z`
 
-Current sessions: **16** · Stale/reclaimable: **66** · Non-terminal total: **82** · Collisions: **0**
+Current sessions: **17** · Stale/reclaimable: **66** · Non-terminal total: **83** · Collisions: **0**
 
 | Session | Phase | Repo / branch | Latest note | Dependencies | Reserved targets |
 |---|---|---|---|---|---|
@@ -76,6 +76,7 @@ Current sessions: **16** · Stale/reclaimable: **66** · Non-terminal total: **8
 | `codex-20261209-inventory-impact-contract` ⚠️ STALE/RECLAIMABLE | inventory-impact-contract | `reppiks490/icarus-owner-actions` / `main` | Add offline impact routing, conservative fallback, additive report version, fixture contract and pinned consumer check. Runner owns the separate rehearsal. | issue:reppiks490/icarus-owner-actions#170 | — |
 | `codex-20261209-local-inventory-archive` ⚠️ STALE/RECLAIMABLE | offline-archive-report | `reppiks490/icarus-owner-actions` / `main` | Draft stack delivered. Review/merge #174 first, then retarget or restack #176 as required and verify the new integrated head. Existing local and hosted evidence is revision specific. | pr:reppiks490/icarus-owner-actions#174 | — |
 | `codex-20261209-mobile-report-projection` ⚠️ STALE/RECLAIMABLE | verify-mobile-operator-ui | `reppiks490/icarus-owner-actions` / `main` | The six-file B11/I27-I28 draft is ready for independent review. All 30 hosted check records passed on head 2ac28dc, including Linux, Windows, mobile and verification receipt. Five local checks passed. Physical-device and graphical-browser validation remain open. | pr:reppiks490/Icarus#601 | — |
+| `codex-20261209-native-inventory-rehearsal` | registered | `reppiks490/icarus-owner-actions` / `codex/native-inventory-rehearsal-20261209` | Exercise the actual read-only native Icarus II HTTP workbench against the pinned Divine archive with a reproducible offline receipt. | pr:reppiks490/icarus-owner-actions#177<br>pr:reppiks490/Icarus#607 | — |
 | `codex-20261209-offline-inventory-rehearsal` ⚠️ STALE/RECLAIMABLE | offline-rehearsal | `reppiks490/icarus-owner-actions` / `codex/offline-inventory-rehearsal` | Exact-source draft is open with three real archive rehearsals and all 16 relevant tests passing locally. Waiting for hosted OS evidence. | issue:reppiks490/icarus-owner-actions#170 | — |
 | `codex-20261209-phase22-workspace-release` ⚠️ STALE/RECLAIMABLE | independent-release-candidates | `reppiks490/icarus-owner-actions` / `main` | Both PRs are now independently based on post-#608 main. Their focused tests and native Verify routing passed. Await the two fresh hosted matrices; root controls any merge to main. | pr:reppiks490/Icarus#605<br>pr:reppiks490/Icarus#606 | — |
 | `codex-20261209-primary-dashboard-workflow` ⚠️ STALE/RECLAIMABLE | publication-approval | `reppiks490/Icarus` / `codex/primary-dashboard-workflow-20261209` | Implemented and tested the existing primary dashboard workflow locally. Source publication requires explicit approval after automatic review denied upload. | — | — |
