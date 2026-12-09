@@ -1,0 +1,33 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T005024Z-plan",
+  "session_id": "codex-20261208-blackbox-canonical-replay",
+  "at_utc": "2026-12-09T00:50:24.719Z",
+  "type": "PLAN",
+  "phase": "integrate-verified-replay",
+  "summary": "Resume receipt replay work. Merge the verified two-file fix into its observatory parent branch. Check the resulting Horizon and Atlas candidates, and qualify the composite source.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#583",
+    "pr:reppiks490/Icarus#584",
+    "pr:reppiks490/Icarus#590",
+    "pr:reppiks490/Icarus#592"
+  ],
+  "evidence": [
+    "#590 has 29 successful checks on 80dd6a60100da3b801afff8c592588ef46eaa276, mergeable, no PR review objections or other head commits.",
+    "#592 targets Horizon, which targets #583. Atlas changes eleven distinct files and does not modify the replay verifier or its test."
+  ],
+  "coordination_mode": "independent"
+}
