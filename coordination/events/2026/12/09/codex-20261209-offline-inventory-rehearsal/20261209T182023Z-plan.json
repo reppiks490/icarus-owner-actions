@@ -1,0 +1,34 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T182023Z-plan",
+  "session_id": "codex-20261209-offline-inventory-rehearsal",
+  "at_utc": "2026-12-09T18:20:23.224Z",
+  "type": "PLAN",
+  "phase": "offline-rehearsal",
+  "summary": "Pin real archive identity, exercise idempotent import and negative cases, serve rendered operator bytes momentarily over loopback, and execute focused tests in a Windows/Linux workflow.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/inventory-rehearsal.yml"
+    }
+  ],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "evidence": [
+    "Divine artifact 16190802518 at sha256 ca7a08d219a7cc912af7b0bd0518f73fec7da9e7649e068ef7debb6cf6765ac2",
+    "Existing importer and operator report are merged."
+  ],
+  "coordination_mode": "independent"
+}
