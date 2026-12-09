@@ -1,0 +1,25 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "chatgpt-20261209-remote-superpowers-handoff-2135",
+  "actor": "ChatGPT",
+  "model_family": "openai",
+  "goal": "Publish a source-qualified, read-only GitHub integration and CI-recovery handoff from the December 9 Icarus remote audit, with a tested synthetic UTF-8 patch candidate and next-agent instructions; no Icarus source modification.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "chatgpt/remote-superpowers-handoff-20261209",
+  "started_at_utc": "2026-12-09T21:34:40Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "superpowers",
+    "documentation",
+    "read-only-ci-inspection",
+    "isolated-synthetic-patch-tests"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#602",
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/Icarus#609",
+    "session:chatgpt-20261209-superpowers-investigation-2108",
+    "session:chatgpt-20261209-horizon-dashboard-design"
+  ]
+}
