@@ -1,0 +1,93 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "006-handoff-and-waiting",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T18:35:42Z",
+  "type": "HANDOFF",
+  "phase": "published-four-repositories-and-assembly-handoff",
+  "summary": "Published four independently tested drafts: Owner #179, Engine #326, Daedalus #15 and Icarus #610. Preserve native Verify assembly repair for the composition session: exact reproduction and proposed failing regressions are in the unique handoff directory. Continue exact-head hosted observation; do not interpret standalone comparator repair as native assembler closure.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine",
+    "reppiks490/daedalus-research-os"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_event_contract.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_mcp_federation_event_corpus.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/catalog.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_catalog.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/shadow.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_shadow.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#179",
+    "pr:reppiks490/Icarus-engine#326",
+    "pr:reppiks490/daedalus-research-os#15",
+    "pr:reppiks490/Icarus#610",
+    "session:codex-20261208-icarus-ii-composition"
+  ],
+  "evidence": [
+    "Owner #179:158 local tests plus independent 16-import/8-connection idempotence rehearsal.",
+    "Engine #326:104 local tests and3 subtests;3640 events/four legacy blobs/zero findings.",
+    "Daedalus #15:70 tests and32-file static audit.",
+    "Icarus #610:142 Verify tests;805-file source integrity zero errors;363-file routing audit.",
+    "Oracle #6 independent recheck:23 candidate tests; unchanged benchmark SHA2560bc3137cba32183538dcfe80fc90558a3af34751336acba8cf6921009eec39ac.",
+    "Cinematic feature9c47b2ac:47 existing auth checks passed; historical security issue already repaired by#237."
+  ],
+  "coordination_mode": "independent"
+}
