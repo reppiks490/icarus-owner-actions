@@ -1,0 +1,51 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T055814Z-update",
+  "session_id": "codex-20261208-icarus-ii-composition",
+  "at_utc": "2026-12-09T05:58:14.113Z",
+  "type": "UPDATE",
+  "phase": "arsenal-routing-and-workbench",
+  "summary": "Rechecked device and tool availability, exercised four implementation lanes in parallel and resumed integration against Atlas-enabled main.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus_ii.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii-catalog.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_icarus_ii.py"
+    }
+  ],
+  "evidence": [
+    "Core 405d1a024073b32c3f4531fc90c5461ac6dee002",
+    "Attachment re-count: 226 master rows, 141 plugin records, 76 namespaces, 2758 historical operations and 486 skill records.",
+    "Parallel local suite: B05 8, B09 8, B14 6, B17 3. Desktop Commander: zero connected devices."
+  ],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "coordination_mode": "independent"
+}
