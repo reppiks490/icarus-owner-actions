@@ -1,0 +1,24 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T234322Z-waiting",
+  "session_id": "codex-20261209-inventory-impact-callers",
+  "at_utc": "2026-12-09T23:43:22.341Z",
+  "type": "WAITING",
+  "phase": "hosted-inventory-contract-checks",
+  "summary": "Published the Core candidate adapter premerge workflow and Divine producer archive verification. Both use immutable Owner Actions and dashboard dependencies. The Core contract job passed. Awaiting remaining Core checks and Divine's own uploaded-artifact run.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/divine-providence"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#178",
+    "pr:reppiks490/Icarus#624",
+    "pr:reppiks490/divine-providence#67"
+  ],
+  "evidence": [
+    "Icarus #624 head 20ab35e9c94c7b6cdd9e87985f4511c44f97987d, contract run 48433088915 passed. Seventeen local tests passed on the same adapter blob.",
+    "Divine #67 head e5994b59153c78c86d4e4af1a2fdc2ac71652c68, run 48433103570 queued. Reproduced 22 exact-head observations with archive 16190802518 and expected digest; wrong run attempt rejected."
+  ],
+  "coordination_mode": "independent"
+}
