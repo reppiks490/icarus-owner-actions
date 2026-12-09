@@ -1,0 +1,19 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261209-inventory-impact-contract",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Map verified archive-to-dashboard dependencies and gate producer compatibility against the real pinned dashboard adapter.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-09T18:20:17.654Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "python",
+    "tests"
+  ],
+  "initial_dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ]
+}
