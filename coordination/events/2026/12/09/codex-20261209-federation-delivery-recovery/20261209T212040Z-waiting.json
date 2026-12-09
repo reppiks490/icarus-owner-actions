@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T212040Z-waiting",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T21:20:40.105908Z",
+  "type": "WAITING",
+  "phase": "restore-federation-delivery",
+  "summary": "Second automatic canonical fallback fully passed the bilateral and protected acceptance jobs following the second clock rollover. Its successor remains queued. Hosted assessment credits 3 qualifying canonical successes and 128 watchdog successes. The earlier canonical gap can first clear after 23:31:05 UTC on December 9. The earlier watchdog gap can first clear after 13:47:35 UTC on December 10 if delivery holds. Keep monitoring for operational GREEN and independently record native cron.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/actions/runs/48405710337",
+    "https://github.com/reppiks490/Icarus/actions/runs/48405675787",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48407799122"
+  ],
+  "coordination_mode": "independent"
+}
