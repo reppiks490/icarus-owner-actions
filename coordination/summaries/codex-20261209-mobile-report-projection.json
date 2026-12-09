@@ -1,0 +1,15 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261209-mobile-report-projection",
+  "completed_at_utc": "2026-12-09T13:29:29.534Z",
+  "result": "complete",
+  "summary": "The six-file B11/I27-I28 draft is ready for independent review. All 30 hosted check records passed on head 2ac28dc, including Linux, Windows, mobile and verification receipt. Five local checks passed. Physical-device and graphical-browser validation remain open.",
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/601/checks",
+    "head 2ac28dc469c6eacfd018450a003f98f940a843e4",
+    "UI fixture SHA-256 ae717d195770312518c221d06267f1b834bdfca5619ddacda52b03a46210d82a. Node DOM/fetch harness and real loopback pairing/revocation were exercised; physical device and graphical browser acceptance remain unverified.",
+    "https://github.com/reppiks490/Icarus/actions/runs/48304085966",
+    "https://github.com/reppiks490/Icarus/actions/runs/48304086149",
+    "https://github.com/reppiks490/Icarus/actions/runs/48304077751"
+  ]
+}
