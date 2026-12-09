@@ -729,7 +729,20 @@
         "aion/repair.py",
         "tests/test_legacy_representation_keys.py",
         "docs/CURRENT.md",
-        "docs/REPAIR_BACKLOG.md"
+        "docs/REPAIR_BACKLOG.md",
+        "src/divine_providence/engine.py",
+        "tests/test_engine_transport_guard.py",
+        "tests/test_hub.py",
+        "scripts/umbra_advanced_lab.mjs",
+        "tests/advanced-exact-replay-cli.test.mjs",
+        "README.md",
+        "docs/AUDIT.md",
+        "docs/HANDOFF.md",
+        "docs/MODEL_CARD.md",
+        "docs/PROTOCOL.md",
+        "docs/ROADMAP.md",
+        "docs/VERIFICATION.md",
+        "docs/UM106_CORE_INTEGRATION_20261124.md"
       ],
       "declared_targets": [
         {
@@ -755,21 +768,72 @@
         {
           "path": "docs/REPAIR_BACKLOG.md",
           "repo": "reppiks490/aion-parallax-research"
+        },
+        {
+          "path": "src/divine_providence/engine.py",
+          "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": "tests/test_engine_transport_guard.py",
+          "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": "tests/test_hub.py",
+          "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": "scripts/umbra_advanced_lab.mjs",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "tests/advanced-exact-replay-cli.test.mjs",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "README.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "docs/AUDIT.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "docs/HANDOFF.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "docs/MODEL_CARD.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "docs/PROTOCOL.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "docs/ROADMAP.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "docs/VERIFICATION.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "docs/UM106_CORE_INTEGRATION_20261124.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
         }
       ],
       "dependencies": [
-        "ci:reppiks490/Icarus#610",
-        "ci:reppiks490/daedalus-research-os#16",
-        "ci:reppiks490/icarus-causal-router#12",
-        "handoff:codex-20261208-icarus-ii-composition"
+        "pr:reppiks490/divine-providence#61",
+        "pr:reppiks490/umbra-sovereign-worlds#25",
+        "pr:reppiks490/umbra-sovereign-worlds#51"
       ],
       "goal": "Continue repository work with independently verified fixes for incomplete/failed Verify evidence and corrupted archive replay; review newly active work without duplicating reserved paths.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T18:56:03Z",
-      "latest_summary": "Claim the independently reproduced AION repair-planner read-snapshot defect on a separate current-main draft. The planner currently combines independently committed SELECT results and can report a state that never existed. Use one explicit read transaction on its existing read-only connection, preserve interface/scientific rules, add deterministic concurrent-writer and cleanup regressions, and update required CURRENT/backlog records.",
+      "last_event_at_utc": "2026-12-09T18:57:35Z",
+      "latest_summary": "Claim three original Divine #61 paths for a normal current-main refresh using the independently tested integration tree, preserving newer provenance fixes. Claim ten UMBRA #25 integration paths to incorporate #51's full-state exact replay correction, preserve all current lanes, add an actual unsampled-divergence regression and update required knowledge records. Keep existing PRs and branches; no new source-main merge, deployment or provider/runtime action.",
       "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "aion-consistent-repair-plan-snapshot",
+      "phase": "qualified-existing-draft-integrations",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -778,7 +842,20 @@
         "aion/repair.py",
         "tests/test_legacy_representation_keys.py",
         "docs/CURRENT.md",
-        "docs/REPAIR_BACKLOG.md"
+        "docs/REPAIR_BACKLOG.md",
+        "src/divine_providence/engine.py",
+        "tests/test_engine_transport_guard.py",
+        "tests/test_hub.py",
+        "scripts/umbra_advanced_lab.mjs",
+        "tests/advanced-exact-replay-cli.test.mjs",
+        "README.md",
+        "docs/AUDIT.md",
+        "docs/HANDOFF.md",
+        "docs/MODEL_CARD.md",
+        "docs/PROTOCOL.md",
+        "docs/ROADMAP.md",
+        "docs/VERIFICATION.md",
+        "docs/UM106_CORE_INTEGRATION_20261124.md"
       ],
       "reserved_targets": [
         {
@@ -804,6 +881,58 @@
         {
           "path": "docs/REPAIR_BACKLOG.md",
           "repo": "reppiks490/aion-parallax-research"
+        },
+        {
+          "path": "src/divine_providence/engine.py",
+          "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": "tests/test_engine_transport_guard.py",
+          "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": "tests/test_hub.py",
+          "repo": "reppiks490/divine-providence"
+        },
+        {
+          "path": "scripts/umbra_advanced_lab.mjs",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "tests/advanced-exact-replay-cli.test.mjs",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "README.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "docs/AUDIT.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "docs/HANDOFF.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "docs/MODEL_CARD.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "docs/PROTOCOL.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "docs/ROADMAP.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "docs/VERIFICATION.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "docs/UM106_CORE_INTEGRATION_20261124.md",
+          "repo": "reppiks490/umbra-sovereign-worlds"
         }
       ],
       "session_id": "chatgpt-20261209-repository-evidence-integrity",
@@ -4096,7 +4225,7 @@
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T18:56:49.965696Z",
+  "generated_at_utc": "2026-12-09T18:58:19.918522Z",
   "owner_status": {
     "claude": {
       "active": false,
