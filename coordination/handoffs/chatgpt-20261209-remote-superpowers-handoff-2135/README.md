@@ -15,6 +15,8 @@ Files in this package:
 | [integration_snapshot.json](integration_snapshot.json) | Machine-readable PR heads/status and evidence snapshot; historical, not a live CI monitor |
 | [verify_patch.py](verify_patch.py) | Three isolated synthetic fixture checks for the patch; **not** the full ICARUS test suite |
 
+**Archive context:** The original technical report was written before this GitHub documentation branch existed. Its closing line saying the package was "not a GitHub PR" means the *underlying Icarus source patch was not submitted, merged, or deployed*. This handoff is now being published via a separate **owner-actions documentation-only PR**, not as a source change to `reppiks490/Icarus`.
+
 The original four-file local ZIP was validated with `unzip` and byte-for-byte comparisons before publishing these text artifacts to GitHub. Fresh isolated verification on 2026-12-09 ran `python3 verify_patch.py`: **3 tests passed**. The published README and files must still be reviewed for factual freshness after any additional PR pushes.
 
 ## Scope and earlier work
