@@ -3383,17 +3383,29 @@
       ],
       "goal": "Deliver I42 exact-commit deterministic local source archive and replayable receipt as a draft PR.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T01:13:05.730Z",
-      "latest_summary": "Implement a local immutable-commit source export with replay verification using Git-native tar archives. The historical Actions export packages selected branch handoffs, and remains independently useful.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T05:58:35.886Z",
+      "latest_summary": "Resumed the same two-path claim on the current main base. The original 6bb9df7 planning branch has no implementation commits. Publish to codex/ii-source-archive-405d1a0.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "source-archive",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "tools/source_archive.py",
+        "tests_engine/test_source_archive.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "tools/source_archive.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_source_archive.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261209-reproducible-source-archive",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -3989,10 +4001,10 @@
   "counts": {
     "active": 62,
     "collisions": 1,
-    "stale": 59,
+    "stale": 58,
     "terminal": 46
   },
-  "generated_at_utc": "2026-12-09T05:58:31.485838Z",
+  "generated_at_utc": "2026-12-09T05:58:41.495540Z",
   "owner_status": {
     "claude": {
       "active": false,
