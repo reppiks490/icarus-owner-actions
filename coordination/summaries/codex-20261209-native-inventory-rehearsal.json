@@ -1,0 +1,22 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261209-native-inventory-rehearsal",
+  "status": "COMPLETE",
+  "at_utc": "2026-12-09T23:54:01.142Z",
+  "completed_at_utc": "2026-12-09T23:54:01.142Z",
+  "result": "complete",
+  "summary": "Merged native offline inventory rehearsal after all six exact hosted checks passed. Real Divine artifact receipts matched on Linux. Hosted Windows exercised the same native listener against a synthetic archive. Physical laptop execution remains unobserved.",
+  "evidence": [
+    "pr:reppiks490/icarus-owner-actions#181@613479b3c778282327948d74ae0b604353af7a1b",
+    "merged:24f23af9b325699b940fd508e419f918e1724b83",
+    "github-run:48434299217",
+    "github-run:48434299227",
+    "github-run:48434299037",
+    "Real Divine receipt SHA-256 c05e5c3adf29c0f51c5e90dde892da266a375bbd75f2b3f0158fa3c87fe061cc."
+  ],
+  "limitations": [
+    "Hosted Windows used a synthetic archive. The real pinned Divine artifact is verified locally on Linux.",
+    "A physical laptop run and any owner runtime operation remain separate."
+  ],
+  "next_action": "Record a physical device receipt only when a connected laptop can execute the offline command."
+}
