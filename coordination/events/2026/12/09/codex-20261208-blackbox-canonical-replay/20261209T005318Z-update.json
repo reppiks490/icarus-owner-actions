@@ -1,0 +1,34 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T005318Z-update",
+  "session_id": "codex-20261208-blackbox-canonical-replay",
+  "at_utc": "2026-12-09T00:53:18.968Z",
+  "type": "UPDATE",
+  "phase": "refresh-atlas-base",
+  "summary": "Propagate the two-file #590 fix into the #592 draft by a fast-forward merge of the new Horizon parent. The Atlas-specific file set is disjoint. Preserve every Atlas byte and the author’s existing draft.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#583",
+    "pr:reppiks490/Icarus#584",
+    "pr:reppiks490/Icarus#590",
+    "pr:reppiks490/Icarus#592"
+  ],
+  "evidence": [
+    "#590 merge 78374a71c1d935f328a0cdd40853acd9174e5e52. Horizon branch b04636b3d0d5cba5dfa68876033744629107ba09. Atlas head ad1dbf25f14541c016ca4839bc1d5c53be0489d6.",
+    "Locally matched 14 git blobs, ran 23 math, replay and Oracle export test functions. Oracle digest af388e65de28dbc02b7f68dde5d8e46b493f44bd20315345cb304ae4d05acc34.",
+    "The shared merge base 402544ac403820012770e961d872f6a6f04dc43b is ancestral to both successors. Compared 11 Atlas-only paths with the two disjoint parent-only paths."
+  ],
+  "coordination_mode": "independent"
+}
