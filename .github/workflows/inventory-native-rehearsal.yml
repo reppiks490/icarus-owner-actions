@@ -20,6 +20,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     strategy:
+      fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest]
     steps:
@@ -34,6 +35,9 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             icarus_engine
+      - name: Hydrate pinned Git objects before offline tests
+        shell: bash
+        run: git -C pinned-icarus archive --format=zip HEAD icarus_engine >/dev/null
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'

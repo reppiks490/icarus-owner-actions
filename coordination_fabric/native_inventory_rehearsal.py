@@ -142,8 +142,11 @@ def _stage_core(checkout, destination):
     offline = {**os.environ, "GIT_ALLOW_PROTOCOL": "", "GIT_NO_LAZY_FETCH": "1"}
     result = subprocess.run(
         ["git", "--no-replace-objects", "-C", str(checkout), "archive", "--format=zip", CORE_REVISION, "icarus_engine"],
-        check=True, capture_output=True, timeout=30, env=offline,
+        capture_output=True, timeout=30, env=offline,
     )
+    if result.returncode:
+        detail = result.stderr.decode("utf-8", errors="replace").strip()[:512]
+        raise ValueError(f"pinned Icarus source could not be staged offline: {detail}")
     # Git's immutable revision is verified by Git when the archive is produced.
     # Refuse symlinks and anything outside the expected package before extracting.
     with zipfile.ZipFile(io.BytesIO(result.stdout)) as archive:
