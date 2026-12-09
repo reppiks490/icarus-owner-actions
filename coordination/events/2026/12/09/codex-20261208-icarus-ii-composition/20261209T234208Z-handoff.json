@@ -1,0 +1,25 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T234208Z-handoff",
+  "session_id": "codex-20261208-icarus-ii-composition",
+  "at_utc": "2026-12-09T23:42:08.807Z",
+  "type": "HANDOFF",
+  "phase": "native-workbench-reservation-check",
+  "summary": "Native Icarus II #607 is green on the published head and the staged composition passed the local routing audit and focused suite. This session needs explicit shared-path coordination or a release before refreshing or merging server.py and verify.py changes.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [],
+  "dependencies": [
+    "session:chatgpt-20261209-superpowers-investigation-2108",
+    "session:chatgpt-20261209-provider-recovery-hybrids-f7956e",
+    "pr:reppiks490/Icarus#607"
+  ],
+  "evidence": [
+    "56 checks passed with one skip on 792bc0281b8aa6dbc94b0d7b2039edf70b7de393. Browser job 148550443309 passed.",
+    "On 8fcbdcfc2f242aaa6fc8f0217b710807187d8619 with the native patch applied, the audit assigned 368 test files exactly once. 26 focused tests passed and one hosted-browser-only case was skipped.",
+    "Worklog checkpoint 919d6f81b0b6b2b6d6609fee70bbc9aadfea8fbb records five merged slices."
+  ],
+  "coordination_mode": "independent"
+}
