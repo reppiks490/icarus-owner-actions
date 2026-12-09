@@ -1,0 +1,19 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261209-reproducible-source-archive",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Deliver I42 exact-commit deterministic local source archive and replayable receipt as a draft PR.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/ii-reproducible-source-archive",
+  "started_at_utc": "2026-12-09T01:12:52.415Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "code-review",
+    "local-verification"
+  ],
+  "initial_dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ]
+}
