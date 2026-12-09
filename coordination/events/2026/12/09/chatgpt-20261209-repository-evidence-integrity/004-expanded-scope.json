@@ -1,0 +1,89 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "004-expanded-scope",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T18:28:42Z",
+  "type": "UPDATE",
+  "phase": "portfolio-repair-and-local-verification",
+  "summary": "Owner explicitly expanded the work: 'Do that and more go all over'. Portfolio sweep covers all 43 accessible repositories. Claim unreserved Daedalus issue #13 missing-OHLC reporting and #14 single-class AUC handling, with actual regression tests. Add Icarus B19/I47 local receipt comparison using the repaired standalone execution validator and existing chunk evidence; preserve revision/platform cohorts and missing-file states. Main Verify assembly remains held for the active composition owner.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine",
+    "reppiks490/daedalus-research-os"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_event_contract.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_mcp_federation_event_corpus.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/catalog.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_catalog.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/shadow.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_shadow.py"
+    }
+  ],
+  "dependencies": [
+    "issue:reppiks490/daedalus-research-os#13",
+    "issue:reppiks490/daedalus-research-os#14",
+    "issue:reppiks490/icarus-owner-actions#170",
+    "session:codex-20261208-icarus-ii-composition"
+  ],
+  "evidence": [
+    "Archive regressions failed in three corrupt-storage cases before repair; focused archive/operator suite now 16 passed.",
+    "Standalone Verify repair: 17 new regressions failed before fix, all 109 existing/focused Verify tests now pass locally.",
+    "Daedalus current main 2682e24ec4caf8a29a7a002685d3612848c64c06: unreadable OHLC reported zero_range_ratio=1.0; single-class AUC reported 0.5."
+  ],
+  "coordination_mode": "independent"
+}
