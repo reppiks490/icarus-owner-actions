@@ -1,0 +1,67 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "chatgpt-20261209-horizon-pc-adoption-1553",
+  "result": "waiting",
+  "summary": "Published guarded PC-local adoption helper, synthetic HTTP test suite, Superpowers implementation plan and complete operator runbook in Icarus PR620. The reviewed Horizon frontend itself was previously merged via PR609. Local regression tests 17 passed, 1 skipped (exact production asset fixture unavailable in isolated workspace); Python compilation passed. Two failure recovery flaws were reproduced then fixed with regression tests. Hosted exact-head checks remain queued. Actual owner's private PC has not been accessed, installed, restarted, or verified. Live adoption therefore remains blocked by authenticated PC control, not by GitHub source availability.",
+  "scope": {
+    "repository": "reppiks490/Icarus",
+    "pr": 620,
+    "branch": "chatgpt/horizon-pc-adoption-20261209",
+    "head": "d0396f1db9912f7ef13f3061f39d739cb1f400dd",
+    "horizon_merged_source_commit": "55b73b8a3fa2f4b06f952706de96a736204a6570",
+    "files": [
+      "scripts/adopt_horizon_ui.py",
+      "tests_engine/test_workspace_horizon_adoption.py",
+      "docs/ui/horizon-observatory-20261209/PC_ADOPTION_TOOL.md",
+      "docs/superpowers/plans/2026-12-09-horizon-pc-adoption.md"
+    ],
+    "real_pc_adoption": "not performed or observed"
+  },
+  "runtime_contract": {
+    "dashboard_host": "numeric 127.0.0.1; normally port 8791; no public portal deployment",
+    "reviewed_assets": {
+      "icarus_engine/experience-ui.js": "d671d03d75a1e26a9f5723d49a9cc310e9681495abb79e0bdf4982805b4c7a09",
+      "icarus_engine/experience-ui.css": "5b75514e37873d99fc28d2cd6cbb4436bd8dd5a68e7097b37a56e27de52d30d6"
+    },
+    "behavior": "explicit absolute source and serving package; source digest pinning; recognized prior asset blob gates; read-only health and HTTP served asset qualification; protected backups/receipt; locked staged replacement; readback and attempted rollback; no engine restart, broker arming, provider calls, authentication tokens or external network",
+    "proof_boundaries": "local test HTTP server uses synthetic assets; exact source hash test skipped locally; no real owner's PC or visual post-installation readback"
+  },
+  "verification": {
+    "local_python": "3.13.5",
+    "command": "python3 -m unittest tests_engine.test_workspace_horizon_adoption -v",
+    "result": "18 tests discovered: 17 passed, 1 skipped in isolated contributor workspace",
+    "syntax": "python3 -m py_compile scripts/adopt_horizon_ui.py; passed",
+    "expected_remote_test_blob": "e4fa0af2a84731799b38601d277e283714e4e7ec",
+    "expected_remote_script_blob": "e09e418b03142eca643aebe14ffe1576cc7a34e1",
+    "hosted_ci_status": "queued at last check, head d0396f1db9912f7ef13f3061f39d739cb1f400dd; do not claim passed",
+    "ci": [
+      "https://github.com/reppiks490/Icarus/actions/runs/48416944705",
+      "https://github.com/reppiks490/Icarus/actions/runs/48416944869"
+    ],
+    "regressions_found_and_fixed": [
+      "failed final receipt write left applied assets after prior implementation; patched to roll back",
+      "failed restore readback could leave changed files after prior implementation; patched to recover previous installed version or report restore failure"
+    ]
+  },
+  "safety": {
+    "broker_operations": false,
+    "engine_restart": false,
+    "portal_deployment": false,
+    "private_state_mutation": false,
+    "live_pc_control_verified": false,
+    "credentials_stored_or_used": false,
+    "source_tests_use_synthetic_http": true,
+    "active_restarts_held": true
+  },
+  "dependencies": [
+    "hosted exact-PR-head CI is queued; validate before source merge",
+    "no authenticated control of owner's actual serving PC in this ChatGPT environment",
+    "a PC-authorized agent must qualify serving package and complete real deployment and visual check for Main and CC1-CC4"
+  ],
+  "agent_entrypoints": [
+    "https://github.com/reppiks490/Icarus/pull/620",
+    "https://github.com/reppiks490/Icarus/blob/chatgpt/horizon-pc-adoption-20261209/docs/ui/horizon-observatory-20261209/PC_ADOPTION_TOOL.md",
+    "https://github.com/reppiks490/Icarus/blob/main/docs/ui/horizon-observatory-20261209/RUNTIME_ADOPTION.md"
+  ],
+  "status_at_utc": "2026-12-09T22:12:00Z"
+}
