@@ -1,0 +1,38 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T234111Z-plan-isolated",
+  "session_id": "codex-20261209-native-inventory-rehearsal",
+  "at_utc": "2026-12-09T23:41:11.970Z",
+  "type": "PLAN",
+  "phase": "native-offline-rehearsal-isolated",
+  "summary": "Keep the native probe in a distinct CLI module and workflow. Existing rehearsal and workflow are read-only dependencies of this work; composition retains their merge scope.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/native_inventory_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_native_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/inventory-native-rehearsal.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/NATIVE_INVENTORY_REHEARSAL.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#177",
+    "pr:reppiks490/Icarus#607"
+  ],
+  "evidence": [
+    "Owner Actions #177 base and Icarus #607 are exact-revision dependencies."
+  ],
+  "coordination_mode": "independent"
+}
