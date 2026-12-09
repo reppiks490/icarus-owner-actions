@@ -1,0 +1,54 @@
+name: Offline inventory rehearsal
+on:
+  pull_request:
+    paths:
+      - 'coordination_fabric/inventory_rehearsal.py'
+      - 'coordination_fabric/inventory_archive.py'
+      - 'coordination_fabric/archive_report.py'
+      - 'coordination_fabric/tasks.py'
+      - 'tests/test_inventory_rehearsal.py'
+      - '.github/workflows/inventory-rehearsal.yml'
+  workflow_dispatch:
+    inputs:
+      pinned_artifact:
+        description: Also acquire the original Divine ZIP and run its offline rehearsal
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  fixture:
+    name: Rehearse on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s tests -p test_inventory_rehearsal.py -v
+      - name: Acquire pinned artifact for optional real-input run
+        if: github.event_name == 'workflow_dispatch' && inputs.pinned_artifact
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          api='https://api.github.com/repos/reppiks490/divine-providence/actions/artifacts/16190802518'
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$api" --output inventory-meta.json
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$api/zip" --output inventory.zip
+      - name: Rehearse twice with the original bytes
+        if: github.event_name == 'workflow_dispatch' && inputs.pinned_artifact
+        shell: bash
+        run: |
+          set -eu
+          python -m coordination_fabric.inventory_rehearsal inventory.zip inventory-meta.json > receipt.json
+          python -m coordination_fabric.inventory_rehearsal inventory.zip inventory-meta.json > repeat.json
+          cmp receipt.json repeat.json
+          sha256sum receipt.json
+          cat receipt.json
