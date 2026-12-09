@@ -14,6 +14,7 @@ Files in this package:
 | [ICARUS_PR_602_UTF8_FIX.patch](ICARUS_PR_602_UTF8_FIX.patch) | Unapplied one-line candidate correction for #602's explicit UTF-8 source policy violation |
 | [integration_snapshot.json](integration_snapshot.json) | Machine-readable PR heads/status and evidence snapshot; historical, not a live CI monitor |
 | [verify_patch.py](verify_patch.py) | Three isolated synthetic fixture checks for the patch; **not** the full ICARUS test suite |
+| [SERVER_ROUTE_COMPOSITION_ACCEPTANCE.md](SERVER_ROUTE_COMPOSITION_ACCEPTANCE.md) | Source-qualified #602/#607 combined native HTTP-route acceptance matrix and security gates; **not** a passing combined-server test |
 
 **Archive context:** The original technical report was written before this GitHub documentation branch existed. Its closing line saying the package was "not a GitHub PR" means the *underlying Icarus source patch was not submitted, merged, or deployed*. This handoff is now being published via a separate **owner-actions documentation-only PR**, not as a source change to `reppiks490/Icarus`.
 
