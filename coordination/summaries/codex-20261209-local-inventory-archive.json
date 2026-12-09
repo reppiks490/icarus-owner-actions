@@ -1,0 +1,15 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261209-local-inventory-archive",
+  "completed_at_utc": "2026-12-09T06:02:43.379Z",
+  "result": "complete",
+  "summary": "Delivered B09 offline archive intake and the stacked B10 six-repository report as reviewable drafts. No deployment or branch merge in this workstream.",
+  "evidence": [
+    "https://github.com/reppiks490/icarus-owner-actions/pull/174 at 74891e907333243229f91874475086b6b9474467",
+    "https://github.com/reppiks490/icarus-owner-actions/actions/runs/48203250312 (all three B09 contract jobs passed)",
+    "https://github.com/reppiks490/icarus-owner-actions/pull/176 at d6e3cc9a23d2e7263b3414e150b5101cd3958a66 (two-file stacked diff, exact source readback matches local files)",
+    "https://github.com/reppiks490/icarus-owner-actions/actions/runs/48240396633 (B10 hosted state at handoff: in_progress)",
+    "20 local tests passed. Real Divine run 48112040645 attempt 1, artifact 16190802518, ZIP SHA256 ca7a08d219a7cc912af7b0bd0518f73fec7da9e7649e068ef7debb6cf6765ac2. Original bytes and two evidence projections verified; repeated intake kept one receipt/one ZIP.",
+    "Offline B10 rendered all six requested repositories, historical federation RED, full hub scope, owner authority unobserved. JSON SHA256 70d543e2939ded2c3881d9bbd0e6227737aef7f1eed6065d3916ced58f11ad15. Root workbench untouched."
+  ]
+}
