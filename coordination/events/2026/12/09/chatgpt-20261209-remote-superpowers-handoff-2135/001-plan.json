@@ -1,0 +1,47 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "001-plan",
+  "session_id": "chatgpt-20261209-remote-superpowers-handoff-2135",
+  "at_utc": "2026-12-09T21:35:00Z",
+  "type": "PLAN",
+  "phase": "documentation-only-publication",
+  "summary": "Document completed read-only Icarus ecosystem review, blocked Observatory visual audit, exact-head 8-PR CI and collision matrix, verified #602 encoding failure, isolated three-check patch candidate, evidence boundaries and claimable follow-up. Publish an isolated documentation PR and a central-bus handoff. Do not edit Icarus source or active UI/engine paths.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/README.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/REMOTE_INTEGRATION_HANDOFF.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/ICARUS_PR_602_UTF8_FIX.patch"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/integration_snapshot.json"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/verify_patch.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#602",
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/Icarus#609",
+    "session:chatgpt-20261209-superpowers-investigation-2108",
+    "session:chatgpt-20261209-horizon-dashboard-design"
+  ],
+  "evidence": [
+    "2026-12-09 GitHub exact-head workflows 48242109393 and 48242109321 show a shared UTF-8 scanner failure in #602.",
+    "Local synthetic patch checks re-executed 3/3 passing, with ZIP bytes matching all four source artifacts; not an Icarus full-suite claim.",
+    "ACTIVE and collisions read at compilation 2026-12-09T21:31:20.835623Z; 0 compiled collisions, but #602/#607 edit same server.py."
+  ],
+  "coordination_mode": "independent"
+}
