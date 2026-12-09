@@ -26,6 +26,12 @@ The original four-file local ZIP was validated with `unzip` and byte-for-byte co
 3. **Cloud-only technical investigation.** Inspected Icarus PRs #601, #602, #605, #606, #607, #609, #610 and #611, their exact changed filenames, Actions attached to recorded heads, two failed #602 job logs, and the relevant server route patches and source encoding policy.
 4. **Fix candidate, not a shipped repair.** Diagnosed `tools/unified_ecosystem_replay.py:48` at #602's recorded head `563d644211882c86bdf69be6ad57805b50ae820a` and prepared a single-line patch adding `encoding="utf-8"` to the `subprocess.check_output` invocation. Tested it on a disposable synthetic fixture with actual `git apply` and Git readback, *not* the full original repository or CI. Do not claim #602 is fixed until the owner of that PR applies and verifies it.
 
+## Subsequent cloud-only source repair (separate PR)
+
+After this historical audit, the verified one-line UTF-8 candidate was committed **only** to a new isolated branch stacked atop the #602 head. See **[Icarus draft PR #615](https://github.com/reppiks490/Icarus/pull/615)** at commit `6f354dddcbdec10dbfd9678a24f7727d2e6c295e`, based on `codex/unified-ecosystem-20261209`. An independent GitHub compare reports exactly one changed file, `tools/unified_ecosystem_replay.py`, with one insertion and one deletion; the source was fetched back and matched. The parent #602 branch and `main` were not changed by this fix.
+
+**Verification distinction:** isolated synthetic patch checks passed (3/3), but exact-head hosted `verify`, `tests`, and `source-integrity` checks were newly queued/in progress at the last observation. Do **not** infer those have passed or that integration/deployment has been completed. Tracking coordination session: `chatgpt-20261209-unified-replay-utf8-2146`. [Follow-up branch and CI](https://github.com/reppiks490/Icarus/pull/615) must be re-read for current results.
+
 ## Grounded findings
 
 - #602's two failing workflows at recorded head `563d6442` share one root-cause regression: `tests_engine/test_source_text_encoding.py::test_production_tree_pins_literal_utf8` flags an unpinned encoding. See [Verify run 48242109393](https://github.com/reppiks490/Icarus/actions/runs/48242109393) and [tests run 48242109321](https://github.com/reppiks490/Icarus/actions/runs/48242109321).
