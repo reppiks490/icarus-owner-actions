@@ -4362,8 +4362,8 @@
       "dependencies": [],
       "goal": "Restore operational federation delivery and obtain a hosted GREEN verdict while preserving native cron evidence and delivery floors.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T22:57:29.799372Z",
-      "latest_summary": "The first qualifying watchdog success after the runner delay completed at 22:44:18 UTC, ending a 3,582-second gap. It can first clear the 24-hour gap check at 22:14:18 UTC on December 10 if delivery stays steady. The checkout repair passed the hosted main verification. Continue watching for an operational GREEN, with native cron reported separately.",
+      "last_event_at_utc": "2026-12-09T23:53:46.336875Z",
+      "latest_summary": "The hosted assessment verifies both delivery floors and the canonical completion-gap bound. It counts three canonical successes, 144 watchdog successes, and only the historical 3,582-second watchdog interval as an operational blocker. If delivery continues, that interval can first clear at 22:14:18 UTC on December 10. The new peer writer published promptly and queued its successor. Native GitHub cron remains independently RED.",
       "latest_type": "WAITING",
       "model_family": "openai",
       "phase": "restore-federation-delivery",
@@ -4678,77 +4678,6 @@
       "reserved_targets": [],
       "session_id": "codex-20261209-mobile-report-projection",
       "stale": true,
-      "status": "active"
-    },
-    {
-      "actor": "OpenAI Codex",
-      "branch": "codex/native-inventory-rehearsal-20261209",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
-        "coordination_fabric/native_inventory_rehearsal.py",
-        "tests/test_inventory_native_rehearsal.py",
-        ".github/workflows/inventory-native-rehearsal.yml",
-        "docs/NATIVE_INVENTORY_REHEARSAL.md"
-      ],
-      "declared_targets": [
-        {
-          "path": "coordination_fabric/native_inventory_rehearsal.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "tests/test_inventory_native_rehearsal.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": ".github/workflows/inventory-native-rehearsal.yml",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "docs/NATIVE_INVENTORY_REHEARSAL.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
-      "dependencies": [
-        "pr:reppiks490/icarus-owner-actions#177",
-        "pr:reppiks490/Icarus#607",
-        "pr:reppiks490/icarus-owner-actions#181"
-      ],
-      "goal": "Exercise the actual read-only native Icarus II HTTP workbench against the pinned Divine archive with a reproducible offline receipt.",
-      "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T23:50:55.601Z",
-      "latest_summary": "Hosted Linux passed the hydrated native fixture. The Windows child diagnostic identified absent America/New_York IANA data in the isolated Python process. Forward only local tzdata files and acquire the existing dependency separately in hosted Windows before the offline test. Await exact revised matrix.",
-      "latest_type": "WAITING",
-      "model_family": "openai",
-      "phase": "native-rehearsal-windows-timezone",
-      "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "coordination_fabric/native_inventory_rehearsal.py",
-        "tests/test_inventory_native_rehearsal.py",
-        ".github/workflows/inventory-native-rehearsal.yml",
-        "docs/NATIVE_INVENTORY_REHEARSAL.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "coordination_fabric/native_inventory_rehearsal.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "tests/test_inventory_native_rehearsal.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": ".github/workflows/inventory-native-rehearsal.yml",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "docs/NATIVE_INVENTORY_REHEARSAL.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
-      "session_id": "codex-20261209-native-inventory-rehearsal",
-      "stale": false,
       "status": "active"
     },
     {
@@ -5453,12 +5382,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 83,
+    "active": 82,
     "collisions": 0,
     "stale": 66,
-    "terminal": 52
+    "terminal": 53
   },
-  "generated_at_utc": "2026-12-09T23:53:13.559821Z",
+  "generated_at_utc": "2026-12-09T23:54:00.168183Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -6713,6 +6642,33 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261209-b15-heartbeat-replay",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "codex/native-inventory-rehearsal-20261209",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/icarus-owner-actions#177",
+        "pr:reppiks490/Icarus#607",
+        "pr:reppiks490/icarus-owner-actions#181"
+      ],
+      "goal": "Exercise the actual read-only native Icarus II HTTP workbench against the pinned Divine archive with a reproducible offline receipt.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T23:53:53.108Z",
+      "latest_summary": "Merged native offline inventory rehearsal after all six exact hosted checks passed. Real Divine artifact receipts matched on Linux. Hosted Windows exercised the same native listener against a synthetic archive. Physical laptop execution remains unobserved.",
+      "latest_type": "COMPLETE",
+      "model_family": "openai",
+      "phase": "native-rehearsal-integrated",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261209-native-inventory-rehearsal",
       "stale": false,
       "status": "complete"
     },
