@@ -1,0 +1,42 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T055923Z-handoff",
+  "session_id": "codex-20261208-icarus-ii-composition",
+  "at_utc": "2026-12-09T05:59:23.678Z",
+  "type": "HANDOFF",
+  "phase": "publish-offline-composition-workbench",
+  "summary": "Release the shared dashboard and server claims while the active build session owns them. Publish the self-contained workbench and pass along the proposed route placement.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus_ii.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii-catalog.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_icarus_ii.py"
+    }
+  ],
+  "evidence": [
+    "Collision for icarus_engine/dashboard.html and icarus_engine/server.py with codex-20261209-active-build-completion. No mutation of the two GitHub paths.",
+    "Offline export uses packaged Python and HTML, so its browser acceptance runs without a daemon."
+  ],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "coordination_mode": "independent"
+}
