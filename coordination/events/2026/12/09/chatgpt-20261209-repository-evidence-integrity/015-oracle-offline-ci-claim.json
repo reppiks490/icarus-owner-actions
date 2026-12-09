@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "015-oracle-offline-ci-claim",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T18:55:23Z",
+  "type": "CLAIM",
+  "phase": "oracle-offline-seed-ci",
+  "summary": "Claim a separate current-main draft for the missing Oracle checked-in Phase XXII seed validation lane. Add a read-only, bounded Python 3.11/3.12/3.13 workflow and a frozen benchmark fresh-process reproducibility regression. Preserve existing date-fix draft #6 and all production/data files; validate composition separately. No cron, dependencies installed, provider access, V14 archive or predictive acceptance claims.",
+  "repos": [
+    "reppiks490/icarus-oracle-blackbox"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": ".github/workflows/phase22-seed.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": "code/test_phase22_reproducibility.py"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Current main 6f394537845e8d44eb3054c5963578f631926048 has no .github/workflows tree, Actions runs or external checks; PR6 remains 8cf4d3fb776ca8969bed9474aaddbd6feac131a4.",
+    "Existing canonical command: python -m unittest discover -s code -p 'test_phase22*.py' -v; 25 tests on unchanged main passed on Python3.13.5.",
+    "Existing frozen benchmark is5659 bytes with SHA256 0bc3137cba32183538dcfe80fc90558a3af34751336acba8cf6921009eec39ac; new test must reproduce it in independent processes with distinct hash seeds.",
+    "Fresh coordination read reports zero collisions and no Oracle CI/reproducibility path reservation."
+  ],
+  "coordination_mode": "independent"
+}
