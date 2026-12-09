@@ -1,0 +1,82 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T123503Z-update",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T12:35:03.323820Z",
+  "type": "UPDATE",
+  "phase": "restore-federation-delivery",
+  "summary": "Reserve the monitor policy test alongside the delivery implementation. Native cron remains independently RED. Operational health requires real completed runs at the unchanged floors and bounded gaps.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/live-engine-federation-gate.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/federation-gate-clock.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/federation_gate_clock.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_gate_clock.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/interrepo-peer-intelligence.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/cl-federation-watch.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/workflow_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_watch_policy.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/ensure_watchdog_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_watchdog_delivery_fallback.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_federation_workflow_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch_policy.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "live baseline 12:34 UTC: canonical 1 native and 0 automatic, watchdog 4 native and 32 automatic",
+    "engine focused 76 passed",
+    "canonical focused 25 passed and source-integrity conformant"
+  ],
+  "coordination_mode": "independent"
+}
