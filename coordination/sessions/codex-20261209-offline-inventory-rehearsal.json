@@ -1,0 +1,18 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261209-offline-inventory-rehearsal",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Deliver a stdlib offline laptop rehearsal for the pinned Divine archive and read-only B10 operator output.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "codex/offline-inventory-rehearsal",
+  "started_at_utc": "2026-12-09T18:20:06.033Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "local-verification"
+  ],
+  "initial_dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ]
+}
