@@ -742,7 +742,10 @@
         "docs/PROTOCOL.md",
         "docs/ROADMAP.md",
         "docs/VERIFICATION.md",
-        "docs/UM106_CORE_INTEGRATION_20261124.md"
+        "docs/UM106_CORE_INTEGRATION_20261124.md",
+        "myriad-omega-source/fabric.py",
+        "myriad-omega-source/provider_budget.py",
+        "myriad-omega-source/tests/test_provider_budget.py"
       ],
       "declared_targets": [
         {
@@ -820,20 +823,30 @@
         {
           "path": "docs/UM106_CORE_INTEGRATION_20261124.md",
           "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "myriad-omega-source/fabric.py",
+          "repo": "reppiks490/builds"
+        },
+        {
+          "path": "myriad-omega-source/provider_budget.py",
+          "repo": "reppiks490/builds"
+        },
+        {
+          "path": "myriad-omega-source/tests/test_provider_budget.py",
+          "repo": "reppiks490/builds"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/divine-providence#61",
-        "pr:reppiks490/umbra-sovereign-worlds#25",
-        "pr:reppiks490/umbra-sovereign-worlds#51"
+        "pr:reppiks490/builds#6"
       ],
       "goal": "Continue repository work with independently verified fixes for incomplete/failed Verify evidence and corrupted archive replay; review newly active work without duplicating reserved paths.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T18:57:35Z",
-      "latest_summary": "Claim three original Divine #61 paths for a normal current-main refresh using the independently tested integration tree, preserving newer provenance fixes. Claim ten UMBRA #25 integration paths to incorporate #51's full-state exact replay correction, preserve all current lanes, add an actual unsampled-divergence regression and update required knowledge records. Keep existing PRs and branches; no new source-main merge, deployment or provider/runtime action.",
+      "last_event_at_utc": "2026-12-09T19:07:18Z",
+      "latest_summary": "Claim the original three paths for a current-canonical-branch refresh of builds PR #6. Preserve its existing HEAD A target, original runtime/budget validation patch and newer coordination documentation. Use the freshly qualified tree, never the stale cached synthetic merge. Existing release lock remains blocked; no source-main merge, provider/model operation or Codex automation.",
       "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "qualified-existing-draft-integrations",
+      "phase": "myriad-canonical-branch-qualification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -855,7 +868,10 @@
         "docs/PROTOCOL.md",
         "docs/ROADMAP.md",
         "docs/VERIFICATION.md",
-        "docs/UM106_CORE_INTEGRATION_20261124.md"
+        "docs/UM106_CORE_INTEGRATION_20261124.md",
+        "myriad-omega-source/fabric.py",
+        "myriad-omega-source/provider_budget.py",
+        "myriad-omega-source/tests/test_provider_budget.py"
       ],
       "reserved_targets": [
         {
@@ -933,6 +949,18 @@
         {
           "path": "docs/UM106_CORE_INTEGRATION_20261124.md",
           "repo": "reppiks490/umbra-sovereign-worlds"
+        },
+        {
+          "path": "myriad-omega-source/fabric.py",
+          "repo": "reppiks490/builds"
+        },
+        {
+          "path": "myriad-omega-source/provider_budget.py",
+          "repo": "reppiks490/builds"
+        },
+        {
+          "path": "myriad-omega-source/tests/test_provider_budget.py",
+          "repo": "reppiks490/builds"
         }
       ],
       "session_id": "chatgpt-20261209-repository-evidence-integrity",
@@ -3219,8 +3247,8 @@
       "dependencies": [],
       "goal": "Restore operational federation delivery and obtain a hosted GREEN verdict while preserving native cron evidence and delivery floors.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T17:14:46.179230Z",
-      "latest_summary": "Verified the first canonical clock completed, the bot-authenticated successor took over, and that successor queued the next clock. The latest bot-hosted assessment records 2 of 2 canonical successes and 92 of 144 watchdog successes. The last watchdog interval exceeding 30 minutes can clear the rolling window at 13:47:35 UTC on December 10 if delivery remains steady. Native GitHub cron is independently RED. Keep watching for a hosted operational GREEN with no reasons.",
+      "last_event_at_utc": "2026-12-09T19:05:09.453889Z",
+      "latest_summary": "The Engine writer completed its window and handed off to the queued successor. The successor published a fresh peer packet, queued a new bot successor, and launched a successful hosted assessment and watchdog fallback. The hosted verdict is still RED at 2 of 2 canonical and 109 of 144 watchdog successes. Live history has 110 after the latest watchdog completion. The last overlong watchdog interval can clear at 13:47:35 UTC on December 10 if delivery holds. Native cron remains independently RED.",
       "latest_type": "WAITING",
       "model_family": "openai",
       "phase": "restore-federation-delivery",
@@ -4225,7 +4253,7 @@
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T19:04:21.113179Z",
+  "generated_at_utc": "2026-12-09T19:07:33.959037Z",
   "owner_status": {
     "claude": {
       "active": false,
