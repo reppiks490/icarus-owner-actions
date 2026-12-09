@@ -1,0 +1,15 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261208-event-scan-integration",
+  "completed_at_utc": "2026-12-09T00:52:30.046Z",
+  "result": "handoff",
+  "summary": "Delivered the current-main merge candidate for attributable event, peer-packet and event contract input handling. Integrated offline verification complete. Hosted PR checks and merge remain pending at this checkpoint.",
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/pull/318",
+    "https://github.com/reppiks490/Icarus-engine/pull/318#issuecomment-7536352164",
+    "https://github.com/reppiks490/Icarus-engine/pull/307#issuecomment-7536331742",
+    "Seven push checks passed for d2e73e48fe614b8773c96ec1160d130772255ae7, and all 27 focused functions passed on integrated 5a382d3d43380b85404e175e01c5c6d2f14b173e. The real historical record in issue #303 is now reported in an isolated targeted scan.",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48199615801",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48199615855"
+  ]
+}
