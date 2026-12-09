@@ -1,0 +1,60 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "003-update",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T18:27:59Z",
+  "type": "UPDATE",
+  "phase": "cross-repository-evidence-integrity",
+  "summary": "Add one unique Engine MCP source-provenance witness required by that repository's material-change gate. Remaining scope unchanged; Verify routing/assembly remains released to the composition session.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_event_contract.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_mcp_federation_event_corpus.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#307",
+    "session:codex-20261208-icarus-ii-composition"
+  ],
+  "evidence": [
+    "Owner-actions coordination validate passed and fresh local compiled collisions are empty after narrowing scope."
+  ],
+  "coordination_mode": "independent"
+}
