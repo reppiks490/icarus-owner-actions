@@ -2898,15 +2898,84 @@
       "branch": "codex/icarus-ii-contract-evidence",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "icarus_engine/icarus-ii-catalog.json",
+        "icarus_engine/icarus-ii.html",
+        "icarus_engine/icarus_ii.py",
+        "tests_engine/test_icarus_ii_evidence.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/icarus-ii-catalog.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus_ii.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_icarus_ii_evidence.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
         "pr:reppiks490/Icarus#607"
       ],
       "goal": "Expose contract-specific, revision-bound evidence for 50 catalog routes, preserving recorded, draft and merged status.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T18:20:09.870Z",
-      "latest_summary": "Expose contract-specific, revision-bound evidence for 50 catalog routes, preserving recorded, draft and merged status.",
+      "last_event_at_utc": "2026-12-09T18:20:24.927Z",
+      "latest_summary": "Use an isolated workbench-derived branch, classify and pin each contract separately, and render validated source/test provenance in native and offline HTML. Base release and its HTTP test/routing owned separately.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "audit-and-project-evidence",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/icarus-ii-catalog.json",
+        "icarus_engine/icarus-ii.html",
+        "icarus_engine/icarus_ii.py",
+        "tests_engine/test_icarus_ii_evidence.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/icarus-ii-catalog.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus_ii.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_icarus_ii_evidence.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261209-icarus-ii-evidence-projection",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "issue:reppiks490/icarus-owner-actions#170"
+      ],
+      "goal": "Map verified archive-to-dashboard dependencies and gate producer compatibility against the real pinned dashboard adapter.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T18:20:17.654Z",
+      "latest_summary": "Map verified archive-to-dashboard dependencies and gate producer compatibility against the real pinned dashboard adapter.",
       "latest_type": "REGISTERED",
       "model_family": "openai",
       "phase": "registered",
@@ -2914,7 +2983,7 @@
       "reclaimable": false,
       "reserved_paths": [],
       "reserved_targets": [],
-      "session_id": "codex-20261209-icarus-ii-evidence-projection",
+      "session_id": "codex-20261209-inventory-impact-contract",
       "stale": false,
       "status": "active"
     },
@@ -3017,22 +3086,56 @@
       "branch": "codex/offline-inventory-rehearsal",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "coordination_fabric/inventory_rehearsal.py",
+        "tests/test_inventory_rehearsal.py",
+        ".github/workflows/inventory-rehearsal.yml"
+      ],
+      "declared_targets": [
+        {
+          "path": "coordination_fabric/inventory_rehearsal.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_inventory_rehearsal.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": ".github/workflows/inventory-rehearsal.yml",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
       "dependencies": [
         "issue:reppiks490/icarus-owner-actions#170"
       ],
       "goal": "Deliver a stdlib offline laptop rehearsal for the pinned Divine archive and read-only B10 operator output.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T18:20:06.033Z",
-      "latest_summary": "Deliver a stdlib offline laptop rehearsal for the pinned Divine archive and read-only B10 operator output.",
-      "latest_type": "REGISTERED",
+      "last_event_at_utc": "2026-12-09T18:20:23.224Z",
+      "latest_summary": "Pin real archive identity, exercise idempotent import and negative cases, serve rendered operator bytes momentarily over loopback, and execute focused tests in a Windows/Linux workflow.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "registered",
+      "phase": "offline-rehearsal",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "coordination_fabric/inventory_rehearsal.py",
+        "tests/test_inventory_rehearsal.py",
+        ".github/workflows/inventory-rehearsal.yml"
+      ],
+      "reserved_targets": [
+        {
+          "path": "coordination_fabric/inventory_rehearsal.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_inventory_rehearsal.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": ".github/workflows/inventory-rehearsal.yml",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
       "session_id": "codex-20261209-offline-inventory-rehearsal",
       "stale": false,
       "status": "active"
@@ -3644,12 +3747,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 66,
+    "active": 67,
     "collisions": 0,
     "stale": 62,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T18:20:22.552607Z",
+  "generated_at_utc": "2026-12-09T18:20:33.969712Z",
   "owner_status": {
     "claude": {
       "active": false,
