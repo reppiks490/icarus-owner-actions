@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261209-phase22-workspace-release",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Prepare independently verified main-based release candidates for Icarus #605/#606, with Phase 22 routed to research via its test name.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-09T18:21:21.991Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "code-review"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#605",
+    "pr:reppiks490/Icarus#606",
+    "pr:reppiks490/Icarus#608"
+  ]
+}
