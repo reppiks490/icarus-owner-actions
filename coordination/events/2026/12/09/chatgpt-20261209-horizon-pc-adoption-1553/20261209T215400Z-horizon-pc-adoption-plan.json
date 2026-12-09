@@ -1,0 +1,42 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T215400Z-horizon-pc-adoption-plan",
+  "session_id": "chatgpt-20261209-horizon-pc-adoption-1553",
+  "at_utc": "2026-12-09T21:54:00Z",
+  "type": "PLAN",
+  "phase": "guarded-offline-local-adoption-tool",
+  "summary": "Build and verify an exact-asset, old-baseline-guarded Horizon adopter for the existing PC dashboard, with served endpoint pre/post readback, rollback, fake-server regression tests and an agent runbook. Source work stays in a new GitHub branch; no remote PC access, engine restart, portfolio state changes, broker actions or portal deployment. Prior PR609 is merged. The physical PC adoption is an external blocker unless an authenticated PC-capable tool is discovered.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "scripts/adopt_horizon_ui.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_horizon_adoption.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ui/horizon-observatory-20261209/PC_ADOPTION_TOOL.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-horizon-pc-adoption.md"
+    }
+  ],
+  "dependencies": [
+    "external:qualified-owner-pc-dashboard-access",
+    "policy:full-restart-held",
+    "policy:live-broker-arming-disabled"
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/609",
+    "https://github.com/reppiks490/Icarus/blob/main/docs/ui/horizon-observatory-20261209/RUNTIME_ADOPTION.md"
+  ],
+  "next_action": "Implement on isolated branch, run local red-green unit tests and GitHub validation, publish and hand off exact PC adoption command and receipts. Do not claim owner-PC installation from CI."
+}
