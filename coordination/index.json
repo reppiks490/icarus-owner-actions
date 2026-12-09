@@ -829,6 +829,89 @@
     },
     {
       "actor": "ChatGPT",
+      "branch": "chatgpt/remote-superpowers-handoff-20261209",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/README.md",
+        "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/REMOTE_INTEGRATION_HANDOFF.md",
+        "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/ICARUS_PR_602_UTF8_FIX.patch",
+        "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/integration_snapshot.json",
+        "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/verify_patch.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/README.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/REMOTE_INTEGRATION_HANDOFF.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/ICARUS_PR_602_UTF8_FIX.patch",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/integration_snapshot.json",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/verify_patch.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus#602",
+        "pr:reppiks490/Icarus#607",
+        "pr:reppiks490/Icarus#609",
+        "session:chatgpt-20261209-superpowers-investigation-2108",
+        "session:chatgpt-20261209-horizon-dashboard-design"
+      ],
+      "goal": "Publish a source-qualified, read-only GitHub integration and CI-recovery handoff from the December 9 Icarus remote audit, with a tested synthetic UTF-8 patch candidate and next-agent instructions; no Icarus source modification.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T21:35:00Z",
+      "latest_summary": "Document completed read-only Icarus ecosystem review, blocked Observatory visual audit, exact-head 8-PR CI and collision matrix, verified #602 encoding failure, isolated three-check patch candidate, evidence boundaries and claimable follow-up. Publish an isolated documentation PR and a central-bus handoff. Do not edit Icarus source or active UI/engine paths.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "documentation-only-publication",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/README.md",
+        "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/REMOTE_INTEGRATION_HANDOFF.md",
+        "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/ICARUS_PR_602_UTF8_FIX.patch",
+        "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/integration_snapshot.json",
+        "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/verify_patch.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/README.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/REMOTE_INTEGRATION_HANDOFF.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/ICARUS_PR_602_UTF8_FIX.patch",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/integration_snapshot.json",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/verify_patch.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
+      "session_id": "chatgpt-20261209-remote-superpowers-handoff-2135",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "ChatGPT",
       "branch": "chatgpt/archive-replay-integrity-20261209",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -4213,12 +4296,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 72,
+    "active": 73,
     "collisions": 0,
     "stale": 66,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:34:47.639758Z",
+  "generated_at_utc": "2026-12-09T21:35:33.619961Z",
   "owner_status": {
     "claude": {
       "active": false,
