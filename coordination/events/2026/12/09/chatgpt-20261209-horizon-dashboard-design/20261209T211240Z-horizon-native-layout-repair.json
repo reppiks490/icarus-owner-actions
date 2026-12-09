@@ -1,0 +1,52 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T211240Z-horizon-native-layout-repair",
+  "session_id": "chatgpt-20261209-horizon-dashboard-design",
+  "at_utc": "2026-12-09T21:12:40Z",
+  "type": "UPDATE",
+  "phase": "native-screenshot-integration-repair",
+  "summary": "Actual native screenshots from successful exact-head UI workflow48402265115 reveal a material layout issue: full-width equity leaves original c3 Portfolio and Engine cards isolated with blank grid space. Root inspected native1440 screenshot; mobile Horizon itself stacks cleanly. Repair by placing the native summary cards together before the full-width equity/Horizon area, with DOM and visual order aligned. Also correct no-observations change label. Add geometry and empty-state assertions to the published-main workspace browser test, starting only from exact public5f65af4 file; do not include the other session's withheld local test source. All33 non-Windows checks on5f65af4 passed; Windows checks remain running, but merge is now held for these concrete visual repairs.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/experience-ui.js",
+    "icarus_engine/experience-ui.css",
+    "tests_engine/test_workspace_horizon_experience.py",
+    "tests_engine/test_workspace_dashboard_browser.py",
+    "docs/ui/horizon-observatory-20261209"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_horizon_experience.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_dashboard_browser.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ui/horizon-observatory-20261209"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#609@5f65af4d705750c480a7c868c57a02564b9204f7",
+    "github-run:48402265115"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/actions/runs/48402265115",
+    "github-artifact:reppiks490/Icarus#16334646409@sha256:c8fccaf938fb2a02964351b511916e2baa5b3469ae0e5c180a573b429d1f233b"
+  ],
+  "next_action": "Repair native composition and empty-state wording, assert actual desktop/mobile geometry in the existing public-source browser suite, synchronize preview/docs, and obtain new exact-head graphical evidence before source merge.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
