@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T18:51:52Z",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine",
+    "reppiks490/daedalus-research-os",
+    "reppiks490/icarus-causal-router",
+    "reppiks490/icarus-oracle-blackbox"
+  ],
+  "coordination_mode": "independent",
+  "event_id": "012-release-source-reservations",
+  "type": "RELEASE",
+  "phase": "release-source-paths-after-delivery",
+  "summary": "Release all source reservations after publishing and independently verifying the draft changes. No default-branch source merges. The remaining CI/review and native-assembler integration work is explicit in the durable handoff; the native assembler was never reserved or changed during implementation after the conflict was detected.",
+  "targets": [],
+  "dependencies": [
+    "ci:pending-published-heads"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/icarus-owner-actions/blob/cd3ca852e1fdb820a76732a8af70fe6e2c39fb02/coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/repository-work-report.md",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/verification-evidence.json",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/hosted-checks.json",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/portfolio-coverage.json",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/native-verify-assembly.md"
+  ]
+}
