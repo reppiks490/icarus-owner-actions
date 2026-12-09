@@ -1,0 +1,45 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T061133Z-update",
+  "session_id": "codex-20261209-mobile-report-projection",
+  "at_utc": "2026-12-09T06:11:33.496Z",
+  "type": "UPDATE",
+  "phase": "mobile-report-projection",
+  "summary": "Extend #601 with B11/I28 presentation on the existing observation page. Use only the snapshot already read by the paired browser, and clear previous values on stale/unknown/error or disconnect. Verify against local Chromium.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/report_summary.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mobile_report_summary.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/browser_observer.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mobile_report_observer_ui.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#176"
+  ],
+  "evidence": [
+    "I27 local 4 tests passed. Draft https://github.com/reppiks490/Icarus/pull/601 initial head 9087fa591bcc3ede4f2312ae20f05deea6045b23."
+  ],
+  "coordination_mode": "independent"
+}
