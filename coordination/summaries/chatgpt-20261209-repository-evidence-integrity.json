@@ -1,0 +1,74 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "completed_at_utc": "2026-12-09T18:51:52Z",
+  "result": "blocked",
+  "summary": "Delivered five new draft PRs and refreshed two existing draft PRs across six repositories; inventoried 43 repositories with explicit review depth. The blocked result refers to remaining hosted/integration release gates, not failed local tests. All source reservations released, all published files/trees verified. No overall mission-complete claim.",
+  "delivery_scope": "bounded repository repair and integration-review batch",
+  "delivered": [
+    {
+      "repository": "reppiks490/Icarus",
+      "pr": 610,
+      "url": "https://github.com/reppiks490/Icarus/pull/610",
+      "head": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+      "kind": "new_draft"
+    },
+    {
+      "repository": "reppiks490/Icarus-engine",
+      "pr": 326,
+      "url": "https://github.com/reppiks490/Icarus-engine/pull/326",
+      "head": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+      "kind": "new_draft"
+    },
+    {
+      "repository": "reppiks490/icarus-owner-actions",
+      "pr": 179,
+      "url": "https://github.com/reppiks490/icarus-owner-actions/pull/179",
+      "head": "6ce4e4525951d6db6ff27633ab4b1b187c591c07",
+      "kind": "new_draft"
+    },
+    {
+      "repository": "reppiks490/daedalus-research-os",
+      "pr": 15,
+      "url": "https://github.com/reppiks490/daedalus-research-os/pull/15",
+      "head": "c997632aa8f179627076babe4fa348264e3366f1",
+      "kind": "new_draft"
+    },
+    {
+      "repository": "reppiks490/daedalus-research-os",
+      "pr": 16,
+      "url": "https://github.com/reppiks490/daedalus-research-os/pull/16",
+      "head": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+      "kind": "new_draft"
+    },
+    {
+      "repository": "reppiks490/icarus-causal-router",
+      "pr": 12,
+      "url": "https://github.com/reppiks490/icarus-causal-router/pull/12",
+      "head": "4b62f2601187df59461847b613a2ff303a89492f",
+      "kind": "existing_draft_refreshed"
+    },
+    {
+      "repository": "reppiks490/icarus-oracle-blackbox",
+      "pr": 6,
+      "url": "https://github.com/reppiks490/icarus-oracle-blackbox/pull/6",
+      "head": "8cf4d3fb776ca8969bed9474aaddbd6feac131a4",
+      "kind": "existing_draft_refreshed"
+    }
+  ],
+  "local_verification": "Icarus: 142 related tests. Engine: 104 focused tests plus 3 subtests, 3,640 event files, zero findings. Owner: 158 tests plus concurrency verification. Daedalus: 70 and 84 tests, composed 92 tests. Causal: 54 integrated tests. Oracle: 26 integrated tests with unchanged benchmark. Cinematic: 47 audit tests.",
+  "remaining": [
+    "Pending hosted jobs on exact Icarus #610, Daedalus #16 and Causal #12 heads at the recorded snapshot.",
+    "Oracle #6 has no hosted validation at this revision; only the checked-in Phase XXII seed was tested locally.",
+    "Native Icarus runner/assembler defect handed off to composition owner; proposed failing regressions are not release evidence.",
+    "Nullable Daedalus metrics require compatible external readers; actual device/production acceptance remains a separate gate."
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/icarus-owner-actions/blob/cd3ca852e1fdb820a76732a8af70fe6e2c39fb02/coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/repository-work-report.md",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/verification-evidence.json",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/hosted-checks.json",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/portfolio-coverage.json",
+    "coordination/handoffs/chatgpt-20261209-repository-evidence-integrity/native-verify-assembly.md"
+  ],
+  "source_reservations_released": true
+}
