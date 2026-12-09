@@ -2691,63 +2691,11 @@
       "model_family": "openai",
       "phase": "compose-subsystems",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/unified_system.py",
-        "icarus_engine/brain.py",
-        "icarus_engine/server.py",
-        "icarus_engine/dashboard.html",
-        "icarus_engine/blackbox.html",
-        "icarus_engine/unified-system.html",
-        "icarus_engine/unified-system.js",
-        "icarus_engine/unified-system.css",
-        "tests_engine/test_unified_system.py",
-        "docs/icarus/UNIFIED_SYSTEM.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/unified_system.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/brain.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/dashboard.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/unified-system.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/unified-system.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/unified-system.css",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_unified_system.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/UNIFIED_SYSTEM.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261208-unified-subsystem-workspace",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -3314,10 +3262,10 @@
   "counts": {
     "active": 57,
     "collisions": 0,
-    "stale": 56,
-    "terminal": 44
+    "stale": 57,
+    "terminal": 45
   },
-  "generated_at_utc": "2026-12-08T20:00:57.120864Z",
+  "generated_at_utc": "2026-12-09T00:19:39.922693Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -4375,6 +4323,29 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261208-research-dashboard-atlas",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [],
+      "goal": "Restore canonical federation acceptance through equivalent verified heartbeat rotations.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-08T21:15:43.967448Z",
+      "latest_summary": "Restored live federation acceptance through routine heartbeat and source-verified evidence refreshes. Verified real watchdog fallback reconciliation. GitHub schedule delivery remains below its monitored targets.",
+      "latest_type": "COMPLETE",
+      "model_family": "openai",
+      "phase": "merge-and-verify",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261208-restore-federation-rotation",
       "stale": false,
       "status": "complete"
     },
