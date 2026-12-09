@@ -1,0 +1,38 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T185400Z-superpowers-state-authority-plan",
+  "session_id": "chatgpt-20261209-superpowers-sixfold-repair-1853",
+  "at_utc": "2026-12-09T18:54:00Z",
+  "type": "PLAN",
+  "phase": "repair-state-coordination-authority",
+  "summary": "Repair verified stale ICARUS_STATE.md ownership and coordination instructions (currently directs bots to historical Claude/ChatGPT boards) by routing current work to the canonical owner-actions bus. Preserve 2026-10-16 research facts as historically dated evidence, live broker disarmed, provider secrecy and fail-closed rules. Add a focused regression test and documented plan; work on isolated branch, no merge/restart/trading changes.",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "ICARUS_STATE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_state_coordination_contract.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/superpowers/plans/2026-12-09-state-coordination-authority.md"
+    }
+  ],
+  "dependencies": [
+    "policy:live-broker-arming-disabled"
+  ],
+  "evidence": [
+    "reppiks490/Icarus-engine@main:ICARUS_STATE.md (last verified 2026-10-16, obsolete Section 6 and 7 coordination instructions)",
+    "reppiks490/Icarus-engine@main:coordination/README.md (legacy boards historical only)",
+    "reppiks490/icarus-owner-actions:coordination/START_HERE.md (current central authority)"
+  ],
+  "next_action": "Create an isolated branch, add a failing documentation-contract test, make minimal source-of-truth correction, execute focused and relevant suite, publish reviewable PR, handoff CI evidence.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
