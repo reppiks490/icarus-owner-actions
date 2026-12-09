@@ -1,0 +1,54 @@
+{
+  "schema": "icarus-b15-window-comparison-v1",
+  "scope": "recorded_24h_heartbeat_delivery_only",
+  "code_commit": "ca33bffd5efb330518ca0f78572912b04f0f9c0f",
+  "pull_request": "https://github.com/reppiks490/Icarus-engine/pull/321",
+  "transcript_urls": [
+    "https://github.com/reppiks490/icarus-owner-actions/blob/8303881349d75b6f56b3dafe4ea847e1c19a1599/coordination/evidence/2026-12-09-b15-heartbeat-transcript.json",
+    "https://github.com/reppiks490/icarus-owner-actions/blob/0cd8b15e34308684dcc6a98609a5471b2a82196f/coordination/evidence/2026-12-09-b15-heartbeat-transcript-124115z.json"
+  ],
+  "verification": "Both reports replayed twice offline byte-identically. Counts reconcile by unique qualifying publication commit across the two overlapping windows.",
+  "entered_window": 21,
+  "later": {
+    "collector_sha256": "bdb9786df62d267af4f5c75c26ac4cece4622247a0dd33c31acf654937a843e1",
+    "delivery": {
+      "head_sha": "ca33bffd5efb330518ca0f78572912b04f0f9c0f",
+      "last_publication_at": "2026-12-09T12:29:24+00:00",
+      "max_gap_s": 1214,
+      "observed_from": "2026-12-08T12:41:15+00:00",
+      "observed_through": "2026-12-09T12:41:15+00:00",
+      "publications": 76
+    },
+    "input_sha256": "91fec57f78c178c6d3fa124322fe62619fe3ce51efaa60408ad2ddfed674a146",
+    "observed_at": "2026-12-09T12:41:15+00:00",
+    "repository": "reppiks490/Icarus-engine",
+    "requests_used": 2,
+    "result_sha256": "712078d0d8133ec17f2ef6f483827b30dcb02abecb27dbe957dcb9d05eb3354d",
+    "schema": "icarus-heartbeat-replay-v1",
+    "scope": "recorded_24h_delivery_only",
+    "status": "OBSERVED",
+    "time_parser_sha256": "87c863ed97fae766d3ef7d7b20e4aac0d7c0f181b37300d0b3fc4af8194d6044"
+  },
+  "left_window": 21,
+  "previous": {
+    "collector_sha256": "bdb9786df62d267af4f5c75c26ac4cece4622247a0dd33c31acf654937a843e1",
+    "delivery": {
+      "head_sha": "c74191f253cd66fcbad6f69ed9755c75e6c655e2",
+      "last_publication_at": "2026-12-09T05:44:24+00:00",
+      "max_gap_s": 1212,
+      "observed_from": "2026-12-08T06:01:52+00:00",
+      "observed_through": "2026-12-09T06:01:52+00:00",
+      "publications": 76
+    },
+    "input_sha256": "fd6b10b11eb8cc71131afbf215fd3e94d0710ddb64e7c2813fdb5449fb21adbd",
+    "observed_at": "2026-12-09T06:01:52+00:00",
+    "repository": "reppiks490/Icarus-engine",
+    "requests_used": 2,
+    "result_sha256": "db4c90a99534798235bd2c70c34c3c2711a724b663b177a4e65c1a757041127b",
+    "schema": "icarus-heartbeat-replay-v1",
+    "scope": "recorded_24h_delivery_only",
+    "status": "OBSERVED",
+    "time_parser_sha256": "87c863ed97fae766d3ef7d7b20e4aac0d7c0f181b37300d0b3fc4af8194d6044"
+  },
+  "shared": 55
+}
