@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T055835Z-update",
+  "session_id": "codex-20261209-reproducible-source-archive",
+  "at_utc": "2026-12-09T05:58:35.886Z",
+  "type": "UPDATE",
+  "phase": "source-archive",
+  "summary": "Resumed the same two-path claim on the current main base. The original 6bb9df7 planning branch has no implementation commits. Publish to codex/ii-source-archive-405d1a0.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/source_archive.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_source_archive.py"
+    }
+  ],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "evidence": [
+    "base 405d1a024073b32c3f4531fc90c5461ac6dee002",
+    "Three focused local tests passed and parent independently repeated all three."
+  ],
+  "coordination_mode": "independent"
+}
