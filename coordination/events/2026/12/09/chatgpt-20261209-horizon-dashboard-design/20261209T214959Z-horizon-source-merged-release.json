@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T214959Z-horizon-source-merged-release",
+  "session_id": "chatgpt-20261209-horizon-dashboard-design",
+  "at_utc": "2026-12-09T21:49:59Z",
+  "type": "RELEASE",
+  "phase": "source-merged-runtime-adoption-pending",
+  "summary": "PR609 merged normally to main as 55b73b8a3fa2f4b06f952706de96a736204a6570; readback confirmed the exact expected combined tree 8250161b291145a8e5472585e9aa0391859269f3. All 36 check runs on feature head b5534631b9df9d6a384d80976130b552bf72bfce passed, including the successful browser retry. Corrected Main/CC desktop/mobile layout was visually accepted. Release all source reservations. Actual owner-PC asset adoption is not performed: this session has no qualified PC control capability. Preserve the running engine and follow the committed adoption guide.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "external:qualified-owner-pc-dashboard-access"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/commit/55b73b8a3fa2f4b06f952706de96a736204a6570",
+    "https://github.com/reppiks490/Icarus/pull/609",
+    "https://github.com/reppiks490/Icarus/actions/runs/48407199651/attempts/2",
+    "https://github.com/reppiks490/Icarus/actions/runs/48407199651/artifacts/16338228205",
+    "https://github.com/reppiks490/Icarus/blob/55b73b8a3fa2f4b06f952706de96a736204a6570/docs/ui/horizon-observatory-20261209/RUNTIME_ADOPTION.md"
+  ],
+  "next_action": "A PC-capable agent should qualify the actual serving package, current asset identities, experience hooks and research routes; stage and apply only the exact reviewed JS/CSS with backups; verify served hashes and Main/CC behavior after reload. Do not infer live adoption from this source merge.",
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "source_reservations_released": true,
+  "runtime_adoption_observed": false
+}
