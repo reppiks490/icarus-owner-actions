@@ -1,0 +1,190 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T055618Z-update",
+  "session_id": "codex-20261209-active-build-completion",
+  "at_utc": "2026-12-09T05:56:18.247048Z",
+  "type": "UPDATE",
+  "phase": "merge-and-verify",
+  "summary": "Use the owner-supplied ICARUS invocation inventory to verify exact hosted jobs, replay the Atlas Chromium flow, and review the workspace fixture and Umbra telemetry PRs against merged Icarus main.",
+  "repos": [
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus",
+    "reppiks490/icarus-oracle-blackbox",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261208-current-event-scan-inputs.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261004T205539Z-hybrid-loop-fabric-account-migration-audit.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/hybrid_loop_fabric_v1/recovery_audits/20261004T205539Z-hybrid-loop-fabric-account-migration-audit.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261209-route-legacy-migration-audit.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/federation_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/BLACKBOX_OMEGA.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/BLACKBOX_SCIENCE_PLAN.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-release.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-rios-audit.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-science-release.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox_science.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox_science.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/BLACKBOX_HORIZON.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-horizon-release.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox_horizon.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox_horizon.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/access_control.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-atlas.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox-atlas.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/oracle-phase22-summary.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/oracle_benchmark_receipt.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_access_control.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_blackbox_atlas.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/browser_depth.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_api.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/umbra_lab/agent_lab.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_umbra_agent_lab.py"
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": "code/phase22_dashboard.py"
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": "code/test_phase22_dashboard.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/coordination-maintenance.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_coordination_maintenance_hardening.py"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "tool:mcp__codex_apps__github_fetch_workflow_run_jobs run:48238383215 18 aggregate groups and verify-receipt succeeded",
+    "tool:python-playwright.sync_api local-Chromium Icarus:405d1a024073b32c3f4531fc90c5461ac6dee002 37 focused tests passed",
+    "tool:mcp__codex_apps__plugin_management_search_plugins no exact REA, RD-Agent, Ruflo or Serena connection surfaced in this workspace",
+    "pr:reppiks490/Icarus#577 head:268f430e8f791e61224cfe442569703f254f7e4b 28 hosted checks passed",
+    "pr:reppiks490/Icarus#579 head:1cbd5b4cb0458d350d5703d8b86dc4f0f7d8d140 29 hosted checks passed"
+  ],
+  "coordination_mode": "independent"
+}
