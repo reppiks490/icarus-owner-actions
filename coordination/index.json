@@ -733,24 +733,68 @@
       "branch": "chatgpt/exosphere-extension-20261209-2144",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "exosphere",
+        "docs/superpowers/specs/2026-12-09-exosphere-extension-design.md",
+        "docs/superpowers/plans/2026-12-09-exosphere-extension.md",
+        ".github/workflows/exosphere-verify.yml"
+      ],
+      "declared_targets": [
+        {
+          "path": "exosphere",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-09-exosphere-extension-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-exosphere-extension.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/exosphere-verify.yml",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
-        "policy:no-live-broker-arming",
         "policy:full-restart-held",
+        "policy:live-broker-arming-disabled",
         "session:chatgpt-20261209-operational-arsenal-1534"
       ],
       "goal": "Implement and independently verify an isolated ICARUS EXOSPHERE Manifest V3 browser observation extension and reusable gateway SDK, and publish code/tests/handoff as draft PR",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T21:44:18.846Z",
-      "latest_summary": "Implement and independently verify an isolated ICARUS EXOSPHERE Manifest V3 browser observation extension and reusable gateway SDK, and publish code/tests/handoff as draft PR",
-      "latest_type": "REGISTERED",
+      "last_event_at_utc": "2026-12-09T21:44:19Z",
+      "latest_summary": "Implement isolated EXOSPHERE MV3 browser companion and authenticated read-only gateway SDK against /v1/observe/pair, /v1/session, /v1/snapshot and /v1/revoke. No existing runtime, dashboard, gateway, or operational arsenal changes; no deploy, restart or live broker arming.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "registered",
+      "phase": "isolated-browser-extension-implementation",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "exosphere",
+        "docs/superpowers/specs/2026-12-09-exosphere-extension-design.md",
+        "docs/superpowers/plans/2026-12-09-exosphere-extension.md",
+        ".github/workflows/exosphere-verify.yml"
+      ],
+      "reserved_targets": [
+        {
+          "path": "exosphere",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-09-exosphere-extension-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-exosphere-extension.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/exosphere-verify.yml",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "chatgpt-20261209-exosphere-2144",
       "stale": false,
       "status": "active"
@@ -1883,6 +1927,47 @@
         }
       ],
       "session_id": "chatgpt-20261209-synthesis-instruments-2135",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "ChatGPT",
+      "branch": "chatgpt/unified-replay-utf8-20261209",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "tools/unified_ecosystem_replay.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "tools/unified_ecosystem_replay.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus#602",
+        "pr:reppiks490/icarus-owner-actions#180",
+        "policy:live-execution-disabled"
+      ],
+      "goal": "Repair #602 exact-head literal UTF-8 source policy failure on isolated stacked branch and verify GitHub CI, without touching the owner's PC or live runtime",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T21:47:00Z",
+      "latest_summary": "Observed CI failure at exact #602 head: tests_engine/test_source_text_encoding.py::test_production_tree_pins_literal_utf8 rejects subprocess.check_output(text=True) in tools/unified_ecosystem_replay.py:48. Create isolated branch from #602 head 563d644211882c86bdf69be6ad57805b50ae820a and change only literal encoding='utf-8' at that call. Run available CI and document results. No updates to #602 branch or runtime, tests, server, dashboard, main, provider access or execution.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "isolated-utf8-regression-repair",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "tools/unified_ecosystem_replay.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "tools/unified_ecosystem_replay.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "chatgpt-20261209-unified-replay-utf8-2146",
       "stale": false,
       "status": "active"
     },
@@ -4968,12 +5053,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 78,
+    "active": 79,
     "collisions": 0,
     "stale": 66,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:45:06.109888Z",
+  "generated_at_utc": "2026-12-09T21:48:16.186543Z",
   "owner_status": {
     "claude": {
       "active": false,
