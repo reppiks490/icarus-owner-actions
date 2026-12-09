@@ -1,0 +1,64 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T213611Z-bybit-catalog-audit-scope",
+  "session_id": "chatgpt-20261209-provider-recovery-hybrids-f7956e",
+  "at_utc": "2026-12-09T21:36:11Z",
+  "type": "PLAN",
+  "phase": "provider-recovery-and-hybrid-research",
+  "summary": "Deep recovery audit confirms current Bybit catalog has unsupported category combinations, missing required intervalTime/period, option ticker OR-identity constraint, and a category-free insurance endpoint. Extend this session's narrow claim to both catalog JSONs and a dedicated catalog-contract test. Repairs must respect active-operation selection and cached job migration: deleting catalog rows alone cannot retire persisted operations. Independent review of the initial Engine candle/exchange patch also identified semantic OHLC and optional-vs-required entity cases; these will be corrected before publication. No runner geography change or new paid access is authorized.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests/test_github_native_provider_credentials.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/provider_exhaustive_collection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_provider_exhaustive_collection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/research/provider-recovery-hybrid-methods-20261209.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "config/provider_catalog_supplement.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "config/provider_endpoint_catalog.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_provider_bybit_catalog.py"
+    }
+  ],
+  "dependencies": [
+    "session:codex-20261209-federation-delivery-recovery",
+    "policy:no-new-provider-spend"
+  ],
+  "evidence": [
+    "github-run:reppiks490/Icarus:48401669632",
+    "source:reppiks490/Icarus@85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+    "local:preflight baseline 1 failed 41 passed; candidate 43 passed; 26 negative policy mutations rejected",
+    "source:Engine collector blob 173963d230b1e6b810d1ac9cd4a74469b90b0d9c; offline candle and exchange binding defects reproduced",
+    "pr:https://github.com/reppiks490/Icarus/pull/611",
+    "github-run:reppiks490/Icarus:48409285457",
+    "github-run:reppiks490/Icarus:48409285446",
+    "github-run:reppiks490/Icarus-engine:48297876403",
+    "source:Engine research_context blob 906ebaeaf2054bf23b90c82ca86d2d80eb93d5c4",
+    "source:tools/build_provider_catalog.py blob 0700c3f4ee649291ea9c4828598971cd3c5a8582",
+    "audit:both current catalogs contain 56 Bybit operations; official current category matrix under review"
+  ],
+  "next_action": "Complete first Engine patch review and publish; prepare catalog corrections plus safe pending-job handling under the expanded claim, preserving immutable evidence and cooldowns. Verify fresh credential receipts.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
