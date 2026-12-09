@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T234026Z-plan",
+  "session_id": "codex-20261209-inventory-impact-callers",
+  "at_utc": "2026-12-09T23:40:26.854Z",
+  "type": "PLAN",
+  "phase": "producer-consumer-premerge-callers",
+  "summary": "Use pinned Owner Actions compatibility logic in two narrowly scoped premerge workflows. Prove that Divine's uploaded ZIP matches its own run and digest, and that the Core candidate can read the resulting archive report shape. Preserve the producer's existing read scopes and run Core with contents read only.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/divine-providence"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/inventory-consumer-contract.yml"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": ".github/workflows/icarus-task-inventory.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#178"
+  ],
+  "evidence": [
+    "Owner Actions contract merged at ed509097eb60901163c36badb57fe2c549a495ce; Core and Divine main checked before scope allocation."
+  ],
+  "coordination_mode": "independent"
+}
