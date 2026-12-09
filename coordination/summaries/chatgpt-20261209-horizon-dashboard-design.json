@@ -1,0 +1,109 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "chatgpt-20261209-horizon-dashboard-design",
+  "result": "blocked",
+  "summary": "Horizon dashboard source integrated and merged on main through PR609. Exact merged tree verified, native visual review accepted, and all 36 feature-head checks passed. Source reservations released. Full runtime adoption remains blocked only by absence of qualified access to the owner's actual serving PC dashboard; no live adoption was performed or claimed.",
+  "delivery_scope": {
+    "dashboard_source": "merged and verified",
+    "runtime_adoption": "not performed; no qualified owner-PC control capability in this session"
+  },
+  "implementation": {
+    "pr": 609,
+    "head": "b5534631b9df9d6a384d80976130b552bf72bfce",
+    "tested_tree": "204bf65135d87d8ecdb97557e7533fcba107fea7",
+    "expected_merge_tree": "8250161b291145a8e5472585e9aa0391859269f3",
+    "files_changed": 10,
+    "merge_commit": "55b73b8a3fa2f4b06f952706de96a736204a6570",
+    "merged_at_utc": "2026-12-09T21:49:12Z",
+    "merged_tree": "8250161b291145a8e5472585e9aa0391859269f3",
+    "merge_parents": [
+      "4f4acd840ffd6aa4e38cc0ce7625779744f41d7f",
+      "b5534631b9df9d6a384d80976130b552bf72bfce"
+    ],
+    "base_movement": "Independent PR611 changed only tests/test_github_native_provider_credentials.py; exact combined tree preserves the tested Horizon files."
+  },
+  "verification": {
+    "focused_contracts_passed": 31,
+    "native_layout_cases": 10,
+    "native_screenshots_reviewed": [
+      "Main 1440px",
+      "Main 390px",
+      "CC1 1440px"
+    ],
+    "screenshot_scope": "Native test fixture with no retained equity samples; no live PC observation",
+    "final_ci": {
+      "head": "b5534631b9df9d6a384d80976130b552bf72bfce",
+      "check_runs_passed": 36,
+      "check_runs_total": 36,
+      "browser_run": 48407199651,
+      "browser_attempt": 2,
+      "browser_job": 148687367019,
+      "conclusion": "success",
+      "pytest_passes_in_browser_workflow": 246,
+      "node_world_browser_contracts_passed": 4
+    },
+    "combined_tree_check": "Merged tree equals the independently computed union of the tested PR tree and main's isolated test repair. A separate post-merge CI matrix is not claimed complete.",
+    "retry_reason": "First final-head browser attempt timed out after slow environment dependency installation; native workspace tests had passed. Only that browser job was retried on unchanged code and passed."
+  },
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/609",
+    "https://github.com/reppiks490/Icarus/actions/runs/48407199529",
+    "https://github.com/reppiks490/Icarus/actions/runs/48407199574",
+    "https://github.com/reppiks490/Icarus/actions/runs/48407199651/attempts/2",
+    "https://github.com/reppiks490/Icarus/blob/b5534631b9df9d6a384d80976130b552bf72bfce/docs/ui/horizon-observatory-20261209/RUNTIME_ADOPTION.md",
+    "github-artifact:reppiks490/Icarus#16336668352@sha256:dc2a6bec83c27a9d8a5b86a17d474cde8e0115e73ac8380ae2dec50c908a8be3",
+    "https://github.com/reppiks490/Icarus/commit/55b73b8a3fa2f4b06f952706de96a736204a6570",
+    "https://github.com/reppiks490/Icarus/actions/runs/48407199651/artifacts/16338228205",
+    "github-artifact:reppiks490/Icarus#16338228205@sha256:1b881aefa5e4d3a89a9620a3931f37b4fb692165164a9afe150dc5c6f743275a",
+    "https://github.com/reppiks490/icarus-owner-actions/blob/main/coordination/events/2026/12/09/chatgpt-20261209-horizon-dashboard-design/20261209T214959Z-horizon-source-merged-release.json"
+  ],
+  "remaining": [
+    "A PC-capable agent must identify the actual serving package, current asset hashes, dashboard hooks and research routes before applying the two exact frontend assets.",
+    "Read back served asset identities and verify Main/CC observation selection, reference pinning, themes and research navigation after browser reload; preserve the engine and restart hold."
+  ],
+  "source_reservations_released": true,
+  "adoption": {
+    "guide": "https://github.com/reppiks490/Icarus/blob/55b73b8a3fa2f4b06f952706de96a736204a6570/docs/ui/horizon-observatory-20261209/RUNTIME_ADOPTION.md",
+    "files": [
+      {
+        "path": "icarus_engine/experience-ui.js",
+        "git_blob": "c4d571e9eeccbf683f4c0d4384f5494b6e2efa28",
+        "sha256": "d671d03d75a1e26a9f5723d49a9cc310e9681495abb79e0bdf4982805b4c7a09"
+      },
+      {
+        "path": "icarus_engine/experience-ui.css",
+        "git_blob": "38d1f22fad4e0b72014772c515fb49670f74cad5",
+        "sha256": "5b75514e37873d99fc28d2cd6cbb4436bd8dd5a68e7097b37a56e27de52d30d6"
+      }
+    ],
+    "engine_restart_performed": false,
+    "portal_deployment_performed": false,
+    "private_state_modified": false,
+    "broker_operation_performed": false
+  },
+  "accepted_images": [
+    {
+      "file": "common-cc1-1440.png",
+      "bytes": 3873480,
+      "sha256": "975ce5d62d7876a7e67db4c83d488a3ff5218c6f7de42e3fe4573746987a619a"
+    },
+    {
+      "file": "common-main-1440.png",
+      "bytes": 4385887,
+      "sha256": "1a5e915c07fb59968e05f70df7f2bbc8be87af0e5a5ddde70e0eac7fe709cf73"
+    },
+    {
+      "file": "common-main-390.png",
+      "bytes": 1857485,
+      "sha256": "99ff36b288d0221027fae0ebd2e084e98239b832fc51b3e627e58905f90b73a2"
+    }
+  ],
+  "completed_at_utc": "2026-12-09T21:50:13Z",
+  "runtime_adoption_observed": false,
+  "artifact": {
+    "id": 16338228205,
+    "head": "b5534631b9df9d6a384d80976130b552bf72bfce",
+    "sha256": "1b881aefa5e4d3a89a9620a3931f37b4fb692165164a9afe150dc5c6f743275a",
+    "expires_at_utc": "2026-12-23T21:48:34Z"
+  }
+}
