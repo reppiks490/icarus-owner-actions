@@ -734,23 +734,98 @@
       "branch": "chatgpt/investigation-evidence-gate-20261209",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "icarus_engine/research_evidence_admission.py",
+        "icarus_engine/evidence-admission.js",
+        "tests_engine/test_research_evidence_admission.py",
+        "tests_engine/test_evidence_admission_js.cjs",
+        "docs/superpowers/specs/2026-12-09-horizon-evidence-admission-design.md",
+        "docs/superpowers/plans/2026-12-09-horizon-evidence-admission.md",
+        "docs/agent-handoffs/HORIZON_EVIDENCE_ADMISSION_20261209.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/research_evidence_admission.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/evidence-admission.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_research_evidence_admission.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_evidence_admission_js.cjs",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-09-horizon-evidence-admission-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-horizon-evidence-admission.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/agent-handoffs/HORIZON_EVIDENCE_ADMISSION_20261209.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
+        "session:chatgpt-20261209-superpowers-investigation-2108",
         "pr:reppiks490/Icarus#609",
-        "session:chatgpt-20261209-superpowers-investigation-2108"
+        "pr:reppiks490/Icarus#602"
       ],
       "goal": "Build an offline, read-only, evidence-qualified observation-to-research link and frozen-comparison admission gate with tests, design/plan and durable agent handoff; do not collide with active Horizon UI/trace owners.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T21:36:32Z",
-      "latest_summary": "Build an offline, read-only, evidence-qualified observation-to-research link and frozen-comparison admission gate with tests, design/plan and durable agent handoff; do not collide with active Horizon UI/trace owners.",
-      "latest_type": "REGISTERED",
+      "last_event_at_utc": "2026-12-09T21:37:40Z",
+      "latest_summary": "Create independent read-only evidence admission gate for linking observed portfolio/engine cursor to a research decision only with exact scoped, hash-pinned trusted assertion. Preserve unlinked state, fail-closed stale/conflict cases; build pure-Python validator + Node mirror/contract tests + design/plan/handoff. No overlapping UI, runtime modification, execution or public screenshot.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "registered",
+      "phase": "implementation",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "icarus_engine/research_evidence_admission.py",
+        "icarus_engine/evidence-admission.js",
+        "tests_engine/test_research_evidence_admission.py",
+        "tests_engine/test_evidence_admission_js.cjs",
+        "docs/superpowers/specs/2026-12-09-horizon-evidence-admission-design.md",
+        "docs/superpowers/plans/2026-12-09-horizon-evidence-admission.md",
+        "docs/agent-handoffs/HORIZON_EVIDENCE_ADMISSION_20261209.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/research_evidence_admission.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/evidence-admission.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_research_evidence_admission.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_evidence_admission_js.cjs",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-09-horizon-evidence-admission-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-horizon-evidence-admission.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/agent-handoffs/HORIZON_EVIDENCE_ADMISSION_20261209.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "chatgpt-20261209-investigation-evidence-gate-2136",
       "stale": false,
       "status": "active"
@@ -4521,7 +4596,7 @@
     "stale": 66,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:39:39.434679Z",
+  "generated_at_utc": "2026-12-09T21:40:27.135853Z",
   "owner_status": {
     "claude": {
       "active": false,
