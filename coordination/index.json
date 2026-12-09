@@ -2625,16 +2625,31 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "tools/arsenal_inventory.py",
-        "tests_engine/test_arsenal_inventory.py"
+        "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
+        "icarus_engine/icarus_ii.py",
+        "icarus_engine/icarus-ii.html",
+        "icarus_engine/icarus-ii-catalog.json",
+        "tests_engine/test_icarus_ii.py"
       ],
       "declared_targets": [
         {
-          "path": "tools/arsenal_inventory.py",
+          "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_arsenal_inventory.py",
+          "path": "icarus_engine/icarus_ii.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii-catalog.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_icarus_ii.py",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -2643,24 +2658,39 @@
       ],
       "goal": "Publish 20 build blueprints and 50 integration contracts, then deliver the dependency catalog to the shared Icarus dashboard.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T06:02:00.309Z",
-      "latest_summary": "Add a local parser and route-observation report for the supplied Arsenal inventory format. It reports capabilities without running a command or embedding the source attachment.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T06:08:05.598Z",
+      "latest_summary": "Add the optional B10 JSON report to the Icarus II offline workbench and compare every tracked PR by repository, number and exact head.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "arsenal-invocation-audit",
+      "phase": "bind-operator-report-to-catalog",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "tools/arsenal_inventory.py",
-        "tests_engine/test_arsenal_inventory.py"
+        "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
+        "icarus_engine/icarus_ii.py",
+        "icarus_engine/icarus-ii.html",
+        "icarus_engine/icarus-ii-catalog.json",
+        "tests_engine/test_icarus_ii.py"
       ],
       "reserved_targets": [
         {
-          "path": "tools/arsenal_inventory.py",
+          "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_arsenal_inventory.py",
+          "path": "icarus_engine/icarus_ii.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii-catalog.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_icarus_ii.py",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -2849,8 +2879,8 @@
       "dependencies": [],
       "goal": "Complete active hosted builds, including the Windows audit shutdown regression affecting the research dashboard stack.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T06:04:27.789081Z",
-      "latest_summary": "Move the B15 public heartbeat replay transcript out of the validated claims ledger. Preserve its original bytes, document allowed record types, and release the merged Icarus source paths for the workspace session. Correct the concurrently published B15 summary result to blocked while its draft checks are pending.",
+      "last_event_at_utc": "2026-12-09T06:09:54.163030Z",
+      "latest_summary": "Verified two additional Icarus II draft builds with the supplied Arsenal map, including the Chromium acceptance missing from the composition workbench and an offline audit of the current invocation routes. Also reproduced the archived B15 heartbeat replay and imported the hosted dashboard twice into one idempotent local archive.",
       "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "merge-and-verify",
@@ -3071,6 +3101,75 @@
         }
       ],
       "session_id": "codex-20261209-local-inventory-archive",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_mobile_gateway/report_summary.py",
+        "icarus_mobile_gateway/server.py",
+        "icarus_mobile_gateway/cli.py",
+        "tests_engine/test_mobile_report_summary.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_mobile_gateway/report_summary.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mobile_report_summary.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/icarus-owner-actions#176"
+      ],
+      "goal": "Implement B11 I27 optional bounded projection from a local verified B10 operator report into the existing authenticated mobile snapshot cache.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T06:08:32.664Z",
+      "latest_summary": "Add a disabled-by-default report argument and project six-repository coverage, independently dated Engine verdict and public artifact id inside the existing authenticated snapshot/events cache. Avoid input free text and raw inventory fields.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "mobile-report-projection",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_mobile_gateway/report_summary.py",
+        "icarus_mobile_gateway/server.py",
+        "icarus_mobile_gateway/cli.py",
+        "tests_engine/test_mobile_report_summary.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_mobile_gateway/report_summary.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mobile_report_summary.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261209-mobile-report-projection",
       "stale": false,
       "status": "active"
     },
@@ -3636,12 +3735,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 62,
+    "active": 63,
     "collisions": 0,
     "stale": 56,
     "terminal": 47
   },
-  "generated_at_utc": "2026-12-09T06:07:11.866253Z",
+  "generated_at_utc": "2026-12-09T06:10:42.646865Z",
   "owner_status": {
     "claude": {
       "active": false,
