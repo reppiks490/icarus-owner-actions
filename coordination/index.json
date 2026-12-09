@@ -2696,33 +2696,19 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        ".github/workflows/ui-visual-contract.yml",
-        "icarus_engine/server.py",
-        "icarus_engine/subsystem-connections-ui.js",
-        "icarus_engine/icarus-ii.html",
-        "icarus_engine/icarus_ii.py",
+        "icarus_engine/verify.py",
         "tests_engine/test_icarus_ii_http.py",
-        "docs/icarus/ICARUS_II_BUILD_PROGRAM.md"
+        "icarus_mobile_gateway/browser_observer.py",
+        "icarus_mobile_gateway/cli.py",
+        "icarus_mobile_gateway/report_summary.py",
+        "icarus_mobile_gateway/server.py",
+        "tests_engine/test_mobile_report_observer_ui.py",
+        "tests_engine/test_mobile_report_summary.py",
+        "coordination/handoffs/2026-12-08-codex-30-day-worklog.md"
       ],
       "declared_targets": [
         {
-          "path": ".github/workflows/ui-visual-contract.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/subsystem-connections-ui.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus-ii.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus_ii.py",
+          "path": "icarus_engine/verify.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -2730,26 +2716,99 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
+          "path": "icarus_mobile_gateway/browser_observer.py",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/report_summary.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mobile_report_observer_ui.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mobile_report_summary.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "coordination/handoffs/2026-12-08-codex-30-day-worklog.md",
+          "repo": "reppiks490/icarus-owner-actions"
         }
       ],
       "dependencies": [
-        "issue:reppiks490/icarus-owner-actions#170"
+        "pr:reppiks490/Icarus#607",
+        "pr:reppiks490/Icarus#601",
+        "pr:reppiks490/Icarus#608"
       ],
       "goal": "Publish 20 build blueprints and 50 integration contracts, then deliver the dependency catalog to the shared Icarus dashboard.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T12:50:42.059Z",
-      "latest_summary": "Published and checked the native engine route and archive projection, then wired its focused browser test into the existing required Chromium job.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-09T18:20:32.411Z",
+      "latest_summary": "Resume after final research and owner authorization. Repair the native workbench verification route and browser cases, refresh the paired observer against current main, verify the four release candidates, and record landed evidence in the handoff. Manifest, laptop rehearsal and change-impact work have separate scopes.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "native-workbench-visual-gate",
+      "phase": "research-informed-release",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/verify.py",
+        "tests_engine/test_icarus_ii_http.py",
+        "icarus_mobile_gateway/browser_observer.py",
+        "icarus_mobile_gateway/cli.py",
+        "icarus_mobile_gateway/report_summary.py",
+        "icarus_mobile_gateway/server.py",
+        "tests_engine/test_mobile_report_observer_ui.py",
+        "tests_engine/test_mobile_report_summary.py",
+        "coordination/handoffs/2026-12-08-codex-30-day-worklog.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/verify.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_icarus_ii_http.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/browser_observer.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/report_summary.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mobile_report_observer_ui.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mobile_report_summary.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "coordination/handoffs/2026-12-08-codex-30-day-worklog.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
       "session_id": "codex-20261208-icarus-ii-composition",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -2967,22 +3026,66 @@
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "coordination_fabric/inventory_impact.py",
+        "coordination_fabric/archive_report.py",
+        "tests/test_inventory_impact.py",
+        ".github/workflows/inventory-impact.yml"
+      ],
+      "declared_targets": [
+        {
+          "path": "coordination_fabric/inventory_impact.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination_fabric/archive_report.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_inventory_impact.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": ".github/workflows/inventory-impact.yml",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
       "dependencies": [
         "issue:reppiks490/icarus-owner-actions#170"
       ],
       "goal": "Map verified archive-to-dashboard dependencies and gate producer compatibility against the real pinned dashboard adapter.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T18:20:17.654Z",
-      "latest_summary": "Map verified archive-to-dashboard dependencies and gate producer compatibility against the real pinned dashboard adapter.",
-      "latest_type": "REGISTERED",
+      "last_event_at_utc": "2026-12-09T18:20:30.375Z",
+      "latest_summary": "Add offline impact routing, conservative fallback, additive report version, fixture contract and pinned consumer check. Runner owns the separate rehearsal.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "registered",
+      "phase": "inventory-impact-contract",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "coordination_fabric/inventory_impact.py",
+        "coordination_fabric/archive_report.py",
+        "tests/test_inventory_impact.py",
+        ".github/workflows/inventory-impact.yml"
+      ],
+      "reserved_targets": [
+        {
+          "path": "coordination_fabric/inventory_impact.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination_fabric/archive_report.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_inventory_impact.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": ".github/workflows/inventory-impact.yml",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
       "session_id": "codex-20261209-inventory-impact-contract",
       "stale": false,
       "status": "active"
@@ -3749,10 +3852,10 @@
   "counts": {
     "active": 67,
     "collisions": 0,
-    "stale": 62,
+    "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T18:20:33.969712Z",
+  "generated_at_utc": "2026-12-09T18:20:48.194328Z",
   "owner_status": {
     "claude": {
       "active": false,
