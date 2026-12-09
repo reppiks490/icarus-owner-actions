@@ -1,0 +1,25 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T124033Z-waiting",
+  "session_id": "codex-20261209-b06-frozen-paired-cohort",
+  "at_utc": "2026-12-09T12:40:33.967Z",
+  "type": "WAITING",
+  "phase": "hosted-checks",
+  "summary": "Published and locally verified the fixed retrospective diagnostic. Await hosted jobs and review; no main merge.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#592",
+    "pr:reppiks490/icarus-oracle-blackbox#7"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/605",
+    "2f94eff298b9764ded36c846d3d3efb0399a2bdd. Two files refetched from GitHub byte-for-byte identical to the locally tested source.",
+    "Six unittest cases passed. Real CLI replay using Oracle #7 cb897e02072a94ff6a847f1d84d229b33d190585: original 16/16 pairs, bounds [0,0], observed ON/PRIOR MAE 3439/32 and 3533/16. Removing 2026-09-21 predecessor led to 14 observed, 16 registered, [-1/8,1/8]. Empty input produced zero observed, 16 registered, [-1,1], unknown MAEs.",
+    "Confirmed the actual integrated Horizon implementation on current main matches the tested source blob d2b08fd86fda9c67181bc1be8dfa7089c57bed0a.",
+    "B05 #597 had 30 successful hosted checks at observation. B06 #605 had 2 successful, 10 running and 17 queued when read back."
+  ],
+  "coordination_mode": "independent"
+}
