@@ -736,7 +736,10 @@
         "tests/test_github_native_provider_credentials.py",
         "tools/provider_exhaustive_collection.py",
         "tests/test_provider_exhaustive_collection.py",
-        "docs/research/provider-recovery-hybrid-methods-20261209.md"
+        "docs/research/provider-recovery-hybrid-methods-20261209.md",
+        "config/provider_catalog_supplement.json",
+        "config/provider_endpoint_catalog.json",
+        "tests/test_provider_bybit_catalog.py"
       ],
       "declared_targets": [
         {
@@ -754,6 +757,18 @@
         {
           "path": "docs/research/provider-recovery-hybrid-methods-20261209.md",
           "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "config/provider_catalog_supplement.json",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "config/provider_endpoint_catalog.json",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_provider_bybit_catalog.py",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "dependencies": [
@@ -762,9 +777,9 @@
       ],
       "goal": "Implement verified provider recovery repairs, validate existing access through approved workflows, and research additional hybrid data uses against current consumption paths.",
       "home_repo": "reppiks490/Icarus-engine",
-      "last_event_at_utc": "2026-12-09T21:30:11Z",
-      "latest_summary": "Published Icarus PR 611 at 759e7f01004bbd2861197f75987bd8ff413f554f: restores current authorization-contract preflight without changing AGENTS.md. Source-integrity passed; hosted verify/tests running. Engine repair reproduced 25 new regression failures, baseline 33 tests passed, now implementing endpoint-aware Bybit candle decoding and exchange entity binding with narrowly revalidated cached jobs. Current-use audit finds latest aggregate 58,985 rows but zero numeric research_features; dashboard separately pinned to October corpus. Requested bounded existing native-access Finnhub refresh via workflow job 148281986572 (accepted, run 48297876403 attempt2); Unusual Whales refresh must wait for that run to finish before its job can rerun.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-09T21:36:11Z",
+      "latest_summary": "Deep recovery audit confirms current Bybit catalog has unsupported category combinations, missing required intervalTime/period, option ticker OR-identity constraint, and a category-free insurance endpoint. Extend this session's narrow claim to both catalog JSONs and a dedicated catalog-contract test. Repairs must respect active-operation selection and cached job migration: deleting catalog rows alone cannot retire persisted operations. Independent review of the initial Engine candle/exchange patch also identified semantic OHLC and optional-vs-required entity cases; these will be corrected before publication. No runner geography change or new paid access is authorized.",
+      "latest_type": "PLAN",
       "model_family": "openai",
       "phase": "provider-recovery-and-hybrid-research",
       "pr": null,
@@ -773,7 +788,10 @@
         "tests/test_github_native_provider_credentials.py",
         "tools/provider_exhaustive_collection.py",
         "tests/test_provider_exhaustive_collection.py",
-        "docs/research/provider-recovery-hybrid-methods-20261209.md"
+        "docs/research/provider-recovery-hybrid-methods-20261209.md",
+        "config/provider_catalog_supplement.json",
+        "config/provider_endpoint_catalog.json",
+        "tests/test_provider_bybit_catalog.py"
       ],
       "reserved_targets": [
         {
@@ -790,6 +808,18 @@
         },
         {
           "path": "docs/research/provider-recovery-hybrid-methods-20261209.md",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "config/provider_catalog_supplement.json",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "config/provider_endpoint_catalog.json",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_provider_bybit_catalog.py",
           "repo": "reppiks490/Icarus-engine"
         }
       ],
@@ -4188,7 +4218,7 @@
     "stale": 66,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:31:20.835623Z",
+  "generated_at_utc": "2026-12-09T21:34:26.933836Z",
   "owner_status": {
     "claude": {
       "active": false,
