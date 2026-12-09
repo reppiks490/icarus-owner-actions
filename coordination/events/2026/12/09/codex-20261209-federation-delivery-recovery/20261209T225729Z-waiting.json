@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T225729Z-waiting",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T22:57:29.799372Z",
+  "type": "WAITING",
+  "phase": "restore-federation-delivery",
+  "summary": "The first qualifying watchdog success after the runner delay completed at 22:44:18 UTC, ending a 3,582-second gap. It can first clear the 24-hour gap check at 22:14:18 UTC on December 10 if delivery stays steady. The checkout repair passed the hosted main verification. Continue watching for an operational GREEN, with native cron reported separately.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48417561308",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48422321456",
+    "https://github.com/reppiks490/Icarus-engine/issues/300"
+  ],
+  "coordination_mode": "independent"
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T225729Z-release",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T22:57:29.588510Z",
+  "type": "RELEASE",
+  "phase": "restore-federation-delivery",
+  "summary": "Merged the checkout timeout and verified the exact Engine main watchdog workflow and post-merge tests. The configured full-history checkout finished in 2 minutes 31 seconds. Release the watchdog source reservation.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/pull/328",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48422321456",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48422321477"
+  ],
+  "coordination_mode": "independent"
+}
