@@ -1,0 +1,61 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T210218Z-horizon-runtime-adoption-handoff",
+  "session_id": "chatgpt-20261209-horizon-dashboard-design",
+  "at_utc": "2026-12-09T21:02:18Z",
+  "type": "HANDOFF",
+  "phase": "main-integration-ci-and-pc-adoption-handoff",
+  "summary": "Horizon #609 exact head5f65af4 now passes Verify including all18 groups, ui-visual-contract real Chromium, dashboard scrolling, source-integrity and four-portfolio performance. Full Linux/Windows engine jobs still run; root retains normal merge responsibility. A PC-capable agent may independently qualify the actual running dashboard source, served asset hashes and Blackbox/Chronofold route compatibility using RUNTIME_ADOPTION.md. This session has no connected owner-PC control capability and has made no runtime update. Reviewed server reads experience assets per request, so a qualified frontend-only update can avoid an engine restart; historical runtime pin is not current-machine proof.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/experience-ui.js",
+    "icarus_engine/experience-ui.css",
+    "tests_engine/test_horizon_experience.py",
+    "tests_engine/test_workspace_horizon_experience.py",
+    "tests_engine/test_dashboard_horizon_experience.py",
+    "docs/ui/horizon-observatory-20261209"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_horizon_experience.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_horizon_experience.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_dashboard_horizon_experience.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ui/horizon-observatory-20261209"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#609@5f65af4d705750c480a7c868c57a02564b9204f7",
+    "github-run:48402265180",
+    "github-run:48402265115",
+    "github-run:48402265412",
+    "external:qualified-owner-pc-dashboard-access"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/blob/5f65af4d705750c480a7c868c57a02564b9204f7/docs/ui/horizon-observatory-20261209/RUNTIME_ADOPTION.md",
+    "https://github.com/reppiks490/Icarus/actions/runs/48402265180",
+    "https://github.com/reppiks490/Icarus/actions/runs/48402265115"
+  ],
+  "next_action": "Root waits for remaining exact-head engine checks before normal guarded merge. A separately PC-connected agent can claim read-only runtime qualification, then coordinate exact two-asset adoption after source integration without restarting the engine or overwriting divergent local assets.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
