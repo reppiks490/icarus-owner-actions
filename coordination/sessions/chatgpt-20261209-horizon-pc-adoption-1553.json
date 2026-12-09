@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "chatgpt-20261209-horizon-pc-adoption-1553",
+  "actor": "ChatGPT",
+  "model_family": "openai",
+  "goal": "Complete the reviewed Horizon dashboard handoff with a tested, fail-closed, zero-engine-restart local asset adopter and a verified GitHub agent handoff. Qualify any actual deployment independently; never claim owner-PC adoption without served-byte readback.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "chatgpt/horizon-pc-adoption-20261209",
+  "started_at_utc": "2026-12-09T21:54:00Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "offline-tests",
+    "runtime-qualification",
+    "documentation"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#609@55b73b8a3fa2f4b06f952706de96a736204a6570",
+    "external:qualified-owner-pc-access"
+  ]
+}
