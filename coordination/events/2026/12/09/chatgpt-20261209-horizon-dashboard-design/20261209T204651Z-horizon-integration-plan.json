@@ -1,0 +1,58 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T204651Z-horizon-integration-plan",
+  "session_id": "chatgpt-20261209-horizon-dashboard-design",
+  "at_utc": "2026-12-09T20:46:51Z",
+  "type": "PLAN",
+  "phase": "dashboard-main-integration",
+  "summary": "Owner explicitly requests integration into dashboard after draft #609 delivery. Resume this session to correct the new Horizon test file's Verify routing, independently audit native integration, obtain green exact-head CI, and land the bounded dashboard change through the normal PR merge path. Three hosted source/visual/browser workflows already passed; tests/verify failures identify catch-all routing budget exceeded by one new test. Existing runtime restart hold remains respected; no deployment or broker operation is included.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/experience-ui.js",
+    "icarus_engine/experience-ui.css",
+    "tests_engine/test_horizon_experience.py",
+    "tests_engine/test_workspace_horizon_experience.py",
+    "tests_engine/test_dashboard_horizon_experience.py",
+    "docs/ui/horizon-observatory-20261209"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_horizon_experience.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_horizon_experience.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_dashboard_horizon_experience.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ui/horizon-observatory-20261209"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#609@17014362c513321e43618ab1d6aa869e0305c3a4"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/actions/runs/48374622044",
+    "https://github.com/reppiks490/Icarus/actions/runs/48374622101",
+    "https://github.com/reppiks490/Icarus/actions/runs/48374622022",
+    "https://github.com/reppiks490/Icarus/actions/runs/48374621968"
+  ],
+  "next_action": "Place focused Horizon contracts in the existing UI test group, update reproducibility documentation, publish a minimal follow-up commit, verify fresh CI and perform the authorized PR integration if gates pass.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
