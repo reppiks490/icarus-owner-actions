@@ -725,7 +725,11 @@
       "coordination_mode": "independent",
       "declared_paths": [
         ".github/workflows/phase22-seed.yml",
-        "code/test_phase22_reproducibility.py"
+        "code/test_phase22_reproducibility.py",
+        "aion/repair.py",
+        "tests/test_legacy_representation_keys.py",
+        "docs/CURRENT.md",
+        "docs/REPAIR_BACKLOG.md"
       ],
       "declared_targets": [
         {
@@ -735,6 +739,22 @@
         {
           "path": "code/test_phase22_reproducibility.py",
           "repo": "reppiks490/icarus-oracle-blackbox"
+        },
+        {
+          "path": "aion/repair.py",
+          "repo": "reppiks490/aion-parallax-research"
+        },
+        {
+          "path": "tests/test_legacy_representation_keys.py",
+          "repo": "reppiks490/aion-parallax-research"
+        },
+        {
+          "path": "docs/CURRENT.md",
+          "repo": "reppiks490/aion-parallax-research"
+        },
+        {
+          "path": "docs/REPAIR_BACKLOG.md",
+          "repo": "reppiks490/aion-parallax-research"
         }
       ],
       "dependencies": [
@@ -745,16 +765,20 @@
       ],
       "goal": "Continue repository work with independently verified fixes for incomplete/failed Verify evidence and corrupted archive replay; review newly active work without duplicating reserved paths.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T18:55:23Z",
-      "latest_summary": "Claim a separate current-main draft for the missing Oracle checked-in Phase XXII seed validation lane. Add a read-only, bounded Python 3.11/3.12/3.13 workflow and a frozen benchmark fresh-process reproducibility regression. Preserve existing date-fix draft #6 and all production/data files; validate composition separately. No cron, dependencies installed, provider access, V14 archive or predictive acceptance claims.",
+      "last_event_at_utc": "2026-12-09T18:56:03Z",
+      "latest_summary": "Claim the independently reproduced AION repair-planner read-snapshot defect on a separate current-main draft. The planner currently combines independently committed SELECT results and can report a state that never existed. Use one explicit read transaction on its existing read-only connection, preserve interface/scientific rules, add deterministic concurrent-writer and cleanup regressions, and update required CURRENT/backlog records.",
       "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "oracle-offline-seed-ci",
+      "phase": "aion-consistent-repair-plan-snapshot",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
         ".github/workflows/phase22-seed.yml",
-        "code/test_phase22_reproducibility.py"
+        "code/test_phase22_reproducibility.py",
+        "aion/repair.py",
+        "tests/test_legacy_representation_keys.py",
+        "docs/CURRENT.md",
+        "docs/REPAIR_BACKLOG.md"
       ],
       "reserved_targets": [
         {
@@ -764,6 +788,22 @@
         {
           "path": "code/test_phase22_reproducibility.py",
           "repo": "reppiks490/icarus-oracle-blackbox"
+        },
+        {
+          "path": "aion/repair.py",
+          "repo": "reppiks490/aion-parallax-research"
+        },
+        {
+          "path": "tests/test_legacy_representation_keys.py",
+          "repo": "reppiks490/aion-parallax-research"
+        },
+        {
+          "path": "docs/CURRENT.md",
+          "repo": "reppiks490/aion-parallax-research"
+        },
+        {
+          "path": "docs/REPAIR_BACKLOG.md",
+          "repo": "reppiks490/aion-parallax-research"
         }
       ],
       "session_id": "chatgpt-20261209-repository-evidence-integrity",
@@ -4056,7 +4096,7 @@
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T18:55:36.114566Z",
+  "generated_at_utc": "2026-12-09T18:56:49.965696Z",
   "owner_status": {
     "claude": {
       "active": false,
