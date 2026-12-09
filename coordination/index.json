@@ -2762,9 +2762,9 @@
       "dependencies": [],
       "goal": "Complete active hosted builds, including the Windows audit shutdown regression affecting the research dashboard stack.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T06:39:03.754323Z",
-      "latest_summary": "Route the corrected four-CC profit-and-loss expiry and current firm-catalog test through the existing Chromium workflow. Its browser step requires Playwright and uses that workflow Chromium binary.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-09T06:39:58.871526Z",
+      "latest_summary": "The post-Bridge Icarus main matrix succeeded on Linux, Windows, mobile, and the Windows Python 3.10 setup path. The browser-only fixture repair is published as a draft with both local Chromium evidence and mandatory hosted visual verification. Waiting on the remaining aggregate and visual jobs.",
+      "latest_type": "WAITING",
       "model_family": "openai",
       "phase": "merge-and-verify",
       "pr": null,
@@ -3742,7 +3742,7 @@
     "stale": 55,
     "terminal": 48
   },
-  "generated_at_utc": "2026-12-09T06:39:42.126321Z",
+  "generated_at_utc": "2026-12-09T06:42:29.457696Z",
   "owner_status": {
     "claude": {
       "active": false,
