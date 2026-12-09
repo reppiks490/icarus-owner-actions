@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261209-b15-heartbeat-replay",
+  "event_id": "20261209T124205Z-waiting",
+  "at_utc": "2026-12-09T12:42:05.893Z",
+  "type": "WAITING",
+  "phase": "merge-replay",
+  "summary": "Merged Engine #321. Current-main CI is running. Replayed two real rolling-window samples on the merged implementation, archived both pinned inputs and identity reconciliation.",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#321"
+  ],
+  "evidence": [
+    "Merge ca33bffd5efb330518ca0f78572912b04f0f9c0f",
+    "https://github.com/reppiks490/Icarus-engine/pull/321#issuecomment-7551303587",
+    "https://github.com/reppiks490/icarus-owner-actions/blob/d18e99a6e2d71e392f7c13fbda39bbe7e86c7560/coordination/evidence/2026-12-09-b15-merged-window-comparison.json",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48303989879"
+  ],
+  "coordination_mode": "independent"
+}
