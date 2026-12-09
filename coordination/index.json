@@ -655,9 +655,8 @@
       "declared_paths": [
         "icarus_engine/experience-ui.js",
         "icarus_engine/experience-ui.css",
-        "tests_engine/test_horizon_experience.py",
         "tests_engine/test_workspace_horizon_experience.py",
-        "tests_engine/test_dashboard_horizon_experience.py",
+        "tests_engine/test_workspace_dashboard_browser.py",
         "docs/ui/horizon-observatory-20261209"
       ],
       "declared_targets": [
@@ -670,15 +669,11 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_horizon_experience.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
           "path": "tests_engine/test_workspace_horizon_experience.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_dashboard_horizon_experience.py",
+          "path": "tests_engine/test_workspace_dashboard_browser.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -688,26 +683,22 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#609@5f65af4d705750c480a7c868c57a02564b9204f7",
-        "github-run:48402265180",
-        "github-run:48402265115",
-        "github-run:48402265412",
-        "external:qualified-owner-pc-dashboard-access"
+        "github-run:48402265115"
       ],
       "goal": "Integrate the approved portfolio-first Horizon UI direction through the existing experience extension hooks and document design, contracts, validation and agent handoffs.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T21:02:18Z",
-      "latest_summary": "Horizon #609 exact head5f65af4 now passes Verify including all18 groups, ui-visual-contract real Chromium, dashboard scrolling, source-integrity and four-portfolio performance. Full Linux/Windows engine jobs still run; root retains normal merge responsibility. A PC-capable agent may independently qualify the actual running dashboard source, served asset hashes and Blackbox/Chronofold route compatibility using RUNTIME_ADOPTION.md. This session has no connected owner-PC control capability and has made no runtime update. Reviewed server reads experience assets per request, so a qualified frontend-only update can avoid an engine restart; historical runtime pin is not current-machine proof.",
-      "latest_type": "HANDOFF",
+      "last_event_at_utc": "2026-12-09T21:12:40Z",
+      "latest_summary": "Actual native screenshots from successful exact-head UI workflow48402265115 reveal a material layout issue: full-width equity leaves original c3 Portfolio and Engine cards isolated with blank grid space. Root inspected native1440 screenshot; mobile Horizon itself stacks cleanly. Repair by placing the native summary cards together before the full-width equity/Horizon area, with DOM and visual order aligned. Also correct no-observations change label. Add geometry and empty-state assertions to the published-main workspace browser test, starting only from exact public5f65af4 file; do not include the other session's withheld local test source. All33 non-Windows checks on5f65af4 passed; Windows checks remain running, but merge is now held for these concrete visual repairs.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "main-integration-ci-and-pc-adoption-handoff",
+      "phase": "native-screenshot-integration-repair",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
         "icarus_engine/experience-ui.js",
         "icarus_engine/experience-ui.css",
-        "tests_engine/test_horizon_experience.py",
         "tests_engine/test_workspace_horizon_experience.py",
-        "tests_engine/test_dashboard_horizon_experience.py",
+        "tests_engine/test_workspace_dashboard_browser.py",
         "docs/ui/horizon-observatory-20261209"
       ],
       "reserved_targets": [
@@ -720,15 +711,11 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_horizon_experience.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
           "path": "tests_engine/test_workspace_horizon_experience.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_dashboard_horizon_experience.py",
+          "path": "tests_engine/test_workspace_dashboard_browser.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -4251,7 +4238,7 @@
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:12:40.372679Z",
+  "generated_at_utc": "2026-12-09T21:12:57.685993Z",
   "owner_status": {
     "claude": {
       "active": false,
