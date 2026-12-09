@@ -41,6 +41,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Acquire existing Core timezone dependency for Windows
+        if: runner.os == 'Windows'
+        run: python -m pip install tzdata==2025.2
       - name: Exercise real native HTTP and compare repeated receipts
         env:
           ICARUS_NATIVE_TEST_ROOT: ${{ github.workspace }}/pinned-icarus

@@ -3,6 +3,7 @@ import argparse
 from contextlib import closing
 import hashlib
 from http.client import HTTPConnection
+from importlib.metadata import PackageNotFoundError, distribution
 import io
 import json
 import os
@@ -181,6 +182,14 @@ def _native_receipt(archive_path, metadata_path, checkout, pin):
         env = {key: os.environ[key] for key in ("PATH", "SYSTEMROOT", "WINDIR") if key in os.environ}
         for key in ("HOME", "USERPROFILE", "APPDATA", "LOCALAPPDATA", "XDG_STATE_HOME", "TEMP", "TMP"):
             env[key] = str(root)
+        # Windows Python needs the IANA files supplied by the existing Core dependency.
+        # Expose only those files to the child; its site packages remain disabled.
+        try:
+            tzfiles = Path(distribution("tzdata").locate_file("tzdata/zoneinfo"))
+        except PackageNotFoundError:
+            tzfiles = None
+        if tzfiles is not None and tzfiles.is_dir():
+            env["PYTHONTZPATH"] = str(tzfiles.resolve())
         run = subprocess.run(
             [sys.executable, "-I", "-S", "-B", "-X", "utf8", str(Path(__file__).resolve()), "--probe", str(source), str(report_file)],
             cwd=root, env=env, capture_output=True, timeout=45,
