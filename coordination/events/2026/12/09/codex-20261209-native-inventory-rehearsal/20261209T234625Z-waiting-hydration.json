@@ -1,0 +1,42 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T234625Z-waiting-hydration",
+  "session_id": "codex-20261209-native-inventory-rehearsal",
+  "at_utc": "2026-12-09T23:46:25.818Z",
+  "type": "WAITING",
+  "phase": "native-rehearsal-hydrated-ci",
+  "summary": "Ubuntu CI showed that sparse partial checkout omitted a promised Git object required by the strictly offline archive. Reproduced from a clean clone, separated online Git object hydration from offline testing, and disabled matrix fail-fast. Waiting for the revised hosted gates.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/native_inventory_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_native_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/inventory-native-rehearsal.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/NATIVE_INVENTORY_REHEARSAL.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#177",
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/icarus-owner-actions#181"
+  ],
+  "evidence": [
+    "pr:reppiks490/icarus-owner-actions#181@b60d45f7bab2fa6e49834a424865d71ee75e4b64",
+    "github-run:48433239988",
+    "Clean sparse replica reproduced exit 128 before hydration and produced a 2,887,538-byte archive with protocols and lazy fetch disabled afterward.",
+    "Full local suite ran 165 tests with one unrelated skip."
+  ],
+  "coordination_mode": "independent"
+}
