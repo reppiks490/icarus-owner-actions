@@ -1,0 +1,35 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T123132Z-plan",
+  "session_id": "codex-20261209-primary-dashboard-workflow",
+  "at_utc": "2026-12-09T12:31:32.577Z",
+  "type": "PLAN",
+  "phase": "primary-dashboard",
+  "summary": "Improve primary Icarus dashboard navigation, selected chart workflow and evidence labels in place.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/reference-choreography.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_dashboard_js.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_dashboard_browser.py"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "700ab60e07152e24ceb5a9e411f6df730c665cd0"
+  ],
+  "coordination_mode": "independent"
+}
