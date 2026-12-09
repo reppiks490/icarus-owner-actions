@@ -1,0 +1,38 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261209-inventory-impact-contract",
+  "event_id": "20261209T182030Z-plan",
+  "at_utc": "2026-12-09T18:20:30.375Z",
+  "type": "PLAN",
+  "phase": "inventory-impact-contract",
+  "summary": "Add offline impact routing, conservative fallback, additive report version, fixture contract and pinned consumer check. Runner owns the separate rehearsal.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_impact.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/archive_report.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_impact.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/inventory-impact.yml"
+    }
+  ],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "evidence": [
+    "Divine workflow → tasks.py → inventory_archive.py → archive_report.py → Core icarus_ii.py",
+    "Verified Core main 85a069f6c45273c8a6c2ce350b23a9129d80eb76"
+  ],
+  "coordination_mode": "independent"
+}
