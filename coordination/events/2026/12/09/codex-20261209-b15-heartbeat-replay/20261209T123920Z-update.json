@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261209-b15-heartbeat-replay",
+  "event_id": "20261209T123920Z-update",
+  "at_utc": "2026-12-09T12:39:20.508Z",
+  "type": "UPDATE",
+  "phase": "merge-replay",
+  "summary": "Resumed the B15/I37 session to verify #321 against contemporary main and merge the green candidate.",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/replay_heartbeat_delivery.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_heartbeat_delivery_replay.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#321"
+  ],
+  "evidence": [
+    "4e5bfd9d4b4ea13e6b76fe883be4b61ed79001fd: fourteen successful check records; no review holds or inline comments reported."
+  ],
+  "coordination_mode": "independent"
+}
