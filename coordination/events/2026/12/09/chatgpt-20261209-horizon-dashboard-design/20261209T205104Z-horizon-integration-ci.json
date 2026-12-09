@@ -1,0 +1,61 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T205104Z-horizon-integration-ci",
+  "session_id": "chatgpt-20261209-horizon-dashboard-design",
+  "at_utc": "2026-12-09T20:51:04Z",
+  "type": "WAITING",
+  "phase": "exact-head-ci-before-merge",
+  "summary": "Published follow-up 5f65af4 with workspace test routing repair, stale drawdown interval invalidation, reference-clear event and runtime adoption handoff. Independent review found and verified the interval defect; 31 focused contracts now pass. Exact published Verify routing with remote file inventory restores core72 to71 without changing budgets. Seven updated GitHub blobs matched prepared files. PR609 is ready for review; fresh hosted matrix is running. Owner request authorizes normal main integration after gates; actual private PC adoption remains unobserved and this session has no connected PC control capability.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/experience-ui.js",
+    "icarus_engine/experience-ui.css",
+    "tests_engine/test_horizon_experience.py",
+    "tests_engine/test_workspace_horizon_experience.py",
+    "tests_engine/test_dashboard_horizon_experience.py",
+    "docs/ui/horizon-observatory-20261209"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/experience-ui.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_horizon_experience.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_horizon_experience.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_dashboard_horizon_experience.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/ui/horizon-observatory-20261209"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#609@5f65af4d705750c480a7c868c57a02564b9204f7",
+    "github-run:48402265180",
+    "github-run:48402265138",
+    "github-run:48402265234",
+    "github-run:48402265412"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/commit/5f65af4d705750c480a7c868c57a02564b9204f7",
+    "https://github.com/reppiks490/Icarus/blob/5f65af4d705750c480a7c868c57a02564b9204f7/docs/ui/horizon-observatory-20261209/validation.json",
+    "https://github.com/reppiks490/Icarus/blob/5f65af4d705750c480a7c868c57a02564b9204f7/docs/ui/horizon-observatory-20261209/RUNTIME_ADOPTION.md"
+  ],
+  "next_action": "Await exact-head hosted checks, resolve any concrete failures, then merge through the normal PR API with expected-head guard. Preserve running engine and arrange separately qualified frontend adoption through a PC-capable agent.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
