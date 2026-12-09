@@ -182,9 +182,13 @@ def _native_receipt(archive_path, metadata_path, checkout, pin):
         for key in ("HOME", "USERPROFILE", "APPDATA", "LOCALAPPDATA", "XDG_STATE_HOME", "TEMP", "TMP"):
             env[key] = str(root)
         run = subprocess.run(
-            [sys.executable, "-I", "-S", "-B", str(Path(__file__).resolve()), "--probe", str(source), str(report_file)],
-            cwd=root, env=env, capture_output=True, check=True, timeout=45,
+            [sys.executable, "-I", "-S", "-B", "-X", "utf8", str(Path(__file__).resolve()), "--probe", str(source), str(report_file)],
+            cwd=root, env=env, capture_output=True, timeout=45,
         )
+        if run.returncode:
+            diagnostic = run.stderr.decode("utf-8", errors="replace").strip().splitlines()[-8:]
+            detail = "\n".join(diagnostic)[-1200:].replace(str(root), "<temporary rehearsal>")
+            raise ValueError(f"native HTTP probe exited {run.returncode}: {detail}")
         return {"schema_version": "icarus-native-inventory-rehearsal-v1", "core_revision": CORE_REVISION,
                 "artifact": imported, "observed_through": report["observed_through"], "native": json.loads(run.stdout)}
 
