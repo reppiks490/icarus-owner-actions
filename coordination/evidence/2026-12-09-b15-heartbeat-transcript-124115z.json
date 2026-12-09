@@ -1,0 +1,932 @@
+{
+  "observed_at": "2026-12-09T12:41:15+00:00",
+  "repository": "reppiks490/Icarus-engine",
+  "requests": [
+    {
+      "body": {
+        "sha": "ca33bffd5efb330518ca0f78572912b04f0f9c0f"
+      },
+      "path": "/repos/reppiks490/Icarus-engine/commits/main",
+      "status": 200
+    },
+    {
+      "body": [
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T12:29:24Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "14886a1aa6b88528285c11f31b15201af8e1ecb8"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T12:09:17Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "52b66c1ec4f44b59582c92a18909a582a2b94fa6"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T11:49:10Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "d3f3b722d31e0f8c05462b0247d68020d86df427"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T11:29:04Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "9d19b579ce9de1284c69d84c62ae5f44ba4b1e81"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T11:08:57Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "2b09445a9ad5f78ee121b68dc10cb5b92d958e8d"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T10:48:50Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "51779e39953da1e827f027729e332aae6caa64ce"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T10:28:42Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "78b2449f648b6e185492fab0ef70121c948e4486"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T10:08:35Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "3e4e13bf708ff79c41c4813e62da3410e0ed23c7"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T09:48:28Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "97c1a0f5463f9ac324124e39d51e9ba04bbb6355"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T09:28:22Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "60216b0ae9b9841ba82a7157e84f37446802a365"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T09:25:45Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "cef36e8a63c18c2f0b2a28b51756696578ff0fca"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T09:05:37Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "b76266a42fb7a08ef6dd4e304cf1112ed5a41a94"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T08:45:30Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "7fc4a644a70b379155546d2fe01a7dce5b71b91f"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T08:25:23Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "152f58ebf7bcb913659db8ddae71aca833ec5ff0"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T08:05:16Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "077aba836a454ee9360b8a0883461444bc6c2f93"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T07:45:09Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "999a979fec2b006ed2fb8ca1e0e6a259abdc9b0d"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T07:25:02Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "e76ef5e318f75a4a7d1501f6bf592a3931108ef3"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T07:04:55Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "23063ff1ec42e3eab200de0f2c7f6bc180675b25"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T06:44:50Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "3391bd019aa3ffc35fd8f4d738ef346a8607ea1a"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T06:24:45Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "900ebca7d2d09c97812693b71885d1122b53cea0"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T06:04:38Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "08d2dbf8b0f2fc538a74dd08ed795d2f2dca3dbf"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T05:44:24Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "bbb6ea89b79985a0e53d91104b92d92ccb435c3c"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T05:24:17Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "7efc4d98c0ae03c8bbf9ca744d10359d2288f174"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T05:04:09Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "1daface9155c3de459b3f091f192b7996c8d54eb"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T04:44:04Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "6d5e796ed796ac9bfbac4b69a5a72bf9ad203100"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T04:41:47Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "a41e725dbc31827e168c5d91b94313d062becb13"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T04:21:40Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "d08b6274bb08f2f24f80c96eb308d4f5ea60cc57"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T04:01:34Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "3e6cc5a2c792a9489cfc1258a0ea77cf0faae431"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T03:41:27Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "62e02a77d9ef8a347e5880b38dd2929db36ed460"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T03:21:21Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "e06ba38729541fc8bfe1d5716f1a9581bf82198d"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T03:01:15Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "658ce327833a759235ce947b09c750ada8bae3ee"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T02:41:08Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "f4375072979a1a0f745f5424d0f4f5b858e078d5"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T02:21:04Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "42fb8e0a3e98fd79c689eb247b5b00062fe83327"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T02:00:57Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "91bba7764ad66048bb3af926f68c3be351560fdd"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T01:40:52Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "ff3ca088debda61f9d378af0c99e1c9085ea46c1"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T01:20:45Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "196c6b6de32421ba21dede7f3b64b9b0cccba650"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T01:00:40Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "2aded596561856725ddbf21c796c5709cee43719"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T00:40:33Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "d87ee75948d5470f815d97550bcbb6124529b8dc"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T00:20:27Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "ec25069dde602ad8dd3458f7ce12cc67cae033c6"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-09T00:00:19Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "b2bfb9ec3fae54335371880c1090798dd69f27c7"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T23:57:04Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "7a4dbe4b70a663b3acf8205517a49d3fa58ae732"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T23:37:00Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "49f45a8dcfc48577b4acee1002ea84414b8c46db"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T23:16:57Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "f9e86ed3e9ac010b925197907abe6cbaca734d25"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T22:56:53Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "d6aa603a81d973511a4dbf6b42b639fc78bb28d1"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T22:36:50Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "492fef3022b411f7e88e9f3aa60e02a86e8cb70a"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T22:16:47Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "025494c65d92cda76525bf40a5f440b8cec81b85"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T21:56:43Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "d4e9f3ee561af9529d5468cff64f28c62cad6581"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T21:36:40Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "dd14997b0b38544c30d16b6ea9e145c0a707aaba"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T21:16:37Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "85cc13b8145801d1fce3a471488397abc23d63ba"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T20:56:33Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "3da562f8cfd10e030a8a4dd12ffdb6c7696b6a27"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T20:36:30Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "c5da76849afaf883a1b4db424376a137d25cc2e1"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T20:16:18Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "9d806dba49d0382eed335c85514d5d0d20b2515f"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T19:56:14Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "cbb87d5016d5a1f7255bb2cc58e54520b8505444"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T19:36:11Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "bb37590870c661cfd64b9291f51a5e23db7bb685"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T19:16:07Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "96cdc3e2292067d34a09d08765e2c32cfc61a22f"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T19:12:59Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "4e27d0d978aadbc2a518663c5cbef5e795f631cc"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T18:52:56Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "d901d37f8b3ff651b7863b6747c76aac1df6ef5a"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T18:32:52Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "1f99e377567a631d2625d09437e15b7380df6088"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T18:12:49Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "47e93b898e6c22ea37a4de9b084bddd018f574b3"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T17:52:46Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "b00ff5b8fc27443652cfbdb4a5d9e8cf8efb7351"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T17:32:42Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "9e24b9451b1be364a767c128dcf519e1a0a4528e"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T17:12:39Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "f9340042d1813e0ee3aacccb786d0b4eaacd0b66"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T16:52:35Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "7d2eaf52b0e43361fd8067cb404d4dc13ab68d5c"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T16:32:31Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "2b4d0c9e37c157596b867e1bb24f718fe8be2c93"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T16:12:28Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "eb564f130045570305b9bb718f5fe5e5bb68a392"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T15:52:24Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "c2fcb18487c69b4301bc69267094e974be3569bb"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T15:32:21Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "7685173f4ea3a4d1c112fd50bac922d807366a2c"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T15:12:17Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "7aed136b49c56b3476cbc4290a42d07784b02283"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T14:52:14Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "814535c745f95d25736936ff88cf2a7aeb7ce9b7"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T14:32:10Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "e63e4403238b2ee8b1515d55ef149e3e846cd50f"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T14:29:00Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "ed230648639c65d6a57772acc6be9e38116d7c46"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T14:08:57Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "b0f6012fd024e2b224c0babdd74412dff241338f"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T13:48:54Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "1c1d04ebc00bbc772e6fbfc2f67bde383ae4168e"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T13:28:52Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "5d2892a8926d84a4d5acc5454aa227691b9af974"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T13:08:49Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "6080dd490c4a9ac0271feaa22f9b4475e5e55dbc"
+        },
+        {
+          "commit": {
+            "committer": {
+              "date": "2026-12-08T12:48:46Z"
+            },
+            "message": "federation: heartbeat Icarus peer intelligence [skip ci]"
+          },
+          "committer": {
+            "id": 41898282
+          },
+          "sha": "bf0a0ebee579f126ff8c20a2df216d93bb92ad20"
+        }
+      ],
+      "path": "/repos/reppiks490/Icarus-engine/commits?sha=ca33bffd5efb330518ca0f78572912b04f0f9c0f&path=automation_intelligence%2Finterrepo%2Flatest.json&since=2026-12-08T12%3A41%3A15Z&until=2026-12-09T12%3A41%3A15Z&per_page=100&page=1",
+      "status": 200
+    }
+  ],
+  "schema": "icarus-heartbeat-transcript-v1"
+}
