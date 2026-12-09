@@ -2625,6 +2625,7 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
+        ".github/workflows/ui-visual-contract.yml",
         "icarus_engine/server.py",
         "icarus_engine/subsystem-connections-ui.js",
         "icarus_engine/icarus-ii.html",
@@ -2633,6 +2634,10 @@
         "docs/icarus/ICARUS_II_BUILD_PROGRAM.md"
       ],
       "declared_targets": [
+        {
+          "path": ".github/workflows/ui-visual-contract.yml",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": "icarus_engine/server.py",
           "repo": "reppiks490/Icarus"
@@ -2663,14 +2668,15 @@
       ],
       "goal": "Publish 20 build blueprints and 50 integration contracts, then deliver the dependency catalog to the shared Icarus dashboard.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T12:41:10.735Z",
-      "latest_summary": "Serve the landed packaged workbench from the actual engine and link it from the existing Main/CC Subsystems view. Add safe owner-only projection of an explicitly configured archived report, preserving the static page if evidence is unavailable.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T12:50:42.059Z",
+      "latest_summary": "Published and checked the native engine route and archive projection, then wired its focused browser test into the existing required Chromium job.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "native-composition-workbench",
+      "phase": "native-workbench-visual-gate",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
+        ".github/workflows/ui-visual-contract.yml",
         "icarus_engine/server.py",
         "icarus_engine/subsystem-connections-ui.js",
         "icarus_engine/icarus-ii.html",
@@ -2679,6 +2685,10 @@
         "docs/icarus/ICARUS_II_BUILD_PROGRAM.md"
       ],
       "reserved_targets": [
+        {
+          "path": ".github/workflows/ui-visual-contract.yml",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": "icarus_engine/server.py",
           "repo": "reppiks490/Icarus"
@@ -3785,7 +3795,7 @@
     "stale": 58,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T12:48:09.868668Z",
+  "generated_at_utc": "2026-12-09T12:52:24.848645Z",
   "owner_status": {
     "claude": {
       "active": false,
