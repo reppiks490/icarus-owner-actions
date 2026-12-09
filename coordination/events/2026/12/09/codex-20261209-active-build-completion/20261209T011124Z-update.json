@@ -1,0 +1,27 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T011124Z-update",
+  "session_id": "codex-20261209-active-build-completion",
+  "at_utc": "2026-12-09T01:11:24.704306Z",
+  "type": "UPDATE",
+  "phase": "merge-and-verify",
+  "summary": "The audit repair is live and post-merge builds passed. Follow the newly pushed Blackbox stack and bridge build alongside the Engine event-scan completion. Retried the Horizon browser run after reproducing its transient animation assertion under delayed observation.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/access_control.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_access_control.py"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Main audit fix #595 6bb9df78, tests 48197185289 success. Atlas ad1dbf25 full PR Windows run 48195908052 succeeded before a new Horizon merge d4df5cd0 superseded its sibling branch run. Board repaired by #173 59362583. Horizon workflow 48199777676 first failed after observing a CSS class whose lifetime is 760ms; an exact local run passed and a deliberately delayed observation reproduced the same failure. Retry attempt 2 is running."
+  ],
+  "coordination_mode": "independent"
+}
