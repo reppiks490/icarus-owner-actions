@@ -843,16 +843,16 @@
         }
       ],
       "dependencies": [
-        "ci:published-seven-draft-heads",
+        "ci:pending-published-heads",
         "handoff:codex-20261208-icarus-ii-composition"
       ],
       "goal": "Continue repository work with independently verified fixes for incomplete/failed Verify evidence and corrupted archive replay; review newly active work without duplicating reserved paths.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T18:47:29Z",
-      "latest_summary": "Delivered five new drafts and refreshed two existing drafts across six repositories. Published source bytes match tested files/trees. Completed independent Daedalus composition check: 92 tests pass across both drafts. Preparing durable 43-repository coverage and validation report while exact-head hosted checks run; native Verify assembler integration remains the separately documented composition-owner handoff.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-09T18:51:52Z",
+      "latest_summary": "Deliver seven open draft contributions at verified published heads across six repositories, five new and two refreshed. Durable report records all 43 repository inventory coverage, bounded review depth, independent code review, local regressions, hosted snapshot, composed Daedalus 92-test result, and the separate native Verify assembler handoff. Independent report consistency review clear; all four published handoff artifacts read back byte-identical.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "exact-head-hosted-verification-and-durable-handoff",
+      "phase": "published-source-and-portfolio-evidence",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -4205,7 +4205,7 @@
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T18:50:16.455461Z",
+  "generated_at_utc": "2026-12-09T18:52:20.997562Z",
   "owner_status": {
     "claude": {
       "active": false,
