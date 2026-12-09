@@ -1,0 +1,38 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T234013Z-plan",
+  "session_id": "codex-20261209-icarus-ii-manifest-release",
+  "at_utc": "2026-12-09T23:40:13.142Z",
+  "type": "PLAN",
+  "phase": "manifest-release",
+  "summary": "Recover the unpublished contract evidence work on an isolated #607-derived branch. Pin source and test routes for evidenced contracts and classify every catalog row. Use the existing workspace test lane without modifying verification routing or server.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii-catalog.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus_ii.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_icarus_ii_evidence.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#607",
+    "session:codex-20261209-icarus-ii-evidence-projection"
+  ],
+  "evidence": [
+    "Prior manifest session is stale/reclaimable and no remote source branch was found. Native release routing and server remain outside this claim."
+  ],
+  "coordination_mode": "independent"
+}
