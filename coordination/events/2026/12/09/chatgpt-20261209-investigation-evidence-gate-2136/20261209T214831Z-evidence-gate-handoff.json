@@ -1,0 +1,57 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "chatgpt-20261209-investigation-evidence-gate-2136",
+  "phase": "handoff-ci-pending",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/research_evidence_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/evidence-admission.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_evidence_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_evidence_admission_js.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-horizon-evidence-admission-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-horizon-evidence-admission.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/HORIZON_EVIDENCE_ADMISSION_20261209.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#609",
+    "pr:reppiks490/Icarus#602",
+    "session:chatgpt-20261209-superpowers-investigation-2108"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#614@0847361aeb9eef352c7f39b57240777c58100d79",
+    "local:python-pytest-37-passed",
+    "local:node-test-7-passed",
+    "github:source-blobs-matched-locally-tested-sha",
+    "github:collisions-v2-empty-20261209T214816Z"
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "event_id": "20261209T214831Z-evidence-gate-handoff",
+  "at_utc": "2026-12-09T21:48:31Z",
+  "type": "HANDOFF",
+  "summary": "Published isolated seven-file, code-only Horizon evidence admission PR #614: fail-closed Python claim validation, JS backend-verdict display projection, 37 Python and 7 Node local tests, cross-language SHA parity, design/plan and durable agent handoff. GitHub blob hashes match the exact locally tested source and tests. No existing active integration/dashboard paths changed, no UI/backend route, no private screenshot, no runtime or broker activity.",
+  "next_action": "Other agents may inspect https://github.com/reppiks490/Icarus/pull/614 and docs/agent-handoffs/HORIZON_EVIDENCE_ADMISSION_20261209.md; verify independently trusted backend receipt producer and coordinate shared UI/server reserved files before any integration. Full repository and hosted CI remain unverified."
+}
