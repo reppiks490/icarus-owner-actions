@@ -1,0 +1,32 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T060118Z-waiting",
+  "session_id": "codex-20261209-local-inventory-archive",
+  "at_utc": "2026-12-09T06:01:18.122Z",
+  "type": "WAITING",
+  "phase": "offline-archive-report",
+  "summary": "B10 draft #176 is stacked on #174. Both uploaded files matched the locally exercised bytes; 20 local tests passed, the real artifact rendered without network, and three hosted matrix jobs were queued.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/archive_report.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_archive_report.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#174"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/icarus-owner-actions/pull/176",
+    "head d6e3cc9a23d2e7263b3414e150b5101cd3958a66",
+    "https://github.com/reppiks490/icarus-owner-actions/actions/runs/48240396633",
+    "Generated historical JSON SHA256 70d543e2939ded2c3881d9bbd0e6227737aef7f1eed6065d3916ced58f11ad15."
+  ],
+  "coordination_mode": "independent"
+}
