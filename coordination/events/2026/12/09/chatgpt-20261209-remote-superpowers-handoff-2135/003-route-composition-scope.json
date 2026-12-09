@@ -1,0 +1,31 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "003-route-composition-scope",
+  "session_id": "chatgpt-20261209-remote-superpowers-handoff-2135",
+  "at_utc": "2026-12-09T21:55:40Z",
+  "type": "UPDATE",
+  "phase": "nonconflicting-route-acceptance-handoff",
+  "summary": "Expand documentation-only handoff with a source-grounded combined #602/#607 native HTTP-route acceptance matrix for non-conflicting offline engineering. Existing source tests individually verify their own endpoints, but no combined-source test was executed; coordinate with investigation session on shared server.py. Publish only the new handoff file on the existing docs PR #180 branch, not runtime or reserved code.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/SERVER_ROUTE_COMPOSITION_ACCEPTANCE.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#602",
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/Icarus#615",
+    "pr:reppiks490/icarus-owner-actions#180",
+    "session:chatgpt-20261209-superpowers-investigation-2108"
+  ],
+  "evidence": [
+    "PR #602 exact tests_engine/test_unified_system.py owner HTTP test at lines 106-149",
+    "PR #607 exact tests_engine/test_icarus_ii_http.py loopback tests at lines 47-89",
+    "Diff of both PRs against their recorded heads alters icarus_engine/server.py"
+  ],
+  "coordination_mode": "independent"
+}
