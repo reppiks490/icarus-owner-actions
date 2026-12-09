@@ -1,0 +1,22 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T125042Z-waiting",
+  "session_id": "codex-20261208-icarus-ii-composition",
+  "at_utc": "2026-12-09T12:50:42.059Z",
+  "type": "WAITING",
+  "phase": "native-workbench-visual-gate",
+  "summary": "Published and checked the native engine route and archive projection, then wired its focused browser test into the existing required Chromium job.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "evidence": [
+    "PR https://github.com/reppiks490/Icarus/pull/607 head 29fa7a2307118dbb5696c69ae2e5957b2dd6a436",
+    "Native 10 test functions passed. One Chromium-only test skipped locally because the binary is absent. All six implementation blobs matched GitHub before adding the browser gate.",
+    "Real artifact 16190802518 imported with SHA-256 ca7a08d219a7cc912af7b0bd0518f73fec7da9e7649e068ef7debb6cf6765ac2. Seven archived observations returned by native engine."
+  ],
+  "coordination_mode": "independent"
+}
