@@ -1,0 +1,49 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T124856Z-update",
+  "session_id": "codex-20261208-icarus-ii-composition",
+  "at_utc": "2026-12-09T12:48:56.392Z",
+  "type": "UPDATE",
+  "phase": "native-browser-acceptance",
+  "summary": "Extend the existing Chromium workflow to exercise #607 on the native server, with the landed #603 browser route contract as its base.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/ui-visual-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/subsystem-connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus_ii.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_icarus_ii_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md"
+    }
+  ],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "evidence": [
+    "Native loopback and real archive replay passed. Chromium package is unavailable in this execution environment. #603 landed at cfbb3e1fcce9fe29e124de49979f6049da1d831a after 31 successful checks."
+  ],
+  "coordination_mode": "independent"
+}
