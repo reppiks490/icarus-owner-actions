@@ -2895,6 +2895,31 @@
     },
     {
       "actor": "OpenAI Codex",
+      "branch": "codex/icarus-ii-contract-evidence",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/Icarus#607"
+      ],
+      "goal": "Expose contract-specific, revision-bound evidence for 50 catalog routes, preserving recorded, draft and merged status.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T18:20:09.870Z",
+      "latest_summary": "Expose contract-specific, revision-bound evidence for 50 catalog routes, preserving recorded, draft and merged status.",
+      "latest_type": "REGISTERED",
+      "model_family": "openai",
+      "phase": "registered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261209-icarus-ii-evidence-projection",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -2985,6 +3010,31 @@
       "reserved_targets": [],
       "session_id": "codex-20261209-mobile-report-projection",
       "stale": true,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "codex/offline-inventory-rehearsal",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "issue:reppiks490/icarus-owner-actions#170"
+      ],
+      "goal": "Deliver a stdlib offline laptop rehearsal for the pinned Divine archive and read-only B10 operator output.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T18:20:06.033Z",
+      "latest_summary": "Deliver a stdlib offline laptop rehearsal for the pinned Divine archive and read-only B10 operator output.",
+      "latest_type": "REGISTERED",
+      "model_family": "openai",
+      "phase": "registered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261209-offline-inventory-rehearsal",
+      "stale": false,
       "status": "active"
     },
     {
@@ -3594,12 +3644,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 64,
+    "active": 66,
     "collisions": 0,
     "stale": 62,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T18:17:32.824373Z",
+  "generated_at_utc": "2026-12-09T18:20:22.552607Z",
   "owner_status": {
     "claude": {
       "active": false,
