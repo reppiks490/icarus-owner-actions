@@ -1,0 +1,73 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T060313Z-update",
+  "session_id": "codex-20261208-unified-subsystem-workspace",
+  "at_utc": "2026-12-09T06:03:13.744Z",
+  "type": "UPDATE",
+  "phase": "parallel-system-and-replay",
+  "summary": "Resume unified research workspace and cross-repository synthetic replay in parallel on the Atlas branch.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/unified_system.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/blackbox.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/unified-system.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/unified-system.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/unified-system.css"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/unified-replay.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_unified_system.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_unified_ecosystem_replay.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/unified_ecosystem_replay.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/UNIFIED_SYSTEM.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/UNIFIED_REPLAY.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#592"
+  ],
+  "evidence": [
+    "32d6f139809add625b1e46fd3bd559c2d9bdf255"
+  ],
+  "coordination_mode": "independent"
+}
