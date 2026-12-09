@@ -1,0 +1,88 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "005-waiting-archive",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T18:29:53Z",
+  "type": "WAITING",
+  "phase": "hosted-archive-verification-and-parallel-repair",
+  "summary": "Archive corruption repair published as draft #179; waiting for exact-head hosted contract checks while continuing I47 receipt comparison, Engine event contract integration and Daedalus missing-measurement repairs. Oracle #6 receives independent read-only qualification; active workbench/rehearsal branches remain with their owners.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine",
+    "reppiks490/daedalus-research-os"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_event_contract.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_mcp_federation_event_corpus.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/catalog.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_catalog.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/shadow.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_shadow.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#179",
+    "pr:reppiks490/icarus-oracle-blackbox#6",
+    "session:codex-20261208-icarus-ii-composition"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/icarus-owner-actions/pull/179",
+    "head 6ce4e4525951d6db6ff27633ab4b1b187c591c07",
+    "All 158 owner-actions tests passed locally; three corrupt-storage regressions failed before the patch; 16 focused archive/report tests passed."
+  ],
+  "coordination_mode": "independent"
+}
