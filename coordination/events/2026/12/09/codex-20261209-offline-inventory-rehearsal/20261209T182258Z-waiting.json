@@ -1,0 +1,35 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T182258Z-waiting",
+  "session_id": "codex-20261209-offline-inventory-rehearsal",
+  "at_utc": "2026-12-09T18:22:58.747Z",
+  "type": "WAITING",
+  "phase": "offline-rehearsal",
+  "summary": "Exact-source draft is open with three real archive rehearsals and all 16 relevant tests passing locally. Waiting for hosted OS evidence.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/inventory-rehearsal.yml"
+    }
+  ],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/icarus-owner-actions/pull/177",
+    "head a4400215f932086bd0c2a67187a3be1228b92819",
+    "real receipt SHA-256 7515c026ebb8122d680899732dc2f1121a41ca17bcd4a01fb56dbbc2ed7789c9"
+  ],
+  "coordination_mode": "independent"
+}
