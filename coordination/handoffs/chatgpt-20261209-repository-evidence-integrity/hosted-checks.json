@@ -1,0 +1,1024 @@
+{
+  "schema": "icarus-hosted-checks-snapshot/1",
+  "snapshot_started_utc": "2026-12-09 18:47:22 UTC",
+  "snapshot_completed_utc": "2026-12-09 18:48:26 UTC",
+  "scope": "One read-only pass over seven exact delivered heads; PR and push job counts kept separate. Counts are currently instantiated jobs, not future dependent jobs. No repeated status polling; a failed connector response was recovered through smaller job pages.",
+  "all_prs_open_draft": true,
+  "all_exact_heads_match": true,
+  "all_pagination_complete": true,
+  "actual_failure_jobs": [],
+  "unexpected_skips": [],
+  "repositories": [
+    {
+      "repository": "reppiks490/Icarus",
+      "pr": 610,
+      "requested_head": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+      "current_head": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+      "head_branch": "chatgpt/verify-execution-evidence-20261209",
+      "base_branch": "main",
+      "base_sha": "85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+      "pr_url": "https://github.com/reppiks490/Icarus/pull/610",
+      "pr_title": "Compare local Verify receipts by revision, environment and executed coverage",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 5,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 1,
+          "failure": 0,
+          "queued": 5,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        },
+        "push": {
+          "success": 1,
+          "failure": 0,
+          "queued": 2,
+          "in_progress": 2,
+          "skipped": 0,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48375642477,
+          "name": "tests",
+          "event": "pull_request",
+          "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+          "status": "queued",
+          "conclusion": null,
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:35:18Z",
+          "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642477",
+          "workflow_path": ".github/workflows/test.yml",
+          "jobs_total_count": 4,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs": [
+            {
+              "job_id": 148559472978,
+              "name": "engine-windows-python310-restart-setup",
+              "status": "queued",
+              "conclusion": null,
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642477/job/148559472978",
+              "started_at": "2026-12-09T18:35:19Z",
+              "completed_at": null,
+              "failed_steps": []
+            },
+            {
+              "job_id": 148559473608,
+              "name": "engine-windows",
+              "status": "queued",
+              "conclusion": null,
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642477/job/148559473608",
+              "started_at": "2026-12-09T18:35:19Z",
+              "completed_at": null,
+              "failed_steps": []
+            },
+            {
+              "job_id": 148559473655,
+              "name": "mobile",
+              "status": "queued",
+              "conclusion": null,
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642477/job/148559473655",
+              "started_at": "2026-12-09T18:35:19Z",
+              "completed_at": null,
+              "failed_steps": []
+            },
+            {
+              "job_id": 148559473681,
+              "name": "engine",
+              "status": "queued",
+              "conclusion": null,
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642477/job/148559473681",
+              "started_at": "2026-12-09T18:35:19Z",
+              "completed_at": null,
+              "failed_steps": []
+            }
+          ]
+        },
+        {
+          "run_id": 48375642566,
+          "name": "verify",
+          "event": "pull_request",
+          "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+          "status": "queued",
+          "conclusion": null,
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:35:18Z",
+          "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566",
+          "workflow_path": ".github/workflows/verify.yml",
+          "jobs_total_count": 1,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs": [
+            {
+              "job_id": 148559472637,
+              "name": "plan",
+              "status": "queued",
+              "conclusion": null,
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642566/job/148559472637",
+              "started_at": "2026-12-09T18:35:19Z",
+              "completed_at": null,
+              "failed_steps": []
+            }
+          ]
+        },
+        {
+          "run_id": 48375642544,
+          "name": "source-integrity",
+          "event": "pull_request",
+          "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:46:15Z",
+          "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642544",
+          "workflow_path": ".github/workflows/source-integrity.yml",
+          "jobs_total_count": 1,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs": [
+            {
+              "job_id": 148559472556,
+              "name": "integrity",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375642544/job/148559472556",
+              "started_at": "2026-12-09T18:45:46Z",
+              "completed_at": "2026-12-09T18:46:14Z",
+              "failed_steps": []
+            }
+          ]
+        },
+        {
+          "run_id": 48375622969,
+          "name": "tests",
+          "event": "push",
+          "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+          "status": "queued",
+          "conclusion": null,
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:35:13Z",
+          "url": "https://github.com/reppiks490/Icarus/actions/runs/48375622969",
+          "workflow_path": ".github/workflows/test.yml",
+          "jobs_total_count": 4,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs": [
+            {
+              "job_id": 148559406191,
+              "name": "engine",
+              "status": "in_progress",
+              "conclusion": null,
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375622969/job/148559406191",
+              "started_at": "2026-12-09T18:44:06Z",
+              "completed_at": null,
+              "failed_steps": []
+            },
+            {
+              "job_id": 148559406523,
+              "name": "engine-windows",
+              "status": "in_progress",
+              "conclusion": null,
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375622969/job/148559406523",
+              "started_at": "2026-12-09T18:44:23Z",
+              "completed_at": null,
+              "failed_steps": []
+            },
+            {
+              "job_id": 148559406804,
+              "name": "engine-windows-python310-restart-setup",
+              "status": "queued",
+              "conclusion": null,
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375622969/job/148559406804",
+              "started_at": "2026-12-09T18:35:14Z",
+              "completed_at": null,
+              "failed_steps": []
+            },
+            {
+              "job_id": 148559407141,
+              "name": "mobile",
+              "status": "queued",
+              "conclusion": null,
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375622969/job/148559407141",
+              "started_at": "2026-12-09T18:35:14Z",
+              "completed_at": null,
+              "failed_steps": []
+            }
+          ]
+        },
+        {
+          "run_id": 48375622923,
+          "name": "source-integrity",
+          "event": "push",
+          "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:41:15Z",
+          "url": "https://github.com/reppiks490/Icarus/actions/runs/48375622923",
+          "workflow_path": ".github/workflows/source-integrity.yml",
+          "jobs_total_count": 1,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs": [
+            {
+              "job_id": 148559405843,
+              "name": "integrity",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+              "url": "https://github.com/reppiks490/Icarus/actions/runs/48375622923/job/148559405843",
+              "started_at": "2026-12-09T18:41:00Z",
+              "completed_at": "2026-12-09T18:41:15Z",
+              "failed_steps": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "reppiks490/Icarus-engine",
+      "pr": 326,
+      "requested_head": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+      "current_head": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+      "head_branch": "chatgpt/federation-event-validation-20261209",
+      "base_branch": "main",
+      "base_sha": "775eb55c28f94fd9b85b3220ffb9842f49b0a168",
+      "pr_url": "https://github.com/reppiks490/Icarus-engine/pull/326",
+      "pr_title": "Validate all federation events before applying source eligibility",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 3,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 7,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        },
+        "push": {
+          "success": 1,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48375144712,
+          "name": "brain-federation-contract",
+          "event": "pull_request",
+          "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:35:25Z",
+          "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144712",
+          "workflow_path": ".github/workflows/brain-federation-contract.yml",
+          "jobs_total_count": 1,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs": [
+            {
+              "job_id": 148557714117,
+              "name": "Validate bilateral Brain federation contract",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144712/job/148557714117",
+              "started_at": "2026-12-09T18:35:01Z",
+              "completed_at": "2026-12-09T18:35:25Z",
+              "failed_steps": []
+            }
+          ]
+        },
+        {
+          "run_id": 48375144627,
+          "name": "tests",
+          "event": "pull_request",
+          "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:46:04Z",
+          "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144627",
+          "workflow_path": ".github/workflows/tests.yml",
+          "jobs_total_count": 6,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 2,
+          "fetch_note": "Initial per_page=100 request returned connector Action failed; recovered with two pages of 3 jobs.",
+          "jobs": [
+            {
+              "job_id": 148557724698,
+              "name": "MCP interface provenance contract",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144627/job/148557724698",
+              "started_at": "2026-12-09T18:35:28Z",
+              "completed_at": "2026-12-09T18:38:15Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148557725097,
+              "name": "every CLI path",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144627/job/148557725097",
+              "started_at": "2026-12-09T18:40:29Z",
+              "completed_at": "2026-12-09T18:40:48Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148557725165,
+              "name": "pytest (py3.13)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144627/job/148557725165",
+              "started_at": "2026-12-09T18:44:31Z",
+              "completed_at": "2026-12-09T18:46:03Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148557725299,
+              "name": "pytest (py3.12)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144627/job/148557725299",
+              "started_at": "2026-12-09T18:43:14Z",
+              "completed_at": "2026-12-09T18:44:27Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148557725346,
+              "name": "pytest (py3.11)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144627/job/148557725346",
+              "started_at": "2026-12-09T18:42:59Z",
+              "completed_at": "2026-12-09T18:44:18Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148557725456,
+              "name": "core runs with zero dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375144627/job/148557725456",
+              "started_at": "2026-12-09T18:45:06Z",
+              "completed_at": "2026-12-09T18:45:22Z",
+              "failed_steps": []
+            }
+          ]
+        },
+        {
+          "run_id": 48375119476,
+          "name": "brain-federation-contract",
+          "event": "push",
+          "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:38:21Z",
+          "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375119476",
+          "workflow_path": ".github/workflows/brain-federation-contract.yml",
+          "jobs_total_count": 1,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs": [
+            {
+              "job_id": 148557626871,
+              "name": "Validate bilateral Brain federation contract",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "a1aacf246dfd6a9c9b2696846d8ecc51525562e3",
+              "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48375119476/job/148557626871",
+              "started_at": "2026-12-09T18:37:56Z",
+              "completed_at": "2026-12-09T18:38:21Z",
+              "failed_steps": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "reppiks490/icarus-owner-actions",
+      "pr": 179,
+      "requested_head": "6ce4e4525951d6db6ff27633ab4b1b187c591c07",
+      "current_head": "6ce4e4525951d6db6ff27633ab4b1b187c591c07",
+      "head_branch": "chatgpt/archive-replay-integrity-20261209",
+      "base_branch": "main",
+      "base_sha": "bea5602a356e46534c85a036ed0e0d22e8283016",
+      "pr_url": "https://github.com/reppiks490/icarus-owner-actions/pull/179",
+      "pr_title": "Reject archive replays when stored evidence has been corrupted",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 1,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 3,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        },
+        "push": {
+          "success": 0,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48374465598,
+          "name": "coordination-fabric",
+          "event": "pull_request",
+          "head_sha": "6ce4e4525951d6db6ff27633ab4b1b187c591c07",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:34:46Z",
+          "url": "https://github.com/reppiks490/icarus-owner-actions/actions/runs/48374465598",
+          "workflow_path": ".github/workflows/coordination-fabric.yml",
+          "jobs_total_count": 3,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs": [
+            {
+              "job_id": 148555333145,
+              "name": "contract (3.11)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "6ce4e4525951d6db6ff27633ab4b1b187c591c07",
+              "url": "https://github.com/reppiks490/icarus-owner-actions/actions/runs/48374465598/job/148555333145",
+              "started_at": "2026-12-09T18:32:27Z",
+              "completed_at": "2026-12-09T18:32:36Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148555333820,
+              "name": "contract (3.13)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "6ce4e4525951d6db6ff27633ab4b1b187c591c07",
+              "url": "https://github.com/reppiks490/icarus-owner-actions/actions/runs/48374465598/job/148555333820",
+              "started_at": "2026-12-09T18:32:55Z",
+              "completed_at": "2026-12-09T18:33:02Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148555333853,
+              "name": "contract (3.12)",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "6ce4e4525951d6db6ff27633ab4b1b187c591c07",
+              "url": "https://github.com/reppiks490/icarus-owner-actions/actions/runs/48374465598/job/148555333853",
+              "started_at": "2026-12-09T18:34:38Z",
+              "completed_at": "2026-12-09T18:34:45Z",
+              "failed_steps": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "reppiks490/daedalus-research-os",
+      "pr": 15,
+      "requested_head": "c997632aa8f179627076babe4fa348264e3366f1",
+      "current_head": "c997632aa8f179627076babe4fa348264e3366f1",
+      "head_branch": "chatgpt/missing-measurement-evidence-20261209",
+      "base_branch": "main",
+      "base_sha": "2682e24ec4caf8a29a7a002685d3612848c64c06",
+      "pr_url": "https://github.com/reppiks490/daedalus-research-os/pull/15",
+      "pr_title": "Keep unreadable prices and undefined shadow AUC explicitly unmeasured",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 1,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 5,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 2,
+          "other": 0
+        },
+        "push": {
+          "success": 0,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48375247480,
+          "name": "DAEDALUS research assurance",
+          "event": "pull_request",
+          "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:47:06Z",
+          "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480",
+          "workflow_path": ".github/workflows/assurance.yml",
+          "jobs_total_count": 7,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs": [
+            {
+              "job_id": 148558074980,
+              "name": "Build + install package artifact",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148558074980",
+              "started_at": "2026-12-09T18:36:56Z",
+              "completed_at": "2026-12-09T18:37:22Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148558075655,
+              "name": "Static audit + coverage floor",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148558075655",
+              "started_at": "2026-12-09T18:42:44Z",
+              "completed_at": "2026-12-09T18:43:52Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148558075689,
+              "name": "Tests / Python 3.11",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148558075689",
+              "started_at": "2026-12-09T18:40:26Z",
+              "completed_at": "2026-12-09T18:40:58Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148558075693,
+              "name": "Tests / Python 3.12",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148558075693",
+              "started_at": "2026-12-09T18:38:28Z",
+              "completed_at": "2026-12-09T18:39:19Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148558078470,
+              "name": "Scheduled assurance gate + evidence",
+              "status": "completed",
+              "conclusion": "skipped",
+              "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148558078470",
+              "started_at": "2026-12-09T18:33:24Z",
+              "completed_at": "2026-12-09T18:33:24Z",
+              "failed_steps": [],
+              "expected_schedule_only_skip": true,
+              "skip_reason": "Expected on pull_request: exact-head workflow restricts scheduled-assurance to schedule events.",
+              "skip_condition": "always() && github.event_name == 'schedule'",
+              "skip_evidence": {
+                "path": ".github/workflows/assurance.yml",
+                "blob_sha": "2d496bb7dd9a33fe86d4654318743050bd38664c",
+                "url": "https://github.com/reppiks490/daedalus-research-os/blob/c997632aa8f179627076babe4fa348264e3366f1/.github/workflows/assurance.yml"
+              }
+            },
+            {
+              "job_id": 148558078858,
+              "name": "Daily deterministic drift check",
+              "status": "completed",
+              "conclusion": "skipped",
+              "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148558078858",
+              "started_at": "2026-12-09T18:33:24Z",
+              "completed_at": "2026-12-09T18:33:24Z",
+              "failed_steps": [],
+              "expected_schedule_only_skip": true,
+              "skip_reason": "Expected on pull_request: exact-head workflow restricts scheduled-drift to schedule events.",
+              "skip_condition": "github.event_name == 'schedule'",
+              "skip_evidence": {
+                "path": ".github/workflows/assurance.yml",
+                "blob_sha": "2d496bb7dd9a33fe86d4654318743050bd38664c",
+                "url": "https://github.com/reppiks490/daedalus-research-os/blob/c997632aa8f179627076babe4fa348264e3366f1/.github/workflows/assurance.yml"
+              }
+            },
+            {
+              "job_id": 148565631810,
+              "name": "Assurance gate + evidence",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "c997632aa8f179627076babe4fa348264e3366f1",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48375247480/job/148565631810",
+              "started_at": "2026-12-09T18:47:02Z",
+              "completed_at": "2026-12-09T18:47:06Z",
+              "failed_steps": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "reppiks490/daedalus-research-os",
+      "pr": 16,
+      "requested_head": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+      "current_head": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+      "head_branch": "chatgpt/unavailable-robustness-evidence-20261209",
+      "base_branch": "main",
+      "base_sha": "2682e24ec4caf8a29a7a002685d3612848c64c06",
+      "pr_url": "https://github.com/reppiks490/daedalus-research-os/pull/16",
+      "pr_title": "Require measured temporal and ablation evidence for robustness gates",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 1,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 0,
+          "failure": 0,
+          "queued": 4,
+          "in_progress": 0,
+          "skipped": 2,
+          "other": 0
+        },
+        "push": {
+          "success": 0,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48377880834,
+          "name": "DAEDALUS research assurance",
+          "event": "pull_request",
+          "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+          "status": "queued",
+          "conclusion": null,
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:46:26Z",
+          "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834",
+          "workflow_path": ".github/workflows/assurance.yml",
+          "jobs_total_count": 6,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs": [
+            {
+              "job_id": 148567485539,
+              "name": "Static audit + coverage floor",
+              "status": "queued",
+              "conclusion": null,
+              "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834/job/148567485539",
+              "started_at": "2026-12-09T18:46:27Z",
+              "completed_at": null,
+              "failed_steps": []
+            },
+            {
+              "job_id": 148567485946,
+              "name": "Tests / Python 3.11",
+              "status": "queued",
+              "conclusion": null,
+              "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834/job/148567485946",
+              "started_at": "2026-12-09T18:46:27Z",
+              "completed_at": null,
+              "failed_steps": []
+            },
+            {
+              "job_id": 148567486059,
+              "name": "Build + install package artifact",
+              "status": "queued",
+              "conclusion": null,
+              "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834/job/148567486059",
+              "started_at": "2026-12-09T18:46:27Z",
+              "completed_at": null,
+              "failed_steps": []
+            },
+            {
+              "job_id": 148567486389,
+              "name": "Tests / Python 3.12",
+              "status": "queued",
+              "conclusion": null,
+              "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834/job/148567486389",
+              "started_at": "2026-12-09T18:46:27Z",
+              "completed_at": null,
+              "failed_steps": []
+            },
+            {
+              "job_id": 148567488066,
+              "name": "Daily deterministic drift check",
+              "status": "completed",
+              "conclusion": "skipped",
+              "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834/job/148567488066",
+              "started_at": "2026-12-09T18:46:27Z",
+              "completed_at": "2026-12-09T18:46:26Z",
+              "failed_steps": [],
+              "expected_schedule_only_skip": true,
+              "skip_reason": "Expected on pull_request: exact-head workflow restricts scheduled-drift to schedule events.",
+              "skip_condition": "github.event_name == 'schedule'",
+              "skip_evidence": {
+                "path": ".github/workflows/assurance.yml",
+                "blob_sha": "2d496bb7dd9a33fe86d4654318743050bd38664c",
+                "url": "https://github.com/reppiks490/daedalus-research-os/blob/7e6f43210ebed8ce678dfa1ef3ef8687b4739292/.github/workflows/assurance.yml"
+              }
+            },
+            {
+              "job_id": 148567490071,
+              "name": "Scheduled assurance gate + evidence",
+              "status": "completed",
+              "conclusion": "skipped",
+              "head_sha": "7e6f43210ebed8ce678dfa1ef3ef8687b4739292",
+              "url": "https://github.com/reppiks490/daedalus-research-os/actions/runs/48377880834/job/148567490071",
+              "started_at": "2026-12-09T18:46:27Z",
+              "completed_at": "2026-12-09T18:46:26Z",
+              "failed_steps": [],
+              "expected_schedule_only_skip": true,
+              "skip_reason": "Expected on pull_request: exact-head workflow restricts scheduled-assurance to schedule events.",
+              "skip_condition": "always() && github.event_name == 'schedule'",
+              "skip_evidence": {
+                "path": ".github/workflows/assurance.yml",
+                "blob_sha": "2d496bb7dd9a33fe86d4654318743050bd38664c",
+                "url": "https://github.com/reppiks490/daedalus-research-os/blob/7e6f43210ebed8ce678dfa1ef3ef8687b4739292/.github/workflows/assurance.yml"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "reppiks490/icarus-causal-router",
+      "pr": 12,
+      "requested_head": "4b62f2601187df59461847b613a2ff303a89492f",
+      "current_head": "4b62f2601187df59461847b613a2ff303a89492f",
+      "head_branch": "chatgpt/windows-journal-fixtures-20261203",
+      "base_branch": "main",
+      "base_sha": "878f8df78e0a872fd29b9c2d35e0393328e71549",
+      "pr_url": "https://github.com/reppiks490/icarus-causal-router/pull/12",
+      "pr_title": "Close SQLite journal regression fixtures on Windows",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 1,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 6,
+          "failure": 0,
+          "queued": 1,
+          "in_progress": 0,
+          "skipped": 2,
+          "other": 0
+        },
+        "push": {
+          "success": 0,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        }
+      },
+      "runs": [
+        {
+          "run_id": 48376501003,
+          "name": "ICARUS causal-router assurance",
+          "event": "pull_request",
+          "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+          "status": "queued",
+          "conclusion": null,
+          "run_attempt": 1,
+          "updated_at": "2026-12-09T18:47:14Z",
+          "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003",
+          "workflow_path": ".github/workflows/assurance.yml",
+          "jobs_total_count": 9,
+          "jobs_pagination_complete": true,
+          "jobs_pages_fetched": 1,
+          "jobs": [
+            {
+              "job_id": 148562557802,
+              "name": "Determinism + research-authority firewall",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562557802",
+              "started_at": "2026-12-09T18:41:42Z",
+              "completed_at": "2026-12-09T18:42:02Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148562558282,
+              "name": "Tests / Python 3.12",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562558282",
+              "started_at": "2026-12-09T18:46:29Z",
+              "completed_at": "2026-12-09T18:46:42Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148562558289,
+              "name": "Build + install package artifact",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562558289",
+              "started_at": "2026-12-09T18:46:29Z",
+              "completed_at": "2026-12-09T18:46:42Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148562558349,
+              "name": "Tests / Python 3.11",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562558349",
+              "started_at": "2026-12-09T18:46:45Z",
+              "completed_at": "2026-12-09T18:46:58Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148562558404,
+              "name": "Tests / Python 3.10",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562558404",
+              "started_at": "2026-12-09T18:46:45Z",
+              "completed_at": "2026-12-09T18:47:01Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148562558430,
+              "name": "Tests / Python 3.13",
+              "status": "completed",
+              "conclusion": "success",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562558430",
+              "started_at": "2026-12-09T18:47:01Z",
+              "completed_at": "2026-12-09T18:47:13Z",
+              "failed_steps": []
+            },
+            {
+              "job_id": 148562560457,
+              "name": "Daily deterministic drift check",
+              "status": "completed",
+              "conclusion": "skipped",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562560457",
+              "started_at": "2026-12-09T18:39:36Z",
+              "completed_at": "2026-12-09T18:39:36Z",
+              "failed_steps": [],
+              "expected_schedule_only_skip": true,
+              "skip_reason": "Expected on pull_request: exact-head workflow restricts scheduled-drift to schedule events.",
+              "skip_condition": "github.event_name == 'schedule'",
+              "skip_evidence": {
+                "path": ".github/workflows/assurance.yml",
+                "blob_sha": "c07bc46e25a427cc339803639cf3db2abb8b9153",
+                "url": "https://github.com/reppiks490/icarus-causal-router/blob/4b62f2601187df59461847b613a2ff303a89492f/.github/workflows/assurance.yml"
+              }
+            },
+            {
+              "job_id": 148562561238,
+              "name": "Scheduled assurance gate + evidence",
+              "status": "completed",
+              "conclusion": "skipped",
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148562561238",
+              "started_at": "2026-12-09T18:39:36Z",
+              "completed_at": "2026-12-09T18:39:36Z",
+              "failed_steps": [],
+              "expected_schedule_only_skip": true,
+              "skip_reason": "Expected on pull_request: exact-head workflow restricts scheduled-assurance to schedule events.",
+              "skip_condition": "always() && github.event_name == 'schedule'",
+              "skip_evidence": {
+                "path": ".github/workflows/assurance.yml",
+                "blob_sha": "c07bc46e25a427cc339803639cf3db2abb8b9153",
+                "url": "https://github.com/reppiks490/icarus-causal-router/blob/4b62f2601187df59461847b613a2ff303a89492f/.github/workflows/assurance.yml"
+              }
+            },
+            {
+              "job_id": 148568054460,
+              "name": "Assurance gate + evidence",
+              "status": "queued",
+              "conclusion": null,
+              "head_sha": "4b62f2601187df59461847b613a2ff303a89492f",
+              "url": "https://github.com/reppiks490/icarus-causal-router/actions/runs/48376501003/job/148568054460",
+              "started_at": "2026-12-09T18:47:13Z",
+              "completed_at": null,
+              "failed_steps": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "reppiks490/icarus-oracle-blackbox",
+      "pr": 6,
+      "requested_head": "8cf4d3fb776ca8969bed9474aaddbd6feac131a4",
+      "current_head": "8cf4d3fb776ca8969bed9474aaddbd6feac131a4",
+      "head_branch": "dot/phase22-canonical-session-date-20261208",
+      "base_branch": "main",
+      "base_sha": "6f394537845e8d44eb3054c5963578f631926048",
+      "pr_url": "https://github.com/reppiks490/icarus-oracle-blackbox/pull/6",
+      "pr_title": "Reject noncanonical dates in the Phase XXII benchmark fixture loader",
+      "pr_state": "open",
+      "pr_draft": true,
+      "pr_merged": false,
+      "workflow_runs_total": 0,
+      "runs_pagination_complete": true,
+      "runs_pages_fetched": 1,
+      "exact_head_match": true,
+      "counts_by_event": {
+        "pull_request": {
+          "success": 0,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        },
+        "push": {
+          "success": 0,
+          "failure": 0,
+          "queued": 0,
+          "in_progress": 0,
+          "skipped": 0,
+          "other": 0
+        }
+      },
+      "runs": [],
+      "additional_hosted_evidence": {
+        "check_runs_total": 0,
+        "check_runs_pagination_complete": true,
+        "commit_status_total": 0,
+        "commit_statuses_pagination_complete": true,
+        "commit_combined_status": "pending",
+        "workflow_directory_lookup": "404 at exact commit",
+        "interpretation": "No Actions runs, check runs, or commit statuses observed at this head; GitHub combined status is pending because no statuses exist. This is not a green hosted validation result."
+      }
+    }
+  ]
+}
