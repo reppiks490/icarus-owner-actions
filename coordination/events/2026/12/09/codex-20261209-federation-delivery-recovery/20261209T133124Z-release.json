@@ -1,0 +1,22 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T133124Z-release",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T13:31:24.849929Z",
+  "type": "RELEASE",
+  "phase": "restore-federation-delivery",
+  "summary": "Release the landed watchdog, monitor and canonical clock source paths. The peer writer handoff and rolling health window are operational monitoring.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [],
+  "evidence": [
+    "canonical #604 c64d8046df446d58160321ec257ab2872e369044",
+    "Engine #322 14845d8a99fb1dcb9826d570f91adca7da06f1e7 and #323 78619b934b6a0b45b7aa29119c032b6a5291b445",
+    "canonical clock run 48308320989 queued authenticated successor 48308883983",
+    "approved bilateral and protected acceptance 48308319316 success"
+  ],
+  "coordination_mode": "independent"
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T133124Z-waiting",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T13:31:24.979472Z",
+  "type": "WAITING",
+  "phase": "restore-federation-delivery",
+  "summary": "Wait for the guarded peer handoff and a full qualified window. The only remaining source change is canonical verification routing. Native cron retains its independent RED verdict.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Engine monitor 48312698383 published canonical 1 / 2, watchdog 57 / 144, 21 upstream completions distinct",
+    "Icarus #608 727acf91134ed3e3380a3b2e0235f5717dc6201d restores budget coverage across 362 tracked files",
+    "59 focused routing and replay tests passed",
+    "actual last historical watchdog gap over 30 minutes ends 00:02:54 UTC and remains in the window until 23:32:54 UTC on December 9 if no new gap opens"
+  ],
+  "coordination_mode": "independent"
+}
