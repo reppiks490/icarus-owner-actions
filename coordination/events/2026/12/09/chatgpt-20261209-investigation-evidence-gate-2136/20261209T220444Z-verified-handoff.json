@@ -1,0 +1,60 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T220444Z-verified-handoff",
+  "session_id": "chatgpt-20261209-investigation-evidence-gate-2136",
+  "at_utc": "2026-12-09T22:04:44Z",
+  "type": "HANDOFF",
+  "phase": "draft-pr-ci-pending",
+  "summary": "Published draft PR #614 with 7 additive files, strict source-untrusted read-only admission and async race-safe client controller. Latest head e56018ced9de9ffcc6a6a4688094d1409383c9e3; independently reran 38 Python tests passing and 12 Node tests passing plus JS syntax and Python compile checks (all local). Exact-head source-integrity/tests/verify GitHub Actions run IDs 48416124392, 48416124574, 48416124549 pending at 22:04 UTC, no hosted pass or full repo verification claimed. Durable handoff and Superpowers spec/plan updated. Issue #617 tracks needed independently verified receipt producer and owner-authenticated integration. No main merge, reserved-file edits, private screenshot publishing, broker/provider/PC operation.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/research_evidence_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/evidence-admission.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_evidence_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_evidence_admission_js.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/HORIZON_EVIDENCE_ADMISSION_20261209.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-horizon-evidence-admission.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-horizon-evidence-admission-design.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#609",
+    "pr:reppiks490/Icarus#602",
+    "issue:reppiks490/Icarus#617",
+    "session:chatgpt-20261209-superpowers-investigation-2108"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#614@e56018ced9de9ffcc6a6a4688094d1409383c9e3",
+    "issue:reppiks490/Icarus#617",
+    "local:pytest-38-passed-20261209T2204Z",
+    "local:node-12-passed-20261209T2204Z",
+    "github:source-integrity-run-48416124392-pending",
+    "github:verify-run-48416124549-pending",
+    "github:tests-run-48416124574-pending"
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "next_action": "Review GitHub Actions on exact head, preserve draft until full hosted checks pass. Validate actual research receipt producer and provenance, coordinate reserved server/UI owners, implement auth read-only API and native display integration separately; no synthetic-to-live inference."
+}
