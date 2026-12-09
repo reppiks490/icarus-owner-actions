@@ -3245,6 +3245,33 @@
     },
     {
       "actor": "OpenAI Codex",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/Icarus#605",
+        "pr:reppiks490/Icarus#606",
+        "pr:reppiks490/Icarus#608"
+      ],
+      "goal": "Prepare independently verified main-based release candidates for Icarus #605/#606, with Phase 22 routed to research via its test name.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T18:21:21.991Z",
+      "latest_summary": "Prepare independently verified main-based release candidates for Icarus #605/#606, with Phase 22 routed to research via its test name.",
+      "latest_type": "REGISTERED",
+      "model_family": "openai",
+      "phase": "registered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261209-phase22-workspace-release",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
       "branch": "codex/primary-dashboard-workflow-20261209",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -3850,12 +3877,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 67,
+    "active": 68,
     "collisions": 0,
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T18:21:14.700936Z",
+  "generated_at_utc": "2026-12-09T18:21:30.733622Z",
   "owner_status": {
     "claude": {
       "active": false,
