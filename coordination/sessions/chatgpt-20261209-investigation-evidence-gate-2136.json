@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "chatgpt-20261209-investigation-evidence-gate-2136",
+  "actor": "ChatGPT",
+  "model_family": "openai",
+  "goal": "Build an offline, read-only, evidence-qualified observation-to-research link and frozen-comparison admission gate with tests, design/plan and durable agent handoff; do not collide with active Horizon UI/trace owners.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "chatgpt/investigation-evidence-gate-20261209",
+  "started_at_utc": "2026-12-09T21:36:32Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github-connected",
+    "python-offline-tests",
+    "repo-inspection",
+    "superpowers-skills"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#609",
+    "session:chatgpt-20261209-superpowers-investigation-2108"
+  ]
+}
