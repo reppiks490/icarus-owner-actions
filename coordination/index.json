@@ -4044,7 +4044,9 @@
         "coordination_fabric/inventory_impact.py",
         "coordination_fabric/archive_report.py",
         "tests/test_inventory_impact.py",
-        "coordination/handoffs/2026-12-08-codex-30-day-worklog.md"
+        "coordination/handoffs/2026-12-08-codex-30-day-worklog.md",
+        "coordination_fabric/inventory_rehearsal.py",
+        "tests/test_inventory_rehearsal.py"
       ],
       "declared_targets": [
         {
@@ -4110,6 +4112,14 @@
         {
           "path": "coordination/handoffs/2026-12-08-codex-30-day-worklog.md",
           "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination_fabric/inventory_rehearsal.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_inventory_rehearsal.py",
+          "repo": "reppiks490/icarus-owner-actions"
         }
       ],
       "dependencies": [
@@ -4122,11 +4132,11 @@
       ],
       "goal": "Publish 20 build blueprints and 50 integration contracts, then deliver the dependency catalog to the shared Icarus dashboard.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T23:37:45.658Z",
-      "latest_summary": "Review protected merge of verified independent release slices and repair the rehearsal workflow discovery pattern. Native #607 shares active reservations in server.py and verify.py and stays held pending cooperation. Offline work stays isolated from laptop runtime and execution.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T23:40:22.583Z",
+      "latest_summary": "Independent Icarus release slices and the Owner Actions contract are merged. The rehearsal's restored workflow pattern passed 158 local tests, then hosted Windows, Linux and all three contract jobs. Review the rehearsal feature files against the newly landed report schema.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "green-release-and-rehearsal-ci",
+      "phase": "integrate-green-rehearsal",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -4145,7 +4155,9 @@
         "coordination_fabric/inventory_impact.py",
         "coordination_fabric/archive_report.py",
         "tests/test_inventory_impact.py",
-        "coordination/handoffs/2026-12-08-codex-30-day-worklog.md"
+        "coordination/handoffs/2026-12-08-codex-30-day-worklog.md",
+        "coordination_fabric/inventory_rehearsal.py",
+        "tests/test_inventory_rehearsal.py"
       ],
       "reserved_targets": [
         {
@@ -4210,6 +4222,14 @@
         },
         {
           "path": "coordination/handoffs/2026-12-08-codex-30-day-worklog.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination_fabric/inventory_rehearsal.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_inventory_rehearsal.py",
           "repo": "reppiks490/icarus-owner-actions"
         }
       ],
@@ -4485,22 +4505,46 @@
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        ".github/workflows/inventory-consumer-contract.yml",
+        ".github/workflows/icarus-task-inventory.yml"
+      ],
+      "declared_targets": [
+        {
+          "path": ".github/workflows/inventory-consumer-contract.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/icarus-task-inventory.yml",
+          "repo": "reppiks490/divine-providence"
+        }
+      ],
       "dependencies": [
         "pr:reppiks490/icarus-owner-actions#178"
       ],
       "goal": "Add Divine producer and Icarus consumer premerge callers for the landed offline inventory chain contract.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T23:40:11.896Z",
-      "latest_summary": "Add Divine producer and Icarus consumer premerge callers for the landed offline inventory chain contract.",
-      "latest_type": "REGISTERED",
+      "last_event_at_utc": "2026-12-09T23:40:26.854Z",
+      "latest_summary": "Use pinned Owner Actions compatibility logic in two narrowly scoped premerge workflows. Prove that Divine's uploaded ZIP matches its own run and digest, and that the Core candidate can read the resulting archive report shape. Preserve the producer's existing read scopes and run Core with contents read only.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "registered",
+      "phase": "producer-consumer-premerge-callers",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        ".github/workflows/inventory-consumer-contract.yml",
+        ".github/workflows/icarus-task-inventory.yml"
+      ],
+      "reserved_targets": [
+        {
+          "path": ".github/workflows/inventory-consumer-contract.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/icarus-task-inventory.yml",
+          "repo": "reppiks490/divine-providence"
+        }
+      ],
       "session_id": "codex-20261209-inventory-impact-callers",
       "stale": false,
       "status": "active"
@@ -5353,7 +5397,7 @@
     "stale": 66,
     "terminal": 52
   },
-  "generated_at_utc": "2026-12-09T23:40:25.271558Z",
+  "generated_at_utc": "2026-12-09T23:40:36.624736Z",
   "owner_status": {
     "claude": {
       "active": false,
