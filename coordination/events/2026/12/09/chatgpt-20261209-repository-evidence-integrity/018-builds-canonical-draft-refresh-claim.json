@@ -1,0 +1,117 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "018-builds-canonical-draft-refresh-claim",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T19:07:18Z",
+  "type": "CLAIM",
+  "phase": "myriad-canonical-branch-qualification",
+  "summary": "Claim the original three paths for a current-canonical-branch refresh of builds PR #6. Preserve its existing HEAD A target, original runtime/budget validation patch and newer coordination documentation. Use the freshly qualified tree, never the stale cached synthetic merge. Existing release lock remains blocked; no source-main merge, provider/model operation or Codex automation.",
+  "repos": [
+    "reppiks490/icarus-oracle-blackbox",
+    "reppiks490/aion-parallax-research",
+    "reppiks490/divine-providence",
+    "reppiks490/umbra-sovereign-worlds",
+    "reppiks490/builds"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": ".github/workflows/phase22-seed.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": "code/test_phase22_reproducibility.py"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "aion/repair.py"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "tests/test_legacy_representation_keys.py"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "docs/CURRENT.md"
+    },
+    {
+      "repo": "reppiks490/aion-parallax-research",
+      "path": "docs/REPAIR_BACKLOG.md"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "src/divine_providence/engine.py"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "tests/test_engine_transport_guard.py"
+    },
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": "tests/test_hub.py"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "scripts/umbra_advanced_lab.mjs"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "tests/advanced-exact-replay-cli.test.mjs"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/AUDIT.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/HANDOFF.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/MODEL_CARD.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/PROTOCOL.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/ROADMAP.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/VERIFICATION.md"
+    },
+    {
+      "repo": "reppiks490/umbra-sovereign-worlds",
+      "path": "docs/UM106_CORE_INTEGRATION_20261124.md"
+    },
+    {
+      "repo": "reppiks490/builds",
+      "path": "myriad-omega-source/fabric.py"
+    },
+    {
+      "repo": "reppiks490/builds",
+      "path": "myriad-omega-source/provider_budget.py"
+    },
+    {
+      "repo": "reppiks490/builds",
+      "path": "myriad-omega-source/tests/test_provider_budget.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/builds#6"
+  ],
+  "evidence": [
+    "Target agent/myriad-head-a-coordination at 7f8b3b909460504d97942f08df669090b347a3e6; PR branch agent/myriad-head-c-runtime at 53487814dec90e79a77fcbc389bae30a0ada0db8; qualified tree 9b08289a668651db047c76643f6d8f6be07f461d.",
+    "Original/current-base three-path patch byte-identical, SHA256 25cfd0c3cfadedd777ad07e7f5d4af65c18f7b773e0b6e6f2131f43e0cedac83. Both newer HEAD A docs retained.",
+    "Current-base failing-first regressions: 3 failed, 9 passed. Qualified integrated focused suite: 12 passed with every socket.connect denied. Syntax, ownership and whitespace checks pass.",
+    "Release guard remains BLOCKED, 1/13, automatic_merge_allowed=false. Full suite collection has an unavailable safetensors.torch dependency; hosted source CI remains that qualification gate.",
+    "Previous create_file attempt hit a main-ref race. Fresh read confirmed this event absent, and current coordination projection reports no collisions or builds reservations."
+  ],
+  "coordination_mode": "independent"
+}
