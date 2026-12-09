@@ -1,0 +1,32 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T220640Z-claim",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T22:06:40.183364Z",
+  "type": "CLAIM",
+  "phase": "restore-federation-delivery",
+  "summary": "Bound the watchdog initial read-only checkout after a hosted clone occupied the only reconciliation slot for over 18 minutes. Preserve the full history and all reconciliation rules.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/restored-five-durability-watchdog.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_restored_five_workflow_contract.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261209-bound-watchdog-checkout.json"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48412879250"
+  ],
+  "coordination_mode": "independent"
+}
