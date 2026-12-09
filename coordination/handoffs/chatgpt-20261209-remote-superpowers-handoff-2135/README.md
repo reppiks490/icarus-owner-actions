@@ -1,6 +1,6 @@
 # ICARUS remote integration — Superpowers agent handoff (2026-12-09)
 
-**Status:** Documented and published for review on an isolated documentation branch. **No source fix applied to Icarus; no runtime changes, PC access, broker arming, provider spend, credentials, merges, or deployments.**
+**Status:** Documented on an isolated documentation branch; the narrowly scoped source repair is proposed separately in [draft PR #615](https://github.com/reppiks490/Icarus/pull/615). **Neither source change nor documentation has been merged or deployed. No runtime changes, PC access, broker arming, provider spend or credential access.**
 
 ## Start here
 
