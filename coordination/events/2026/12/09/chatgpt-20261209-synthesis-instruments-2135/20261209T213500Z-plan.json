@@ -1,0 +1,61 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T213500Z-plan-chatgpt-synthesis-instruments-2135",
+  "session_id": "chatgpt-20261209-synthesis-instruments-2135",
+  "at_utc": "2026-12-09T21:35:00Z",
+  "type": "PLAN",
+  "phase": "implementation",
+  "summary": "Add isolated zero-cost synthetic Synthesis kernel with private evaluator, typed compatibility, discriminating probe selection, calibrated adapter, counterexample minimization, content-addressed receipts, tests, design/plan/research/handoff docs on a separate draft PR. No existing engine, UI, orders, provider, scheduler, or deployment edits; independent reviewers required.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/synthesis",
+    "tests_engine/test_synthesis_slice.py",
+    "docs/superpowers/specs/2026-12-09-synthesis-instrumentation-design.md",
+    "docs/superpowers/plans/2026-12-09-synthesis-instrumentation.md",
+    "docs/icarus/SYNTHESIS_HANDOFF.md",
+    "docs/icarus/SYNTHESIS_RESEARCH.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/synthesis"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_synthesis_slice.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-synthesis-instrumentation-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-synthesis-instrumentation.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/SYNTHESIS_HANDOFF.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/SYNTHESIS_RESEARCH.md"
+    }
+  ],
+  "dependencies": [
+    "policy:zero-additional-spend",
+    "policy:live-execution-disabled",
+    "pr:reppiks490/Icarus#602",
+    "charter:reppiks490/icarus-context-ledger:dispatch/RIOS_CHARTER.md"
+  ],
+  "evidence": [
+    "RIOS_CHARTER.md@f4f78487bfc355ad93d32de19d2a3b689c66ddfd",
+    "Icarus main@85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+    "coordination/ACTIVE.md generated 2026-12-09T21:34:47.639758Z: zero collisions; reserved native UI paths do not overlap proposed synthesis paths",
+    "Prior independent Deep Research isolated-package report (not yet published or reproduced here) described 12 focused tests and a synthetic receipt; reimplementation will be freshly verified"
+  ],
+  "next_action": "Create isolated branch, commit spec+implementation plan, implement/test bounded synthetic experiment with TDD, publish immutable receipts and agent handoff; open draft PR for independent review and hosted CI. Recheck collision state before code commit.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
