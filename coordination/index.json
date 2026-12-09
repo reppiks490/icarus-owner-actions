@@ -905,17 +905,21 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
+        "icarus_engine/horizon-evidence-origin-ui.js",
         "icarus_engine/experience-ui.js",
         "icarus_engine/experience-ui.css",
         "icarus_engine/workspace-client.js",
-        "icarus_engine/horizon-evidence-origin-ui.js",
         "tests_engine/test_horizon_evidence_origin_ui.cjs",
-        "tests_engine/test_horizon_evidence_origin_browser.py",
-        "docs/agent-handoffs/HORIZON_EVIDENCE_ORIGIN_20261209.md",
-        "docs/superpowers/specs/2026-12-09-horizon-evidence-origin-design.md",
-        "docs/superpowers/plans/2026-12-09-horizon-evidence-origin.md"
+        "tests_engine/test_research_horizon_evidence_origin.py",
+        "docs/agent-handoffs/HORIZON_NATIVE_EVIDENCE_ORIGIN_20261209.md",
+        "docs/superpowers/specs/2026-12-09-horizon-native-source-origin-design.md",
+        "docs/superpowers/plans/2026-12-09-horizon-native-source-origin.md"
       ],
       "declared_targets": [
+        {
+          "path": "icarus_engine/horizon-evidence-origin-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": "icarus_engine/experience-ui.js",
           "repo": "reppiks490/Icarus"
@@ -929,57 +933,56 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/horizon-evidence-origin-ui.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
           "path": "tests_engine/test_horizon_evidence_origin_ui.cjs",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_horizon_evidence_origin_browser.py",
+          "path": "tests_engine/test_research_horizon_evidence_origin.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "docs/agent-handoffs/HORIZON_EVIDENCE_ORIGIN_20261209.md",
+          "path": "docs/agent-handoffs/HORIZON_NATIVE_EVIDENCE_ORIGIN_20261209.md",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "docs/superpowers/specs/2026-12-09-horizon-evidence-origin-design.md",
+          "path": "docs/superpowers/specs/2026-12-09-horizon-native-source-origin-design.md",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "docs/superpowers/plans/2026-12-09-horizon-evidence-origin.md",
+          "path": "docs/superpowers/plans/2026-12-09-horizon-native-source-origin.md",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#614",
-        "pr:reppiks490/Icarus#609",
         "issue:reppiks490/Icarus#617",
         "session:chatgpt-20261209-superpowers-investigation-2108"
       ],
       "goal": "Build an offline, read-only, evidence-qualified observation-to-research link and frozen-comparison admission gate with tests, design/plan and durable agent handoff; do not collide with active Horizon UI/trace owners.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T22:21:00Z",
-      "latest_summary": "Implement owner-requested visible native Horizon frozen-source verification without editing server.py/dashboard.html/blackbox files reserved by another session. Add CSS, additive client read-only shared route allowlist, embedded experience UI provenance panel, offline Node tests and Superpowers documentation. Owner-only existing GET /api/blackbox-research is the source verifier; no real observation-to-decision claim issuer exists, remain explicitly UNLINKED.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-09T22:42:00Z",
+      "latest_summary": "User 'Make it exist': published draft PR #623 exact head 35b83424c0eea2af0a6f073bc5b6db47ba342361 atop post-#609 merged main. Native Horizon Observation panel now installs a visible Verify frozen source read-only control, using existing owner-authenticated GET /api/blackbox-research via five-workspace shared client. Source backend validates immutable packaged Blackbox/Horizon synthetic research receipts; display pins exact original receipt identifiers and source ancestry and never infers an equity-to-decision link. Active server.py/dashboard.html/Blackbox graphics/trace reservations untouched. Tests: local 12 passing Node/one skip (full source client absent), local 1 passing Pytest/one skip (full native snapshot absent). CI exact-head queued, do not claim all-green. No private screenshot, live broker activity, provider spend, main merge or PC deployment.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "native-source-adoption",
+      "phase": "native-pr-ci-pending",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
+        "icarus_engine/horizon-evidence-origin-ui.js",
         "icarus_engine/experience-ui.js",
         "icarus_engine/experience-ui.css",
         "icarus_engine/workspace-client.js",
-        "icarus_engine/horizon-evidence-origin-ui.js",
         "tests_engine/test_horizon_evidence_origin_ui.cjs",
-        "tests_engine/test_horizon_evidence_origin_browser.py",
-        "docs/agent-handoffs/HORIZON_EVIDENCE_ORIGIN_20261209.md",
-        "docs/superpowers/specs/2026-12-09-horizon-evidence-origin-design.md",
-        "docs/superpowers/plans/2026-12-09-horizon-evidence-origin.md"
+        "tests_engine/test_research_horizon_evidence_origin.py",
+        "docs/agent-handoffs/HORIZON_NATIVE_EVIDENCE_ORIGIN_20261209.md",
+        "docs/superpowers/specs/2026-12-09-horizon-native-source-origin-design.md",
+        "docs/superpowers/plans/2026-12-09-horizon-native-source-origin.md"
       ],
       "reserved_targets": [
+        {
+          "path": "icarus_engine/horizon-evidence-origin-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": "icarus_engine/experience-ui.js",
           "repo": "reppiks490/Icarus"
@@ -993,27 +996,23 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/horizon-evidence-origin-ui.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
           "path": "tests_engine/test_horizon_evidence_origin_ui.cjs",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_horizon_evidence_origin_browser.py",
+          "path": "tests_engine/test_research_horizon_evidence_origin.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "docs/agent-handoffs/HORIZON_EVIDENCE_ORIGIN_20261209.md",
+          "path": "docs/agent-handoffs/HORIZON_NATIVE_EVIDENCE_ORIGIN_20261209.md",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "docs/superpowers/specs/2026-12-09-horizon-evidence-origin-design.md",
+          "path": "docs/superpowers/specs/2026-12-09-horizon-native-source-origin-design.md",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "docs/superpowers/plans/2026-12-09-horizon-evidence-origin.md",
+          "path": "docs/superpowers/plans/2026-12-09-horizon-native-source-origin.md",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -5149,7 +5148,7 @@
     "stale": 68,
     "terminal": 52
   },
-  "generated_at_utc": "2026-12-09T22:41:20.387284Z",
+  "generated_at_utc": "2026-12-09T22:45:26.476015Z",
   "owner_status": {
     "claude": {
       "active": false,
