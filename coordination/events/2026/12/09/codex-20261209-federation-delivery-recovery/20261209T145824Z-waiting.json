@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T145824Z-waiting",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T14:58:24.538689Z",
+  "type": "WAITING",
+  "phase": "restore-federation-delivery",
+  "summary": "Both main branches have verified federation changes. The Engine heartbeat and canonical clock are active, the hourly verification watch is enabled, and the real delivery window is filling. The hosted verdict remains RED at 1 of 2 canonical gate successes and 68 of 144 watchdog successes. If later deliveries hold, the last overlong completion gap can first clear at 13:47:35 UTC on December 10. Native GitHub cron remains independently RED.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/actions/runs/48320824324",
+    "https://github.com/reppiks490/Icarus/actions/runs/48308320989",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48318110118",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48329390379",
+    "https://github.com/reppiks490/Icarus-engine/issues/300"
+  ],
+  "coordination_mode": "independent"
+}

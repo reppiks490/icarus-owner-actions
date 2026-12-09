@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T145824Z-release",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T14:58:24.390918Z",
+  "type": "RELEASE",
+  "phase": "restore-federation-delivery",
+  "summary": "The native-liveness concurrency repair merged and the hosted writer succeeded despite an overlapping ineligible run. Release its source reservation.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/pull/325",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48329366943",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48329822210"
+  ],
+  "coordination_mode": "independent"
+}
