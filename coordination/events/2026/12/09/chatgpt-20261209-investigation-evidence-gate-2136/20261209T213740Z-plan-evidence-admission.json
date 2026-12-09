@@ -1,0 +1,54 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T213740Z-plan-evidence-admission",
+  "session_id": "chatgpt-20261209-investigation-evidence-gate-2136",
+  "at_utc": "2026-12-09T21:37:40Z",
+  "type": "PLAN",
+  "phase": "implementation",
+  "summary": "Create independent read-only evidence admission gate for linking observed portfolio/engine cursor to a research decision only with exact scoped, hash-pinned trusted assertion. Preserve unlinked state, fail-closed stale/conflict cases; build pure-Python validator + Node mirror/contract tests + design/plan/handoff. No overlapping UI, runtime modification, execution or public screenshot.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/research_evidence_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/evidence-admission.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_evidence_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_evidence_admission_js.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-horizon-evidence-admission-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-horizon-evidence-admission.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/HORIZON_EVIDENCE_ADMISSION_20261209.md"
+    }
+  ],
+  "dependencies": [
+    "session:chatgpt-20261209-superpowers-investigation-2108",
+    "pr:reppiks490/Icarus#609",
+    "pr:reppiks490/Icarus#602"
+  ],
+  "evidence": [
+    "source:reppiks490/Icarus@4f4acd840ffd6aa4e38cc0ce7625779744f41d7f",
+    "owner:Continue working and building substantially and exhaustively in parallel; document GitHub"
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "next_action": "Implement test-first validator and client mirror in isolated files, verify locally, publish GitHub code-only PR, record precise results and integration instructions. No live execution."
+}
