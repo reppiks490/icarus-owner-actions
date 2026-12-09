@@ -1,0 +1,43 @@
+name: Native offline inventory rehearsal
+on:
+  pull_request:
+    paths:
+      - 'coordination_fabric/native_inventory_rehearsal.py'
+      - 'coordination_fabric/inventory_rehearsal.py'
+      - 'coordination_fabric/inventory_archive.py'
+      - 'coordination_fabric/archive_report.py'
+      - 'coordination_fabric/tasks.py'
+      - 'tests/test_inventory_native_rehearsal.py'
+      - '.github/workflows/inventory-native-rehearsal.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Native rehearsal on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: reppiks490/Icarus
+          ref: '792bc0281b8aa6dbc94b0d7b2039edf70b7de393'
+          path: pinned-icarus
+          persist-credentials: false
+          sparse-checkout: |
+            icarus_engine
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exercise real native HTTP and compare repeated receipts
+        env:
+          ICARUS_NATIVE_TEST_ROOT: ${{ github.workspace }}/pinned-icarus
+        run: python -m unittest discover -s tests -p 'test_inventory_native_rehearsal.py' -v
