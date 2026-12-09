@@ -1,0 +1,55 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T214430Z-discovery-plan",
+  "session_id": "chatgpt-20261209-discovery-engine-publish-2141",
+  "at_utc": "2026-12-09T21:44:30Z",
+  "type": "PLAN",
+  "phase": "documentation-and-reference-publication",
+  "summary": "Publish original Discovery Engine spec/plan and bounded synthetic reference lab with source, tests, fixtures, results, verification, and agent handoff. New isolated paths only, no native dashboard/server, no protected evaluator writes, provider collection, broker actions or deploy.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "docs/superpowers/specs/2026-12-09-discovery-engine-design.md",
+    "docs/superpowers/plans/2026-12-09-discovery-engine.md",
+    "docs/icarus/DISCOVERY_ENGINE_REFERENCE_RESULTS_20261209.md",
+    "docs/agent-handoffs/DISCOVERY_ENGINE_HANDOFF_20261209.md",
+    "research/discovery_reference"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-discovery-engine-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-discovery-engine.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/DISCOVERY_ENGINE_REFERENCE_RESULTS_20261209.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/DISCOVERY_ENGINE_HANDOFF_20261209.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "research/discovery_reference"
+    }
+  ],
+  "dependencies": [
+    "policy:full-restart-held",
+    "policy:live-broker-arming-disabled",
+    "source:reppiks490/Icarus@4f4acd840ffd6aa4e38cc0ce7625779744f41d7f"
+  ],
+  "evidence": [
+    "library:ICARUS_DISCOVERY_ENGINE_DESIGN.md",
+    "library:ICARUS_DISCOVERY_ENGINE_IMPLEMENTATION_PLAN.md",
+    "library:ICARUS_DISCOVERY_REFERENCE_LAB.zip",
+    "library:ICARUS_DISCOVERY_REFERENCE_RESULTS.md"
+  ],
+  "next_action": "Publish isolated branch after running fresh 37-test reference suite; open draft PR and post exact-head HANDOFF.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
