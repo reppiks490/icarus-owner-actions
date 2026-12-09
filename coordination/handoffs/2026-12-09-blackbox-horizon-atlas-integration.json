@@ -1,0 +1,15 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261208-blackbox-canonical-replay",
+  "completed_at_utc": "2026-12-09T00:55:32.393Z",
+  "result": "handoff",
+  "summary": "Merged the verified receipt repair into its observatory branch and carried it into both open successors with fast-forward-only merges. Cross-repository source/consumer verification passed. Await fresh hosted results on all three new heads before further integration.",
+  "evidence": [
+    "PR #590 (29 green) merged into #583 at 78374a71c1d935f328a0cdd40853acd9174e5e52.",
+    "PR #584 integrates the fix at b04636b3d0d5cba5dfa68876033744629107ba09; merge tree matched the GitHub combined tree a4296ca73f7f187775d72ae4a5568d2503ae9a98.",
+    "PR #592 integrated Horizon at d4df5cd032ec3e68599efc09d8a2d84fe9996390. The eleven Atlas blobs and all parent changes survived verified compare reads. Initial server merge preview still described an older parent; verified a fresh disjoint-path merge explicitly.",
+    "Local integrated readback verified 14 Git blobs by object identity and ran 23 focused Blackbox, Horizon, Atlas test functions. Exact Oracle #7 source ran 25 unittest tests and emitted 2,433 bytes identical to the dashboard artifact, digest af388e65de28dbc02b7f68dde5d8e46b493f44bd20315345cb304ae4d05acc34. No full local browser, Windows or HTTP suite.",
+    "https://github.com/reppiks490/Icarus/pull/592#issuecomment-7536408103",
+    "CI queued/running on the three refreshed heads. The branches remain research proposals. No deployment or main merge."
+  ]
+}
