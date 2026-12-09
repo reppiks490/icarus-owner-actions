@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T011305Z-plan",
+  "session_id": "codex-20261209-reproducible-source-archive",
+  "at_utc": "2026-12-09T01:13:05.730Z",
+  "type": "PLAN",
+  "phase": "source-archive",
+  "summary": "Implement a local immutable-commit source export with replay verification using Git-native tar archives. The historical Actions export packages selected branch handoffs, and remains independently useful.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/source_archive.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_source_archive.py"
+    }
+  ],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "evidence": [
+    "base 6bb9df78cd6dd5d153adbc89475dba5f61af7ffc"
+  ],
+  "coordination_mode": "independent"
+}
