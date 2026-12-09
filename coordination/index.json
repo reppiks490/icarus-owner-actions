@@ -804,78 +804,22 @@
       "branch": "chatgpt/horizon-observatory-20261209",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [
-        "icarus_engine/experience-ui.js",
-        "icarus_engine/experience-ui.css",
-        "tests_engine/test_workspace_horizon_experience.py",
-        "tests_engine/test_workspace_dashboard_browser.py",
-        "docs/ui/horizon-observatory-20261209"
-      ],
-      "declared_targets": [
-        {
-          "path": "icarus_engine/experience-ui.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/experience-ui.css",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workspace_horizon_experience.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workspace_dashboard_browser.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/ui/horizon-observatory-20261209",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "declared_paths": [],
+      "declared_targets": [],
       "dependencies": [
-        "pr:reppiks490/Icarus#609@b5534631b9df9d6a384d80976130b552bf72bfce",
-        "github-run:48407199651",
         "external:qualified-owner-pc-dashboard-access"
       ],
       "goal": "Integrate the approved portfolio-first Horizon UI direction through the existing experience extension hooks and document design, contracts, validation and agent handoffs.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T21:41:57Z",
-      "latest_summary": "Reviewed corrected exact-head native CI screenshots: Main and CC1 desktop pair Portfolio/Engine before full-width equity and Horizon; Main 390px stacks the summaries and contains Horizon controls/reference panels. Empty-series labels read Unavailable / No observed samples. All 35 other current head checks have passed, including both Windows engine jobs; UI browser attempt 2 remains in progress. Main advanced through independent PR611, limited to the provider-credential test's authorization wording. Verify combined merge tree before closing source integration. Owner-PC adoption remains unobserved and requires a PC-capable agent.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-09T21:49:59Z",
+      "latest_summary": "PR609 merged normally to main as 55b73b8a3fa2f4b06f952706de96a736204a6570; readback confirmed the exact expected combined tree 8250161b291145a8e5472585e9aa0391859269f3. All 36 check runs on feature head b5534631b9df9d6a384d80976130b552bf72bfce passed, including the successful browser retry. Corrected Main/CC desktop/mobile layout was visually accepted. Release all source reservations. Actual owner-PC asset adoption is not performed: this session has no qualified PC control capability. Preserve the running engine and follow the committed adoption guide.",
+      "latest_type": "RELEASE",
       "model_family": "openai",
-      "phase": "native-visual-review-passed-browser-retry",
+      "phase": "source-merged-runtime-adoption-pending",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/experience-ui.js",
-        "icarus_engine/experience-ui.css",
-        "tests_engine/test_workspace_horizon_experience.py",
-        "tests_engine/test_workspace_dashboard_browser.py",
-        "docs/ui/horizon-observatory-20261209"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/experience-ui.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/experience-ui.css",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workspace_horizon_experience.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workspace_dashboard_browser.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/ui/horizon-observatory-20261209",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261209-horizon-dashboard-design",
       "stale": false,
       "status": "active"
@@ -925,17 +869,17 @@
         }
       ],
       "dependencies": [
-        "session:chatgpt-20261209-superpowers-investigation-2108",
         "pr:reppiks490/Icarus#609",
-        "pr:reppiks490/Icarus#602"
+        "pr:reppiks490/Icarus#602",
+        "session:chatgpt-20261209-superpowers-investigation-2108"
       ],
       "goal": "Build an offline, read-only, evidence-qualified observation-to-research link and frozen-comparison admission gate with tests, design/plan and durable agent handoff; do not collide with active Horizon UI/trace owners.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T21:37:40Z",
-      "latest_summary": "Create independent read-only evidence admission gate for linking observed portfolio/engine cursor to a research decision only with exact scoped, hash-pinned trusted assertion. Preserve unlinked state, fail-closed stale/conflict cases; build pure-Python validator + Node mirror/contract tests + design/plan/handoff. No overlapping UI, runtime modification, execution or public screenshot.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T21:48:32Z",
+      "latest_summary": "Draft PR #614 at exact head 0847361aeb9eef352c7f39b57240777c58100d79: GitHub Actions source-integrity run 48413162420, verify run 48413162391 and tests run 48413162767 still queued as of 2026-12-09T21:48:16Z. Local focused tests passed (37 Python, 7 Node) but no hosted pass claimed. Independent receipt provenance producer remains unavailable; no UI integration or PC deployment.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "implementation",
+      "phase": "handoff-ci-pending",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5058,7 +5002,7 @@
     "stale": 66,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T21:49:31.199719Z",
+  "generated_at_utc": "2026-12-09T21:50:51.785014Z",
   "owner_status": {
     "claude": {
       "active": false,
