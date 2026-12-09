@@ -1,0 +1,31 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T063903Z-update",
+  "session_id": "codex-20261209-active-build-completion",
+  "at_utc": "2026-12-09T06:39:03.754323Z",
+  "type": "UPDATE",
+  "phase": "merge-and-verify",
+  "summary": "Route the corrected four-CC profit-and-loss expiry and current firm-catalog test through the existing Chromium workflow. Its browser step requires Playwright and uses that workflow Chromium binary.",
+  "repos": [
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus",
+    "reppiks490/icarus-oracle-blackbox",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_command_center_routes.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/ui-visual-contract.yml"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "local:35 command-centre and connection layout tests passed with Chromium",
+    "root-cause:removed eight-firm form selector observed on both Atlas and latest main; live endpoint returns 200"
+  ],
+  "coordination_mode": "independent"
+}
