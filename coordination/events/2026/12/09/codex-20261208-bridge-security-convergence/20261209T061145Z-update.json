@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T061145Z-update",
+  "session_id": "codex-20261208-bridge-security-convergence",
+  "at_utc": "2026-12-09T06:11:45.128Z",
+  "type": "UPDATE",
+  "phase": "bridge-verified-for-readiness",
+  "summary": "The refreshed bridge revision passed all hosted checks. Review the clean merge state against current main and preserve the exact verification record.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "evidence": [
+    "4b9da00c35fb9e83718e1d90ffb9e337fc16876a: 37 successful checks",
+    "Aggregate verification 48199467037 passed. Current main added 29 disjoint paths since the tested base. No existing review requested changes."
+  ],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "coordination_mode": "independent"
+}
