@@ -2742,53 +2742,6 @@
     },
     {
       "actor": "OpenAI Codex",
-      "branch": "main",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
-        "tests_engine/test_command_center_routes.py",
-        ".github/workflows/ui-visual-contract.yml"
-      ],
-      "declared_targets": [
-        {
-          "path": "tests_engine/test_command_center_routes.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/ui-visual-contract.yml",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
-      "dependencies": [],
-      "goal": "Complete active hosted builds, including the Windows audit shutdown regression affecting the research dashboard stack.",
-      "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T06:39:58.871526Z",
-      "latest_summary": "The post-Bridge Icarus main matrix succeeded on Linux, Windows, mobile, and the Windows Python 3.10 setup path. The browser-only fixture repair is published as a draft with both local Chromium evidence and mandatory hosted visual verification. Waiting on the remaining aggregate and visual jobs.",
-      "latest_type": "WAITING",
-      "model_family": "openai",
-      "phase": "merge-and-verify",
-      "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "tests_engine/test_command_center_routes.py",
-        ".github/workflows/ui-visual-contract.yml"
-      ],
-      "reserved_targets": [
-        {
-          "path": "tests_engine/test_command_center_routes.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/ui-visual-contract.yml",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
-      "session_id": "codex-20261209-active-build-completion",
-      "stale": false,
-      "status": "active"
-    },
-    {
-      "actor": "OpenAI Codex",
       "branch": "codex/b05-offline-research-release-replay",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -3737,12 +3690,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 64,
+    "active": 63,
     "collisions": 0,
     "stale": 55,
-    "terminal": 48
+    "terminal": 49
   },
-  "generated_at_utc": "2026-12-09T06:54:10.248906Z",
+  "generated_at_utc": "2026-12-09T07:07:35.475217Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -4923,6 +4876,29 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261208-unified-subsystem-workspace",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [],
+      "goal": "Complete active hosted builds, including the Windows audit shutdown regression affecting the research dashboard stack.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T07:07:14.954680Z",
+      "latest_summary": "Completed the active Icarus build queue and verified the merged main revision across Linux, Windows, mobile, and the aggregate receipt. Repaired the shared coordination inputs, verified the cross-repository release and replay tools, and published a green browser regression draft. The Icarus and Engine research evidence and the Arsenal route audit are reproducible from the documented sources. The federation monitor continues to report the scheduled delivery shortfall.",
+      "latest_type": "COMPLETE",
+      "model_family": "openai",
+      "phase": "merge-and-verify",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261209-active-build-completion",
       "stale": false,
       "status": "complete"
     },
