@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "001-plan",
+  "session_id": "chatgpt-20261209-unified-replay-utf8-2146",
+  "at_utc": "2026-12-09T21:47:00Z",
+  "type": "PLAN",
+  "phase": "isolated-utf8-regression-repair",
+  "summary": "Observed CI failure at exact #602 head: tests_engine/test_source_text_encoding.py::test_production_tree_pins_literal_utf8 rejects subprocess.check_output(text=True) in tools/unified_ecosystem_replay.py:48. Create isolated branch from #602 head 563d644211882c86bdf69be6ad57805b50ae820a and change only literal encoding='utf-8' at that call. Run available CI and document results. No updates to #602 branch or runtime, tests, server, dashboard, main, provider access or execution.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/unified_ecosystem_replay.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#602",
+    "pr:reppiks490/icarus-owner-actions#180",
+    "policy:live-execution-disabled"
+  ],
+  "evidence": [
+    "CI failure run 48242109393 job 148096555323 and run 48242109321 job 148091442729",
+    "Existing scan test at tests_engine/test_source_text_encoding.py:200",
+    "Isolated patch verifier 3/3 pass; full exact-head suite not yet run"
+  ],
+  "coordination_mode": "independent"
+}
