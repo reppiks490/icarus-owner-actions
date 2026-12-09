@@ -107,3 +107,20 @@ Read the completed Icarus II Deep Research and Implementation Readiness Report. 
 - [Paired cohort #605](https://github.com/reppiks490/Icarus/pull/605) now routes the existing test into Research at head `994ee19979a561b5591907f07744d162d49555ea`. [Workspace preview #606](https://github.com/reppiks490/Icarus/pull/606) already routes to Workspace and includes post-#608 main at `47e07a6939b63623f0dc954dc7e6b057de021c61`. Their local audits retained the 71-file core budget. Six and five focused tests passed respectively. Hosted verification is pending for all four refreshed candidates.
 - [Offline rehearsal #177](https://github.com/reppiks490/icarus-owner-actions/pull/177) produced byte-identical receipts from three isolated Linux runs using Divine artifact 16190802518. The receipt SHA-256 is `7515c026ebb8122d680899732dc2f1121a41ca17bcd4a01fb56dbbc2ed7789c9`. The candidate covers checksum verification, idempotent import, SQLite integrity, malformed or missing input, and loopback readback of generated reports. Windows CI and the actual native engine rehearsal are distinct acceptance steps. No physical laptop receipt exists.
 - [Archive impact and contract #178](https://github.com/reppiks490/icarus-owner-actions/pull/178) exercises archive import, report creation, and the Core dashboard adapter from an immutable pin. Seventeen local tests passed. The initial workflow receives Owner Actions pull requests. Divine and Core caller wiring is follow-up work.
+
+
+## December 9 verified integration checkpoint
+
+Five reviewed pull requests merged by GitHub with their tested head identifiers pinned.
+
+| Scope | Pull request | Merge revision | Pre-merge evidence |
+|---|---|---|---|
+| Paired observer | [Icarus #601](https://github.com/reppiks490/Icarus/pull/601) | `1b6c57d0c46e27d2286411179a5e7d0ac165ccb5` | 32 passing checks |
+| Frozen cohort | [Icarus #605](https://github.com/reppiks490/Icarus/pull/605) | `28f5540c4fa0b989d8a0c65eb86fe1e1520b7257` | 30 passing checks |
+| Workspace comparison | [Icarus #606](https://github.com/reppiks490/Icarus/pull/606) | `8fcbdcfc2f242aaa6fc8f0217b710807187d8619` | 36 passing checks, including Chromium |
+| Archive impact and compatibility | [Owner Actions #178](https://github.com/reppiks490/icarus-owner-actions/pull/178) | `ed509097eb60901163c36badb57fe2c549a495ce` | Four passing checks, including the pinned dashboard adapter |
+| Offline archive rehearsal | [Owner Actions #177](https://github.com/reppiks490/icarus-owner-actions/pull/177) | `f3e338de602945377a12ca04e0033312cef29b91` | Linux and Windows rehearsal and three contract jobs passed |
+
+The rehearsal workflow's original unquoted discovery pattern was interpreted as all tests by the coverage audit. Quoting the existing pattern fixed all three failing contract jobs at `a11656a38db95b882bfc07ab97f8d5ca9968e99d`. The local rehearsal tree with the landed report schema and impact gate had 162 passing tests and one skipped. The [hosted two-OS workflow](https://github.com/reppiks490/icarus-owner-actions/actions/runs/48432502019) used the fixture. The previously logged real Divine archive reproduced in Linux only. Desktop Commander still listed zero devices.
+
+[Native workbench #607](https://github.com/reppiks490/Icarus/pull/607) now has 56 passing checks and one skipped on `792bc0281b8aa6dbc94b0d7b2039edf70b7de393`. The [Chromium job](https://github.com/reppiks490/Icarus/actions/runs/48373109404/job/148550443309) passed the actual browser suite that includes owner, viewer, wrong-head, missing and corrupt evidence on the workbench. The branch remains held because other current sessions reserve `icarus_engine/server.py` and `icarus_engine/verify.py`. The complete manifest, native HTTP extension to the rehearsal, and cross-repository caller workflows are separate open deliverables.
