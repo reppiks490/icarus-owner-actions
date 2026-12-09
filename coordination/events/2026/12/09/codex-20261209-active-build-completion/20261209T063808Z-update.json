@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T063808Z-update",
+  "session_id": "codex-20261209-active-build-completion",
+  "at_utc": "2026-12-09T06:38:08.418360Z",
+  "type": "UPDATE",
+  "phase": "merge-and-verify",
+  "summary": "Claim only the Command Centre browser regression test. The optional real-browser full suite reproduced the timeout both before and after the Bridge merge. The catalog endpoint responds and the test waits on a removed element from the old eight-firm form.",
+  "repos": [
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus",
+    "reppiks490/icarus-oracle-blackbox",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_command_center_routes.py"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "baseline:405d1a024073b32c3f4531fc90c5461ac6dee002 Chromium-failure",
+    "current:700ab60e07152e24ceb5a9e411f6df730c665cd0 matching Chromium-failure",
+    "route:/api/prop-firm-catalog 200; obsolete #firm-catalog locator has zero options",
+    "scope:browser-regression-only; no change to connections UI or trading policies"
+  ],
+  "coordination_mode": "independent"
+}
