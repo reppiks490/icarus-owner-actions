@@ -2837,6 +2837,173 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
+        ".github/workflows/live-engine-federation-gate.yml",
+        ".github/workflows/federation-gate-clock.yml",
+        "tools/federation_gate_clock.py",
+        "tests_engine/test_federation_gate_clock.py",
+        ".github/workflows/interrepo-peer-intelligence.yml",
+        ".github/workflows/cl-federation-watch.yml",
+        "cl_lab/watch.py",
+        "cl_lab/workflow_delivery.py",
+        "icarus_engine/federation_watch_policy.py",
+        "tools/ensure_watchdog_delivery.py",
+        "tests/test_watchdog_delivery_fallback.py",
+        "tests/test_federation_workflow_delivery.py",
+        "tests_cl/test_watch.py",
+        "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md"
+      ],
+      "declared_targets": [
+        {
+          "path": ".github/workflows/live-engine-federation-gate.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/federation-gate-clock.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/federation_gate_clock.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_federation_gate_clock.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/interrepo-peer-intelligence.yml",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": ".github/workflows/cl-federation-watch.yml",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "cl_lab/watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "cl_lab/workflow_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "icarus_engine/federation_watch_policy.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tools/ensure_watchdog_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_watchdog_delivery_fallback.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_federation_workflow_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests_cl/test_watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
+      "dependencies": [],
+      "goal": "Restore operational federation delivery and obtain a hosted GREEN verdict while preserving native cron evidence and delivery floors.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T12:28:51.749556Z",
+      "latest_summary": "Recover actual bilateral gate and watchdog delivery through authenticated GitHub Actions. Keep native cron counts separate, keep both numerical floors, and wait for hosted rolling-window evidence before declaring GREEN.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "restore-federation-delivery",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        ".github/workflows/live-engine-federation-gate.yml",
+        ".github/workflows/federation-gate-clock.yml",
+        "tools/federation_gate_clock.py",
+        "tests_engine/test_federation_gate_clock.py",
+        ".github/workflows/interrepo-peer-intelligence.yml",
+        ".github/workflows/cl-federation-watch.yml",
+        "cl_lab/watch.py",
+        "cl_lab/workflow_delivery.py",
+        "icarus_engine/federation_watch_policy.py",
+        "tools/ensure_watchdog_delivery.py",
+        "tests/test_watchdog_delivery_fallback.py",
+        "tests/test_federation_workflow_delivery.py",
+        "tests_cl/test_watch.py",
+        "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": ".github/workflows/live-engine-federation-gate.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/federation-gate-clock.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/federation_gate_clock.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_federation_gate_clock.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/interrepo-peer-intelligence.yml",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": ".github/workflows/cl-federation-watch.yml",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "cl_lab/watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "cl_lab/workflow_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "icarus_engine/federation_watch_policy.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tools/ensure_watchdog_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_watchdog_delivery_fallback.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_federation_workflow_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests_cl/test_watch.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "docs/agent-handoffs/PEER_HEARTBEAT_RUNBOOK.md",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
+      "session_id": "codex-20261209-federation-delivery-recovery",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
         "coordination_fabric/archive_report.py",
         "tests/test_archive_report.py"
       ],
@@ -2923,6 +3090,73 @@
       "reserved_targets": [],
       "session_id": "codex-20261209-mobile-report-projection",
       "stale": true,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "codex/primary-dashboard-workflow-20261209",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/dashboard.html",
+        "icarus_engine/reference-choreography.css",
+        "tests_engine/test_dashboard_js.py",
+        "tests_engine/test_workspace_dashboard_browser.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/reference-choreography.css",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_dashboard_js.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_dashboard_browser.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [],
+      "goal": "Improve primary Icarus dashboard navigation, selected chart workflow and evidence labels in place.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T12:31:32.577Z",
+      "latest_summary": "Improve primary Icarus dashboard navigation, selected chart workflow and evidence labels in place.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "primary-dashboard",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/dashboard.html",
+        "icarus_engine/reference-choreography.css",
+        "tests_engine/test_dashboard_js.py",
+        "tests_engine/test_workspace_dashboard_browser.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/reference-choreography.css",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_dashboard_js.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_dashboard_browser.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261209-primary-dashboard-workflow",
+      "stale": false,
       "status": "active"
     },
     {
@@ -3524,12 +3758,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 63,
+    "active": 65,
     "collisions": 0,
     "stale": 63,
     "terminal": 49
   },
-  "generated_at_utc": "2026-12-09T11:45:12.025457Z",
+  "generated_at_utc": "2026-12-09T12:31:57.761948Z",
   "owner_status": {
     "claude": {
       "active": false,
