@@ -857,17 +857,18 @@
         }
       ],
       "dependencies": [
-        "external:qualified-owner-pc-dashboard-access",
+        "pr:reppiks490/Icarus#620@d0396f1db9912f7ef13f3061f39d739cb1f400dd",
+        "external:owner-PC-qualified-local-runtime",
         "policy:full-restart-held",
         "policy:live-broker-arming-disabled"
       ],
       "goal": "Complete the reviewed Horizon dashboard handoff with a tested, fail-closed, zero-engine-restart local asset adopter and a verified GitHub agent handoff. Qualify any actual deployment independently; never claim owner-PC adoption without served-byte readback.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T21:54:00Z",
-      "latest_summary": "Build and verify an exact-asset, old-baseline-guarded Horizon adopter for the existing PC dashboard, with served endpoint pre/post readback, rollback, fake-server regression tests and an agent runbook. Source work stays in a new GitHub branch; no remote PC access, engine restart, portfolio state changes, broker actions or portal deployment. Prior PR609 is merged. The physical PC adoption is an external blocker unless an authenticated PC-capable tool is discovered.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T22:08:56Z",
+      "latest_summary": "Horizon guarded local PC adopter implemented on Icarus PR #620. Source script, 18-test synthetic localhost regression suite (17 local passes and 1 source fixture skip), operator runbook and Superpowers plan published. Two documented rollback defects were discovered by failing tests and corrected: receipt finalization failures now restore originals, and failed restore readback recovers the installed revision or reports an unrecovered state. New exact-head hosted CI pending. Private owner PC still not accessed; no dashboard deploy, process restart or broker action. Continue qualification; do not mark live adoption complete.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "guarded-offline-local-adoption-tool",
+      "phase": "source-published-hosted-ci-and-private-pc-gate",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -904,58 +905,220 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "icarus_engine/evidence-admission.js",
-        "tests_engine/test_evidence_admission_js.cjs",
-        "docs/agent-handoffs/HORIZON_EVIDENCE_ADMISSION_20261209.md"
+        "icarus_engine/experience-ui.js",
+        "icarus_engine/experience-ui.css",
+        "icarus_engine/workspace-client.js",
+        "icarus_engine/horizon-evidence-origin-ui.js",
+        "tests_engine/test_horizon_evidence_origin_ui.cjs",
+        "tests_engine/test_horizon_evidence_origin_browser.py",
+        "docs/agent-handoffs/HORIZON_EVIDENCE_ORIGIN_20261209.md",
+        "docs/superpowers/specs/2026-12-09-horizon-evidence-origin-design.md",
+        "docs/superpowers/plans/2026-12-09-horizon-evidence-origin.md"
       ],
       "declared_targets": [
         {
-          "path": "icarus_engine/evidence-admission.js",
+          "path": "icarus_engine/experience-ui.js",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_evidence_admission_js.cjs",
+          "path": "icarus_engine/experience-ui.css",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "docs/agent-handoffs/HORIZON_EVIDENCE_ADMISSION_20261209.md",
+          "path": "icarus_engine/workspace-client.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/horizon-evidence-origin-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_horizon_evidence_origin_ui.cjs",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_horizon_evidence_origin_browser.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/agent-handoffs/HORIZON_EVIDENCE_ORIGIN_20261209.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-09-horizon-evidence-origin-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-horizon-evidence-origin.md",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#614",
         "pr:reppiks490/Icarus#609",
+        "issue:reppiks490/Icarus#617",
         "session:chatgpt-20261209-superpowers-investigation-2108"
       ],
       "goal": "Build an offline, read-only, evidence-qualified observation-to-research link and frozen-comparison admission gate with tests, design/plan and durable agent handoff; do not collide with active Horizon UI/trace owners.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T21:58:00Z",
-      "latest_summary": "Harden previously claimed client evidence admission module with an isolated request generation controller. Prevent stale async backend replies or exceptions from resurrecting research links following workspace/epoch/config/session/cursor changes or explicit logout/reset. Test-first Node cases, then publish branch-only changes; no existing UI/server wiring or expansion to another active session's files.",
+      "last_event_at_utc": "2026-12-09T22:21:00Z",
+      "latest_summary": "Implement owner-requested visible native Horizon frozen-source verification without editing server.py/dashboard.html/blackbox files reserved by another session. Add CSS, additive client read-only shared route allowlist, embedded experience UI provenance panel, offline Node tests and Superpowers documentation. Owner-only existing GET /api/blackbox-research is the source verifier; no real observation-to-decision claim issuer exists, remain explicitly UNLINKED.",
       "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "hardening",
+      "phase": "native-source-adoption",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "icarus_engine/evidence-admission.js",
-        "tests_engine/test_evidence_admission_js.cjs",
-        "docs/agent-handoffs/HORIZON_EVIDENCE_ADMISSION_20261209.md"
+        "icarus_engine/experience-ui.js",
+        "icarus_engine/experience-ui.css",
+        "icarus_engine/workspace-client.js",
+        "icarus_engine/horizon-evidence-origin-ui.js",
+        "tests_engine/test_horizon_evidence_origin_ui.cjs",
+        "tests_engine/test_horizon_evidence_origin_browser.py",
+        "docs/agent-handoffs/HORIZON_EVIDENCE_ORIGIN_20261209.md",
+        "docs/superpowers/specs/2026-12-09-horizon-evidence-origin-design.md",
+        "docs/superpowers/plans/2026-12-09-horizon-evidence-origin.md"
       ],
       "reserved_targets": [
         {
-          "path": "icarus_engine/evidence-admission.js",
+          "path": "icarus_engine/experience-ui.js",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_evidence_admission_js.cjs",
+          "path": "icarus_engine/experience-ui.css",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "docs/agent-handoffs/HORIZON_EVIDENCE_ADMISSION_20261209.md",
+          "path": "icarus_engine/workspace-client.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/horizon-evidence-origin-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_horizon_evidence_origin_ui.cjs",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_horizon_evidence_origin_browser.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/agent-handoffs/HORIZON_EVIDENCE_ORIGIN_20261209.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-09-horizon-evidence-origin-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-horizon-evidence-origin.md",
           "repo": "reppiks490/Icarus"
         }
       ],
       "session_id": "chatgpt-20261209-investigation-evidence-gate-2136",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "ChatGPT",
+      "branch": "chatgpt/merge-rehearsal-20261209",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_merge_rehearsal",
+        "tests_merge_rehearsal",
+        "docs/superpowers/specs/2026-12-09-merge-rehearsal-design.md",
+        "docs/superpowers/plans/2026-12-09-merge-rehearsal.md",
+        "docs/agent-handoffs/ICARUS_MERGE_REHEARSAL_20261209.md",
+        "docs/agent-handoffs/ICARUS_MERGE_REHEARSAL_CASE_20261209.json",
+        ".github/workflows/merge-rehearsal-verify.yml"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_merge_rehearsal",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_merge_rehearsal",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-09-merge-rehearsal-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-merge-rehearsal.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/agent-handoffs/ICARUS_MERGE_REHEARSAL_20261209.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/agent-handoffs/ICARUS_MERGE_REHEARSAL_CASE_20261209.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/merge-rehearsal-verify.yml",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "policy:full-restart-held",
+        "policy:live-broker-arming-disabled",
+        "pr:reppiks490/Icarus#615"
+      ],
+      "goal": "Create an isolated deterministic offline multi-PR Git source rehearsal and policy receipt with synthetic tests, to qualify Icarus #607/#615 composition without touching reserved runtime files, owner PC, providers or trading.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T22:21:00Z",
+      "latest_summary": "The initially named chatgpt/merge-rehearsal-20261209 branch already existed at the exact main commit, apparently from another concurrent actor. To prevent racing or overwriting it, this independent tested implementation is assigned the collision-free branch chatgpt/merge-rehearsal-work-f47b7, base 55b73b8a3fa2f4b06f952706de96a736204a6570. Existing main and other branch left untouched. Local read-only source suite 28/28 passes; 10-file source publication payload SHA-verified byte-for-byte. Pending PR/hosted checks.",
+      "latest_type": "UPDATE",
+      "model_family": "openai",
+      "phase": "isolated-source-publication",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_merge_rehearsal",
+        "tests_merge_rehearsal",
+        "docs/superpowers/specs/2026-12-09-merge-rehearsal-design.md",
+        "docs/superpowers/plans/2026-12-09-merge-rehearsal.md",
+        "docs/agent-handoffs/ICARUS_MERGE_REHEARSAL_20261209.md",
+        "docs/agent-handoffs/ICARUS_MERGE_REHEARSAL_CASE_20261209.json",
+        ".github/workflows/merge-rehearsal-verify.yml"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_merge_rehearsal",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_merge_rehearsal",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-09-merge-rehearsal-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-merge-rehearsal.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/agent-handoffs/ICARUS_MERGE_REHEARSAL_20261209.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/agent-handoffs/ICARUS_MERGE_REHEARSAL_CASE_20261209.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/merge-rehearsal-verify.yml",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "chatgpt-20261209-merge-rehearsal-f47b7",
       "stale": false,
       "status": "active"
     },
@@ -1083,7 +1246,8 @@
         "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-bybit/receipt.json",
         "automation_intelligence/provider_collection_v1/latest/bybit.json",
         "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tickstream/receipt.json",
-        "automation_intelligence/provider_collection_v1/latest/tickstream.json"
+        "automation_intelligence/provider_collection_v1/latest/tickstream.json",
+        "icarus_engine/verify.py"
       ],
       "declared_targets": [
         {
@@ -1229,6 +1393,10 @@
         {
           "path": "automation_intelligence/provider_collection_v1/latest/tickstream.json",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/verify.py",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
@@ -1237,11 +1405,11 @@
       ],
       "goal": "Implement verified provider recovery repairs, validate existing access through approved workflows, and research additional hybrid data uses against current consumption paths.",
       "home_repo": "reppiks490/Icarus-engine",
-      "last_event_at_utc": "2026-12-09T21:52:03Z",
-      "latest_summary": "Engine PR327 revised at64e4b28ddbeae26ea133a333ba496edd4170e777 after hosted CI revealed a real supplemental rows-hook regression; RED reproduced and106 independent compatibility checks now pass. Exact11 provider receipt recovery is PR613. Read-only complete review-candidate publication repair is PR616, with21 tests and actual producer fixtures passing independently. Hosted checks are queued/running; no merge claimed for these three candidates. Fresh Finnhub, Unusual Whales and Intrinio probes all remain authentication blocked. The35-operation Bybit category contract and cache-safe admission/migration unit is under implementation; seven-day denied cooldowns remain unchanged.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-09T22:02:34Z",
+      "latest_summary": "Engine PR327 merged atb8823e9 after all6 hosted test jobs and federation contract passed. Second Bybit catalog/cache unit reviewed:211tests/48subtests and1986native/supplemental API assertions pass. Icarus PR616 hosted plan correctly rejected its new test module because no verification chunk claimed it. Reserve exactly icarus_engine/verify.py to register the test in the required engine chunk; no exclusion, weakened gate, or permission change. PR613 receipts remain awaiting hosted verification. Later pre-repair Engine context21:38 has102495rows/7positive providers and3AlphaVantage numeric entries, superseding the20:55all-empty snapshot.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "hosted-verification-and-catalog-repair",
+      "phase": "publication-routing-and-hosted-verification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -1280,7 +1448,8 @@
         "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-bybit/receipt.json",
         "automation_intelligence/provider_collection_v1/latest/bybit.json",
         "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tickstream/receipt.json",
-        "automation_intelligence/provider_collection_v1/latest/tickstream.json"
+        "automation_intelligence/provider_collection_v1/latest/tickstream.json",
+        "icarus_engine/verify.py"
       ],
       "reserved_targets": [
         {
@@ -1426,52 +1595,13 @@
         {
           "path": "automation_intelligence/provider_collection_v1/latest/tickstream.json",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/verify.py",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "session_id": "chatgpt-20261209-provider-recovery-hybrids-f7956e",
-      "stale": false,
-      "status": "active"
-    },
-    {
-      "actor": "ChatGPT",
-      "branch": "chatgpt/remote-superpowers-handoff-20261209",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
-        "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/SERVER_ROUTE_COMPOSITION_ACCEPTANCE.md"
-      ],
-      "declared_targets": [
-        {
-          "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/SERVER_ROUTE_COMPOSITION_ACCEPTANCE.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
-      "dependencies": [
-        "pr:reppiks490/icarus-owner-actions#180@19826e01f7aa23ad6e6334bbed85aa0d89084d69",
-        "pr:reppiks490/Icarus#602",
-        "pr:reppiks490/Icarus#607",
-        "pr:reppiks490/Icarus#615",
-        "session:chatgpt-20261209-superpowers-investigation-2108"
-      ],
-      "goal": "Publish a source-qualified, read-only GitHub integration and CI-recovery handoff from the December 9 Icarus remote audit, with a tested synthetic UTF-8 patch candidate and next-agent instructions; no Icarus source modification.",
-      "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T21:59:00Z",
-      "latest_summary": "Expanded documentation-only owner-actions draft PR #180 at head 19826e01f7aa23ad6e6334bbed85aa0d89084d69 to six files: original five evidence artifacts plus SERVER_ROUTE_COMPOSITION_ACCEPTANCE.md. The new document maps twelve concrete combined #602/#607 native HTTP acceptance gates with existing source tests, negative authorization/selector cases, workspace/host isolation and explicit nonlive meaning. Read-back verified and PR body updated. No combined server code change/test, owner PC change, live order authority or deployment claimed.",
-      "latest_type": "HANDOFF",
-      "model_family": "openai",
-      "phase": "read-only-route-composition-acceptance",
-      "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/SERVER_ROUTE_COMPOSITION_ACCEPTANCE.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "coordination/handoffs/chatgpt-20261209-remote-superpowers-handoff-2135/SERVER_ROUTE_COMPOSITION_ACCEPTANCE.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
-      "session_id": "chatgpt-20261209-remote-superpowers-handoff-2135",
       "stale": false,
       "status": "active"
     },
@@ -1493,11 +1623,11 @@
       "model_family": "openai",
       "phase": "continuation-handoff",
       "pr": null,
-      "reclaimable": false,
+      "reclaimable": true,
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "chatgpt-20261209-repository-evidence-integrity",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -4067,20 +4197,54 @@
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        ".github/workflows/restored-five-durability-watchdog.yml",
+        "tests/test_restored_five_workflow_contract.py",
+        "automation_intelligence/mcp_interface/events/20261209-bound-watchdog-checkout.json"
+      ],
+      "declared_targets": [
+        {
+          "path": ".github/workflows/restored-five-durability-watchdog.yml",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_restored_five_workflow_contract.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/20261209-bound-watchdog-checkout.json",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
       "dependencies": [],
       "goal": "Restore operational federation delivery and obtain a hosted GREEN verdict while preserving native cron evidence and delivery floors.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T21:20:40.105908Z",
-      "latest_summary": "Second automatic canonical fallback fully passed the bilateral and protected acceptance jobs following the second clock rollover. Its successor remains queued. Hosted assessment credits 3 qualifying canonical successes and 128 watchdog successes. The earlier canonical gap can first clear after 23:31:05 UTC on December 9. The earlier watchdog gap can first clear after 13:47:35 UTC on December 10 if delivery holds. Keep monitoring for operational GREEN and independently record native cron.",
+      "last_event_at_utc": "2026-12-09T22:15:33.209943Z",
+      "latest_summary": "Canceled the stalled watchdog during read-only checkout. The active peer writer automatically queued a replacement, but GitHub has yet to assign a runner and the live gap has crossed the configured 30-minute limit. The checkout timeout repair has 97 local passing tests and is waiting for 14 hosted checks.",
       "latest_type": "WAITING",
       "model_family": "openai",
       "phase": "restore-federation-delivery",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        ".github/workflows/restored-five-durability-watchdog.yml",
+        "tests/test_restored_five_workflow_contract.py",
+        "automation_intelligence/mcp_interface/events/20261209-bound-watchdog-checkout.json"
+      ],
+      "reserved_targets": [
+        {
+          "path": ".github/workflows/restored-five-durability-watchdog.yml",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_restored_five_workflow_contract.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/20261209-bound-watchdog-checkout.json",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
       "session_id": "codex-20261209-federation-delivery-recovery",
       "stale": false,
       "status": "active"
@@ -4982,10 +5146,10 @@
   "counts": {
     "active": 80,
     "collisions": 0,
-    "stale": 67,
-    "terminal": 51
+    "stale": 68,
+    "terminal": 52
   },
-  "generated_at_utc": "2026-12-09T22:00:06.695277Z",
+  "generated_at_utc": "2026-12-09T22:41:20.387284Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -5364,6 +5528,32 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "chatgpt-20261203-native-deployment-readiness",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "ChatGPT",
+      "branch": "chatgpt/remote-superpowers-handoff-20261209",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/icarus-owner-actions#180",
+        "pr:reppiks490/Icarus#615"
+      ],
+      "goal": "Publish a source-qualified, read-only GitHub integration and CI-recovery handoff from the December 9 Icarus remote audit, with a tested synthetic UTF-8 patch candidate and next-agent instructions; no Icarus source modification.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T22:05:00Z",
+      "latest_summary": "Verified six-file docs handoff published on draft PR #180 at 19826e01f7aa23ad6e6334bbed85aa0d89084d69. Original four-file archive, synthetic patch proof and source-qualified #602/#607 combined server acceptance matrix published and GitHub read back. Exactly six added files, no existing source modifications. Separate #602 UTF-8 fix available as draft Icarus PR #615 at 6f354dddcbdec10dbfd9678a24f7727d2e6c295e; hosted CI still running or queued. No runtime, PC, broker or deployment changes. Documentation reservations released.",
+      "latest_type": "COMPLETE",
+      "model_family": "openai",
+      "phase": "documentation-delivered-review-pending",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "chatgpt-20261209-remote-superpowers-handoff-2135",
       "stale": false,
       "status": "complete"
     },
