@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261208-icarus-ii-composition",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Publish 20 build blueprints and 50 integration contracts, then deliver the dependency catalog to the shared Icarus dashboard.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-09T01:11:53.505Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "offline-research",
+    "code",
+    "verification"
+  ],
+  "initial_dependencies": [
+    "repo:reppiks490/Icarus",
+    "issue:reppiks490/icarus-owner-actions#170"
+  ]
+}
