@@ -1,0 +1,120 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "009-oracle-refresh-claim",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T18:44:32Z",
+  "type": "CLAIM",
+  "phase": "oracle-current-main-integration",
+  "summary": "Refresh existing Oracle Blackbox draft PR #6 with current main using a normal two-parent commit and expected-head lease. The original canonical-date patch remains byte-identical; the integrated checked-in Phase XXII suite passes and the frozen benchmark is unchanged. No new source changes, default-branch merge, or claims about the separate V14 archive.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine",
+    "reppiks490/daedalus-research-os",
+    "reppiks490/icarus-causal-router",
+    "reppiks490/icarus-oracle-blackbox"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_event_contract.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_mcp_federation_event_corpus.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/catalog.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_catalog.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/shadow.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_shadow.py"
+    },
+    {
+      "repo": "reppiks490/icarus-causal-router",
+      "path": "tests/test_journal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-causal-router",
+      "path": "tests/test_journal_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/adversarial.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/promotion.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_adversarial.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_promotion.py"
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": "code/phase22_benchmark.py"
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": "code/test_phase22_benchmark.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-oracle-blackbox#6"
+  ],
+  "evidence": [
+    "Existing PR head dd3201b7e05dba2d5f10aa181386c1f0b07b3882; current main 6f394537845e8d44eb3054c5963578f631926048; tested integrated tree 61ac9d2e2e78de65f701483d082cd45687c4348a.",
+    "26 checked-in Phase XXII tests passed; benchmark output 5659 bytes, SHA256 0bc3137cba32183538dcfe80fc90558a3af34751336acba8cf6921009eec39ac, identical to current main.",
+    "Fresh coordination compile on f0163a50b1feea2e325869acbd6e3f61345e4330 reports zero collisions. Only original two source/test paths differ from current main."
+  ],
+  "coordination_mode": "independent"
+}
