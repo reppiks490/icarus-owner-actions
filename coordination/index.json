@@ -2742,165 +2742,6 @@
     },
     {
       "actor": "OpenAI Codex",
-      "branch": "codex/research-dashboard-atlas",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
-        "icarus_engine/unified_system.py",
-        "icarus_engine/server.py",
-        "icarus_engine/dashboard.html",
-        "icarus_engine/blackbox.html",
-        "icarus_engine/unified-system.html",
-        "icarus_engine/unified-system.js",
-        "icarus_engine/unified-system.css",
-        "icarus_engine/unified-replay.json",
-        "tests_engine/test_unified_system.py",
-        "tests_engine/test_unified_ecosystem_replay.py",
-        "tools/unified_ecosystem_replay.py",
-        "docs/icarus/UNIFIED_SYSTEM.md",
-        "docs/icarus/UNIFIED_REPLAY.md"
-      ],
-      "declared_targets": [
-        {
-          "path": "icarus_engine/unified_system.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/dashboard.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/unified-system.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/unified-system.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/unified-system.css",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/unified-replay.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_unified_system.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_unified_ecosystem_replay.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tools/unified_ecosystem_replay.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/UNIFIED_SYSTEM.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/UNIFIED_REPLAY.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
-      "dependencies": [
-        "pr:reppiks490/Icarus#592"
-      ],
-      "goal": "Unify the complete Adaptive Brain subsystem registry, actual observations, explicitly comparable intelligence contributions and Blackbox research evidence in one operational research workspace.",
-      "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T06:03:13.744Z",
-      "latest_summary": "Resume unified research workspace and cross-repository synthetic replay in parallel on the Atlas branch.",
-      "latest_type": "UPDATE",
-      "model_family": "openai",
-      "phase": "parallel-system-and-replay",
-      "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/unified_system.py",
-        "icarus_engine/server.py",
-        "icarus_engine/dashboard.html",
-        "icarus_engine/blackbox.html",
-        "icarus_engine/unified-system.html",
-        "icarus_engine/unified-system.js",
-        "icarus_engine/unified-system.css",
-        "icarus_engine/unified-replay.json",
-        "tests_engine/test_unified_system.py",
-        "tests_engine/test_unified_ecosystem_replay.py",
-        "tools/unified_ecosystem_replay.py",
-        "docs/icarus/UNIFIED_SYSTEM.md",
-        "docs/icarus/UNIFIED_REPLAY.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/unified_system.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/dashboard.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/unified-system.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/unified-system.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/unified-system.css",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/unified-replay.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_unified_system.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_unified_ecosystem_replay.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tools/unified_ecosystem_replay.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/UNIFIED_SYSTEM.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/UNIFIED_REPLAY.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
-      "session_id": "codex-20261208-unified-subsystem-workspace",
-      "stale": false,
-      "status": "active"
-    },
-    {
-      "actor": "OpenAI Codex",
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -3896,12 +3737,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 65,
+    "active": 64,
     "collisions": 0,
     "stale": 55,
-    "terminal": 47
+    "terminal": 48
   },
-  "generated_at_utc": "2026-12-09T06:13:35.962297Z",
+  "generated_at_utc": "2026-12-09T06:22:06.445106Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -5057,6 +4898,31 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261208-runner-timeout-reconciliation",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "codex/research-dashboard-atlas",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/Icarus#592"
+      ],
+      "goal": "Unify the complete Adaptive Brain subsystem registry, actual observations, explicitly comparable intelligence contributions and Blackbox research evidence in one operational research workspace.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T06:14:25.741Z",
+      "latest_summary": "Delivered the unified subsystem workspace, native replay, and timing ablation in draft Icarus PR #602. Local verification complete. Browser rendering and hosted checks remain pending.",
+      "latest_type": "COMPLETE",
+      "model_family": "openai",
+      "phase": "review-branch-delivered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261208-unified-subsystem-workspace",
       "stale": false,
       "status": "complete"
     },
