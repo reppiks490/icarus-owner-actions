@@ -2668,17 +2668,54 @@
       ],
       "goal": "Publish 20 build blueprints and 50 integration contracts, then deliver the dependency catalog to the shared Icarus dashboard.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T01:12:08.605Z",
-      "latest_summary": "Package the 20 blueprints and 50 integration contracts and wire a read-only dependency workbench into the Icarus dashboard. Independent agents own isolated first slices of B05, B09, B14 and B17.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T05:58:14.113Z",
+      "latest_summary": "Rechecked device and tool availability, exercised four implementation lanes in parallel and resumed integration against Atlas-enabled main.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "composition-workbench",
+      "phase": "arsenal-routing-and-workbench",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
+        "icarus_engine/icarus_ii.py",
+        "icarus_engine/icarus-ii.html",
+        "icarus_engine/icarus-ii-catalog.json",
+        "icarus_engine/server.py",
+        "icarus_engine/dashboard.html",
+        "tests_engine/test_icarus_ii.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus_ii.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii-catalog.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_icarus_ii.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261208-icarus-ii-composition",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -2798,6 +2835,9 @@
         "tests_engine/test_access_control.py",
         "tests_engine/test_blackbox_atlas.py",
         "tests_engine/browser_depth.cjs",
+        "tests_engine/test_workspace_api.py",
+        "icarus_engine/umbra_lab/agent_lab.py",
+        "tests_engine/test_umbra_agent_lab.py",
         "code/phase22_dashboard.py",
         "code/test_phase22_dashboard.py",
         ".github/workflows/coordination-maintenance.yml",
@@ -2941,6 +2981,18 @@
           "repo": "reppiks490/Icarus"
         },
         {
+          "path": "tests_engine/test_workspace_api.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/umbra_lab/agent_lab.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_umbra_agent_lab.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
           "path": "code/phase22_dashboard.py",
           "repo": "reppiks490/icarus-oracle-blackbox"
         },
@@ -2960,9 +3012,9 @@
       "dependencies": [],
       "goal": "Complete active hosted builds, including the Windows audit shutdown regression affecting the research dashboard stack.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T05:35:54.219323Z",
-      "latest_summary": "Permit the validated coordination maintenance path to recover after a failed scheduled main audit. The old success-only condition prevented recovery precisely when the board became stale.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-09T05:56:18.449238Z",
+      "latest_summary": "The merged Atlas aggregate suite passed. Complete the running native Atlas suites and independently verify the two narrow follow-up patches before merging.",
+      "latest_type": "WAITING",
       "model_family": "openai",
       "phase": "merge-and-verify",
       "pr": null,
@@ -3002,6 +3054,9 @@
         "tests_engine/test_access_control.py",
         "tests_engine/test_blackbox_atlas.py",
         "tests_engine/browser_depth.cjs",
+        "tests_engine/test_workspace_api.py",
+        "icarus_engine/umbra_lab/agent_lab.py",
+        "tests_engine/test_umbra_agent_lab.py",
         "code/phase22_dashboard.py",
         "code/test_phase22_dashboard.py",
         ".github/workflows/coordination-maintenance.yml",
@@ -3145,6 +3200,18 @@
           "repo": "reppiks490/Icarus"
         },
         {
+          "path": "tests_engine/test_workspace_api.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/umbra_lab/agent_lab.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_umbra_agent_lab.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
           "path": "code/phase22_dashboard.py",
           "repo": "reppiks490/icarus-oracle-blackbox"
         },
@@ -3190,17 +3257,29 @@
       ],
       "goal": "Build B05 offline verified release comparator for Oracle and the Atlas research artifacts.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T01:12:50.925Z",
-      "latest_summary": "Add a standard-library CLI and focused tests on an isolated main-based branch. Compare the pinned local Oracle release output with the Atlas package, verify the Blackbox/Horizon parent relation and identify the RIOS audit as archived.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T05:58:24.104Z",
+      "latest_summary": "Publish the completed, locally verified two-file release replay tool against current main. Neither target path nor proposed branch exists on GitHub.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "implement-offline-comparison",
+      "phase": "publish-draft",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "tools/research/verify_blackbox_release.py",
+        "tests_engine/test_offline_blackbox_release.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "tools/research/verify_blackbox_release.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_offline_blackbox_release.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261209-b05-offline-release-replay",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -3877,14 +3956,43 @@
       "status": "active"
     }
   ],
-  "collisions": [],
+  "collisions": [
+    {
+      "path_pairs": [
+        [
+          "icarus_engine/dashboard.html",
+          "icarus_engine/dashboard.html"
+        ],
+        [
+          "icarus_engine/server.py",
+          "icarus_engine/server.py"
+        ]
+      ],
+      "repo": "reppiks490/Icarus",
+      "sessions": [
+        "codex-20261208-icarus-ii-composition",
+        "codex-20261209-active-build-completion"
+      ],
+      "severity": "collision",
+      "target_pairs": [
+        [
+          "icarus_engine/dashboard.html",
+          "icarus_engine/dashboard.html"
+        ],
+        [
+          "icarus_engine/server.py",
+          "icarus_engine/server.py"
+        ]
+      ]
+    }
+  ],
   "counts": {
     "active": 62,
-    "collisions": 0,
-    "stale": 61,
+    "collisions": 1,
+    "stale": 59,
     "terminal": 46
   },
-  "generated_at_utc": "2026-12-09T05:39:03.990963Z",
+  "generated_at_utc": "2026-12-09T05:58:31.485838Z",
   "owner_status": {
     "claude": {
       "active": false,
