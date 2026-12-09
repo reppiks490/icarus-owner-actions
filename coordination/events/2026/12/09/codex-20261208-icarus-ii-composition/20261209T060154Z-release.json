@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T060154Z-release",
+  "session_id": "codex-20261208-icarus-ii-composition",
+  "at_utc": "2026-12-09T06:01:54.323Z",
+  "type": "RELEASE",
+  "phase": "release-shared-dashboard-paths",
+  "summary": "Release the two shared entry-point files to the active Atlas verification session. Offline workbench is published separately.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    }
+  ],
+  "evidence": [
+    "PR https://github.com/reppiks490/Icarus/pull/599 at 1525e07af2dcc22262c0477ca3472f40285b50ec"
+  ],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "coordination_mode": "independent"
+}
