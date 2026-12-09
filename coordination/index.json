@@ -4696,17 +4696,12 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "coordination_fabric/inventory_rehearsal.py",
         "coordination_fabric/native_inventory_rehearsal.py",
         "tests/test_inventory_native_rehearsal.py",
         ".github/workflows/inventory-native-rehearsal.yml",
         "docs/NATIVE_INVENTORY_REHEARSAL.md"
       ],
       "declared_targets": [
-        {
-          "path": "coordination_fabric/inventory_rehearsal.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
         {
           "path": "coordination_fabric/native_inventory_rehearsal.py",
           "repo": "reppiks490/icarus-owner-actions"
@@ -4730,25 +4725,20 @@
       ],
       "goal": "Exercise the actual read-only native Icarus II HTTP workbench against the pinned Divine archive with a reproducible offline receipt.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T23:40:52.371Z",
-      "latest_summary": "Add an optional revision-pinned, sandboxed native workbench HTTP probe to the offline inventory rehearsal on a separate stacked branch. Confirm owner and viewer projections plus missing, malformed and changed-head evidence without touching Icarus code or owner devices.",
+      "last_event_at_utc": "2026-12-09T23:41:11.970Z",
+      "latest_summary": "Keep the native probe in a distinct CLI module and workflow. Existing rehearsal and workflow are read-only dependencies of this work; composition retains their merge scope.",
       "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "native-offline-rehearsal",
+      "phase": "native-offline-rehearsal-isolated",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "coordination_fabric/inventory_rehearsal.py",
         "coordination_fabric/native_inventory_rehearsal.py",
         "tests/test_inventory_native_rehearsal.py",
         ".github/workflows/inventory-native-rehearsal.yml",
         "docs/NATIVE_INVENTORY_REHEARSAL.md"
       ],
       "reserved_targets": [
-        {
-          "path": "coordination_fabric/inventory_rehearsal.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
         {
           "path": "coordination_fabric/native_inventory_rehearsal.py",
           "repo": "reppiks490/icarus-owner-actions"
@@ -5470,35 +5460,14 @@
       "status": "active"
     }
   ],
-  "collisions": [
-    {
-      "path_pairs": [
-        [
-          "coordination_fabric/inventory_rehearsal.py",
-          "coordination_fabric/inventory_rehearsal.py"
-        ]
-      ],
-      "repo": "reppiks490/icarus-owner-actions",
-      "sessions": [
-        "codex-20261208-icarus-ii-composition",
-        "codex-20261209-native-inventory-rehearsal"
-      ],
-      "severity": "collision",
-      "target_pairs": [
-        [
-          "coordination_fabric/inventory_rehearsal.py",
-          "coordination_fabric/inventory_rehearsal.py"
-        ]
-      ]
-    }
-  ],
+  "collisions": [],
   "counts": {
     "active": 83,
-    "collisions": 1,
+    "collisions": 0,
     "stale": 66,
     "terminal": 52
   },
-  "generated_at_utc": "2026-12-09T23:41:10.886345Z",
+  "generated_at_utc": "2026-12-09T23:41:22.834476Z",
   "owner_status": {
     "claude": {
       "active": false,

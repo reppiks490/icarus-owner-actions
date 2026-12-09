@@ -1,26 +1,5 @@
 {
-  "collisions": [
-    {
-      "path_pairs": [
-        [
-          "coordination_fabric/inventory_rehearsal.py",
-          "coordination_fabric/inventory_rehearsal.py"
-        ]
-      ],
-      "repo": "reppiks490/icarus-owner-actions",
-      "sessions": [
-        "codex-20261208-icarus-ii-composition",
-        "codex-20261209-native-inventory-rehearsal"
-      ],
-      "severity": "collision",
-      "target_pairs": [
-        [
-          "coordination_fabric/inventory_rehearsal.py",
-          "coordination_fabric/inventory_rehearsal.py"
-        ]
-      ]
-    }
-  ],
-  "generated_at_utc": "2026-12-09T23:41:10.886345Z",
+  "collisions": [],
+  "generated_at_utc": "2026-12-09T23:41:22.834476Z",
   "schema_version": "icarus-coordination-collisions-v2"
 }
