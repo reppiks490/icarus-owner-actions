@@ -1,0 +1,101 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T234022Z-update",
+  "session_id": "codex-20261208-icarus-ii-composition",
+  "at_utc": "2026-12-09T23:40:22.583Z",
+  "type": "UPDATE",
+  "phase": "integrate-green-rehearsal",
+  "summary": "Independent Icarus release slices and the Owner Actions contract are merged. The rehearsal's restored workflow pattern passed 158 local tests, then hosted Windows, Linux and all three contract jobs. Review the rehearsal feature files against the newly landed report schema.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/browser_observer.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/report_summary.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mobile_report_observer_ui.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mobile_report_summary.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/phase22_paired.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_phase22_paired.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/workspace_preview.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_preview.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/inventory-rehearsal.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/inventory-impact.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_impact.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/archive_report.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_impact.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/2026-12-08-codex-30-day-worklog.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_rehearsal.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/Icarus#601",
+    "pr:reppiks490/Icarus#605",
+    "pr:reppiks490/Icarus#606",
+    "pr:reppiks490/icarus-owner-actions#177",
+    "pr:reppiks490/icarus-owner-actions#178"
+  ],
+  "evidence": [
+    "Icarus #601 1b6c57d0c46e27d2286411179a5e7d0ac165ccb5, #605 28f5540c4fa0b989d8a0c65eb86fe1e1520b7257, #606 8fcbdcfc2f242aaa6fc8f0217b710807187d8619",
+    "Owner Actions #178 ed509097eb60901163c36badb57fe2c549a495ce",
+    "Owner Actions #177 a11656a38db95b882bfc07ab97f8d5ca9968e99d, runs 48432502019 and 48432502036"
+  ],
+  "coordination_mode": "independent"
+}
