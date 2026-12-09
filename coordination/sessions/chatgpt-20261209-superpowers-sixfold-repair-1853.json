@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "chatgpt-20261209-superpowers-sixfold-repair-1853",
+  "actor": "ChatGPT",
+  "model_family": "openai",
+  "goal": "Superpowers six-workstream ICARUS mission: repair stale authoritative state-document coordination instructions with a regression test, without modifying running Engine or active work.",
+  "home_repo": "reppiks490/Icarus-engine",
+  "branch": "chatgpt/state-coordination-authority-20261209",
+  "started_at_utc": "2026-12-09T18:54:00Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "documentation",
+    "test-driven-development",
+    "remote-desktop-read-only"
+  ],
+  "initial_dependencies": [
+    "coordination:reppiks490/icarus-owner-actions:coordination/START_HERE.md"
+  ]
+}
