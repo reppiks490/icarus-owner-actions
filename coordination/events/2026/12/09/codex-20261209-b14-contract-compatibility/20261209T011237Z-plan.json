@@ -1,0 +1,34 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261209-b14-contract-compatibility",
+  "event_id": "20261209T011237Z-plan",
+  "at_utc": "2026-12-09T01:12:37.407Z",
+  "type": "PLAN",
+  "phase": "b14-compatibility",
+  "summary": "Implement a Git-local CLI to compare pinned producer/consumer contract pairs against identical event blobs and reconcile role-specific outcomes.",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/compare_event_contracts.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_event_contract_comparison.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261209-b14-contract-compatibility.json"
+    }
+  ],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "evidence": [
+    "Engine base 95d4b059624e730f298b37fcb88ada7b20160911",
+    "Existing head #318 and monitor remain independent."
+  ],
+  "coordination_mode": "independent"
+}
