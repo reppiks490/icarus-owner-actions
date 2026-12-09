@@ -4458,15 +4458,16 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#607",
-        "session:codex-20261209-icarus-ii-evidence-projection"
+        "session:codex-20261209-icarus-ii-evidence-projection",
+        "pr:reppiks490/Icarus#625"
       ],
       "goal": "Audit and publish revision-bound integration contract source and test evidence in the native and offline Icarus II workbench.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T23:40:13.142Z",
-      "latest_summary": "Recover the unpublished contract evidence work on an isolated #607-derived branch. Pin source and test routes for evidenced contracts and classify every catalog row. Use the existing workspace test lane without modifying verification routing or server.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T23:43:34.909Z",
+      "latest_summary": "Published isolated four-file draft. Waiting for #607 native release and hosted verification. The existing browser-only check was not run locally.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "manifest-release",
+      "phase": "manifest-native-release-dependency",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -4517,15 +4518,17 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/icarus-owner-actions#178"
+        "pr:reppiks490/icarus-owner-actions#178",
+        "pr:reppiks490/Icarus#624",
+        "pr:reppiks490/divine-providence#67"
       ],
       "goal": "Add Divine producer and Icarus consumer premerge callers for the landed offline inventory chain contract.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T23:40:26.854Z",
-      "latest_summary": "Use pinned Owner Actions compatibility logic in two narrowly scoped premerge workflows. Prove that Divine's uploaded ZIP matches its own run and digest, and that the Core candidate can read the resulting archive report shape. Preserve the producer's existing read scopes and run Core with contents read only.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T23:43:22.341Z",
+      "latest_summary": "Published the Core candidate adapter premerge workflow and Divine producer archive verification. Both use immutable Owner Actions and dashboard dependencies. The Core contract job passed. Awaiting remaining Core checks and Divine's own uploaded-artifact run.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "producer-consumer-premerge-callers",
+      "phase": "hosted-inventory-contract-checks",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5464,7 +5467,7 @@
     "stale": 66,
     "terminal": 52
   },
-  "generated_at_utc": "2026-12-09T23:42:48.453058Z",
+  "generated_at_utc": "2026-12-09T23:43:53.141130Z",
   "owner_status": {
     "claude": {
       "active": false,
