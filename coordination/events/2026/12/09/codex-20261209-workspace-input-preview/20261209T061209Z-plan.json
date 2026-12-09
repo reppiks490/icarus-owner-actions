@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T061209Z-plan",
+  "session_id": "codex-20261209-workspace-input-preview",
+  "at_utc": "2026-12-09T06:12:09.042Z",
+  "type": "PLAN",
+  "phase": "workspace-input-preview",
+  "summary": "Implement comparison-only CLI for explicitly supplied workspace snapshots and a detached settings context; delegate input resolution and validation to the existing runtime. Check source precedence, revision collisions and explicit false/zero.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/workspace_preview.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_preview.py"
+    }
+  ],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "evidence": [
+    "base e5379a35826eaa6d312d0e1a64cb974c97f80f65"
+  ],
+  "coordination_mode": "independent"
+}
