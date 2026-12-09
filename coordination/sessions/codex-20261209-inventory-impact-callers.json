@@ -1,0 +1,19 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261209-inventory-impact-callers",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Add Divine producer and Icarus consumer premerge callers for the landed offline inventory chain contract.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-09T23:40:11.896Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "python",
+    "tests"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/icarus-owner-actions#178"
+  ]
+}
