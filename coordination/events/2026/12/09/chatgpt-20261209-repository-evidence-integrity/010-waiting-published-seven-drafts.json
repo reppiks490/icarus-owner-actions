@@ -1,0 +1,122 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "010-waiting-published-seven-drafts",
+  "session_id": "chatgpt-20261209-repository-evidence-integrity",
+  "at_utc": "2026-12-09T18:47:29Z",
+  "type": "WAITING",
+  "phase": "exact-head-hosted-verification-and-durable-handoff",
+  "summary": "Delivered five new drafts and refreshed two existing drafts across six repositories. Published source bytes match tested files/trees. Completed independent Daedalus composition check: 92 tests pass across both drafts. Preparing durable 43-repository coverage and validation report while exact-head hosted checks run; native Verify assembler integration remains the separately documented composition-owner handoff.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine",
+    "reppiks490/daedalus-research-os",
+    "reppiks490/icarus-causal-router",
+    "reppiks490/icarus-oracle-blackbox"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_evidence.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_archive.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "icarus_engine/federation_event_contract.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "cl_lab/watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_mcp_federation_event_corpus.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/chatgpt-20261209-federation-event-contract.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/catalog.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_catalog.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/shadow.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_shadow.py"
+    },
+    {
+      "repo": "reppiks490/icarus-causal-router",
+      "path": "tests/test_journal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-causal-router",
+      "path": "tests/test_journal_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/adversarial.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "src/daedalus/promotion.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_adversarial.py"
+    },
+    {
+      "repo": "reppiks490/daedalus-research-os",
+      "path": "tests/test_promotion.py"
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": "code/phase22_benchmark.py"
+    },
+    {
+      "repo": "reppiks490/icarus-oracle-blackbox",
+      "path": "code/test_phase22_benchmark.py"
+    }
+  ],
+  "dependencies": [
+    "ci:published-seven-draft-heads",
+    "handoff:codex-20261208-icarus-ii-composition"
+  ],
+  "evidence": [
+    "Icarus#610 fe426e5b7299f78ecbff15b84bc4703cb022f046; Engine#326 a1aacf246dfd6a9c9b2696846d8ecc51525562e3; OwnerActions#179 6ce4e4525951d6db6ff27633ab4b1b187c591c07.",
+    "Daedalus#15 c997632aa8f179627076babe4fa348264e3366f1; #16 7e6f43210ebed8ce678dfa1ef3ef8687b4739292; composed tree 4c516809e1704f047ad19a4d93755a9f046773b9 passes92.",
+    "Refreshed existing CausalRouter#12 4b62f2601187df59461847b613a2ff303a89492f passes54 integrated tests; OracleBlackbox#6 8cf4d3fb776ca8969bed9474aaddbd6feac131a4 passes26 integrated PhaseXXII tests with unchanged benchmark.",
+    "OwnerActions#179 hosted Python3.11/3.12/3.13 all passed. Other pending jobs are recorded as pending, not inherited from old branch heads."
+  ],
+  "coordination_mode": "independent"
+}
