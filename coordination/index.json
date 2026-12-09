@@ -843,15 +843,16 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/icarus-oracle-blackbox#6"
+        "ci:published-seven-draft-heads",
+        "handoff:codex-20261208-icarus-ii-composition"
       ],
       "goal": "Continue repository work with independently verified fixes for incomplete/failed Verify evidence and corrupted archive replay; review newly active work without duplicating reserved paths.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T18:44:32Z",
-      "latest_summary": "Refresh existing Oracle Blackbox draft PR #6 with current main using a normal two-parent commit and expected-head lease. The original canonical-date patch remains byte-identical; the integrated checked-in Phase XXII suite passes and the frozen benchmark is unchanged. No new source changes, default-branch merge, or claims about the separate V14 archive.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-09T18:47:29Z",
+      "latest_summary": "Delivered five new drafts and refreshed two existing drafts across six repositories. Published source bytes match tested files/trees. Completed independent Daedalus composition check: 92 tests pass across both drafts. Preparing durable 43-repository coverage and validation report while exact-head hosted checks run; native Verify assembler integration remains the separately documented composition-owner handoff.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "oracle-current-main-integration",
+      "phase": "exact-head-hosted-verification-and-durable-handoff",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -4204,7 +4205,7 @@
     "stale": 61,
     "terminal": 51
   },
-  "generated_at_utc": "2026-12-09T18:45:33.162166Z",
+  "generated_at_utc": "2026-12-09T18:50:02.192224Z",
   "owner_status": {
     "claude": {
       "active": false,
