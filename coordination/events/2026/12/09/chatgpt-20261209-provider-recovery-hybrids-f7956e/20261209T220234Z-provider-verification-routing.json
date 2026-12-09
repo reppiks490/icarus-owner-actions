@@ -1,0 +1,199 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T220234Z-provider-verification-routing",
+  "session_id": "chatgpt-20261209-provider-recovery-hybrids-f7956e",
+  "at_utc": "2026-12-09T22:02:34Z",
+  "type": "PLAN",
+  "phase": "publication-routing-and-hosted-verification",
+  "summary": "Engine PR327 merged atb8823e9 after all6 hosted test jobs and federation contract passed. Second Bybit catalog/cache unit reviewed:211tests/48subtests and1986native/supplemental API assertions pass. Icarus PR616 hosted plan correctly rejected its new test module because no verification chunk claimed it. Reserve exactly icarus_engine/verify.py to register the test in the required engine chunk; no exclusion, weakened gate, or permission change. PR613 receipts remain awaiting hosted verification. Later pre-repair Engine context21:38 has102495rows/7positive providers and3AlphaVantage numeric entries, superseding the20:55all-empty snapshot.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests/test_github_native_provider_credentials.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/provider_exhaustive_collection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_provider_exhaustive_collection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/research/provider-recovery-hybrid-methods-20261209.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "config/provider_catalog_supplement.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "config/provider_endpoint_catalog.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_provider_bybit_catalog.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/provider-recovery-adapters-20261209-f7956e.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/provider-bybit-catalog-20261209-f7956e.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/provider-exhaustive-collection.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/provider_publication_bundle.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests/test_provider_publication_bundle.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/mcp_interface/events/provider-recovery-publication-20261209-f7956e.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/mcp_interface/events/provider-receipts-recovered-48410900092-1.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-massive/receipt.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/latest/massive.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-twelve/receipt.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/latest/twelve.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-fmp/receipt.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/latest/fmp.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-eodhd/receipt.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/latest/eodhd.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tiingo/receipt.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/latest/tiingo.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-intrinio/receipt.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/latest/intrinio.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-quiver/receipt.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/latest/quiver.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-fred/receipt.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/latest/fred.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-alpaca/receipt.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/latest/alpaca.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-bybit/receipt.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/latest/bybit.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tickstream/receipt.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "automation_intelligence/provider_collection_v1/latest/tickstream.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    }
+  ],
+  "dependencies": [
+    "session:codex-20261209-federation-delivery-recovery",
+    "policy:no-new-provider-spend"
+  ],
+  "evidence": [
+    "github-run:reppiks490/Icarus:48401669632",
+    "source:reppiks490/Icarus@85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+    "local:preflight baseline 1 failed 41 passed; candidate 43 passed; 26 negative policy mutations rejected",
+    "source:Engine collector blob 173963d230b1e6b810d1ac9cd4a74469b90b0d9c; offline candle and exchange binding defects reproduced",
+    "pr:https://github.com/reppiks490/Icarus/pull/611",
+    "github-run:reppiks490/Icarus:48409285457",
+    "github-run:reppiks490/Icarus:48409285446",
+    "github-run:reppiks490/Icarus-engine:48297876403",
+    "source:Engine research_context blob 906ebaeaf2054bf23b90c82ca86d2d80eb93d5c4",
+    "source:tools/build_provider_catalog.py blob 0700c3f4ee649291ea9c4828598971cd3c5a8582",
+    "audit:both current catalogs contain 56 Bybit operations; official current category matrix under review",
+    "merge:reppiks490/Icarus@4f4acd840ffd6aa4e38cc0ce7625779744f41d7f",
+    "github-run:reppiks490/Icarus:48410900092",
+    "local:Engine source blobb06c04dafb39a8872afa1eb3439442d154fd78a3 tests blobcd1db343262695e124ae030edba761541cd6cbd9 93passed independent review",
+    "pr:https://github.com/reppiks490/Icarus-engine/pull/327",
+    "source-run:https://github.com/reppiks490/Icarus/actions/runs/48410900092",
+    "source-artifact:16337693645 sha256:bc228f5d056a296265c181fc867c5b4318c0a1ab1bdd6c1c782c640ecdbc46b1",
+    "pr:https://github.com/reppiks490/Icarus/pull/613",
+    "pr:https://github.com/reppiks490/Icarus/pull/616",
+    "commit:reppiks490/Icarus-engine@64e4b28ddbeae26ea133a333ba496edd4170e777",
+    "local:106 independent core/supplemental/transport checks passed after hosted regression repair",
+    "local:21 publication-bundle tests and actual producer fixtures passed",
+    "merge:reppiks490/Icarus-engine@b8823e9ca1fad51eff4bbbd4d3458623dae9f1ff",
+    "github-run:https://github.com/reppiks490/Icarus/actions/runs/48413788059/job/148696207975",
+    "source:reppiks490/Icarus:icarus_engine/verify.py:e5b7c9a21e739ecfad2c085fa8647ee329d5cf9c",
+    "source:Engine research_context blobd001650ef0199af32906c9c659b886e81cf108f3"
+  ],
+  "next_action": "Register the publication test in normal verification, publish the complete second Engine repair and research checkpoint, then finish hosted verification and collection readback.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
