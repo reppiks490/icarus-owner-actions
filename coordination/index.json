@@ -2625,41 +2625,16 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
-        "icarus_engine/icarus_ii.py",
-        "icarus_engine/icarus-ii.html",
-        "icarus_engine/icarus-ii-catalog.json",
-        "icarus_engine/server.py",
-        "icarus_engine/dashboard.html",
-        "tests_engine/test_icarus_ii.py"
+        "tools/arsenal_inventory.py",
+        "tests_engine/test_arsenal_inventory.py"
       ],
       "declared_targets": [
         {
-          "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
+          "path": "tools/arsenal_inventory.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/icarus_ii.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus-ii.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus-ii-catalog.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/dashboard.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_icarus_ii.py",
+          "path": "tests_engine/test_arsenal_inventory.py",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -2668,49 +2643,24 @@
       ],
       "goal": "Publish 20 build blueprints and 50 integration contracts, then deliver the dependency catalog to the shared Icarus dashboard.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T05:58:14.113Z",
-      "latest_summary": "Rechecked device and tool availability, exercised four implementation lanes in parallel and resumed integration against Atlas-enabled main.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-09T06:02:00.309Z",
+      "latest_summary": "Add a local parser and route-observation report for the supplied Arsenal inventory format. It reports capabilities without running a command or embedding the source attachment.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "arsenal-routing-and-workbench",
+      "phase": "arsenal-invocation-audit",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
-        "icarus_engine/icarus_ii.py",
-        "icarus_engine/icarus-ii.html",
-        "icarus_engine/icarus-ii-catalog.json",
-        "icarus_engine/server.py",
-        "icarus_engine/dashboard.html",
-        "tests_engine/test_icarus_ii.py"
+        "tools/arsenal_inventory.py",
+        "tests_engine/test_arsenal_inventory.py"
       ],
       "reserved_targets": [
         {
-          "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
+          "path": "tools/arsenal_inventory.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/icarus_ii.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus-ii.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus-ii-catalog.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/dashboard.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_icarus_ii.py",
+          "path": "tests_engine/test_arsenal_inventory.py",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -3012,9 +2962,9 @@
       "dependencies": [],
       "goal": "Complete active hosted builds, including the Windows audit shutdown regression affecting the research dashboard stack.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T05:56:18.449238Z",
-      "latest_summary": "The merged Atlas aggregate suite passed. Complete the running native Atlas suites and independently verify the two narrow follow-up patches before merging.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-09T06:00:49.171757Z",
+      "latest_summary": "Restore validation on Owner Actions main by correcting the B05 evidence summary enum while preserving every other byte. The B05 session remains waiting for hosted checks and review.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "merge-and-verify",
       "pr": null,
@@ -3257,11 +3207,11 @@
       ],
       "goal": "Build B05 offline verified release comparator for Oracle and the Atlas research artifacts.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T05:58:24.104Z",
-      "latest_summary": "Publish the completed, locally verified two-file release replay tool against current main. Neither target path nor proposed branch exists on GitHub.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-09T05:59:39.555Z",
+      "latest_summary": "B05 CLI and regression tests published on draft #597. Full hosted matrix and integration review pending.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "publish-draft",
+      "phase": "hosted-verification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -3330,81 +3280,105 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "coordination_fabric/inventory_archive.py",
-        "tests/test_inventory_archive.py"
+        "tools/replay_heartbeat_delivery.py",
+        "tests/test_heartbeat_delivery_replay.py",
+        "automation_intelligence/mcp_interface/events/20261209-b15-heartbeat-replay.json"
       ],
       "declared_targets": [
         {
-          "path": "coordination_fabric/inventory_archive.py",
-          "repo": "reppiks490/icarus-owner-actions"
+          "path": "tools/replay_heartbeat_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
         },
         {
-          "path": "tests/test_inventory_archive.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
-      "dependencies": [],
-      "goal": "Implement and verify B09 local offline intake of an existing Divine task inventory archive using its captured GitHub artifact metadata and exact evidence bytes.",
-      "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T01:12:25.435Z",
-      "latest_summary": "Add an offline stdlib importer for bounded Divine archives with verified digest, source-bound Engine data, atomic storage and replay checks. Test retries, bad inputs and the real archived artifact.",
-      "latest_type": "PLAN",
-      "model_family": "openai",
-      "phase": "offline-archive",
-      "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
-      "session_id": "codex-20261209-local-inventory-archive",
-      "stale": true,
-      "status": "active"
-    },
-    {
-      "actor": "OpenAI Codex",
-      "branch": "codex/ii-reproducible-source-archive",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
-        "tools/source_archive.py",
-        "tests_engine/test_source_archive.py"
-      ],
-      "declared_targets": [
-        {
-          "path": "tools/source_archive.py",
-          "repo": "reppiks490/Icarus"
+          "path": "tests/test_heartbeat_delivery_replay.py",
+          "repo": "reppiks490/Icarus-engine"
         },
         {
-          "path": "tests_engine/test_source_archive.py",
-          "repo": "reppiks490/Icarus"
+          "path": "automation_intelligence/mcp_interface/events/20261209-b15-heartbeat-replay.json",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "dependencies": [
         "issue:reppiks490/icarus-owner-actions#170"
       ],
-      "goal": "Deliver I42 exact-commit deterministic local source archive and replayable receipt as a draft PR.",
-      "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T05:58:35.886Z",
-      "latest_summary": "Resumed the same two-path claim on the current main base. The original 6bb9df7 planning branch has no implementation commits. Publish to codex/ii-source-archive-405d1a0.",
-      "latest_type": "UPDATE",
+      "goal": "Implement I37 B15 offline heartbeat history replay with a digest-pinned transcript and production collector.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T06:00:25.472Z",
+      "latest_summary": "Replay a hash-pinned request/response transcript through the existing heartbeat delivery collector; expose observed-empty versus unavailable results and exact report digests.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "source-archive",
+      "phase": "heartbeat-replay",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "tools/source_archive.py",
-        "tests_engine/test_source_archive.py"
+        "tools/replay_heartbeat_delivery.py",
+        "tests/test_heartbeat_delivery_replay.py",
+        "automation_intelligence/mcp_interface/events/20261209-b15-heartbeat-replay.json"
       ],
       "reserved_targets": [
         {
-          "path": "tools/source_archive.py",
-          "repo": "reppiks490/Icarus"
+          "path": "tools/replay_heartbeat_delivery.py",
+          "repo": "reppiks490/Icarus-engine"
         },
         {
-          "path": "tests_engine/test_source_archive.py",
-          "repo": "reppiks490/Icarus"
+          "path": "tests/test_heartbeat_delivery_replay.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/20261209-b15-heartbeat-replay.json",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
-      "session_id": "codex-20261209-reproducible-source-archive",
+      "session_id": "codex-20261209-b15-heartbeat-replay",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "coordination_fabric/archive_report.py",
+        "tests/test_archive_report.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "coordination_fabric/archive_report.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_archive_report.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/icarus-owner-actions#174"
+      ],
+      "goal": "Implement and verify B09 local offline intake of an existing Divine task inventory archive using its captured GitHub artifact metadata and exact evidence bytes.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T06:01:18.122Z",
+      "latest_summary": "B10 draft #176 is stacked on #174. Both uploaded files matched the locally exercised bytes; 20 local tests passed, the real artifact rendered without network, and three hosted matrix jobs were queued.",
+      "latest_type": "WAITING",
+      "model_family": "openai",
+      "phase": "offline-archive-report",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "coordination_fabric/archive_report.py",
+        "tests/test_archive_report.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "coordination_fabric/archive_report.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_archive_report.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
+      "session_id": "codex-20261209-local-inventory-archive",
       "stale": false,
       "status": "active"
     },
@@ -3968,43 +3942,14 @@
       "status": "active"
     }
   ],
-  "collisions": [
-    {
-      "path_pairs": [
-        [
-          "icarus_engine/dashboard.html",
-          "icarus_engine/dashboard.html"
-        ],
-        [
-          "icarus_engine/server.py",
-          "icarus_engine/server.py"
-        ]
-      ],
-      "repo": "reppiks490/Icarus",
-      "sessions": [
-        "codex-20261208-icarus-ii-composition",
-        "codex-20261209-active-build-completion"
-      ],
-      "severity": "collision",
-      "target_pairs": [
-        [
-          "icarus_engine/dashboard.html",
-          "icarus_engine/dashboard.html"
-        ],
-        [
-          "icarus_engine/server.py",
-          "icarus_engine/server.py"
-        ]
-      ]
-    }
-  ],
+  "collisions": [],
   "counts": {
     "active": 62,
-    "collisions": 1,
-    "stale": 58,
-    "terminal": 46
+    "collisions": 0,
+    "stale": 57,
+    "terminal": 47
   },
-  "generated_at_utc": "2026-12-09T05:58:53.408821Z",
+  "generated_at_utc": "2026-12-09T06:02:23.649933Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -5160,6 +5105,31 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261208-runner-timeout-reconciliation",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "codex/ii-reproducible-source-archive",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "issue:reppiks490/icarus-owner-actions#170"
+      ],
+      "goal": "Deliver I42 exact-commit deterministic local source archive and replayable receipt as a draft PR.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-09T05:59:34.107Z",
+      "latest_summary": "Delivered the reviewed B17/I42 implementation slice as draft PR #598, including exact-head source readback and three passing local Git tests. Hosted CI is a separate PR gate.",
+      "latest_type": "COMPLETE",
+      "model_family": "openai",
+      "phase": "source-archive",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261209-reproducible-source-archive",
       "stale": false,
       "status": "complete"
     },

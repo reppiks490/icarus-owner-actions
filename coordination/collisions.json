@@ -1,34 +1,5 @@
 {
-  "collisions": [
-    {
-      "path_pairs": [
-        [
-          "icarus_engine/dashboard.html",
-          "icarus_engine/dashboard.html"
-        ],
-        [
-          "icarus_engine/server.py",
-          "icarus_engine/server.py"
-        ]
-      ],
-      "repo": "reppiks490/Icarus",
-      "sessions": [
-        "codex-20261208-icarus-ii-composition",
-        "codex-20261209-active-build-completion"
-      ],
-      "severity": "collision",
-      "target_pairs": [
-        [
-          "icarus_engine/dashboard.html",
-          "icarus_engine/dashboard.html"
-        ],
-        [
-          "icarus_engine/server.py",
-          "icarus_engine/server.py"
-        ]
-      ]
-    }
-  ],
-  "generated_at_utc": "2026-12-09T05:58:53.408821Z",
+  "collisions": [],
+  "generated_at_utc": "2026-12-09T06:02:23.649933Z",
   "schema_version": "icarus-coordination-collisions-v2"
 }
