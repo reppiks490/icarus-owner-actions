@@ -1,0 +1,41 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T234409Z-waiting",
+  "session_id": "codex-20261209-native-inventory-rehearsal",
+  "at_utc": "2026-12-09T23:44:09.595Z",
+  "type": "WAITING",
+  "phase": "native-rehearsal-hosted-ci",
+  "summary": "Published isolated native inventory rehearsal after two matching real-artifact Linux receipts. Waiting for hosted Linux and Windows fixture jobs before merge; no physical run.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/native_inventory_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_native_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": ".github/workflows/inventory-native-rehearsal.yml"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/NATIVE_INVENTORY_REHEARSAL.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#177",
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/icarus-owner-actions#181"
+  ],
+  "evidence": [
+    "pr:reppiks490/icarus-owner-actions#181@7b79d326cfba972c3f62d73670b42caf73804db4",
+    "The staged GitHub tree exactly matched local 229cb6d7c83c811582d2d31798e000f1c843d637.",
+    "165 local tests ran with one unrelated skip, including two passing native tests. Repeated actual Divine artifact receipt SHA-256 c05e5c3adf29c0f51c5e90dde892da266a375bbd75f2b3f0158fa3c87fe061cc."
+  ],
+  "coordination_mode": "independent"
+}
