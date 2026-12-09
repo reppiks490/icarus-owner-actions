@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T190509Z-waiting",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-09T19:05:09.453889Z",
+  "type": "WAITING",
+  "phase": "restore-federation-delivery",
+  "summary": "The Engine writer completed its window and handed off to the queued successor. The successor published a fresh peer packet, queued a new bot successor, and launched a successful hosted assessment and watchdog fallback. The hosted verdict is still RED at 2 of 2 canonical and 109 of 144 watchdog successes. Live history has 110 after the latest watchdog completion. The last overlong watchdog interval can clear at 13:47:35 UTC on December 10 if delivery holds. Native cron remains independently RED.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48318110118",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48378874131",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48379553073",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48380460713",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48380455607"
+  ],
+  "coordination_mode": "independent"
+}
