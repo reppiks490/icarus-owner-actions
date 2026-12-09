@@ -1,0 +1,22 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261209T055934Z-complete",
+  "session_id": "codex-20261209-reproducible-source-archive",
+  "at_utc": "2026-12-09T05:59:34.107Z",
+  "type": "COMPLETE",
+  "phase": "source-archive",
+  "summary": "Delivered the reviewed B17/I42 implementation slice as draft PR #598, including exact-head source readback and three passing local Git tests. Hosted CI is a separate PR gate.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "issue:reppiks490/icarus-owner-actions#170"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/598",
+    "head 36007a1f89cbc8e24c00f9f13bf08aa5a5160e4c; base 405d1a024073b32c3f4531fc90c5461ac6dee002",
+    "Three local tests passed on matching source blob ab440b353701191647001c5e5ed6c755a3c7e9a7 and test blob 5562d38bd433958ec2e6bbbcfa71f4ff9aeb527b."
+  ],
+  "coordination_mode": "independent"
+}
