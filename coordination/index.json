@@ -2459,11 +2459,11 @@
       ],
       "goal": "Qualify canonical Blackbox receipt replay used by the Horizon transfer-family audit.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-09T00:50:24.719Z",
-      "latest_summary": "Resume receipt replay work. Merge the verified two-file fix into its observatory parent branch. Check the resulting Horizon and Atlas candidates, and qualify the composite source.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T00:54:10.302Z",
+      "latest_summary": "Verified the replay fix on #583 and fast-forward integration on both #584 and #592. Three fresh heads now need hosted verification. The eleven Atlas-specific blobs were individually preserved.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "integrate-verified-replay",
+      "phase": "integrated-stack-ci",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2538,11 +2538,11 @@
       ],
       "goal": "Review the composed ICARUS bridge security candidate, reconcile its newer regression issues, and merge the verified fix set.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T00:48:57.028Z",
-      "latest_summary": "The test and verification workflows passed for the previous combined revision. Refresh the draft against the current main revision and run the same gates.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-09T00:51:54.853Z",
+      "latest_summary": "Refreshed #545 against main and matched all eight bridge blobs to the passing integrated artifact. Hosted gates queued on current combined head.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "verify-current-bridge-base",
+      "phase": "verify-updated-bridge",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2672,21 +2672,60 @@
         }
       ],
       "dependencies": [
+        "pr:reppiks490/Icarus#596",
         "issue:reppiks490/Icarus#589"
       ],
       "goal": "Require an existing same-packet candidate to pass the published acceptance comparison before claiming idempotent success.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-08T16:57:24.428Z",
-      "latest_summary": "Review candidate persistence when a repeated packet references a locally damaged output. Reuse the published comparison and keep the review handoff gate intact.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-09T00:51:46.836Z",
+      "latest_summary": "Verified offline candidate repair and published draft #596 after checking the branch. Hosted verification is running.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "candidate-idempotence",
+      "phase": "verify-repeat-candidate",
       "pr": null,
-      "reclaimable": true,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/federation_acceptance.py",
+        "tests_engine/test_federation_acceptance.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/federation_acceptance.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_federation_acceptance.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261208-federation-candidate-idempotence",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "repo:reppiks490/Icarus",
+        "issue:reppiks490/icarus-owner-actions#170"
+      ],
+      "goal": "Publish 20 build blueprints and 50 integration contracts, then deliver the dependency catalog to the shared Icarus dashboard.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-09T01:11:53.505Z",
+      "latest_summary": "Publish 20 build blueprints and 50 integration contracts, then deliver the dependency catalog to the shared Icarus dashboard.",
+      "latest_type": "REGISTERED",
+      "model_family": "openai",
+      "phase": "registered",
+      "pr": null,
+      "reclaimable": false,
       "reserved_paths": [],
       "reserved_targets": [],
-      "session_id": "codex-20261208-federation-candidate-idempotence",
-      "stale": true,
+      "session_id": "codex-20261208-icarus-ii-composition",
+      "stale": false,
       "status": "active"
     },
     {
@@ -2788,9 +2827,9 @@
       "dependencies": [],
       "goal": "Complete active hosted builds, including the Windows audit shutdown regression affecting the research dashboard stack.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T00:26:57.456606Z",
-      "latest_summary": "The Windows shutdown bug is fixed in both the research stack and an isolated main pull request. Wait for hosted verification. Scheduled CL lab and watchdog reconciliation finished successfully, and the peer producer published a current packet with its successor queued.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-09T01:11:24.704306Z",
+      "latest_summary": "The audit repair is live and post-merge builds passed. Follow the newly pushed Blackbox stack and bridge build alongside the Engine event-scan completion. Retried the Horizon browser run after reproducing its transient animation assertion under delayed observation.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "merge-and-verify",
       "pr": null,
@@ -3375,12 +3414,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 57,
+    "active": 58,
     "collisions": 0,
-    "stale": 53,
+    "stale": 52,
     "terminal": 46
   },
-  "generated_at_utc": "2026-12-09T00:51:47.198839Z",
+  "generated_at_utc": "2026-12-09T01:12:08.653959Z",
   "owner_status": {
     "claude": {
       "active": false,
