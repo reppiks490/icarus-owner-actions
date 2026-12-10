@@ -4807,12 +4807,17 @@
       ],
       "coordination_mode": "cooperate",
       "declared_paths": [
-        "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md"
+        "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md",
+        ".github/workflows/test.yml"
       ],
       "declared_targets": [
         {
           "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md",
           "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": ".github/workflows/test.yml",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
@@ -4821,20 +4826,25 @@
       ],
       "goal": "Independently verify MFFU NinjaTrader compile and simulation evidence and coordinate with the existing practice session.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-10T23:30:19Z",
-      "latest_summary": "Own independent verification and this worklog. Coordinate the native editor and Sim101 readback with the existing practice worker. No changes to its reserved paths.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-10T23:35:22Z",
+      "latest_summary": "Claim the hosted Windows test-selection change on an isolated branch stacked on #640. The package PR's Windows allowlist omits its eight existing installer and preflight fixture cases. The practice worker retains all runtime paths.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "compile-and-simulation-evidence",
+      "phase": "windows-package-fixture-coverage",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md"
+        "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md",
+        ".github/workflows/test.yml"
       ],
       "reserved_targets": [
         {
           "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md",
           "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": ".github/workflows/test.yml",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "session_id": "codex-20261210-mffu-sim-verification-2328",
@@ -5742,7 +5752,7 @@
     "stale": 98,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-10T23:32:02.658754Z",
+  "generated_at_utc": "2026-12-10T23:35:37.217590Z",
   "owner_status": {
     "claude": {
       "active": false,
