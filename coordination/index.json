@@ -5022,36 +5022,23 @@
       "branch": "codex/mffu-durable-retry-regressions-20261210",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [
-        "tests_engine/test_mffu_ninjatrader_bridge.py"
-      ],
-      "declared_targets": [
-        {
-          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "declared_paths": [],
+      "declared_targets": [],
       "dependencies": [
-        "policy:live-broker-arming-disabled"
+        "policy:live-broker-arming-disabled",
+        "local:parent-mffu-readback-review"
       ],
       "goal": "Extend the MFFU NinjaTrader bridge regression coverage for older execution-event duplicates after restart on draft PR 629.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T07:55:39Z",
-      "latest_summary": "Continue the stale and unreserved PR 629 offline verification lane. Assert that an older duplicate returns the later durable projection after restart and that the duplicate response explicitly leaves ledger reconciliation false. Permit synthetic SQLite fixtures only.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-10T07:58:58.483Z",
+      "latest_summary": "Release the test-file reservation to let the coordinating parent review the local candidate and decide on publication to draft PR 629.",
+      "latest_type": "RELEASE",
       "model_family": "openai",
-      "phase": "mffu-durable-retry-regressions",
+      "phase": "mffu-durable-retry-local-handoff",
       "pr": 629,
       "reclaimable": false,
-      "reserved_paths": [
-        "tests_engine/test_mffu_ninjatrader_bridge.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261210-mffu-retry-regressions-01a25d5f",
       "stale": false,
       "status": "active"
@@ -5798,7 +5785,7 @@
     "stale": 85,
     "terminal": 60
   },
-  "generated_at_utc": "2026-12-10T07:56:56.890729Z",
+  "generated_at_utc": "2026-12-10T07:59:15.030076Z",
   "owner_status": {
     "claude": {
       "active": false,
