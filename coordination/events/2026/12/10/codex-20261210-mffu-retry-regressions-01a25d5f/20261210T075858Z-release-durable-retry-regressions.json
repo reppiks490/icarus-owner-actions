@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T075858Z-release-durable-retry-regressions",
+  "session_id": "codex-20261210-mffu-retry-regressions-01a25d5f",
+  "at_utc": "2026-12-10T07:58:58.483Z",
+  "type": "RELEASE",
+  "phase": "mffu-durable-retry-local-handoff",
+  "summary": "Release the test-file reservation to let the coordinating parent review the local candidate and decide on publication to draft PR 629.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "dependencies": [
+    "policy:live-broker-arming-disabled",
+    "local:parent-mffu-readback-review"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#629@4a54dd3e02663cfc1ae1e0a7ad287ffc4375d77d",
+    "offline-pytest:85-pass",
+    "local-candidate:c8d5d5f3b8a617ff2095518573c5f4a4f0321d4d"
+  ],
+  "next_action": "Parent reads the authorized shared handoff, verifies the local candidate against PR 629, and decides on product publication.",
+  "coordination_mode": "independent"
+}
