@@ -4801,6 +4801,48 @@
     },
     {
       "actor": "Codex",
+      "branch": "main",
+      "cooperates_with": [
+        "codex-20261210-nt-sim101-01a26080"
+      ],
+      "coordination_mode": "cooperate",
+      "declared_paths": [
+        "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
+      "dependencies": [
+        "session:codex-20261210-nt-sim101-01a26080",
+        "pr:reppiks490/Icarus#640"
+      ],
+      "goal": "Independently verify MFFU NinjaTrader compile and simulation evidence and coordinate with the existing practice session.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-10T23:30:19Z",
+      "latest_summary": "Own independent verification and this worklog. Coordinate the native editor and Sim101 readback with the existing practice worker. No changes to its reserved paths.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "compile-and-simulation-evidence",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
+      "session_id": "codex-20261210-mffu-sim-verification-2328",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "Codex",
       "branch": "codex/mffu-readback-store-audit-20261210",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -5695,12 +5737,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 99,
+    "active": 100,
     "collisions": 0,
     "stale": 98,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-10T21:33:16.226092Z",
+  "generated_at_utc": "2026-12-10T23:30:27.672663Z",
   "owner_status": {
     "claude": {
       "active": false,
