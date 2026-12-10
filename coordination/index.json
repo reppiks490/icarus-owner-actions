@@ -4704,53 +4704,104 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
+        ".github/workflows/ui-visual-contract.yml",
+        "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
+        "icarus_engine/icarus-ii.html",
+        "icarus_engine/icarus_ii.py",
+        "icarus_engine/server.py",
+        "icarus_engine/subsystem-connections-ui.js",
         "tests_engine/test_icarus_ii_http.py",
-        "tests_engine/test_workspace_icarus_ii_http.py",
-        ".github/workflows/ui-visual-contract.yml"
+        "tests_engine/test_workspace_icarus_ii_http.py"
       ],
       "declared_targets": [
+        {
+          "path": ".github/workflows/ui-visual-contract.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus_ii.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/subsystem-connections-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": "tests_engine/test_icarus_ii_http.py",
           "repo": "reppiks490/Icarus"
         },
         {
           "path": "tests_engine/test_workspace_icarus_ii_http.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/ui-visual-contract.yml",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#607",
-        "pr:reppiks490/Icarus#625"
+        "pr:reppiks490/Icarus#625",
+        "session:codex-20261209-icarus-ii-manifest-release"
       ],
       "goal": "Unblock the native Icarus II workbench by assigning its HTTP and Chromium tests to the existing Workspace lane using the established path convention.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T00:26:11.426Z",
-      "latest_summary": "Refresh Icarus II #607 as a descendant of the current main and previously tested candidate. Move its native acceptance test under the existing Workspace prefix and update the Chromium command. Use current main's verify.py byte for byte, and check the staged runtime diff before publishing. Reserve only the test and workflow paths while seeking coordination for the existing release files.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-10T00:27:25.997Z",
+      "latest_summary": "Reserve the exact native workbench release paths for preparing and verifying #607. The manifest session released its overlapping paths in immutable commit 55852f2444eae9eef1fef83bca53c4b2ed768e40. The tested candidate retains verify.py byte for byte from current main, routes the renamed HTTP test through Workspace, and preserves its Chromium job.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "workspace-routing-before-shared-code-release",
+      "phase": "native-release-after-manifest-yield",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
+        ".github/workflows/ui-visual-contract.yml",
+        "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
+        "icarus_engine/icarus-ii.html",
+        "icarus_engine/icarus_ii.py",
+        "icarus_engine/server.py",
+        "icarus_engine/subsystem-connections-ui.js",
         "tests_engine/test_icarus_ii_http.py",
-        "tests_engine/test_workspace_icarus_ii_http.py",
-        ".github/workflows/ui-visual-contract.yml"
+        "tests_engine/test_workspace_icarus_ii_http.py"
       ],
       "reserved_targets": [
+        {
+          "path": ".github/workflows/ui-visual-contract.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus_ii.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/subsystem-connections-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": "tests_engine/test_icarus_ii_http.py",
           "repo": "reppiks490/Icarus"
         },
         {
           "path": "tests_engine/test_workspace_icarus_ii_http.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/ui-visual-contract.yml",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -5325,7 +5376,7 @@
     "stale": 67,
     "terminal": 54
   },
-  "generated_at_utc": "2026-12-10T00:27:23.414806Z",
+  "generated_at_utc": "2026-12-10T00:28:28.893927Z",
   "owner_status": {
     "claude": {
       "active": false,
