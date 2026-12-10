@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261210-icarus-mffu-retry-projection-0112",
+  "actor": "Codex",
+  "model_family": "openai",
+  "goal": "Improve paper-only MFFU readback duplicate-retry observability by returning the already durable execution projection without claiming full-history recovery or enabling execution.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/mffu-durable-projection-retry-20261210",
+  "started_at_utc": "2026-12-10T01:12:41Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "python",
+    "github",
+    "readback-verification"
+  ],
+  "initial_dependencies": [
+    "policy:live-broker-arming-disabled",
+    "external:owner-device-simulation-qualification"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T011241Z-plan",
+  "session_id": "codex-20261210-icarus-mffu-retry-projection-0112",
+  "at_utc": "2026-12-10T01:12:41Z",
+  "type": "PLAN",
+  "phase": "duplicate-retry-projection-observability",
+  "summary": "On exact current main, expose the already durable latest execution projection in duplicate execution-event retry responses and document its bounded readback-only meaning. Add a restart regression. Keep the in-memory event window incomplete, strategy-ledger reconciliation false, and all command dispatch disabled.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/MFFU.md"
+    }
+  ],
+  "dependencies": [
+    "policy:live-broker-arming-disabled",
+    "external:owner-device-simulation-qualification"
+  ],
+  "evidence": [
+    "Current main exposes event_retry_after_receipt_commit_may_skip_projection_recovery=true. A duplicate execution event already queries the durable projection but the duplicate response drops it before returning."
+  ],
+  "coordination_mode": "independent"
+}
