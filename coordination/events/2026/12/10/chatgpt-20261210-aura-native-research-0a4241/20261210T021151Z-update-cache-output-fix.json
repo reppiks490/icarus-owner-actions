@@ -1,0 +1,173 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T021151Z-update-cache-output-fix",
+  "session_id": "chatgpt-20261210-aura-native-research-0a4241",
+  "at_utc": "2026-12-10T02:11:51Z",
+  "type": "UPDATE",
+  "phase": "engine-cache-write-path-correction",
+  "summary": "Engine draft PR330 at04971b697299585b9e5f8475f755f773ffe9225a has a successful actual exact-cache audit:2340 retained rows across6 symbols,312/312 required timestamps, all three scientific admission blockers retained. Independent review reproduced an output-parent symlink replacement race in report and snapshot preparation; fix both before merge and re-run hosted evidence. Add one exact MCP repair event path for the corrective commit. Native PR630 required verification and Windows contract pass; full platform checks still being monitored. No scientific evaluation or runtime/broker change.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [
+    "icarus_engine/unified_intelligence.py",
+    "tests_engine/test_unified_intelligence.py",
+    "tests_engine/test_intelligence_feed.py",
+    "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md",
+    "icarus_engine/ascendancy/aura_worker_adapter.py",
+    "icarus_engine/ascendancy/aura_worker.py",
+    "icarus_engine/ascendancy/aura_temporal.py",
+    "icarus_engine/ascendancy/aura_cli.py",
+    "tests_engine/test_aura_worker_adapter.py",
+    "tests_engine/test_aura_temporal.py",
+    "tests_engine/test_aura_cli.py",
+    "tests_engine/fixtures/aura",
+    "icarus_engine/verify.py",
+    "docs/icarus/AURA_RESEARCH.md",
+    "docs/superpowers/specs/2026-12-09-aura-native-research-design.md",
+    "docs/superpowers/plans/2026-12-09-aura-native-research.md",
+    "icarus_engine/backtest.py",
+    "icarus_engine/replay_readiness.py",
+    "tests_engine/test_backtest_readiness.py",
+    ".github/workflows/aura-windows-contract.yml",
+    "tools/aura_cache_admission.py",
+    "tests/test_aura_cache_admission.py",
+    "config/aura_cache_admission_v1.json",
+    "docs/AURA_CACHE_ADMISSION.md",
+    ".github/workflows/aura-cache-admission.yml",
+    "ICARUS_STATE.md",
+    "automation_intelligence/mcp_interface/events/aura-cache-admission-20261210-0a4241.json",
+    "automation_intelligence/mcp_interface/events/aura-cache-admission-write-path-fix-20261210-0a4241.json"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/unified_intelligence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_unified_intelligence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_intelligence_feed.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_temporal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_temporal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/fixtures/aura"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/AURA_RESEARCH.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-aura-native-research-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-aura-native-research.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/backtest.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/replay_readiness.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_backtest_readiness.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/aura-windows-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/aura_cache_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_aura_cache_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "config/aura_cache_admission_v1.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/AURA_CACHE_ADMISSION.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/aura-cache-admission.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "ICARUS_STATE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/aura-cache-admission-20261210-0a4241.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/aura-cache-admission-write-path-fix-20261210-0a4241.json"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#630@992803182dd6f11707965710793ef4bb1b8afe0c",
+    "pr:reppiks490/Icarus-engine#330@04971b697299585b9e5f8475f755f773ffe9225a",
+    "review:Engine-cache-output-race",
+    "policy:no-holdout-relabeling",
+    "policy:full-restart-held"
+  ],
+  "evidence": [
+    "github-run:48454282443:success",
+    "cache-rows:2340;required-grid:312/312",
+    "github-run:48452431862:success",
+    "github-run:48452431846:success"
+  ],
+  "next_action": "Repair both cache-admission write boundaries through race-safe handles, retain regression evidence and corrective provenance, independently re-review, publish and rerun exact-head cache/CI checks.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
