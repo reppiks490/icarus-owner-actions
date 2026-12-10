@@ -4570,7 +4570,6 @@
       "declared_paths": [
         "tests_engine/test_engine_evidence_catalog_pin.py",
         "tests_engine/test_workspace_engine_evidence_catalog_pin.py",
-        "icarus_engine/engine_evidence_catalog.py",
         "icarus_engine/engine_evidence_workspace.py",
         "docs/integrations/ENGINE_EVIDENCE_WORKSPACE_PANEL.md"
       ],
@@ -4581,10 +4580,6 @@
         },
         {
           "path": "tests_engine/test_workspace_engine_evidence_catalog_pin.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/engine_evidence_catalog.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -4601,8 +4596,8 @@
       ],
       "goal": "Restore existing workspace routing for committed Engine evidence regressions and recover the released recorded CL evidence follow-on.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T13:22:04Z",
-      "latest_summary": "Published pinned reader and its recorded CL follow-on. Focused tests and real committed metadata readback verified; hosted review pending.",
+      "last_event_at_utc": "2026-12-10T13:43:28Z",
+      "latest_summary": "Retain the prior pinned-reader and recorded CL dependency lane. Transfer the catalog path to the Main Observatory evidence lane for the shared Sentinel source timestamp follow-on.",
       "latest_type": "WAITING",
       "model_family": "openai",
       "phase": "pinned-reader-and-recorded-cl-hosted-checks",
@@ -4611,7 +4606,6 @@
       "reserved_paths": [
         "tests_engine/test_engine_evidence_catalog_pin.py",
         "tests_engine/test_workspace_engine_evidence_catalog_pin.py",
-        "icarus_engine/engine_evidence_catalog.py",
         "icarus_engine/engine_evidence_workspace.py",
         "docs/integrations/ENGINE_EVIDENCE_WORKSPACE_PANEL.md"
       ],
@@ -4622,10 +4616,6 @@
         },
         {
           "path": "tests_engine/test_workspace_engine_evidence_catalog_pin.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/engine_evidence_catalog.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -5017,7 +5007,8 @@
         "icarus_engine/dashboard.html",
         "tests_engine/test_federation_observatory_ui.cjs",
         "tests_engine/test_workspace_api.py",
-        "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md"
+        "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md",
+        "icarus_engine/engine_evidence_catalog.py"
       ],
       "declared_targets": [
         {
@@ -5039,6 +5030,10 @@
         {
           "path": "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/engine_evidence_catalog.py",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
@@ -5048,8 +5043,8 @@
       ],
       "goal": "Integrate pinned Engine Sentinel and recorded CL evidence in the Main Federation Observatory draft.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T13:37:03Z",
-      "latest_summary": "Build and verify Main-only read access to pinned Engine Sentinel and historical CL delivery evidence on an isolated Observatory draft. No runtime deployment or provider collection.",
+      "last_event_at_utc": "2026-12-10T13:43:28Z",
+      "latest_summary": "Add the previously root-held Engine catalog path to expose the validated Sentinel source timestamp through the Main Observatory draft.",
       "latest_type": "CLAIM",
       "model_family": "openai",
       "phase": "main-observatory-source-integration",
@@ -5060,7 +5055,8 @@
         "icarus_engine/dashboard.html",
         "tests_engine/test_federation_observatory_ui.cjs",
         "tests_engine/test_workspace_api.py",
-        "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md"
+        "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md",
+        "icarus_engine/engine_evidence_catalog.py"
       ],
       "reserved_targets": [
         {
@@ -5081,6 +5077,10 @@
         },
         {
           "path": "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/engine_evidence_catalog.py",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -5750,7 +5750,7 @@
     "stale": 94,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-10T13:37:33.359068Z",
+  "generated_at_utc": "2026-12-10T13:43:42.289006Z",
   "owner_status": {
     "claude": {
       "active": false,
