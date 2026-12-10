@@ -5018,73 +5018,6 @@
       "status": "active"
     },
     {
-      "actor": "Codex",
-      "branch": "codex/master-agent-handoff-directive-20261210",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
-        "AGENTS.md",
-        "coordination/START_HERE.md",
-        "coordination/README.md",
-        "coordination/directives/MASTER_AGENT_WORKLOG_AND_HANDOFF.md"
-      ],
-      "declared_targets": [
-        {
-          "path": "AGENTS.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "coordination/START_HERE.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "coordination/README.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "coordination/directives/MASTER_AGENT_WORKLOG_AND_HANDOFF.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
-      "dependencies": [],
-      "goal": "Publish a portable master ICARUS worklog and handoff directive for all agents and expose it from the canonical coordination entry points.",
-      "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-10T07:43:53Z",
-      "latest_summary": "Publish the owner-requested master worklog and accessible handoff directive and link it from the required starting docs. Policy only.",
-      "latest_type": "PLAN",
-      "model_family": "openai",
-      "phase": "portable-master-directive",
-      "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "AGENTS.md",
-        "coordination/START_HERE.md",
-        "coordination/README.md",
-        "coordination/directives/MASTER_AGENT_WORKLOG_AND_HANDOFF.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "AGENTS.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "coordination/START_HERE.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "coordination/README.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "coordination/directives/MASTER_AGENT_WORKLOG_AND_HANDOFF.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
-      "session_id": "codex-20261210-master-handoff-01a25d5f",
-      "stale": false,
-      "status": "active"
-    },
-    {
       "actor": "OpenAI Codex",
       "branch": "codex/native-icarus-ii-workbench",
       "cooperates_with": [],
@@ -5771,12 +5704,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 92,
+    "active": 91,
     "collisions": 0,
     "stale": 85,
-    "terminal": 59
+    "terminal": 60
   },
-  "generated_at_utc": "2026-12-10T07:51:48.715785Z",
+  "generated_at_utc": "2026-12-10T07:52:46.163937Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -7241,6 +7174,29 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261210-divine-windows-pinned-rehearsal",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "Codex",
+      "branch": "codex/master-agent-handoff-directive-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [],
+      "goal": "Publish a portable master ICARUS worklog and handoff directive for all agents and expose it from the canonical coordination entry points.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-10T07:52:30Z",
+      "latest_summary": "Master ICARUS agent worklog and handoff policy merged. Canonical directive bytes and all three entry-point links were verified on main.",
+      "latest_type": "COMPLETE",
+      "model_family": "openai",
+      "phase": "portable-master-directive-published",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261210-master-handoff-01a25d5f",
       "stale": false,
       "status": "complete"
     },
