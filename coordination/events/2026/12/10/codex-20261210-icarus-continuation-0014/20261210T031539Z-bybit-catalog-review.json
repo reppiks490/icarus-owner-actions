@@ -1,0 +1,54 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261210-icarus-continuation-0014",
+  "event_id": "20261210T031539Z-bybit-catalog-review",
+  "at_utc": "2026-12-10T03:15:39Z",
+  "type": "PLAN",
+  "phase": "provider-catalog-review",
+  "summary": "Rebuild the reviewed Bybit endpoint catalog and verify the complete collector candidate.",
+  "repos": [
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/provider_exhaustive_collection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_provider_exhaustive_collection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "config/provider_catalog_supplement.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "config/provider_endpoint_catalog.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_provider_bybit_catalog.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "scripts/adopt_horizon_ui.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_horizon_adoption.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#327",
+    "pr:reppiks490/Icarus#620"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/pull/327"
+  ],
+  "next_action": "Run the repository checks on codex/bybit-catalog-recovery-20261210.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
