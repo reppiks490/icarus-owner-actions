@@ -2192,15 +2192,16 @@
         "pr:reppiks490/Icarus#631@0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
         "main:reppiks490/Icarus@4a14d547a9939866d95a4656c1bc11a673f6dc33",
         "policy:full-restart-held",
-        "policy:live-broker-arming-disabled"
+        "policy:live-broker-arming-disabled",
+        "session:chatgpt-20261210-aura-expansion-0a4241"
       ],
       "goal": "Deepen native Qlib into causal purged walk-forward research with AURA/Evaluator receipts, independent acceptance and native candidate evidence dossiers; preserve scientific admission and owner runtime boundaries.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T03:06:44Z",
-      "latest_summary": "Combined clean main/AURA and PR631 native-Qlib source; fresh focused baseline passed. Frozen nine-fit synthetic causal protocol (three purged expanding folds for SIGNAL_A/SIGNAL_B/NULL_A) and existing LOW_FIDELITY_REPLAY stage handoff. Exact disjoint targets now claimed for native producer, independent verifier/CI, artifact dossier/UI, and root-owned atomic evaluator attachments/rehearsal. AURA smoke store unchanged; root alone edits evaluator.py and commits. Real retained cache remains admission-blocked. Parallel implementation requested by owner supersedes generic serial SDD advice; all source changes isolated, no runtime or provider actions.",
+      "last_event_at_utc": "2026-12-10T03:16:47Z",
+      "latest_summary": "Native producer committed locally119f7329; protocol SHA256 b07ba37f0ae60d968f1134f948ab5563a03d8b37128976c4dc309812e8ecd13b frozen before runs. Actual Qlib helper conversion/readback and fitting checked; public nine-fit artifact awaits clean combined commit. Fresh combined core tests143passed3native-onlyskips. Root implemented atomic research_artifact_attachments in existing evaluator DB and optional record(evidence_attachment=...) plus readonly snapshot evidence_review; new QlibCausalWorker consumes actual AURA._read_run/_read_dataset/_exclusive APIs without changing AURA-owned files. Consumer independently reconstructs numeric and DB evidence. Read AURA expansion03:11 shared-reader contract; no path collisions. Preserve v1 private method compatibility or coordinate adapter seam before joint integration. No source merge/deployment/provider or data-enrollment changes.",
       "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "implementation-boundaries-frozen",
+      "phase": "native-dossier-independent-integration",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5348,16 +5349,14 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#629",
-        "github-run:48449447937",
-        "github-run:48449447954",
-        "github-run:48449431792"
+        "policy:live-broker-arming-disabled",
+        "external:owner-device-and-account-qualification"
       ],
       "goal": "Improve paper-only MFFU readback duplicate-retry observability by returning the already durable execution projection without claiming full-history recovery or enabling execution.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T01:45:40Z",
-      "latest_summary": "Draft Icarus PR #629 remains open at exact head 4a54dd3e02663cfc1ae1e0a7ad287ffc4375d77d. The focused MFFU bridge, command-journal, readback-journal, and reconciliation suite passed locally (85 tests); independent review found no remaining findings. Source-integrity, all Verify chunks, Linux engine, mobile and Windows restart-setup checks succeeded. The latest Linux engine and two full Windows engine checks are still running.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-10T03:17:50Z",
+      "latest_summary": "Draft Icarus PR #629 remains open at exact head 4a54dd3e02663cfc1ae1e0a7ad287ffc4375d77d. All 30 hosted checks pass. The focused local MFFU/readback suite passed 85 tests and independent review found no remaining findings. Keep the PR draft: owner-PC/device qualification, NinjaTrader SDK compile and simulation, exact account rules/margins, and ledger reconciliation remain unverified. No merge or live execution.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "draft-pr-hosted-checks",
       "pr": null,
@@ -6133,7 +6132,7 @@
     "stale": 78,
     "terminal": 57
   },
-  "generated_at_utc": "2026-12-10T03:16:15.149072Z",
+  "generated_at_utc": "2026-12-10T03:18:26.726082Z",
   "owner_status": {
     "claude": {
       "active": false,
