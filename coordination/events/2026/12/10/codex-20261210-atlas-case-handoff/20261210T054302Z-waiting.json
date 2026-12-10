@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T054302Z-waiting",
+  "session_id": "codex-20261210-atlas-case-handoff",
+  "at_utc": "2026-12-10T05:43:02.297Z",
+  "type": "WAITING",
+  "phase": "atlas-windows-exact-retry",
+  "summary": "The Atlas Research chunk and 29 checks passed. The first Windows PR run failed the existing Plant download case. The same tree passed the push Windows run. Re-ran the single failed job and isolated the disabled settle clock behavior in a separate Plant draft.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#627",
+    "pr:reppiks490/Icarus#634",
+    "github-run:48440479449"
+  ],
+  "evidence": [
+    "Atlas #627 head a0c1a30c30db2e9aafcfed474a4105671b26eab8 keeps identical contents to the failing synthetic merge 00f465e4d894f992ac7c4c0c5a78fa7c2f8975fc. Retry job 148928850289 running.",
+    "Plant #634 head 9a05d586c8f1d8c8fcdede0fb5179d87283e4060 adds a regression and a one-line repair. No Atlas source changes."
+  ],
+  "coordination_mode": "independent"
+}
