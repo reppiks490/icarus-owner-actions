@@ -1976,21 +1976,21 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#631@b9b8bf1bb677a17b121a5d81dd01c658c1f39188",
-        "github-run:48452976366",
-        "github-run:48452976290",
-        "github-run:48452976356",
-        "github-run:48452976344",
+        "pr:reppiks490/Icarus#631@a2b75a2c17aec0c08ed7a8fd104ac50f87e24f9b",
+        "github-run:48454655469",
+        "github-run:48454655468",
+        "github-run:48454655453",
+        "github-run:48454655450",
         "policy:live-broker-arming-disabled",
         "policy:full-restart-held"
       ],
       "goal": "Complete native Qlib synthetic conversion/readback and model fit/predict, independent CI acceptance, and truthful native ASCENDANCY capability projection.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T02:01:09Z",
-      "latest_summary": "PR631 repaired and published at b9b8bf1bb677a17b121a5d81dd01c658c1f39188, treec05865338d87aa4fa33e7016a71716f03dbf9e74. First hosted head passed real Qlib execution, independent artifact/numerical/refusal checks and Python3.10\u20133.13 external matrix, but browser rehearsal failed and ordinary Verify exposed explicit-encoding/handoff-reference gates. Corrected those owned-source issues, synchronized capture with actual dashboard resize reload, and retained bounded browser diagnostics. Fresh exact repair-head CI is pending; no complete hosted or owner-runtime adoption claim.",
+      "last_event_at_utc": "2026-12-10T02:13:45Z",
+      "latest_summary": "PR631 now a2b75a2c17aec0c08ed7a8fd104ac50f87e24f9b, tree23b5be1873d71c0d01537f3ab1ab30e5e59d708b. Prior head b9b8bf1 passed the complete native/independent/browser lane, Python3.10\u20133.13 matrix, all18 Verify chunks and full Linux engine tests. Independent visual review nevertheless found phone screenshot header overlap and broken approval-label wrapping. Corrected only Qlib's grid and strengthened browser proof to nine fully visible hit-tested targets at actual900px height, with separate unobscured same-width archival capture. Fresh exact-head CI and screenshot review pending; current passes are not inferred from prior head.",
       "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "hosted-gate-repair-and-rendered-acceptance",
+      "phase": "unobscured-phone-workspace-qualification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5744,7 +5744,7 @@
     "stale": 77,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T02:12:41.460490Z",
+  "generated_at_utc": "2026-12-10T02:14:35.527557Z",
   "owner_status": {
     "claude": {
       "active": false,
