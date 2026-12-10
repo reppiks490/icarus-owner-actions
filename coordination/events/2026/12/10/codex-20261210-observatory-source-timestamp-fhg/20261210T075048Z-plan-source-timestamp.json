@@ -1,0 +1,33 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T075048Z-plan-source-timestamp",
+  "session_id": "codex-20261210-observatory-source-timestamp-fhg",
+  "at_utc": "2026-12-10T07:50:48Z",
+  "type": "PLAN",
+  "phase": "observatory-source-timestamp",
+  "summary": "Reclaim the released #632 Observatory timestamp correction in a separate local branch. Scope is the Observatory script only and its existing focused UI test. Parent review precedes product publishing.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_observatory_ui.cjs"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#632",
+    "session:codex-20261210-icarus-federation-observatory-0158"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#632@aa70162d215fc3ef1a72976bda30e28a6d68e717",
+    "Native snapshot uses observed_at_ns; draft card renderer only looks for ISO observation fields."
+  ],
+  "next_action": "Run the focused UI regression on the native payload shape and prepare the local source candidate.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

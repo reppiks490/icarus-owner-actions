@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261210-observatory-source-timestamp-fhg",
+  "actor": "Codex",
+  "model_family": "openai",
+  "goal": "Correct Main Observatory source observation timestamps and freshness on an isolated follow-up to draft Icarus #632",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/observatory-source-timestamp-20261210",
+  "pr": null,
+  "started_at_utc": "2026-12-10T07:50:48Z",
+  "stale_after_minutes": 45,
+  "capabilities": [
+    "javascript",
+    "github"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#632",
+    "session:codex-20261210-icarus-federation-observatory-0158"
+  ]
+}
