@@ -5105,6 +5105,65 @@
       "status": "active"
     },
     {
+      "actor": "Codex",
+      "branch": "codex/mffu-readback-store-audit-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/mffu_readback_store_audit.py",
+        "tests_engine/test_mffu_readback_store_audit.py",
+        "docs/integrations/MFFU_DURABLE_READBACK_AUDIT.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/mffu_readback_store_audit.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mffu_readback_store_audit.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/MFFU_DURABLE_READBACK_AUDIT.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "policy:live-broker-arming-disabled"
+      ],
+      "goal": "Identify receipt, observation and fact discrepancies across matched MFFU SQLite readback copies before retry.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T08:12:10Z",
+      "latest_summary": "Implement a bounded read-only MFFU consistency report for provenance-matched SQLite copies. Use synthetic temp fixtures. No current account state, strategy ledger reconciliation, broker commands, or repair.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "mffu-store-audit",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/mffu_readback_store_audit.py",
+        "tests_engine/test_mffu_readback_store_audit.py",
+        "docs/integrations/MFFU_DURABLE_READBACK_AUDIT.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/mffu_readback_store_audit.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mffu_readback_store_audit.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/MFFU_DURABLE_READBACK_AUDIT.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261210-mffu-store-audit-01a25d5f",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "OpenAI Codex",
       "branch": "codex/native-icarus-ii-workbench",
       "cooperates_with": [],
@@ -5851,12 +5910,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 94,
+    "active": 95,
     "collisions": 0,
     "stale": 85,
     "terminal": 60
   },
-  "generated_at_utc": "2026-12-10T08:12:11.155444Z",
+  "generated_at_utc": "2026-12-10T08:12:34.300461Z",
   "owner_status": {
     "claude": {
       "active": false,
