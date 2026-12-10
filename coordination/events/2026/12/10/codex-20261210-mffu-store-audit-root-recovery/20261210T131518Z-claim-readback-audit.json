@@ -1,0 +1,34 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T131518Z-claim-readback-audit",
+  "session_id": "codex-20261210-mffu-store-audit-root-recovery",
+  "at_utc": "2026-12-10T13:15:18Z",
+  "type": "CLAIM",
+  "phase": "offline-mffu-store-audit-recovery",
+  "summary": "Reclaim stale local audit lane for new operator command that compares matched, quiescent, digest-bound durable readback copies without changing them.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "path": "icarus_engine/mffu_readback_store_audit.py",
+      "repo": "reppiks490/Icarus"
+    },
+    {
+      "path": "tests_engine/test_mffu_readback_store_audit.py",
+      "repo": "reppiks490/Icarus"
+    },
+    {
+      "path": "docs/integrations/MFFU_DURABLE_READBACK_AUDIT.md",
+      "repo": "reppiks490/Icarus"
+    }
+  ],
+  "dependencies": [
+    "policy:live-broker-arming-disabled"
+  ],
+  "evidence": [
+    "Previous preparatory worker terminated before implementation. Verified no concurrent reservation."
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
