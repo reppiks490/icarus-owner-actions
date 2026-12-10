@@ -4888,15 +4888,16 @@
         }
       ],
       "dependencies": [
-        "policy:live-broker-arming-disabled"
+        "pr:reppiks490/Icarus#629",
+        "pr:reppiks490/Icarus#637"
       ],
       "goal": "Complete the offline readback store consistency audit.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T13:22:04Z",
-      "latest_summary": "MFFU offline durable store audit published in draft with 90 focused offline tests; hosted verification and independent review pending.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-10T14:01:12Z",
+      "latest_summary": "Corrected the offline MFFU copy audit to reject unsupported store formats and malformed metadata. Full local MFFU tests and independent synthetic CLI verification passed. Hosted checks restarted.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "offline-audit-draft-review",
+      "phase": "mffu-offline-hosted-verification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5750,7 +5751,7 @@
     "stale": 94,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-10T13:54:40.477969Z",
+  "generated_at_utc": "2026-12-10T14:01:41.643324Z",
   "owner_status": {
     "claude": {
       "active": false,
