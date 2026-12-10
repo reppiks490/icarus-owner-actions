@@ -1,0 +1,104 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T030024Z-plan",
+  "session_id": "chatgpt-20261210-qlib-causal-521b45",
+  "at_utc": "2026-12-10T03:00:24Z",
+  "type": "PLAN",
+  "phase": "combined-source-and-causal-research-design",
+  "summary": "Owner explicitly requested deeper autonomous parallel Icarus implementation and @superpowers after verified PR631. Three read-only audits traced existing AURA/Evaluator, causal-training primitives, UI receipts and shared data admission. Chosen direction connects actual Qlib causal evaluation to existing scientific records and native evaluator UI with protocol-bound comparisons and independent evidence. Initial claim covers isolated integration of already-published PR631 source onto current AURA main and design/plan docs; exact new implementation files will be claimed before edits. Superpowers plugin is listed but uninstalled; pinned upstream skills at22f0b463e7a5e579904dd6211a520321035526f7 are being read and applied directly. No runtime restart, main runtime merge, provider collection/spending, holdout relabeling or execution authority is authorized by this record.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-qlib-native.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-quant-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE_CI.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/capabilities.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_ui.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_workspace_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/rehearse_external_qlib_workspace.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/verify_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-10-qlib-causal-research-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-10-qlib-causal-research.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#631@0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+    "main:reppiks490/Icarus@4a14d547a9939866d95a4656c1bc11a673f6dc33",
+    "policy:full-restart-held",
+    "policy:live-broker-arming-disabled"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/631",
+    "https://github.com/reppiks490/Icarus/pull/630",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486358",
+    "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7",
+    "coordination/summaries/chatgpt-20261210-native-qlib-521b45.json"
+  ],
+  "coordination_mode": "independent"
+}
