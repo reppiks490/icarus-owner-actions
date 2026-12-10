@@ -1,0 +1,63 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T003041Z-claim",
+  "session_id": "codex-20261210-native-workbench-test-routing",
+  "at_utc": "2026-12-10T00:30:41.568Z",
+  "type": "CLAIM",
+  "phase": "preserve-renamed-suite-cross-repo-trigger",
+  "summary": "Add the landed inventory consumer workflow to the release scope. Its path filter points at the old native test filename. Change the filter to the exact new filename so changes to the renamed acceptance test continue to run the compatibility gate.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/ui-visual-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus_ii.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/subsystem-connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_icarus_ii_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_icarus_ii_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/inventory-consumer-contract.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/Icarus#625",
+    "session:codex-20261209-icarus-ii-manifest-release",
+    "pr:reppiks490/Icarus#624"
+  ],
+  "coordination_mode": "independent",
+  "evidence": [
+    "Icarus #607 head e6f0a5d93f33ad318d1165d54366f12d676c90f3, current main 6c70b7d17f6066a14d5b12bf48e8affbdd0954c8, tested uploaded tree 5da01b1505ede205db6eabc33108cca165e2be18.",
+    "26 focused local cases passed; hosted-only Chromium skipped locally. All 368 test files routed exactly once. PR readback confirmed seven paths with no verify.py diff and preserved HTTP acceptance blob.",
+    "github-run:48440029221 Chromium; github-run:48440029371 Verify; github-run:48440029262 inventory consumer; github-run:48440029277 cross-platform tests.",
+    "Source-reference audit found the only remaining mention of the old test name in the #624 workflow path filter. The #624 companion session completed and no active reservation remains on its workflow."
+  ]
+}
