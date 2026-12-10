@@ -1,0 +1,38 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T140112Z-mffu-offline-copy-audit-handoff",
+  "session_id": "codex-20261210-mffu-store-audit-root-recovery",
+  "at_utc": "2026-12-10T14:01:12Z",
+  "type": "HANDOFF",
+  "phase": "mffu-offline-hosted-verification",
+  "summary": "Corrected the offline MFFU copy audit to reject unsupported store formats and malformed metadata. Full local MFFU tests and independent synthetic CLI verification passed. Hosted checks restarted.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "path": "icarus_engine/mffu_readback_store_audit.py",
+      "repo": "reppiks490/Icarus"
+    },
+    {
+      "path": "tests_engine/test_mffu_readback_store_audit.py",
+      "repo": "reppiks490/Icarus"
+    },
+    {
+      "path": "docs/integrations/MFFU_DURABLE_READBACK_AUDIT.md",
+      "repo": "reppiks490/Icarus"
+    }
+  ],
+  "evidence": [
+    "coordination:reppiks490/icarus-owner-actions:coordination/handoffs/20261210T140112Z-mffu-offline-copy-audit.md",
+    "sha256:76F9FF0B5B75221378F75BA55F20455905624789E1A24AB919DF4D8FDE29C8EC",
+    "pr:reppiks490/Icarus#637",
+    "commit:reppiks490/Icarus@a2faf5484ffb50a163ef42db01eca5a063e7d3f1"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#629",
+    "pr:reppiks490/Icarus#637"
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
