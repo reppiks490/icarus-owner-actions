@@ -1,0 +1,22 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T003133Z-waiting",
+  "session_id": "codex-20261210-atlas-case-handoff",
+  "at_utc": "2026-12-10T00:31:33.558Z",
+  "type": "WAITING",
+  "phase": "atlas-portable-case-hosted-checks",
+  "summary": "Retested the portable Atlas checkpoint after adding Windows CRLF read compatibility. The hosted tree matches local output and the draft still awaits exact CI.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#592",
+    "pr:reppiks490/Icarus#597",
+    "pr:reppiks490/Icarus#627"
+  ],
+  "evidence": [
+    "Icarus PR #627 updated to a0c1a30c30db2e9aafcfed474a4105671b26eab8 at matched tree f9f07c7bb6d1a80d281e8daa481fb439dd7a3fe5. Seven focused local tests passed with CRLF verification."
+  ],
+  "coordination_mode": "independent"
+}
