@@ -821,33 +821,11 @@
       "model_family": "openai",
       "phase": "source-published-hosted-ci-and-private-pc-gate",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "scripts/adopt_horizon_ui.py",
-        "tests_engine/test_workspace_horizon_adoption.py",
-        "docs/ui/horizon-observatory-20261209/PC_ADOPTION_TOOL.md",
-        "docs/superpowers/plans/2026-12-09-horizon-pc-adoption.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "scripts/adopt_horizon_ui.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workspace_horizon_adoption.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/ui/horizon-observatory-20261209/PC_ADOPTION_TOOL.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/superpowers/plans/2026-12-09-horizon-pc-adoption.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261209-horizon-pc-adoption-1553",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5192,10 +5170,10 @@
   "counts": {
     "active": 87,
     "collisions": 0,
-    "stale": 73,
+    "stale": 74,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T01:08:53.472988Z",
+  "generated_at_utc": "2026-12-10T01:10:03.100030Z",
   "owner_status": {
     "claude": {
       "active": false,
