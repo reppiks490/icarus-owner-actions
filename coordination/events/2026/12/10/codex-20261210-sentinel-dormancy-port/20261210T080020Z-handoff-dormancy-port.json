@@ -1,0 +1,39 @@
+{
+  "event_id": "20261210T080020Z-handoff-dormancy-port",
+  "phase": "local-implementation-verified-parent-review",
+  "summary": "Current-main Sentinel dormancy port is locally committed and verified. It classifies policy-excluded stale Databento caches without changing collection or spending. Local implementation is ready for independent review.",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "at_utc": "2026-12-10T08:00:20Z",
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#299",
+    "capability:authorized-shared-workspace",
+    "review:parent-implementation-review"
+  ],
+  "targets": [
+    {
+      "path": "tools/data_sentinel.py",
+      "repo": "reppiks490/Icarus-engine"
+    },
+    {
+      "path": "tests/test_dormant_feed_health.py",
+      "repo": "reppiks490/Icarus-engine"
+    }
+  ],
+  "evidence": [
+    "local-candidate:57d4a7cec68bf15ca5ce5138dc6facee0e6322ef",
+    "base:4aded5561bec518e37dfc46bad5b220d48ce3f8c",
+    "tree:3c8d8025a7d727bc113855bf19a76098c5ff4f8f",
+    "shared-handoff-sha256:1EE0C6E22FE7CC96980FA976A1681343F41D1ABE502CD27CEC6CB951DD8708DE",
+    "portable-patch-sha256:6A16152715E39B70494CF55B006E62AABC642C19CE8588D9A78FE7300E5F5A79",
+    "offline unit suites 60 passed",
+    "saved manifest replay 34 stale, 20 unchanged; zero provider calls"
+  ],
+  "type": "HANDOFF",
+  "cooperates_with": [],
+  "session_id": "codex-20261210-sentinel-dormancy-port",
+  "schema_version": "icarus-coordination-event-v2",
+  "next_action": "Parent reads the authorized shared handoff and reviews the exact source and patch before separate draft publication.",
+  "coordination_mode": "independent"
+}
