@@ -1,0 +1,103 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T021345Z-waiting",
+  "session_id": "chatgpt-20261210-native-qlib-521b45",
+  "at_utc": "2026-12-10T02:13:45Z",
+  "type": "WAITING",
+  "phase": "unobscured-phone-workspace-qualification",
+  "summary": "PR631 now a2b75a2c17aec0c08ed7a8fd104ac50f87e24f9b, tree23b5be1873d71c0d01537f3ab1ab30e5e59d708b. Prior head b9b8bf1 passed the complete native/independent/browser lane, Python3.10–3.13 matrix, all18 Verify chunks and full Linux engine tests. Independent visual review nevertheless found phone screenshot header overlap and broken approval-label wrapping. Corrected only Qlib's grid and strengthened browser proof to nine fully visible hit-tested targets at actual900px height, with separate unobscured same-width archival capture. Fresh exact-head CI and screenshot review pending; current passes are not inferred from prior head.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-qlib-native.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/requirements/qlib-native.txt"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/verify_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE_CI.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/capabilities.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_ui.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/rehearse_external_qlib_workspace.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_workspace_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-quant-contract.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#631@a2b75a2c17aec0c08ed7a8fd104ac50f87e24f9b",
+    "github-run:48454655469",
+    "github-run:48454655468",
+    "github-run:48454655453",
+    "github-run:48454655450",
+    "policy:live-broker-arming-disabled",
+    "policy:full-restart-held"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/631",
+    "https://github.com/reppiks490/Icarus/actions/runs/48454655469",
+    "https://github.com/reppiks490/Icarus/actions/runs/48454655453",
+    "Prior hosted b9 native ZIP997adfc37aded5dc964f7952d39fbba7fe29138acdbdee9f44f0623af777c3a6 and acceptance ZIPb1d5c32005b92ee220c820fe2968ace162e0a0faff6c0f36ba052f9bd9a88b94 downloaded and independently rehashed; complete payload accepted again by clean source-bound consumer.",
+    "Current refinement local gates:10rehearsal tests,7NodeUI tests,37adversarial assembler refusals; source integrity0errorsCONFORMANT; handoff reference gatePASS."
+  ],
+  "coordination_mode": "independent"
+}
