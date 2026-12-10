@@ -4855,6 +4855,66 @@
     },
     {
       "actor": "Codex",
+      "branch": "codex/engine-evidence-pin-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/engine_evidence_catalog.py",
+        "tests_engine/test_engine_evidence_catalog_pin.py",
+        "docs/integrations/ENGINE_REAL_EVIDENCE_FEDERATION.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/engine_evidence_catalog.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_engine_evidence_catalog_pin.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/ENGINE_REAL_EVIDENCE_FEDERATION.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus#497",
+        "pr:reppiks490/Icarus#499"
+      ],
+      "goal": "Bind Icarus selected-workspace Engine evidence to regular Git blobs from its approved commit",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T07:59:26Z",
+      "latest_summary": "Correct the actual Engine evidence reader to consume bounded committed blobs while preserving the exact checkout HEAD gate. Prepare offline disposable Git regressions and a local candidate.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "engine-evidence-pin",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/engine_evidence_catalog.py",
+        "tests_engine/test_engine_evidence_catalog_pin.py",
+        "docs/integrations/ENGINE_REAL_EVIDENCE_FEDERATION.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/engine_evidence_catalog.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_engine_evidence_catalog_pin.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/ENGINE_REAL_EVIDENCE_FEDERATION.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261210-engine-evidence-pin-fhg",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "Codex",
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -5780,12 +5840,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 93,
+    "active": 94,
     "collisions": 0,
     "stale": 85,
     "terminal": 60
   },
-  "generated_at_utc": "2026-12-10T07:59:15.030076Z",
+  "generated_at_utc": "2026-12-10T08:00:15.181901Z",
   "owner_status": {
     "claude": {
       "active": false,
