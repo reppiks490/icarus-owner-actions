@@ -1,0 +1,19 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261210-mffu-sim-verification-2328",
+  "actor": "Codex",
+  "model_family": "openai",
+  "goal": "Independently verify MFFU NinjaTrader compile and simulation evidence and coordinate with the existing practice session.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-10T23:28:32Z",
+  "stale_after_minutes": 360,
+  "capabilities": [
+    "github",
+    "python",
+    "verification"
+  ],
+  "initial_dependencies": [
+    "session:codex-20261210-nt-sim101-01a26080"
+  ]
+}
