@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T002852Z-waiting",
+  "session_id": "codex-20261210-divine-windows-pinned-rehearsal",
+  "at_utc": "2026-12-10T00:28:52.612Z",
+  "type": "WAITING",
+  "phase": "hosted-windows-validation",
+  "summary": "Published the isolated Divine workflow and verified source readback. Hosted execution must acquire the pinned original bytes, run the native listener twice offline, and match the Linux receipt.",
+  "repos": [
+    "reppiks490/divine-providence"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": ".github/workflows/pinned-inventory-windows-rehearsal.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#181",
+    "artifact:reppiks490/divine-providence/16190802518",
+    "pr:reppiks490/divine-providence#68"
+  ],
+  "evidence": [
+    "draft:reppiks490/divine-providence#68@a3962e3442387b6f093f49031286e6603d1f4796",
+    "github-run:48440038870",
+    "Workflow YAML and isolated Bash syntax validated locally."
+  ],
+  "coordination_mode": "independent"
+}
