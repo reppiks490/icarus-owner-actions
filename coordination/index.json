@@ -5179,65 +5179,6 @@
       "status": "active"
     },
     {
-      "actor": "OpenAI Codex",
-      "branch": "codex/umbra-scratch-admission-20261210",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
-        "icarus_engine/umbra_lab/scratch_admission.py",
-        "tests_engine/test_umbra_scratch_admission.py",
-        "docs/icarus/UMBRA_SCRATCH_ADMISSION.md"
-      ],
-      "declared_targets": [
-        {
-          "path": "icarus_engine/umbra_lab/scratch_admission.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_umbra_scratch_admission.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/UMBRA_SCRATCH_ADMISSION.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
-      "dependencies": [
-        "pr:reppiks490/Icarus#628"
-      ],
-      "goal": "Implement and verify the B18/I44 laptop scratch reservation offline entry point",
-      "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T05:41:04.041Z",
-      "latest_summary": "Resume B18/I44 review and integrate the verified #628 candidate after checking current main composed source and coordination.",
-      "latest_type": "CLAIM",
-      "model_family": "openai",
-      "phase": "scratch-admission-integration",
-      "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/umbra_lab/scratch_admission.py",
-        "tests_engine/test_umbra_scratch_admission.py",
-        "docs/icarus/UMBRA_SCRATCH_ADMISSION.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/umbra_lab/scratch_admission.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_umbra_scratch_admission.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/UMBRA_SCRATCH_ADMISSION.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
-      "session_id": "codex-20261210-umbra-scratch-admission",
-      "stale": false,
-      "status": "active"
-    },
-    {
       "actor": "Buffy (Codebuff)",
       "branch": "freebuff/vercel-edge",
       "cooperates_with": [],
@@ -5799,12 +5740,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 91,
+    "active": 90,
     "collisions": 0,
     "stale": 81,
-    "terminal": 58
+    "terminal": 59
   },
-  "generated_at_utc": "2026-12-10T05:43:10.675400Z",
+  "generated_at_utc": "2026-12-10T05:43:35.388854Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -7269,6 +7210,31 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261210-divine-windows-pinned-rehearsal",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "codex/umbra-scratch-admission-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/Icarus#628"
+      ],
+      "goal": "Implement and verify the B18/I44 laptop scratch reservation offline entry point",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T05:43:08.511Z",
+      "latest_summary": "Merged B18/I44 offline scratch capacity coordination. Verified exact landed checkout and read back all three reviewed blobs. Main platform and Verify workflows are running.",
+      "latest_type": "COMPLETE",
+      "model_family": "openai",
+      "phase": "scratch-admission-merged",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261210-umbra-scratch-admission",
       "stale": false,
       "status": "complete"
     },
