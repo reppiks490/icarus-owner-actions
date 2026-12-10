@@ -5143,6 +5143,56 @@
       "status": "active"
     },
     {
+      "actor": "Codex",
+      "branch": "codex/sentinel-dormancy-port-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "tools/data_sentinel.py",
+        "tests/test_dormant_feed_health.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "tools/data_sentinel.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_dormant_feed_health.py",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus-engine#299",
+        "session:chatgpt-20261203-trading-risk-numeric-qualification"
+      ],
+      "goal": "Port verified Sentinel distinction for policy-dormant Databento cache health onto current Engine main",
+      "home_repo": "reppiks490/Icarus-engine",
+      "last_event_at_utc": "2026-12-10T07:54:43Z",
+      "latest_summary": "Take over the stale, open Engine PR #299 implementation on a new isolated current-main branch. Preserve the root spend policy. Correct only Sentinel classification and a focused regression.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "implementation",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "tools/data_sentinel.py",
+        "tests/test_dormant_feed_health.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "tools/data_sentinel.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_dormant_feed_health.py",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
+      "session_id": "codex-20261210-sentinel-dormancy-port",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "Buffy (Codebuff)",
       "branch": "freebuff/vercel-edge",
       "cooperates_with": [],
@@ -5704,12 +5754,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 91,
+    "active": 92,
     "collisions": 0,
     "stale": 85,
     "terminal": 60
   },
-  "generated_at_utc": "2026-12-10T07:53:08.681377Z",
+  "generated_at_utc": "2026-12-10T07:54:55.851283Z",
   "owner_status": {
     "claude": {
       "active": false,
