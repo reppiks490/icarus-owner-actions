@@ -1,0 +1,34 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T002958Z-waiting",
+  "session_id": "codex-20261210-b12-offline-handoff",
+  "at_utc": "2026-12-10T00:29:58.435Z",
+  "type": "WAITING",
+  "phase": "b12-i30-hosted-verification",
+  "summary": "Published Owner Actions #182 with a portable handoff and offline verifier. The focused tests and full local suite passed. Awaiting hosted contract verification of the exact draft revision.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_handoff.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_handoff.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/OFFLINE_INVENTORY_HANDOFF.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#182"
+  ],
+  "evidence": [
+    "Published 4f0b684141a338e1246841dd42fa7e7663b26e43, matching exact tested tree 4898ae66a86bb3c6c153842024267b8e484fc7ec.",
+    "170 local tests, two skips. Identical real artifact pack SHA-256 31afd0943fe5518c3e2983f583566b57dcef05bca55f5b6a7b884408eec6dd4e. Offline verification denied Python sockets."
+  ],
+  "coordination_mode": "independent"
+}
