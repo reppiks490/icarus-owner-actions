@@ -19,3 +19,9 @@ This work covers Mission Studio and Synthesis, the Horizon and portfolio dashboa
 - Published this worklog and the continuation PLAN on the coordination repository at `8fe3b2c3b860b164ea9a4f117b81ebc061ec3481`. Read back the published blob.
 - Reproduced #616's hosted coverage-audit failure on exact branch head. Its new publication bundle test was unclaimed. Added one path to the existing engine chunk in the isolated checkout. The complete inventory passed with 364 routed files. The three provider test modules passed all 64 cases. Source integrity examined 806 files and returned zero errors. The workflow, request budgets, and credentials are identical to the current PR.
 - Verified that the proposed #613 Intrinio receipt is for run 48410900092, attempt 1. It records one authenticated attempt rejected by the provider and zero rows. The canonical main receipt is older, from December 5, and reports the same authentication state.
+
+## 2026-12-10 00:21 UTC
+
+- Verified all 11 official artifact SHA-256 digests for provider workflow 48410900092. Each archive contained exactly one derived receipt, which matched both PR #613 paths byte for byte. The PR's 23 paths were unchanged on the inspected main base. All 20 hosted Verify jobs succeeded, including the required receipt.
+- Merged Icarus #613 into protected main at `0575cb53cc4c435124f299cd4d0bb43f0b7859ae`. GitHub PR and canonical Intrinio receipt readback succeeded. The receipt still reports `BLOCKED_AUTHENTICATION`. This merge publishes evidence and does not alter collection code or credential settings.
+- Confirmed `icarus_engine/verify.py` has the same starting blob on the open #616 branch and main. Proceeding on the existing provider publication branch with the exact one-line routing fix from its recorded coordination plan.
