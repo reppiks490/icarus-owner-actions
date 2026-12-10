@@ -1,0 +1,13 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261210-master-handoff-01a25d5f",
+  "completed_at_utc": "2026-12-10T07:52:30Z",
+  "result": "complete",
+  "summary": "Master ICARUS agent worklog and handoff policy merged. Canonical directive bytes and all three entry-point links were verified on main.",
+  "evidence": [
+    "pr:reppiks490/icarus-owner-actions#183@94a0537f860a9a3e89a42cc0dbd00e00ec8dafd6",
+    "github-run:48498878359",
+    "https://github.com/reppiks490/icarus-owner-actions/blob/main/coordination/handoffs/codex-20261210-master-handoff-01a25d5f.md (SHA-256 742C2D6124C2818BFF2F8719428437FE4572CE5BF17FAC60DE13CB14916EE2FA)",
+    "https://github.com/reppiks490/icarus-owner-actions/blob/94a0537f860a9a3e89a42cc0dbd00e00ec8dafd6/coordination/directives/MASTER_AGENT_WORKLOG_AND_HANDOFF.md"
+  ]
+}
