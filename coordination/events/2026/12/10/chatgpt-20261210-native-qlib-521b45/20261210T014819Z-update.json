@@ -1,0 +1,99 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T014819Z-update",
+  "session_id": "chatgpt-20261210-native-qlib-521b45",
+  "at_utc": "2026-12-10T01:48:19Z",
+  "type": "UPDATE",
+  "phase": "integration-publication-preflight",
+  "summary": "Native Qlib, independent consumer, and ASCENDANCY integration are committed locally; real Qlib execution and 452 Python plus six UI tests passed. Extend narrow scope to existing external-quant-contract workflow: its unittest-only discovery cannot import or execute the newly added pytest cases on clean runners. Install declared test/core dependencies and run the complete external pytest selection; require hosted rendered browser acceptance because local Chromium is unavailable.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-qlib-native.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/requirements/qlib-native.txt"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/verify_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE_CI.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/capabilities.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_ui.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/rehearse_external_qlib_workspace.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_workspace_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-quant-contract.yml"
+    }
+  ],
+  "dependencies": [
+    "session:chatgpt-20261210-aura-native-research-0a4241",
+    "session:codex-20261210-native-workbench-test-routing",
+    "policy:live-broker-arming-disabled",
+    "policy:full-restart-held"
+  ],
+  "evidence": [
+    "local integration commit6a8aea54ed70859730be9fd356f1f4035f883ba1",
+    "First actual native receiptc5d6a9c47c8b36875177b70926823563e1d6258497428a167c8005ee4186bf25 sourcef0723893928b741ab443b098600f6927109f21c8; 21payloadfiles; independent acceptance and seven refusals PASS.",
+    "452Python passes,19optional skips,94passing subtests; sixNodeUI passes; source integrity CONFORMANT with0errors.",
+    "Fresh ACTIVE and collisions read: no reservation overlap on external-quant-contract.yml."
+  ],
+  "coordination_mode": "independent"
+}
