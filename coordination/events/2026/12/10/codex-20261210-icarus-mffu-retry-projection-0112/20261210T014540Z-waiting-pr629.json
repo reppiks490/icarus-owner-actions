@@ -1,0 +1,32 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T014540Z-waiting-pr629",
+  "session_id": "codex-20261210-icarus-mffu-retry-projection-0112",
+  "at_utc": "2026-12-10T01:45:40Z",
+  "type": "WAITING",
+  "phase": "draft-pr-hosted-checks",
+  "summary": "Draft Icarus PR #629 remains open at exact head 4a54dd3e02663cfc1ae1e0a7ad287ffc4375d77d. The focused MFFU bridge, command-journal, readback-journal, and reconciliation suite passed locally (85 tests); independent review found no remaining findings. Source-integrity, all Verify chunks, Linux engine, mobile and Windows restart-setup checks succeeded. The latest Linux engine and two full Windows engine checks are still running.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "tests_engine/test_mffu_ninjatrader_bridge.py",
+    "docs/integrations/MFFU.md"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#629",
+    "github-run:48449447937",
+    "github-run:48449447954",
+    "github-run:48449431792"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#629@4a54dd3e02663cfc1ae1e0a7ad287ffc4375d77d",
+    "85 focused MFFU tests passed locally",
+    "independent read-only review: no remaining findings",
+    "all Verify chunks, source-integrity, one Linux engine, mobile, and Windows restart-setup checks succeeded; latest Linux engine and two full Windows engine checks remain pending"
+  ],
+  "next_action": "Monitor exact-head pending engine checks. Keep the PR draft and preserve live-execution and restart gates.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
