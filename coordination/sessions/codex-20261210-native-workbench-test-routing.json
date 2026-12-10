@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261210-native-workbench-test-routing",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Unblock the native Icarus II workbench by assigning its HTTP and Chromium tests to the existing Workspace lane using the established path convention.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/native-icarus-ii-workbench",
+  "started_at_utc": "2026-12-10T00:25:51.120Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "coding",
+    "verification"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/Icarus#625"
+  ]
+}
