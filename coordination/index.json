@@ -5279,11 +5279,11 @@
       ],
       "goal": "Add an integrated read-only Federation Observatory view to the ICARUS dashboard with independent runtime, native-subsystem, repository/CI, and structural evidence planes.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T03:12:14Z",
-      "latest_summary": "PR #632 exact head aa70162d215fc3ef1a72976bda30e28a6d68e717 now has 53 of 55 checks successful, 1 in progress, and 1 skipped. One Windows engine run passed; the final Windows engine run remains active. No failures at the latest readback. Continue monitoring; do not merge or deploy.",
+      "last_event_at_utc": "2026-12-10T03:19:50Z",
+      "latest_summary": "Draft PR #632 at exact head aa70162d215fc3ef1a72976bda30e28a6d68e717 has completed hosted checks: 54 successful, 1 skipped, 0 failed. Local focused Node UI suite passed 5 tests; the full dashboard JavaScript pytest suite passed after rebase; independent review found no actionable issues. Keep as draft. No merge, restart, or deployment; live whole-federation endpoint remains a separate dependency.",
       "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "draft-pr-hosted-checks",
+      "phase": "draft-pr-hosted-checks-green",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -6132,7 +6132,7 @@
     "stale": 78,
     "terminal": 57
   },
-  "generated_at_utc": "2026-12-10T03:19:33.957963Z",
+  "generated_at_utc": "2026-12-10T03:21:53.062416Z",
   "owner_status": {
     "claude": {
       "active": false,
