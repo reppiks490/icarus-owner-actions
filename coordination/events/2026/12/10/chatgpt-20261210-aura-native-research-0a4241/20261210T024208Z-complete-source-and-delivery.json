@@ -1,0 +1,37 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T024208Z-complete-source-and-delivery",
+  "session_id": "chatgpt-20261210-aura-native-research-0a4241",
+  "at_utc": "2026-12-10T02:42:08Z",
+  "type": "COMPLETE",
+  "phase": "native-source-integration-and-evidence-delivery-complete",
+  "summary": "Completed the scoped AURA native research source integrations and evidence delivery. Icarus PR630 merged normally at 4a14d547a9939866d95a4656c1bc11a673f6dc33; reviewed, hosted-tested and merged trees are equal. Canonical Verify passed all 18 chunks across 371 routed test files; all four actual AURA Windows jobs and affected contracts passed. Latest reviewed-head observation is 35/37 successful, with only two broader full-engine Windows jobs still running and no failure observed. Engine PR330 merged normally at 77d464770bd1d3341d1fa503ffc3adfa96723470 after all 16 exact-head checks passed; all eight AURA blobs are preserved. Both corrected hosted audits verify 2,340 cache rows, six symbols and all 312 required timestamp positions. Scientific admission remains blocked by the three explicit governing/source/receiver gaps. Final evidence package, source disposition report and five future-worker contracts are saved; original upstream source archive is retained. Release all source reservations. This completes the two PRs and delivery, not every Icarus requirement, scientific qualification or running-PC adoption.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [],
+  "evidence": [
+    "merged:reppiks490/Icarus#630@4a14d547a9939866d95a4656c1bc11a673f6dc33",
+    "Icarus-reviewed-head:22112997a5fac6159517bd5c563afb4da9f0c373;reviewed-tested-merged-tree:1746cbae962c6f6ba83fbdb5568f61fb2ec30677",
+    "github-run:48455883945:success;canonical-verify:18/18-chunks;371-routed-test-files;dirty:false",
+    "native-verify-artifact:16359408640;zip-sha256:a4857b030f6d95c93f36730a2e3fd3e05fc6807e3c3244b6c1a5eb320e8cb8ad;downloaded-and-independently-verified",
+    "github-run:48455883967:success;github-run:48455877711:success;all-four-AURA-Windows-Python310-311-jobs:success",
+    "Icarus-checks-as-of:2026-12-10T02:42:08Z:35/37-success;2-full-engine-Windows-in-progress;0-failed",
+    "merged:reppiks490/Icarus-engine#330@77d464770bd1d3341d1fa503ffc3adfa96723470",
+    "Engine-reviewed-head:a75d7b39765ad81f78d7ff034c2fff9a6c095aeb;all-eight-AURA-blobs-match-actual-merge;only-direct-diff-from-tested-PR-merge-is-federation-heartbeat",
+    "Engine-exact-head-check-runs:16/16-success",
+    "github-run:48455536357:success;github-run:48455543217:success;cache:2340-rows;6-symbols;312/312-required-timestamp-positions",
+    "cache-audit-artifact:16359620158;zip-sha256:1624a1fe4ccc6da4e858b90e6136becd16f1d14e557ff4a9c42d47a63348e35b;downloaded-and-independently-verified",
+    "cache-auditor-module-sha256:7042f9740f188edcee3f17a365829e623b231cf52292325ca255dd6973b47d67",
+    "native-demo:22112997;synthetic-64-rows;positive-IC1-p0.01-PASS;null-IC0-p0.61-FAIL;4-receipts-and-resources-exactly-retained-on-retry",
+    "independent-reviews:worker-equal-CPU-ticks-PASS;cache-directory-substitution-PASS;delivery-source-disposition-and-concrete-worker-contracts-PASS",
+    "delivery:ICARUS-AURA-Native-Integration.zip;bytes:202229;sha256:c53f8560428ef14f9c521c56ccba908af4f9490aae930125ca8eb109400b3fde;47-members;all-payload-bytes-and-CRC-verified",
+    "delivery:7-final-artifacts-saved;2-earlier-data-audits-retained;original-source-archive-unchanged"
+  ],
+  "next_action": "Future lanes A-E must read current main, inspect the coordination bus and claim exact paths before implementation. Lane A must deliver the deterministic source adapter, versioned provenance and reviewed development-registry binding while preserving NO_GOVERNING_DEVELOPMENT_ENROLLMENT, IEX_INTERVAL_BOUNDARY_UNVERIFIED and HISTORICAL_RECEIVER_MAPPING_UNAPPROVED until evidenced resolutions exist. Lanes B-E cover native replay, fitting/walk-forward, ablation/adaptive-search validity and evidence-backed operator projection. Broader Windows job148843784542/run48455883867 and job148843754801/run48455877797 remain explicit CI follow-up. No desktop restart/adoption or live-broker activation was performed.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
