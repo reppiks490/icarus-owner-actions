@@ -4835,16 +4835,18 @@
         }
       ],
       "dependencies": [
-        "policy:live-broker-arming-disabled",
-        "external:owner-device-simulation-qualification"
+        "pr:reppiks490/Icarus#629",
+        "github-run:48449447937",
+        "github-run:48449447954",
+        "github-run:48449431792"
       ],
       "goal": "Improve paper-only MFFU readback duplicate-retry observability by returning the already durable execution projection without claiming full-history recovery or enabling execution.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T01:12:41Z",
-      "latest_summary": "On exact current main, expose the already durable latest execution projection in duplicate execution-event retry responses and document its bounded readback-only meaning. Add a restart regression. Keep the in-memory event window incomplete, strategy-ledger reconciliation false, and all command dispatch disabled.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-10T01:45:40Z",
+      "latest_summary": "Draft Icarus PR #629 remains open at exact head 4a54dd3e02663cfc1ae1e0a7ad287ffc4375d77d. The focused MFFU bridge, command-journal, readback-journal, and reconciliation suite passed locally (85 tests); independent review found no remaining findings. Source-integrity, all Verify chunks, Linux engine, mobile and Windows restart-setup checks succeeded. The latest Linux engine and two full Windows engine checks are still running.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "duplicate-retry-projection-observability",
+      "phase": "draft-pr-hosted-checks",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5618,7 +5620,7 @@
     "stale": 75,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T01:43:31.880408Z",
+  "generated_at_utc": "2026-12-10T01:46:33.517128Z",
   "owner_status": {
     "claude": {
       "active": false,
