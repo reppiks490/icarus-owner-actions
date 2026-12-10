@@ -1,0 +1,464 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "chatgpt-20261210-native-qlib-521b45",
+  "completed_at_utc": "2026-12-10T02:48:08Z",
+  "result": "complete",
+  "summary": "Completed the scoped native Qlib producer, independent artifact/numeric/refusal acceptance, authenticated ASCENDANCY projection/UI, real offline HTTP and Chromium desktop/phone-width rehearsal, and CI integration. PR #631 at 0dfa99ca9f83d50058d5eb9e3e687ec3173bef78 is ready for review with all 9 workflow runs and 39 job checks successful. All 18 Verify chunks passed; final artifacts were downloaded, independently rehashed/reverified, and both images manually accepted by two reviewers. No owner deployment, main runtime merge, financial-model approval or live authority is claimed.",
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/631",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486373",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486349",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486436",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486388",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486361",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486358",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486420",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455478551",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455478466",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486358/artifacts/16358157939",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486358/artifacts/16359056556",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486436/artifacts/16359436424",
+    "Published head 0dfa99ca9f83d50058d5eb9e3e687ec3173bef78; reviewed tree 64b8b0226ec131ccbc5139bd698d23c8b56118ba; ordinary PR merge ee5d3e124cb6dd779e38070e4700af14aaae464a has the identical tree.",
+    "Native receipt SHA256 2f449379fc3631d143a53828c77feb005a37c57db11551fde9118f94a1cf719c; native ZIP SHA256 99c0a13d45d5d853f32142b7e89c7e484b7c56cba144fba90e591310f390ab1d; independent acceptance ZIP SHA256 736210c28e6abc263860f7dce7ffded3d41dac2f33908de921d17fa6d22e3082."
+  ],
+  "verification": {
+    "repository": "reppiks490/Icarus",
+    "pull_request": 631,
+    "head": "0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+    "tree": "64b8b0226ec131ccbc5139bd698d23c8b56118ba",
+    "branch": "chatgpt/native-qlib-workspace-521b45",
+    "changed_files": 17,
+    "native_run": {
+      "id": 48455486358,
+      "conclusion": "success",
+      "artifact": {
+        "id": 16358157939,
+        "digest": "99c0a13d45d5d853f32142b7e89c7e484b7c56cba144fba90e591310f390ab1d",
+        "run": 48455486358,
+        "head": "0dfa99ca9f83d50058d5eb9e3e687ec3173bef78"
+      },
+      "acceptance_artifact": {
+        "id": 16359056556,
+        "digest": "736210c28e6abc263860f7dce7ffded3d41dac2f33908de921d17fa6d22e3082",
+        "run": 48455486358,
+        "head": "0dfa99ca9f83d50058d5eb9e3e687ec3173bef78"
+      },
+      "receipt_sha256": "2f449379fc3631d143a53828c77feb005a37c57db11551fde9118f94a1cf719c"
+    },
+    "external_contract_matrix": {
+      "id": 48455486349,
+      "versions": [
+        "3.10",
+        "3.11",
+        "3.12",
+        "3.13"
+      ],
+      "conclusion": "success"
+    },
+    "native_execution": {
+      "qlib_revision": "da920b7f954f48ab1bb64117c976710de198373e",
+      "qlib_version": "0.9.7",
+      "rows": 24,
+      "train_rows": 16,
+      "test_rows": 8,
+      "payload_files": 21,
+      "claim_scope": "synthetic_api_interoperability",
+      "independent_refusals": [
+        "wrong_receipt_digest",
+        "wrong_producer_revision",
+        "empty_checks",
+        "boolean_execution_claim",
+        "future_receipt",
+        "extra_file",
+        "corrupt_native_readback"
+      ]
+    },
+    "workspace": {
+      "http_checks": {
+        "anonymous_denied": true,
+        "authenticated_projection": true,
+        "configuration_recovery": true,
+        "direct_loopback_requests": true,
+        "offline_feeds_selected": true,
+        "temporary_server_stopped": true,
+        "unrelated_capabilities_healthy": true,
+        "wrong_digest_rejected": true
+      },
+      "views": [
+        {
+          "viewport": [
+            1280,
+            900
+          ],
+          "columns": 4,
+          "scroll_targets": [
+            "title",
+            "receipt_status",
+            "dataset",
+            "native_execution",
+            "structural_parity",
+            "model_approval",
+            "producer_source",
+            "qlib_source",
+            "limitations"
+          ],
+          "all_unobscured": true,
+          "archive_viewport": [
+            1280,
+            900
+          ],
+          "archive_all_unobscured": true,
+          "screenshot_sha256": "f0fa45a3e60ce212777d6eaeeb7ba901ab388e4c6ee41dd6f6103eaedd257a6e"
+        },
+        {
+          "viewport": [
+            390,
+            900
+          ],
+          "columns": 1,
+          "scroll_targets": [
+            "title",
+            "receipt_status",
+            "dataset",
+            "native_execution",
+            "structural_parity",
+            "model_approval",
+            "producer_source",
+            "qlib_source",
+            "limitations"
+          ],
+          "all_unobscured": true,
+          "archive_viewport": [
+            390,
+            1355
+          ],
+          "archive_all_unobscured": true,
+          "screenshot_sha256": "b72e7f763f58f0d6a3f7fc0945b43411f6bd71c3039dda21a104da369a75e72a"
+        }
+      ],
+      "root_visual_review": "accepted",
+      "independent_visual_review": "accepted"
+    },
+    "source_checks": {
+      "producer_and_consumers_same_revision": true,
+      "tracked_tree_clean": true
+    },
+    "boundaries": {
+      "native_platform_qualified": "Linux",
+      "physical_owner_device_verified": false,
+      "forecasting_validated": false,
+      "market_validated": false,
+      "model_approved": false,
+      "production_decision_authorized": false,
+      "execution_authorized": false,
+      "owner_runtime_restarted": false,
+      "dependencies_hash_locked": false
+    },
+    "ordinary_verify": {
+      "run_id": 48455486436,
+      "conclusion": "success",
+      "aggregate_artifact_id": 16359436424,
+      "aggregate_zip_sha256": "5ae2b94544bceed2666fee85cb0c502616c9ad4093941bf9fdf78a5117e8f95a",
+      "receipt": {
+        "chunks": [
+          {
+            "budget_s": 600,
+            "chunk": "integrity",
+            "digest": "sha256:106a58201aa44f5a3078113763c2aea1a9eb89f024efb219dfc620d106817e46",
+            "duration_s": 6.092,
+            "exit_code": 0,
+            "files": 0,
+            "status": "passed"
+          },
+          {
+            "budget_s": 300,
+            "chunk": "handoffs",
+            "digest": "sha256:55b3773f39146d5793424fab934f30fce6591d5289556ef741551b6beaf5fb98",
+            "duration_s": 0.09,
+            "exit_code": 0,
+            "files": 0,
+            "status": "passed"
+          },
+          {
+            "budget_s": 900,
+            "chunk": "contracts",
+            "digest": "sha256:d492c4267e65e2298ac03aa65c66cef2ebcaebb4900b1a5b15c13412b5038dec",
+            "duration_s": 0.559,
+            "exit_code": 0,
+            "files": 0,
+            "status": "passed"
+          },
+          {
+            "budget_s": 1800,
+            "chunk": "apex",
+            "digest": "sha256:c094c2d61a2f060e3f38df9cbc184feda0256425e53f943b5b95cd05618b0ad6",
+            "duration_s": 9.166,
+            "exit_code": 0,
+            "files": 32,
+            "status": "passed"
+          },
+          {
+            "budget_s": 1800,
+            "chunk": "ascendancy",
+            "digest": "sha256:58459457ad3f35186b7a44e873717a3ce93a4e675ddacfa5860dac812b1fdb91",
+            "duration_s": 15.237,
+            "exit_code": 0,
+            "files": 16,
+            "status": "passed"
+          },
+          {
+            "budget_s": 1200,
+            "chunk": "omnivision",
+            "digest": "sha256:a9764b577ec4bee3877a08da6b338203e0193fa64f00b78a1c4d41a050a8b8b2",
+            "duration_s": 1.385,
+            "exit_code": 0,
+            "files": 14,
+            "status": "passed"
+          },
+          {
+            "budget_s": 1800,
+            "chunk": "intelligence",
+            "digest": "sha256:4e77e50226f0edb366c46a6d14f94fc178b4ba2b8f72c41ab436d6bcf5d09044",
+            "duration_s": 6.938,
+            "exit_code": 0,
+            "files": 21,
+            "status": "passed"
+          },
+          {
+            "budget_s": 2400,
+            "chunk": "workspace",
+            "digest": "sha256:3581d4eb6725b5db06382f57e9a74633f396c4b3a509cc3015b427b3f3f26fa6",
+            "duration_s": 287.417,
+            "exit_code": 0,
+            "files": 28,
+            "status": "passed"
+          },
+          {
+            "budget_s": 900,
+            "chunk": "discovery",
+            "digest": "sha256:bb0518f5d75cb64a6b7779e5097c618c4d2b200930e46af803769a2974c0696d",
+            "duration_s": 1.106,
+            "exit_code": 0,
+            "files": 9,
+            "status": "passed"
+          },
+          {
+            "budget_s": 1200,
+            "chunk": "futures",
+            "digest": "sha256:8518b35cf44c6e423cf48251c7797ff926a4a7df17b1b70b949d55add0c95918",
+            "duration_s": 5.097,
+            "exit_code": 0,
+            "files": 5,
+            "status": "passed"
+          },
+          {
+            "budget_s": 900,
+            "chunk": "world",
+            "digest": "sha256:5d37cba6911bb76dd1eec35a65268300c6e38b882091c14f91a636fb6721644b",
+            "duration_s": 5.465,
+            "exit_code": 0,
+            "files": 4,
+            "status": "passed"
+          },
+          {
+            "budget_s": 900,
+            "chunk": "research",
+            "digest": "sha256:aab53f625ae0b4586cc7be80f91aee1a6e7313654bee147b9db0e88e5c8e7120",
+            "duration_s": 13.638,
+            "exit_code": 0,
+            "files": 10,
+            "status": "passed"
+          },
+          {
+            "budget_s": 1800,
+            "chunk": "omnigenesis",
+            "digest": "sha256:fff19d50ecbce860a12c259bdbf72fb84d1a31ebed1cd65c8a6ef3ff41020311",
+            "duration_s": 6.332,
+            "exit_code": 0,
+            "files": 19,
+            "status": "passed"
+          },
+          {
+            "budget_s": 1800,
+            "chunk": "external",
+            "digest": "sha256:6a2af2f2abc9df51b167443d9e313aaaac8fba699d3281a041dc29682a1006a3",
+            "duration_s": 5.852,
+            "exit_code": 0,
+            "files": 21,
+            "status": "passed"
+          },
+          {
+            "budget_s": 2400,
+            "chunk": "engine",
+            "digest": "sha256:3f68f7027a7c8671a1b28b47d5a02d378f36bdbd7b17c03891e403cc2fa39b26",
+            "duration_s": 75.689,
+            "exit_code": 0,
+            "files": 51,
+            "status": "passed"
+          },
+          {
+            "budget_s": 2400,
+            "chunk": "runtime",
+            "digest": "sha256:cde865db4a4bb430c644c5c6158282820c37679fed7219a096f1596bee825570",
+            "duration_s": 131.984,
+            "exit_code": 0,
+            "files": 57,
+            "status": "passed"
+          },
+          {
+            "budget_s": 1800,
+            "chunk": "mffu",
+            "digest": "sha256:0f79df6c18f6cfe22aca8576ee6588883cc4c32b44cf8f86e6042a4504ed6c57",
+            "duration_s": 9.375,
+            "exit_code": 0,
+            "files": 13,
+            "status": "passed"
+          },
+          {
+            "budget_s": 2400,
+            "chunk": "core",
+            "digest": "sha256:47bf714a53091c7aa8b815c9a4b7d399780c02649123945408963ec47321a14f",
+            "duration_s": 75.298,
+            "exit_code": 0,
+            "files": 71,
+            "status": "passed"
+          }
+        ],
+        "commit": "ee5d3e124cb6dd779e38070e4700af14aaae464a",
+        "digest": "sha256:444e48180f44bb802629d01ec97dcd6dace720463cd71eacf44ea7a135d397d3",
+        "dirty": false,
+        "dirty_chunks": [],
+        "generated_at": "2026-12-10T02:30:49Z",
+        "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+        "python": "3.11.18",
+        "ref": null,
+        "schema": "icarus-verify/1",
+        "verdict": {
+          "failed_chunks": [],
+          "passed": true,
+          "problems": [],
+          "skipped_chunks": []
+        }
+      },
+      "pytest_totals": {
+        "passed": 5707,
+        "skipped": 189,
+        "subtests_passed": 246,
+        "pytest_chunks": 15,
+        "other_chunks": 3
+      }
+    },
+    "ordinary_source": {
+      "merge_commit": "ee5d3e124cb6dd779e38070e4700af14aaae464a",
+      "merge_tree": "64b8b0226ec131ccbc5139bd698d23c8b56118ba",
+      "identical_to_head_tree": true
+    },
+    "ui_visual": {
+      "run_id": 48455486388,
+      "conclusion": "success"
+    },
+    "workflow_runs": [
+      {
+        "id": 48455486373,
+        "name": "source-integrity",
+        "event": "pull_request",
+        "head": "0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+        "conclusion": "success",
+        "url": "https://github.com/reppiks490/Icarus/actions/runs/48455486373"
+      },
+      {
+        "id": 48455486349,
+        "name": "External quantitative research staging contract",
+        "event": "pull_request",
+        "head": "0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+        "conclusion": "success",
+        "url": "https://github.com/reppiks490/Icarus/actions/runs/48455486349"
+      },
+      {
+        "id": 48455486436,
+        "name": "verify",
+        "event": "pull_request",
+        "head": "0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+        "conclusion": "success",
+        "url": "https://github.com/reppiks490/Icarus/actions/runs/48455486436"
+      },
+      {
+        "id": 48455486388,
+        "name": "ui-visual-contract",
+        "event": "pull_request",
+        "head": "0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+        "conclusion": "success",
+        "url": "https://github.com/reppiks490/Icarus/actions/runs/48455486388"
+      },
+      {
+        "id": 48455486361,
+        "name": "intelligence-feed-contract",
+        "event": "pull_request",
+        "head": "0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+        "conclusion": "success",
+        "url": "https://github.com/reppiks490/Icarus/actions/runs/48455486361"
+      },
+      {
+        "id": 48455486358,
+        "name": "Native Qlib execution and independent ICARUS acceptance",
+        "event": "pull_request",
+        "head": "0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+        "conclusion": "success",
+        "url": "https://github.com/reppiks490/Icarus/actions/runs/48455486358"
+      },
+      {
+        "id": 48455486420,
+        "name": "tests",
+        "event": "pull_request",
+        "head": "0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+        "conclusion": "success",
+        "url": "https://github.com/reppiks490/Icarus/actions/runs/48455486420"
+      },
+      {
+        "id": 48455478551,
+        "name": "source-integrity",
+        "event": "push",
+        "head": "0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+        "conclusion": "success",
+        "url": "https://github.com/reppiks490/Icarus/actions/runs/48455478551"
+      },
+      {
+        "id": 48455478466,
+        "name": "tests",
+        "event": "push",
+        "head": "0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+        "conclusion": "success",
+        "url": "https://github.com/reppiks490/Icarus/actions/runs/48455478466"
+      }
+    ],
+    "github_job_checks": {
+      "total": 39,
+      "successful": 39,
+      "failed": 0,
+      "skipped": 0,
+      "cancelled": 0,
+      "pending": 0
+    },
+    "pr_state": {
+      "draft": false,
+      "merged": false,
+      "ready_for_review": true
+    }
+  },
+  "prior_ci_evidence": [
+    {
+      "repository": "reppiks490/icarus-oracle-blackbox",
+      "run_id": 48380772744,
+      "conclusion": "success",
+      "url": "https://github.com/reppiks490/icarus-oracle-blackbox/actions/runs/48380772744"
+    },
+    {
+      "repository": "reppiks490/Icarus-engine",
+      "run_id": 48424338539,
+      "conclusion": "success",
+      "url": "https://github.com/reppiks490/Icarus-engine/actions/runs/48424338539"
+    }
+  ],
+  "production_continuous_deployment_verified": false,
+  "all_icarus_requirements_complete": false
+}

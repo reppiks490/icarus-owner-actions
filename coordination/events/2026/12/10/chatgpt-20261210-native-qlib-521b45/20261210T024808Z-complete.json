@@ -1,0 +1,36 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T024808Z-complete",
+  "session_id": "chatgpt-20261210-native-qlib-521b45",
+  "at_utc": "2026-12-10T02:48:08Z",
+  "type": "COMPLETE",
+  "phase": "verified-native-qlib-delivery",
+  "summary": "Completed the scoped native Qlib producer, independent artifact/numeric/refusal acceptance, authenticated ASCENDANCY projection/UI, real offline HTTP and Chromium desktop/phone-width rehearsal, and CI integration. PR #631 at 0dfa99ca9f83d50058d5eb9e3e687ec3173bef78 is ready for review with all 9 workflow runs and 39 job checks successful. All 18 Verify chunks passed; final artifacts were downloaded, independently rehashed/reverified, and both images manually accepted by two reviewers. No owner deployment, main runtime merge, financial-model approval or live authority is claimed.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "paths": [],
+  "dependencies": [
+    "policy:live-broker-arming-disabled",
+    "policy:full-restart-held"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/631",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486373",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486349",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486436",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486388",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486361",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486358",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486420",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455478551",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455478466",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486358/artifacts/16358157939",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486358/artifacts/16359056556",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486436/artifacts/16359436424",
+    "Published head 0dfa99ca9f83d50058d5eb9e3e687ec3173bef78; reviewed tree 64b8b0226ec131ccbc5139bd698d23c8b56118ba; ordinary PR merge ee5d3e124cb6dd779e38070e4700af14aaae464a has the identical tree.",
+    "Native receipt SHA256 2f449379fc3631d143a53828c77feb005a37c57db11551fde9118f94a1cf719c; native ZIP SHA256 99c0a13d45d5d853f32142b7e89c7e484b7c56cba144fba90e591310f390ab1d; independent acceptance ZIP SHA256 736210c28e6abc263860f7dce7ffded3d41dac2f33908de921d17fa6d22e3082."
+  ],
+  "coordination_mode": "independent"
+}
