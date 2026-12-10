@@ -1,0 +1,40 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T213118Z-claim-sim101",
+  "session_id": "codex-20261210-nt-sim101-01a26080",
+  "at_utc": "2026-12-10T21:31:18Z",
+  "type": "CLAIM",
+  "phase": "practice-order-entry",
+  "summary": "Implement ICARUS local Sim101 practice order entry and ticket",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/nt_sim101.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/nt_sim101.ps1"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_nt_sim101.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "scripts/Open-IcarusPracticeTicket.ps1"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/NT_SIM101.md"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Local practice only. Account qualification gates apply separately."
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
