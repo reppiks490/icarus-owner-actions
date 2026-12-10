@@ -1595,7 +1595,8 @@
         "docs/AURA_CACHE_ADMISSION.md",
         ".github/workflows/aura-cache-admission.yml",
         "ICARUS_STATE.md",
-        "automation_intelligence/mcp_interface/events/aura-cache-admission-20261210-0a4241.json"
+        "automation_intelligence/mcp_interface/events/aura-cache-admission-20261210-0a4241.json",
+        "automation_intelligence/mcp_interface/events/aura-cache-admission-write-path-fix-20261210-0a4241.json"
       ],
       "declared_targets": [
         {
@@ -1705,23 +1706,26 @@
         {
           "path": "automation_intelligence/mcp_interface/events/aura-cache-admission-20261210-0a4241.json",
           "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/aura-cache-admission-write-path-fix-20261210-0a4241.json",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#630@992803182dd6f11707965710793ef4bb1b8afe0c",
-        "github-run:48452431722",
-        "engine-source:89386ac15d7d6440c6a2c61b4220bca56c864250",
+        "pr:reppiks490/Icarus-engine#330@04971b697299585b9e5f8475f755f773ffe9225a",
+        "review:Engine-cache-output-race",
         "policy:no-holdout-relabeling",
-        "policy:full-restart-held",
-        "policy:live-broker-arming-disabled"
+        "policy:full-restart-held"
       ],
       "goal": "Implement source-grounded AURA scientific execution, causal evidence validation and overlap-aware consensus in canonical Icarus with tested native integration.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T02:07:43Z",
-      "latest_summary": "Native Icarus PR630 at992803182dd6f11707965710793ef4bb1b8afe0c now passes required verify-receipt, actual Windows3.10/3.11, source integrity, intelligence feed and browser workflow; full platform tests still completing. Engine cache-only auditor has38 passing focused tests and five verified public manifest blobs. Existing Engine MCP provenance gate requires one additive same-changeset event; reserve that exact seventh path. No scientific evaluation, development relabeling, provider collection, raw vendor publication, runtime adoption or broker authority.",
+      "last_event_at_utc": "2026-12-10T02:11:51Z",
+      "latest_summary": "Engine draft PR330 at04971b697299585b9e5f8475f755f773ffe9225a has a successful actual exact-cache audit:2340 retained rows across6 symbols,312/312 required timestamps, all three scientific admission blockers retained. Independent review reproduced an output-parent symlink replacement race in report and snapshot preparation; fix both before merge and re-run hosted evidence. Add one exact MCP repair event path for the corrective commit. Native PR630 required verification and Windows contract pass; full platform checks still being monitored. No scientific evaluation or runtime/broker change.",
       "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "native-gates-passing-engine-provenance",
+      "phase": "engine-cache-write-path-correction",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -1751,7 +1755,8 @@
         "docs/AURA_CACHE_ADMISSION.md",
         ".github/workflows/aura-cache-admission.yml",
         "ICARUS_STATE.md",
-        "automation_intelligence/mcp_interface/events/aura-cache-admission-20261210-0a4241.json"
+        "automation_intelligence/mcp_interface/events/aura-cache-admission-20261210-0a4241.json",
+        "automation_intelligence/mcp_interface/events/aura-cache-admission-write-path-fix-20261210-0a4241.json"
       ],
       "reserved_targets": [
         {
@@ -1860,6 +1865,10 @@
         },
         {
           "path": "automation_intelligence/mcp_interface/events/aura-cache-admission-20261210-0a4241.json",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/aura-cache-admission-write-path-fix-20261210-0a4241.json",
           "repo": "reppiks490/Icarus-engine"
         }
       ],
@@ -5735,7 +5744,7 @@
     "stale": 77,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T02:08:33.662680Z",
+  "generated_at_utc": "2026-12-10T02:12:20.150925Z",
   "owner_status": {
     "claude": {
       "active": false,
