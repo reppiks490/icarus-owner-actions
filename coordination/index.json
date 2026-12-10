@@ -5113,15 +5113,15 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#632",
-        "session:codex-20261210-icarus-federation-observatory-0158"
+        "external:separate-live-federation-health-endpoint"
       ],
       "goal": "Correct Main Observatory source observation timestamps and freshness on an isolated follow-up to draft Icarus #632",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T07:50:48Z",
-      "latest_summary": "Reclaim the released #632 Observatory timestamp correction in a separate local branch. Scope is the Observatory script only and its existing focused UI test. Parent review precedes product publishing.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-10T07:55:13Z",
+      "latest_summary": "Committed a local follow-up to draft #632 that displays the native timestamp and accounts for its age. Parent owns review and any product publication. Release this session source reservations to the parent after handoff.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "observatory-source-timestamp",
+      "phase": "local-candidate-ready-for-parent-review",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5759,7 +5759,7 @@
     "stale": 85,
     "terminal": 60
   },
-  "generated_at_utc": "2026-12-10T07:55:12.339707Z",
+  "generated_at_utc": "2026-12-10T07:55:27.571396Z",
   "owner_status": {
     "claude": {
       "active": false,
