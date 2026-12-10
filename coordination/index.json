@@ -5160,6 +5160,56 @@
       "status": "active"
     },
     {
+      "actor": "Codex",
+      "branch": "codex/observatory-source-timestamp-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/dashboard.html",
+        "tests_engine/test_federation_observatory_ui.cjs"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_federation_observatory_ui.cjs",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus#632",
+        "session:codex-20261210-icarus-federation-observatory-0158"
+      ],
+      "goal": "Correct Main Observatory source observation timestamps and freshness on an isolated follow-up to draft Icarus #632",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T07:50:48Z",
+      "latest_summary": "Reclaim the released #632 Observatory timestamp correction in a separate local branch. Scope is the Observatory script only and its existing focused UI test. Parent review precedes product publishing.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "observatory-source-timestamp",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/dashboard.html",
+        "tests_engine/test_federation_observatory_ui.cjs"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_federation_observatory_ui.cjs",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261210-observatory-source-timestamp-fhg",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "Buffy (Codebuff)",
       "branch": "freebuff/vercel-edge",
       "cooperates_with": [],
@@ -5721,12 +5771,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 91,
+    "active": 92,
     "collisions": 0,
     "stale": 85,
     "terminal": 59
   },
-  "generated_at_utc": "2026-12-10T07:50:20.467099Z",
+  "generated_at_utc": "2026-12-10T07:51:35.189573Z",
   "owner_status": {
     "claude": {
       "active": false,
