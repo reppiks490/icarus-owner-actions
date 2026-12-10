@@ -1,0 +1,24 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "chatgpt-20261210-aura-expansion-0a4241",
+  "started_at_utc": "2026-12-10T03:03:49Z",
+  "stale_after_minutes": 480,
+  "actor": "ChatGPT",
+  "model_family": "openai",
+  "goal": "Continue source implementation across AURA data/provenance, actual native replay, fitting/walk-forward, ablations and trial accounting, uncertainty/drift/risk diagnostics, durable experiment execution, native operator projection and evidence-backed federation capability mapping. Deliver actual execution and reviewed integrations, not another plan-only handoff.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "aura/research-expansion-0a4241",
+  "capabilities": [
+    "primary-source-research",
+    "python-implementation",
+    "parallel-isolated-workers",
+    "independent-review",
+    "hosted-verification",
+    "source-integration"
+  ],
+  "initial_dependencies": [
+    "merged:reppiks490/Icarus#630@4a14d547a9939866d95a4656c1bc11a673f6dc33",
+    "merged:reppiks490/Icarus-engine#330@77d464770bd1d3341d1fa503ffc3adfa96723470"
+  ],
+  "pr": null
+}
