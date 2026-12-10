@@ -4808,11 +4808,16 @@
       "coordination_mode": "cooperate",
       "declared_paths": [
         "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md",
+        "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/test_mffu_qualification_replay.py",
         ".github/workflows/test.yml"
       ],
       "declared_targets": [
         {
           "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/test_mffu_qualification_replay.py",
           "repo": "reppiks490/icarus-owner-actions"
         },
         {
@@ -4826,20 +4831,25 @@
       ],
       "goal": "Independently verify MFFU NinjaTrader compile and simulation evidence and coordinate with the existing practice session.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-10T23:37:53Z",
-      "latest_summary": "Published stacked Icarus #641 so the exact #640 package will exercise the eight Windows fixtures. Independent Linux and Chromium suite passed 176, with eight Windows skips. Monitoring the Windows run and awaiting a redacted native owner-PC receipt.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-10T23:39:15Z",
+      "latest_summary": "Add a reproducible synthetic HTTP-to-SQLite replay to the verification handoff. Exercise partial fill, cancel, duplicate, disconnect, re-pair and paired-store audit on the exact package checkout while Windows CI runs.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "windows-qualification-and-owner-native-evidence",
+      "phase": "independent-loopback-readback-replay",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
         "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md",
+        "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/test_mffu_qualification_replay.py",
         ".github/workflows/test.yml"
       ],
       "reserved_targets": [
         {
           "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/test_mffu_qualification_replay.py",
           "repo": "reppiks490/icarus-owner-actions"
         },
         {
@@ -5752,7 +5762,7 @@
     "stale": 98,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-10T23:38:50.694900Z",
+  "generated_at_utc": "2026-12-10T23:39:35.525470Z",
   "owner_status": {
     "claude": {
       "active": false,
