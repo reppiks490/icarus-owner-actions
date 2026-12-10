@@ -1,0 +1,31 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T054025Z-plan",
+  "session_id": "codex-20261210-downloads-settle-clock",
+  "at_utc": "2026-12-10T05:40:25.769Z",
+  "type": "PLAN",
+  "phase": "disabled-download-settle-clock",
+  "summary": "Demonstrate and repair the no-settle path in local chart CSV ingestion. Keep ordinary positive-duration settling and Atlas files outside the patch.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_plant/downloads.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_plant.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#627",
+    "github-run:48440479449"
+  ],
+  "evidence": [
+    "Exact Atlas PR synthetic merge and successful Windows push run had identical file trees. Failing synthetic run only reported existing test_ingest_downloads_only_registry_charts.",
+    "Reproduced zero imports on current main with a +2s file mtime and disabled settling, then one import with -2s. The sibling drop implementation already explicitly bypasses age when disabled."
+  ],
+  "coordination_mode": "independent"
+}
