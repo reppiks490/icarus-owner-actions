@@ -4523,15 +4523,16 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#592",
-        "pr:reppiks490/Icarus#597"
+        "pr:reppiks490/Icarus#597",
+        "pr:reppiks490/Icarus#627"
       ],
       "goal": "Implement Icarus II B08 case locator and portable Atlas checkpoint from qualified local receipts.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T00:26:58.451Z",
-      "latest_summary": "Implement a local portable case locator and reviewed checkpoint draft from the qualified Atlas snapshot. Reuse immutable receipt validation. Add replay, scoped source references, independent receipt drift and missing-audit evidence tests. Keep browser, server, registry and Ledger mutations out of scope.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-10T00:31:33.558Z",
+      "latest_summary": "Retested the portable Atlas checkpoint after adding Windows CRLF read compatibility. The hosted tree matches local output and the draft still awaits exact CI.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "atlas-portable-case",
+      "phase": "atlas-portable-case-hosted-checks",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -4554,6 +4555,65 @@
         }
       ],
       "session_id": "codex-20261210-atlas-case-handoff",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "codex/b04-workspace-trace-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/workspace_trace.py",
+        "tests_engine/test_workspace_trace.py",
+        "docs/icarus/WORKSPACE_TRACE_COMPARE.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/workspace_trace.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_trace.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/WORKSPACE_TRACE_COMPARE.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus#606"
+      ],
+      "goal": "Implement Icarus II B04 I08 dual isolated synthetic replay and I09 comparison receipt backend.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T00:30:56Z",
+      "latest_summary": "Compare two separately named and isolated paper replay profiles against the exact same synthetic fixture. Report ordered configured, missing and changed trace stages, with canonical fixture and profile identity hashes. Use existing frozen replay. Stay independent of dashboard and runtime.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "b04-workspace-trace",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/workspace_trace.py",
+        "tests_engine/test_workspace_trace.py",
+        "docs/icarus/WORKSPACE_TRACE_COMPARE.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/workspace_trace.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_trace.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/WORKSPACE_TRACE_COMPARE.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261210-b04-workspace-trace",
       "stale": false,
       "status": "active"
     },
@@ -4582,16 +4642,15 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/icarus-owner-actions#176",
-        "pr:reppiks490/icarus-owner-actions#181"
+        "pr:reppiks490/icarus-owner-actions#182"
       ],
       "goal": "Implement catalog B12/I30 portable offline inventory report verification from the original artifact bytes",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-10T00:26:25.290Z",
-      "latest_summary": "Build a deterministic local handoff pack from saved Divine archive and metadata. Verify manifest byte counts and digests, import in a new temporary SQLite database, and byte-compare the recomputed canonical B10 report. Add narrowly scoped compatibility tests and documentation.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-10T00:29:58.435Z",
+      "latest_summary": "Published Owner Actions #182 with a portable handoff and offline verifier. The focused tests and full local suite passed. Awaiting hosted contract verification of the exact draft revision.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "b12-i30-portable-inventory-replay",
+      "phase": "b12-i30-hosted-verification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -4614,46 +4673,6 @@
         }
       ],
       "session_id": "codex-20261210-b12-offline-handoff",
-      "stale": false,
-      "status": "active"
-    },
-    {
-      "actor": "OpenAI Codex",
-      "branch": "codex/divine-pinned-windows-rehearsal",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
-        ".github/workflows/pinned-inventory-windows-rehearsal.yml"
-      ],
-      "declared_targets": [
-        {
-          "path": ".github/workflows/pinned-inventory-windows-rehearsal.yml",
-          "repo": "reppiks490/divine-providence"
-        }
-      ],
-      "dependencies": [
-        "pr:reppiks490/icarus-owner-actions#181",
-        "artifact:reppiks490/divine-providence/16190802518"
-      ],
-      "goal": "Verify the real pinned Divine inventory archive through the isolated native Icarus listener on hosted Windows.",
-      "home_repo": "reppiks490/divine-providence",
-      "last_event_at_utc": "2026-12-10T00:26:35.885Z",
-      "latest_summary": "Add a standalone hosted Windows workflow in Divine. The workflow acquires the exact retained Divine archive through the same repository artifact API, then runs the existing native Icarus rehearsal twice from immutable code and inputs.",
-      "latest_type": "PLAN",
-      "model_family": "openai",
-      "phase": "pinned-windows-native-rehearsal",
-      "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        ".github/workflows/pinned-inventory-windows-rehearsal.yml"
-      ],
-      "reserved_targets": [
-        {
-          "path": ".github/workflows/pinned-inventory-windows-rehearsal.yml",
-          "repo": "reppiks490/divine-providence"
-        }
-      ],
-      "session_id": "codex-20261210-divine-windows-pinned-rehearsal",
       "stale": false,
       "status": "active"
     },
@@ -4711,7 +4730,8 @@
         "icarus_engine/server.py",
         "icarus_engine/subsystem-connections-ui.js",
         "tests_engine/test_icarus_ii_http.py",
-        "tests_engine/test_workspace_icarus_ii_http.py"
+        "tests_engine/test_workspace_icarus_ii_http.py",
+        ".github/workflows/inventory-consumer-contract.yml"
       ],
       "declared_targets": [
         {
@@ -4745,20 +4765,25 @@
         {
           "path": "tests_engine/test_workspace_icarus_ii_http.py",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/inventory-consumer-contract.yml",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#607",
         "pr:reppiks490/Icarus#625",
-        "session:codex-20261209-icarus-ii-manifest-release"
+        "session:codex-20261209-icarus-ii-manifest-release",
+        "pr:reppiks490/Icarus#624"
       ],
       "goal": "Unblock the native Icarus II workbench by assigning its HTTP and Chromium tests to the existing Workspace lane using the established path convention.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T00:27:25.997Z",
-      "latest_summary": "Reserve the exact native workbench release paths for preparing and verifying #607. The manifest session released its overlapping paths in immutable commit 55852f2444eae9eef1fef83bca53c4b2ed768e40. The tested candidate retains verify.py byte for byte from current main, routes the renamed HTTP test through Workspace, and preserves its Chromium job.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-10T00:32:32.476Z",
+      "latest_summary": "The renamed native tests now trigger both the Chromium and inventory compatibility workflows. Await fresh exact hosted verification for #607. The dashboard implementation and HTTP test bytes are unchanged, and verify.py is absent from the release diff.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "native-release-after-manifest-yield",
+      "phase": "native-release-final-workflow-routing",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -4769,7 +4794,8 @@
         "icarus_engine/server.py",
         "icarus_engine/subsystem-connections-ui.js",
         "tests_engine/test_icarus_ii_http.py",
-        "tests_engine/test_workspace_icarus_ii_http.py"
+        "tests_engine/test_workspace_icarus_ii_http.py",
+        ".github/workflows/inventory-consumer-contract.yml"
       ],
       "reserved_targets": [
         {
@@ -4803,9 +4829,72 @@
         {
           "path": "tests_engine/test_workspace_icarus_ii_http.py",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/inventory-consumer-contract.yml",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "session_id": "codex-20261210-native-workbench-test-routing",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "codex/umbra-scratch-admission-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/umbra_lab/scratch_admission.py",
+        "tests_engine/test_umbra_scratch_admission.py",
+        "docs/icarus/UMBRA_SCRATCH_ADMISSION.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/umbra_lab/scratch_admission.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_umbra_scratch_admission.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/UMBRA_SCRATCH_ADMISSION.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus#628"
+      ],
+      "goal": "Implement and verify the B18/I44 laptop scratch reservation offline entry point",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T00:33:01.570Z",
+      "latest_summary": "B18/I44 implementation and offline docs published on Icarus #628. The focused suite and real disk CLI passed. Hosted Verify and platform tests are pending.",
+      "latest_type": "WAITING",
+      "model_family": "openai",
+      "phase": "scratch-admission-hosted-checks",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/umbra_lab/scratch_admission.py",
+        "tests_engine/test_umbra_scratch_admission.py",
+        "docs/icarus/UMBRA_SCRATCH_ADMISSION.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/umbra_lab/scratch_admission.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_umbra_scratch_admission.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/UMBRA_SCRATCH_ADMISSION.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261210-umbra-scratch-admission",
       "stale": false,
       "status": "active"
     },
@@ -5371,12 +5460,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 86,
+    "active": 87,
     "collisions": 0,
     "stale": 67,
-    "terminal": 54
+    "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T00:28:28.893927Z",
+  "generated_at_utc": "2026-12-10T00:33:34.315973Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -6735,6 +6824,33 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261209-workspace-input-preview",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "codex/divine-pinned-windows-rehearsal",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/icarus-owner-actions#181",
+        "artifact:reppiks490/divine-providence/16190802518",
+        "pr:reppiks490/divine-providence#68"
+      ],
+      "goal": "Verify the real pinned Divine inventory archive through the isolated native Icarus listener on hosted Windows.",
+      "home_repo": "reppiks490/divine-providence",
+      "last_event_at_utc": "2026-12-10T00:30:29.810Z",
+      "latest_summary": "Merged the Windows rehearsal after exact hosted validation and immutable source readback. The original Divine archive now has a matching hosted Windows and Linux native receipt.",
+      "latest_type": "COMPLETE",
+      "model_family": "openai",
+      "phase": "hosted-windows-evidence-landed",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261210-divine-windows-pinned-rehearsal",
       "stale": false,
       "status": "complete"
     },
