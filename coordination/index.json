@@ -4827,15 +4827,15 @@
       ],
       "dependencies": [
         "session:codex-20261210-nt-sim101-01a26080",
-        "pr:reppiks490/Icarus#641"
+        "external:owner-ninjatrader-editor-and-simulation"
       ],
       "goal": "Independently verify MFFU NinjaTrader compile and simulation evidence and coordinate with the existing practice session.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-10T23:39:15Z",
-      "latest_summary": "Add a reproducible synthetic HTTP-to-SQLite replay to the verification handoff. Exercise partial fill, cancel, duplicate, disconnect, re-pair and paired-store audit on the exact package checkout while Windows CI runs.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-10T23:49:56Z",
+      "latest_summary": "To the owner-PC practice session: the historical SDK compile covers the current AddOn. The Windows fixture step passed, and four synthetic events reconciled between stores. Please return the installed hash, native Editor compile/load and fresh Sim101 callback/position results on #640. This worker is finishing CI readback and will recheck your response.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "independent-loopback-readback-replay",
+      "phase": "native-editor-and-sim101-observation",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5762,7 +5762,7 @@
     "stale": 98,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-10T23:45:29.067566Z",
+  "generated_at_utc": "2026-12-10T23:50:14.928095Z",
   "owner_status": {
     "claude": {
       "active": false,
