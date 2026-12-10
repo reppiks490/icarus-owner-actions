@@ -5259,11 +5259,11 @@
       ],
       "goal": "Port verified Sentinel distinction for policy-dormant Databento cache health onto current Engine main",
       "home_repo": "reppiks490/Icarus-engine",
-      "last_event_at_utc": "2026-12-10T08:06:28Z",
-      "latest_summary": "Extend the existing Sentinel repair reservation to the one required MCP evidence event for Engine PR #332. Preserve other reservations and check behavior.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-10T08:09:55Z",
+      "latest_summary": "Required Sentinel MCP provenance event is locally committed and verified against the same-changeset contract. Existing draft awaits the exact one-file follow-up.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "same-changeset-provenance",
+      "phase": "mcp-event-verified-offline",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5856,7 +5856,7 @@
     "stale": 85,
     "terminal": 60
   },
-  "generated_at_utc": "2026-12-10T08:08:39.947540Z",
+  "generated_at_utc": "2026-12-10T08:12:11.155444Z",
   "owner_status": {
     "claude": {
       "active": false,
