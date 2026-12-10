@@ -1,0 +1,103 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T020109Z-waiting",
+  "session_id": "chatgpt-20261210-native-qlib-521b45",
+  "at_utc": "2026-12-10T02:01:09Z",
+  "type": "WAITING",
+  "phase": "hosted-gate-repair-and-rendered-acceptance",
+  "summary": "PR631 repaired and published at b9b8bf1bb677a17b121a5d81dd01c658c1f39188, treec05865338d87aa4fa33e7016a71716f03dbf9e74. First hosted head passed real Qlib execution, independent artifact/numerical/refusal checks and Python3.10–3.13 external matrix, but browser rehearsal failed and ordinary Verify exposed explicit-encoding/handoff-reference gates. Corrected those owned-source issues, synchronized capture with actual dashboard resize reload, and retained bounded browser diagnostics. Fresh exact repair-head CI is pending; no complete hosted or owner-runtime adoption claim.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-qlib-native.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/requirements/qlib-native.txt"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/verify_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE_CI.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/capabilities.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_ui.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/rehearse_external_qlib_workspace.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_workspace_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-quant-contract.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#631@b9b8bf1bb677a17b121a5d81dd01c658c1f39188",
+    "github-run:48452976366",
+    "github-run:48452976290",
+    "github-run:48452976356",
+    "github-run:48452976344",
+    "policy:live-broker-arming-disabled",
+    "policy:full-restart-held"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/631",
+    "https://github.com/reppiks490/Icarus/actions/runs/48452976366",
+    "https://github.com/reppiks490/Icarus/actions/runs/48452976290",
+    "Prior-head hosted native artifact16358135310, receipt61f394d36512ae2bc2ea1e9b358040be7d1f9ccb56b4e4fc6b6e164c0ed2ac4c; producer and complete independent artifact acceptance passed; rendered browser acceptance did not.",
+    "Repair local gate evidence:82Python passes,11subtests; handoff commit-reference gatePASS; source-integrity0errors98warningsCONFORMANT. Existing warning ceilings and source gates unchanged."
+  ],
+  "coordination_mode": "independent"
+}
