@@ -4513,17 +4513,16 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/icarus-owner-actions#178",
         "pr:reppiks490/Icarus#624",
         "pr:reppiks490/divine-providence#67"
       ],
       "goal": "Add Divine producer and Icarus consumer premerge callers for the landed offline inventory chain contract.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T23:45:05.620Z",
-      "latest_summary": "Divine producer verification landed after the pipeline checked the same run's uploaded ZIP. Core's new focused gate passed. Core still awaits the standard pull-request test matrix.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-10T00:01:41.824Z",
+      "latest_summary": "The Core compatibility gate, Verify aggregate receipt and all Linux checks passed. The two full Windows engine jobs are still running. Preserve the draft until the exact revision is green. Divine producer verification is merged and source readback matched.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "landed-divine-waiting-core",
+      "phase": "core-two-windows-checks",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5387,7 +5386,7 @@
     "stale": 66,
     "terminal": 53
   },
-  "generated_at_utc": "2026-12-09T23:57:06.074870Z",
+  "generated_at_utc": "2026-12-10T00:01:57.450034Z",
   "owner_status": {
     "claude": {
       "active": false,
