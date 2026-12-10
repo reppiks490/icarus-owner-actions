@@ -1725,16 +1725,19 @@
         }
       ],
       "dependencies": [
-        "policy:live-broker-arming-disabled",
-        "policy:full-restart-held"
+        "pr:reppiks490/Icarus#630@ed540719e8f7c672c1234f7a3393babbbf57c1f4",
+        "github-run:48451283969",
+        "github-run:48451283967",
+        "policy:full-restart-held",
+        "policy:live-broker-arming-disabled"
       ],
       "goal": "Implement source-grounded AURA scientific execution, causal evidence validation and overlap-aware consensus in canonical Icarus with tested native integration.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T01:42:52Z",
-      "latest_summary": "Independent reviews approved ancestry, temporal and replay changes. Correcting reproduced fallback containment race and demo scope/database reporting issues before publication; source-integrity rules unchanged. Existing required verify lane runs Linux, and existing Windows test list does not include new AURA tests. Add a narrow Windows Python3.10/3.11 contract workflow for the new native handle path and AURA/replay tests. No provider credentials, scheduler expansion, owner-PC or broker changes.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-10T01:49:04Z",
+      "latest_summary": "Published draft Icarus PR #630 at ed540719e8f7c672c1234f7a3393babbbf57c1f4. The published Git tree exactly matches tested local source. Local verification: 460 passes, one Windows-only skip; source integrity has zero errors and 98 existing warnings; 371 test files are routed. Task reviews pass after containment, demo isolation and static repairs. Required verify, actual Windows 3.10/3.11 and existing platform jobs are pending. Continuing whole-branch review and source-pinned data-admission research. No PC adoption or broker changes.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "independent-review-fixes-and-platform-verification",
+      "phase": "pr630-hosted-verification-and-whole-branch-review",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5630,7 +5633,7 @@
     "stale": 75,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T01:49:00.298259Z",
+  "generated_at_utc": "2026-12-10T01:49:46.375476Z",
   "owner_status": {
     "claude": {
       "active": false,
