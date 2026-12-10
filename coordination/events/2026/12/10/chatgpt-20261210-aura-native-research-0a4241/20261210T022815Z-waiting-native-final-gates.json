@@ -1,0 +1,136 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T022815Z-waiting-native-final-gates",
+  "session_id": "chatgpt-20261210-aura-native-research-0a4241",
+  "at_utc": "2026-12-10T02:28:15Z",
+  "type": "WAITING",
+  "phase": "engine-merged-native-final-verification",
+  "summary": "Engine PR330 merged normally at 77d464770bd1d3341d1fa503ffc3adfa96723470 after all 16 check runs passed. Both corrected hosted audits verified 2,340 rows across six symbols and all 312 required timestamps; scientific admission remains blocked by the three recorded authority/source gaps. Direct tree diff from tested PR merge to actual merge changes only the intervening federation heartbeat. Release Engine source reservations. Native PR630 is now 22112997a5fac6159517bd5c563afb4da9f0c373, reviewed tree1746cbae962c6f6ba83fbdb5568f61fb2ec30677. All four actual Windows AURA jobs pass after the equal-CPU-tick regression correction; required Verify and remaining platform checks are progressing. Final-source synthetic demonstration and exact retry retained. Delivery audit corrections for all nine source tracks and executable worker contracts passed scoped review.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [
+    "icarus_engine/unified_intelligence.py",
+    "tests_engine/test_unified_intelligence.py",
+    "tests_engine/test_intelligence_feed.py",
+    "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md",
+    "icarus_engine/ascendancy/aura_worker_adapter.py",
+    "icarus_engine/ascendancy/aura_worker.py",
+    "icarus_engine/ascendancy/aura_temporal.py",
+    "icarus_engine/ascendancy/aura_cli.py",
+    "tests_engine/test_aura_worker_adapter.py",
+    "tests_engine/test_aura_temporal.py",
+    "tests_engine/test_aura_cli.py",
+    "tests_engine/fixtures/aura",
+    "icarus_engine/verify.py",
+    "docs/icarus/AURA_RESEARCH.md",
+    "docs/superpowers/specs/2026-12-09-aura-native-research-design.md",
+    "docs/superpowers/plans/2026-12-09-aura-native-research.md",
+    "icarus_engine/backtest.py",
+    "icarus_engine/replay_readiness.py",
+    "tests_engine/test_backtest_readiness.py",
+    ".github/workflows/aura-windows-contract.yml"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/unified_intelligence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_unified_intelligence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_intelligence_feed.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_temporal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_temporal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/fixtures/aura"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/AURA_RESEARCH.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-aura-native-research-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-aura-native-research.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/backtest.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/replay_readiness.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_backtest_readiness.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/aura-windows-contract.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#630@22112997a5fac6159517bd5c563afb4da9f0c373",
+    "github-run:48455883945",
+    "policy:no-holdout-relabeling",
+    "policy:full-restart-held"
+  ],
+  "evidence": [
+    "merged:reppiks490/Icarus-engine#330@77d464770bd1d3341d1fa503ffc3adfa96723470",
+    "Engine-source-tree:477b3378b6f5e0512ed2b2332df3d6afec42bd75",
+    "github-run:48455536357:success",
+    "github-run:48455543217:success",
+    "Engine-exact-head-check-runs:16/16-success",
+    "github-run:48455883967:success",
+    "github-run:48455877711:success",
+    "native-demo:22112997;positive-IC1-p0.01;null-IC0-p0.61;4-receipts-idempotent"
+  ],
+  "next_action": "Finish native required verification, inspect all current-head check runs, merge through normal qualified integration, retain final artifacts and close with a durable source/evidence handoff. Source merge does not constitute running-PC adoption.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
