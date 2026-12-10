@@ -1,0 +1,12 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261210-umbra-scratch-admission",
+  "completed_at_utc": "2026-12-10T05:43:18.804Z",
+  "result": "complete",
+  "evidence": [
+    "pr:reppiks490/Icarus#628@d5f8f2da7f3c97b090c303bd4eeb46448e35d89c",
+    "Candidate 258530e8cd366bb510cd0a0e59ec7aa4d4d94812 had 30 successful hosted checks, including Research and Verify receipt. The exact landed checkout passed five local tests and the 375-file routing audit. In the contention test two spawned contenders each request 70 of 100 budgeted bytes and only one obtains a stage.",
+    "Postmerge: github-run:48481592446 and github-run:48481592383 pending at readback."
+  ],
+  "next_action": "Track postmerge platform checks and use the standalone I44 command for cooperating local research jobs."
+}
