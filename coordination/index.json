@@ -4426,6 +4426,66 @@
       "status": "active"
     },
     {
+      "actor": "Codex",
+      "branch": "codex/mffu-durable-projection-retry-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/mffu_ninjatrader_bridge.py",
+        "tests_engine/test_mffu_ninjatrader_bridge.py",
+        "docs/integrations/MFFU.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/mffu_ninjatrader_bridge.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/MFFU.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "policy:live-broker-arming-disabled",
+        "external:owner-device-simulation-qualification"
+      ],
+      "goal": "Improve paper-only MFFU readback duplicate-retry observability by returning the already durable execution projection without claiming full-history recovery or enabling execution.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T01:12:41Z",
+      "latest_summary": "On exact current main, expose the already durable latest execution projection in duplicate execution-event retry responses and document its bounded readback-only meaning. Add a restart regression. Keep the in-memory event window incomplete, strategy-ledger reconciliation false, and all command dispatch disabled.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "duplicate-retry-projection-observability",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/mffu_ninjatrader_bridge.py",
+        "tests_engine/test_mffu_ninjatrader_bridge.py",
+        "docs/integrations/MFFU.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/mffu_ninjatrader_bridge.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/MFFU.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261210-icarus-mffu-retry-projection-0112",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "OpenAI Codex",
       "branch": "codex/native-icarus-ii-workbench",
       "cooperates_with": [],
@@ -5168,12 +5228,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 87,
+    "active": 88,
     "collisions": 0,
     "stale": 74,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T01:16:09.975044Z",
+  "generated_at_utc": "2026-12-10T01:17:00.242231Z",
   "owner_status": {
     "claude": {
       "active": false,
