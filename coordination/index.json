@@ -4742,6 +4742,7 @@
       "declared_paths": [
         "icarus_engine/dashboard.html",
         "tests_engine/test_federation_observatory_ui.cjs",
+        "tests_engine/test_dashboard_js.py",
         "docs/superpowers/specs/2026-12-10-federation-observatory-design.md",
         "docs/superpowers/plans/2026-12-10-federation-observatory.md",
         "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md"
@@ -4753,6 +4754,10 @@
         },
         {
           "path": "tests_engine/test_federation_observatory_ui.cjs",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_dashboard_js.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -4774,16 +4779,17 @@
       ],
       "goal": "Add an integrated read-only Federation Observatory view to the ICARUS dashboard with independent runtime, native-subsystem, repository/CI, and structural evidence planes.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T01:57:49Z",
-      "latest_summary": "Add a responsive, read-only Federation Observatory view to the dashboard. Show the engine healthz response, authenticated Main subsystem snapshot, persisted repository/CI audit, and a structural-index boundary as separate evidence planes with per-plane timestamps and unavailable/stale states. Do not create a combined green score or any mutation/control action. Keep server.py, subsystem-connections-ui.js, experience-ui.js/css, and workspace-client.js untouched.",
+      "last_event_at_utc": "2026-12-10T02:38:39Z",
+      "latest_summary": "Add the focused Federation Observatory Node contract to the existing dashboard JavaScript pytest suite so supported hosted CI jobs execute it; preserve the Main-only read-only evidence boundaries.",
       "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "federation-observatory-dashboard",
+      "phase": "federation-observatory-ci-hook",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
         "icarus_engine/dashboard.html",
         "tests_engine/test_federation_observatory_ui.cjs",
+        "tests_engine/test_dashboard_js.py",
         "docs/superpowers/specs/2026-12-10-federation-observatory-design.md",
         "docs/superpowers/plans/2026-12-10-federation-observatory.md",
         "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md"
@@ -4795,6 +4801,10 @@
         },
         {
           "path": "tests_engine/test_federation_observatory_ui.cjs",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_dashboard_js.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -5624,7 +5634,7 @@
     "stale": 78,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T02:34:04.234778Z",
+  "generated_at_utc": "2026-12-10T02:39:06.767565Z",
   "owner_status": {
     "claude": {
       "active": false,
