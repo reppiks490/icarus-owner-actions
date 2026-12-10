@@ -1,0 +1,33 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T152907Z-waiting",
+  "session_id": "chatgpt-20261210-aura-replay-pr639-ci-audit",
+  "at_utc": "2026-12-10T15:29:07Z",
+  "type": "WAITING",
+  "phase": "review-and-current-head-ci",
+  "summary": "Icarus draft PR #639 authored and reconciled onto current main (merge parent 257cb47f, source parent a2f4b428). Exact head f377b998; `main...branch` has exactly 5 new files and zero behind. Local isolated replay tests 30 passed, 1 full-native integration skipped; help+compile checks passed. Initial campaign CI failure was due to branch predating campaign CLI; new head's AURA research campaign passed. Await hosted native-worker 3.10/3.11, cross-platform full tests and Verify, then review before any merge. No live broker, PC activity, provider spend, or protected data action.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#639@f377b9989f49c235a605187ad1164d4ba5da7b6d",
+    "pr:reppiks490/icarus-owner-actions#185",
+    "github-run:48579945540",
+    "github-run:48579945607",
+    "github-run:48579945508",
+    "github-run:48579946481",
+    "policy:live-broker-arming-disabled",
+    "external:real-data-admission-unverified"
+  ],
+  "coordination_mode": "independent",
+  "evidence": [
+    "python -m pytest -q tests_engine/test_aura_replay_stage.py: 30 passed, 1 skipped (isolated package without native foundry)",
+    "python -m icarus_engine.ascendancy.aura_replay_stage --help: succeeded",
+    "python -m compileall -q icarus_engine/ascendancy/aura_replay_stage.py tests_engine/test_aura_replay_stage.py: succeeded",
+    "GitHub compare main...head: ahead_by 2, behind_by 0, five added files only",
+    "GitHub Actions new-head AURA research campaign #48579945540: success; source-integrity #48579945447: success",
+    "Original head #a2f4b428 workflow #48578539652 failed when older aura_cli lacked campaign; resolved by incorporating modern main (no change to workflow)."
+  ]
+}
