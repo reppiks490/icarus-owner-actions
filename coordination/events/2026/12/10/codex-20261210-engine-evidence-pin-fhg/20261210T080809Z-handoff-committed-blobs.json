@@ -1,0 +1,26 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T080809Z-handoff-committed-blobs",
+  "session_id": "codex-20261210-engine-evidence-pin-fhg",
+  "at_utc": "2026-12-10T08:08:09Z",
+  "type": "HANDOFF",
+  "phase": "local-catalog-pin-ready-for-parent-review",
+  "summary": "Local catalog candidate reads bounded regular Git blobs from the expected Engine commit. All seven offline regressions pass on the local commit. Parent owns any product publication; source reservations are handed back to the parent.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#497",
+    "pr:reppiks490/Icarus#499",
+    "external:parent-verified-local-candidate"
+  ],
+  "evidence": [
+    "local:codex/engine-evidence-pin-20261210@8422e5d2aacfdc083039902356bddaf938198b86",
+    "Parent a0734779bd7dd70afc32fa3222105ad559ac5154",
+    "Committed catalog unittest discovery: seven passed, six real-checkout tests skipped"
+  ],
+  "next_action": "Parent reads the shared verified handoff and reviews the local commit before deciding about product publication.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
