@@ -1,0 +1,16 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261210-provider-binding-isolation-01a25d5f",
+  "actor": "Codex",
+  "model_family": "openai",
+  "goal": "Fix collection verification by preserving native provider binding and journal seeds under supplemental hooks.",
+  "home_repo": "reppiks490/Icarus-engine",
+  "branch": "codex/supplemental-binding-isolation-20261210",
+  "started_at_utc": "2026-12-10T13:26:06Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "python",
+    "github"
+  ],
+  "initial_dependencies": []
+}
