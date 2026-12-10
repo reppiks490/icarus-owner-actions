@@ -1,0 +1,39 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T233915Z-update-replay",
+  "session_id": "codex-20261210-mffu-sim-verification-2328",
+  "at_utc": "2026-12-10T23:39:15Z",
+  "type": "UPDATE",
+  "phase": "independent-loopback-readback-replay",
+  "summary": "Add a reproducible synthetic HTTP-to-SQLite replay to the verification handoff. Exercise partial fill, cancel, duplicate, disconnect, re-pair and paired-store audit on the exact package checkout while Windows CI runs.",
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/test_mffu_qualification_replay.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/test.yml"
+    }
+  ],
+  "dependencies": [
+    "session:codex-20261210-nt-sim101-01a26080",
+    "pr:reppiks490/Icarus#641"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#640@bac1648778ceb1e782e2992c0c018795f7b6e616",
+    "github-run:48674179836"
+  ],
+  "coordination_mode": "cooperate",
+  "cooperates_with": [
+    "codex-20261210-nt-sim101-01a26080"
+  ]
+}
