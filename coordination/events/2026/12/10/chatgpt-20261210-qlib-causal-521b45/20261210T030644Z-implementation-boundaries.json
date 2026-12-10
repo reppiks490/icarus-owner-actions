@@ -1,0 +1,188 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T030644Z-implementation-boundaries",
+  "session_id": "chatgpt-20261210-qlib-causal-521b45",
+  "at_utc": "2026-12-10T03:06:44Z",
+  "type": "UPDATE",
+  "phase": "implementation-boundaries-frozen",
+  "summary": "Combined clean main/AURA and PR631 native-Qlib source; fresh focused baseline passed. Frozen nine-fit synthetic causal protocol (three purged expanding folds for SIGNAL_A/SIGNAL_B/NULL_A) and existing LOW_FIDELITY_REPLAY stage handoff. Exact disjoint targets now claimed for native producer, independent verifier/CI, artifact dossier/UI, and root-owned atomic evaluator attachments/rehearsal. AURA smoke store unchanged; root alone edits evaluator.py and commits. Real retained cache remains admission-blocked. Parallel implementation requested by owner supersedes generic serial SDD advice; all source changes isolated, no runtime or provider actions.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-qlib-native.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-quant-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE_CI.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/capabilities.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_ui.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_workspace_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/rehearse_external_qlib_workspace.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/verify_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-10-qlib-causal-research-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-10-qlib-causal-research.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_causal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_causal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_CAUSAL.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_causal_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/evidence_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_evidence_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_evidence_review_ui.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/RESEARCH_EVIDENCE_REVIEW.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-qlib-causal.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/verify_external_qlib_causal_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_causal_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_CAUSAL_CI.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/evaluator.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/qlib_causal_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/run_external_qlib_causal_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/rehearse_research_evidence_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_qlib_causal_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_evidence_review_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_evidence_review_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/QLIB_CAUSAL_DELIVERY_20261210.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/fixtures/qlib_causal/cache_admission_reference.json"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#631@0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+    "main:reppiks490/Icarus@4a14d547a9939866d95a4656c1bc11a673f6dc33",
+    "policy:full-restart-held",
+    "policy:live-broker-arming-disabled"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/631",
+    "https://github.com/reppiks490/Icarus/pull/630",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486358",
+    "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7",
+    "coordination/summaries/chatgpt-20261210-native-qlib-521b45.json"
+  ],
+  "coordination_mode": "independent"
+}
