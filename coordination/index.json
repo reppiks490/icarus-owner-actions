@@ -1745,108 +1745,11 @@
       "model_family": "openai",
       "phase": "implementation",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/investigation-state.js",
-        "icarus_engine/investigation-ui.js",
-        "icarus_engine/investigation-ui.css",
-        "icarus_engine/blackbox-horizon-views.js",
-        "icarus_engine/blackbox-horizon-views.css",
-        "icarus_engine/blackbox_horizon_trace.py",
-        "icarus_engine/blackbox-horizon-trace.json",
-        "icarus_engine/blackbox.html",
-        "icarus_engine/blackbox-ui.js",
-        "icarus_engine/blackbox.py",
-        "icarus_engine/dashboard.html",
-        "icarus_engine/server.py",
-        "tests_engine/test_workspace_investigation.py",
-        "tests_engine/test_research_horizon_graphics.py",
-        "tests_engine/test_research_horizon_trace.py",
-        "docs/ui/investigation-bridge-20261209",
-        "tests_engine/test_research_investigation_http.py",
-        "icarus_engine/investigation-bridge.js",
-        ".gitattributes"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/investigation-state.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/investigation-ui.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/investigation-ui.css",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox-horizon-views.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox-horizon-views.css",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox_horizon_trace.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox-horizon-trace.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox-ui.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/blackbox.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/dashboard.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workspace_investigation.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_research_horizon_graphics.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_research_horizon_trace.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/ui/investigation-bridge-20261209",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_research_investigation_http.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/investigation-bridge.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".gitattributes",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261209-superpowers-investigation-2108",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -4820,6 +4723,47 @@
       "status": "active"
     },
     {
+      "actor": "Codex",
+      "branch": "main",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "coordination/handoffs/codex-20261210-icarus-continuation-0014/ICARUS-Continuation-Worklog.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "coordination/handoffs/codex-20261210-icarus-continuation-0014/ICARUS-Continuation-Worklog.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus#613@0504d88a3e4fb15672a2254b9412804c4e522dde",
+        "pr:reppiks490/Icarus#616@906eb32372fc0df323b8216407181c861af8861a",
+        "session:chatgpt-20261209-provider-recovery-hybrids-f7956e"
+      ],
+      "goal": "Continue Synthesis, Horizon, dashboard, provider recovery, Operational Arsenal, and EXOSPHERE with exact verification and an ongoing evidence handoff.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-10T00:16:34Z",
+      "latest_summary": "Owner requested continuation through completion of the six Icarus workstreams, prioritizing providers, with a live worklog. Recover exact prior sources, qualify isolated candidates and branch-head CI, and record concrete data, deployment, and external blockers.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "provider-recovery-and-six-workstreams",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "coordination/handoffs/codex-20261210-icarus-continuation-0014/ICARUS-Continuation-Worklog.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "coordination/handoffs/codex-20261210-icarus-continuation-0014/ICARUS-Continuation-Worklog.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
+      "session_id": "codex-20261210-icarus-continuation-0014",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "Buffy (Codebuff)",
       "branch": "freebuff/vercel-edge",
       "cooperates_with": [],
@@ -5381,12 +5325,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 82,
+    "active": 83,
     "collisions": 0,
-    "stale": 66,
+    "stale": 67,
     "terminal": 53
   },
-  "generated_at_utc": "2026-12-10T00:02:13.562719Z",
+  "generated_at_utc": "2026-12-10T00:18:02.428774Z",
   "owner_status": {
     "claude": {
       "active": false,
