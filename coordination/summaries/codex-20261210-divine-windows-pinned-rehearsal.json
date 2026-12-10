@@ -1,0 +1,12 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261210-divine-windows-pinned-rehearsal",
+  "completed_at_utc": "2026-12-10T00:30:39.443Z",
+  "result": "complete",
+  "evidence": [
+    "Divine PR #68 source head a3962e3442387b6f093f49031286e6603d1f4796 passed the hosted Windows check and merged at 1aedb5f87c9741340ec0cbec0a2a9c65f7d93fe2. Landed workflow blob 1d14876375a60124719eee2f95e7897d2c0ace0c matches the tested bytes.",
+    "Windows run 48440038870, job 148788991328, checked the real Divine ZIP 16190802518 and ran the native Icarus listener twice from isolated pinned source. Both Windows receipts matched the Linux SHA-256 c05e5c3adf29c0f51c5e90dde892da266a375bbd75f2b3f0158fa3c87fe061cc. Receipt artifact 16350782890 contains only the derived JSON.",
+    "Two native regression tests also passed locally against the exact merged Owner Actions and pinned Core revisions. Hosted Windows evidence is distinct from physical-laptop acceptance."
+  ],
+  "next_action": "Use the verified receipt when evaluating cross-platform replay. Manual workflow runs require the original artifact before its 2026-12-22 expiration. Physical laptop execution remains a separate acceptance step."
+}
