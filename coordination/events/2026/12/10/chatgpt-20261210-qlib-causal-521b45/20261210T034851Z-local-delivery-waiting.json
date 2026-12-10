@@ -1,0 +1,43 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T034851Z-local-delivery-waiting",
+  "session_id": "chatgpt-20261210-qlib-causal-521b45",
+  "at_utc": "2026-12-10T03:48:51Z",
+  "type": "WAITING",
+  "phase": "source-ready-publication-approval",
+  "summary": "Local causal implementation and independent review are complete at6e6692e8e138510340be965d121771f534814d7b, tree0db056273b984b571bbea76a180407358c0099e0. Fresh9actualnativefits/225files/3attemptclaims/20independentcorruptionrefusals/8actualHTTPchecksPASS. Final18partofflineLinuxverification:6122passed,2failed,192skipped,256subtests;17partspassed,corefailedsolelybecause2existingbrowser tests cannotlaunchmissingChromiumbinary. OfficialverdictremainsNOTverified. VolatilesnapshotandUTF8sourcefailuresfixedandreviewed. Completepatchrecreatesexacttree; exactcommitGitbundleandevidencepackageprepared. Publicnewsourceuploadstillblockedbyautomaticapprovalreviewrequiringexplicitenduserpublicpublicationapproval; userasked, noanswerobserved. No workaroundsourceupload, newbranch/PR, mainmerge, deploy/restart, brokerarming orprovidercollection. Releaseall40pathreservationswhileawaitingpublicationapproval; resumewithfreshclaimandcurrentmaincoordination beforeanynewedits.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#631@0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+    "main:reppiks490/Icarus@4a14d547a9939866d95a4656c1bc11a673f6dc33",
+    "policy:full-restart-held",
+    "policy:live-broker-arming-disabled",
+    "session:chatgpt-20261210-aura-expansion-0a4241",
+    "external:explicit-public-source-publication-approval"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/631",
+    "https://github.com/reppiks490/Icarus/pull/630",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486358",
+    "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7",
+    "coordination/summaries/chatgpt-20261210-native-qlib-521b45.json",
+    "local-commit:119f7329",
+    "core-targeted:143passed-3native-onlyskips",
+    "https://github.com/reppiks490/icarus-owner-actions/commit/afd6033e505376ba48fb4869da72228c235e3941",
+    "local-commit:30ced297cf57a91e1ee0b0f4c784840ddfe53acc",
+    "local-checkpoint:52396a454488d18e8d815f4ec6fd4ae9d5008144",
+    "local-manifest:fab865bcfc9bb3ec65a440fb08cba93779a55955cbc460dbeb9d57a5dfe2b9a2",
+    "local-native-unit:36passed",
+    "local-node-ui:16passed",
+    "local-routing:381files-exactly-once",
+    "local-commit:6e6692e8e138510340be965d121771f534814d7b",
+    "local-native-manifest-sha256:266a508d81de05afe0cf7004de334b01cc6d5b3f220366e68834e3126d5feadd",
+    "local-official-verification-digest:ab547b9d065b46dfa15442f4fd788e42e34c49b118651819bd4f77d29051c204",
+    "local-evidence-archive-sha256:0a1239c0df4ed038778ca6514f7f7549538f8acdaad7c47d4b0ec8354b76d226",
+    "local-review-patch-sha256:1800c5a7666493eeb64454a9933115ed9d1d16c457801f8e6ab0be4ff0b842c4"
+  ],
+  "coordination_mode": "independent"
+}
