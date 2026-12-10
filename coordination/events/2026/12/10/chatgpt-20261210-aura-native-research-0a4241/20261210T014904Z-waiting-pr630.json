@@ -1,0 +1,132 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T014904Z-waiting-pr630",
+  "session_id": "chatgpt-20261210-aura-native-research-0a4241",
+  "at_utc": "2026-12-10T01:49:04Z",
+  "type": "WAITING",
+  "phase": "pr630-hosted-verification-and-whole-branch-review",
+  "summary": "Published draft Icarus PR #630 at ed540719e8f7c672c1234f7a3393babbbf57c1f4. The published Git tree exactly matches tested local source. Local verification: 460 passes, one Windows-only skip; source integrity has zero errors and 98 existing warnings; 371 test files are routed. Task reviews pass after containment, demo isolation and static repairs. Required verify, actual Windows 3.10/3.11 and existing platform jobs are pending. Continuing whole-branch review and source-pinned data-admission research. No PC adoption or broker changes.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/unified_intelligence.py",
+    "tests_engine/test_unified_intelligence.py",
+    "tests_engine/test_intelligence_feed.py",
+    "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md",
+    "icarus_engine/ascendancy/aura_worker_adapter.py",
+    "icarus_engine/ascendancy/aura_worker.py",
+    "icarus_engine/ascendancy/aura_temporal.py",
+    "icarus_engine/ascendancy/aura_cli.py",
+    "tests_engine/test_aura_worker_adapter.py",
+    "tests_engine/test_aura_temporal.py",
+    "tests_engine/test_aura_cli.py",
+    "tests_engine/fixtures/aura",
+    "icarus_engine/verify.py",
+    "docs/icarus/AURA_RESEARCH.md",
+    "docs/superpowers/specs/2026-12-09-aura-native-research-design.md",
+    "docs/superpowers/plans/2026-12-09-aura-native-research.md",
+    "icarus_engine/backtest.py",
+    "icarus_engine/replay_readiness.py",
+    "tests_engine/test_backtest_readiness.py",
+    ".github/workflows/aura-windows-contract.yml"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/unified_intelligence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_unified_intelligence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_intelligence_feed.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_temporal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_temporal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/fixtures/aura"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/AURA_RESEARCH.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-aura-native-research-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-aura-native-research.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/backtest.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/replay_readiness.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_backtest_readiness.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/aura-windows-contract.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#630@ed540719e8f7c672c1234f7a3393babbbf57c1f4",
+    "github-run:48451283969",
+    "github-run:48451283967",
+    "policy:full-restart-held",
+    "policy:live-broker-arming-disabled"
+  ],
+  "evidence": [
+    "local-tests:460passed1skip",
+    "source-integrity:CONFORMANT;0errors;98warnings",
+    "git-tree:7bf37af4f3f5c5e8333e504c2b81e084b8bbee4b",
+    "demo:positive-rankIC1-p0.01;null-rankIC0-p0.61;retry4receipts"
+  ],
+  "next_action": "Resolve any concrete hosted or review finding, qualify actual Windows behavior, then complete source integration with fresh receipts.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
