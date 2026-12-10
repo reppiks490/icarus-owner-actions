@@ -4602,33 +4602,11 @@
       "model_family": "openai",
       "phase": "pinned-reader-and-recorded-cl-hosted-checks",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "tests_engine/test_engine_evidence_catalog_pin.py",
-        "tests_engine/test_workspace_engine_evidence_catalog_pin.py",
-        "icarus_engine/engine_evidence_workspace.py",
-        "docs/integrations/ENGINE_EVIDENCE_WORKSPACE_PANEL.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "tests_engine/test_engine_evidence_catalog_pin.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workspace_engine_evidence_catalog_pin.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/engine_evidence_workspace.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/integrations/ENGINE_EVIDENCE_WORKSPACE_PANEL.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261210-engine-evidence-pin-root-recovery",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -4899,28 +4877,11 @@
       "model_family": "openai",
       "phase": "mffu-offline-hosted-verification",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/mffu_readback_store_audit.py",
-        "tests_engine/test_mffu_readback_store_audit.py",
-        "docs/integrations/MFFU_DURABLE_READBACK_AUDIT.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/mffu_readback_store_audit.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_readback_store_audit.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/integrations/MFFU_DURABLE_READBACK_AUDIT.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261210-mffu-store-audit-root-recovery",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5000,6 +4961,83 @@
     },
     {
       "actor": "Codex",
+      "branch": "codex/nt-sim101-orders-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/nt_sim101.py",
+        "icarus_engine/nt_sim101.ps1",
+        "tests_engine/test_nt_sim101.py",
+        "scripts/Open-IcarusPracticeTicket.ps1",
+        "docs/integrations/NT_SIM101.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/nt_sim101.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/nt_sim101.ps1",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_nt_sim101.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "scripts/Open-IcarusPracticeTicket.ps1",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/NT_SIM101.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [],
+      "goal": "Qualify ICARUS practice order entry on the owner PC",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T21:31:18Z",
+      "latest_summary": "Implement ICARUS local Sim101 practice order entry and ticket",
+      "latest_type": "CLAIM",
+      "model_family": "openai",
+      "phase": "practice-order-entry",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/nt_sim101.py",
+        "icarus_engine/nt_sim101.ps1",
+        "tests_engine/test_nt_sim101.py",
+        "scripts/Open-IcarusPracticeTicket.ps1",
+        "docs/integrations/NT_SIM101.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/nt_sim101.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/nt_sim101.ps1",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_nt_sim101.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "scripts/Open-IcarusPracticeTicket.ps1",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/NT_SIM101.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261210-nt-sim101-01a26080",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "Codex",
       "branch": "codex/observatory-engine-evidence-20261210",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -5050,43 +5088,11 @@
       "model_family": "openai",
       "phase": "main-observatory-hosted-verification",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/server.py",
-        "icarus_engine/dashboard.html",
-        "tests_engine/test_federation_observatory_ui.cjs",
-        "tests_engine/test_workspace_api.py",
-        "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md",
-        "icarus_engine/engine_evidence_catalog.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/dashboard.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_federation_observatory_ui.cjs",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workspace_api.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/engine_evidence_catalog.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261210-observatory-engine-evidence-01a25d5f",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5160,28 +5166,11 @@
       "model_family": "openai",
       "phase": "supplemental-binding-isolation",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "tools/provider_supplemental_collection.py",
-        "tests/test_supplemental_resilience.py",
-        "automation_intelligence/mcp_interface/events/20261210-supplemental-binding-isolation.json"
-      ],
-      "reserved_targets": [
-        {
-          "path": "tools/provider_supplemental_collection.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_supplemental_resilience.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/20261210-supplemental-binding-isolation.json",
-          "repo": "reppiks490/Icarus-engine"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261210-provider-binding-isolation-01a25d5f",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5746,12 +5735,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 98,
+    "active": 99,
     "collisions": 0,
-    "stale": 94,
+    "stale": 98,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-10T16:00:16.722499Z",
+  "generated_at_utc": "2026-12-10T21:31:29.084051Z",
   "owner_status": {
     "claude": {
       "active": false,
