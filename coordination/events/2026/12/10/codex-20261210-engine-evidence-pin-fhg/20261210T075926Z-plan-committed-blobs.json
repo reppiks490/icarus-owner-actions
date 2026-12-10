@@ -1,0 +1,37 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261210-engine-evidence-pin-fhg",
+  "event_id": "20261210T075926Z-plan-committed-blobs",
+  "at_utc": "2026-12-10T07:59:26Z",
+  "type": "PLAN",
+  "phase": "engine-evidence-pin",
+  "summary": "Correct the actual Engine evidence reader to consume bounded committed blobs while preserving the exact checkout HEAD gate. Prepare offline disposable Git regressions and a local candidate.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/engine_evidence_catalog.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_engine_evidence_catalog_pin.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/ENGINE_REAL_EVIDENCE_FEDERATION.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#497",
+    "pr:reppiks490/Icarus#499"
+  ],
+  "evidence": [
+    "source:reppiks490/Icarus@a0734779bd7dd70afc32fa3222105ad559ac5154",
+    "Existing reader validates HEAD then reads mutable working-tree evidence files."
+  ],
+  "next_action": "Create an isolated worktree from current main and verify the worktree-mutation regression before implementing the bounded blob read.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

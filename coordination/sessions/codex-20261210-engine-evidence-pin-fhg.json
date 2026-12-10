@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261210-engine-evidence-pin-fhg",
+  "actor": "Codex",
+  "model_family": "openai",
+  "goal": "Bind Icarus selected-workspace Engine evidence to regular Git blobs from its approved commit",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/engine-evidence-pin-20261210",
+  "pr": null,
+  "started_at_utc": "2026-12-10T07:59:26Z",
+  "stale_after_minutes": 60,
+  "capabilities": [
+    "python",
+    "github"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#497",
+    "pr:reppiks490/Icarus#499"
+  ]
+}
