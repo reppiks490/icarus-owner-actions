@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261210-atlas-case-handoff",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Implement Icarus II B08 case locator and portable Atlas checkpoint from qualified local receipts.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/atlas-case-handoff-20261210",
+  "started_at_utc": "2026-12-10T00:26:37Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "code",
+    "verification"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#592",
+    "pr:reppiks490/Icarus#597"
+  ]
+}
