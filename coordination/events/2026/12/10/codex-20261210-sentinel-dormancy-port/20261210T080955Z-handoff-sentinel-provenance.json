@@ -1,0 +1,40 @@
+{
+  "coordination_mode": "independent",
+  "targets": [
+    {
+      "path": "tools/data_sentinel.py",
+      "repo": "reppiks490/Icarus-engine"
+    },
+    {
+      "path": "tests/test_dormant_feed_health.py",
+      "repo": "reppiks490/Icarus-engine"
+    },
+    {
+      "path": "automation_intelligence/mcp_interface/events/20261210-sentinel-dormancy-port.json",
+      "repo": "reppiks490/Icarus-engine"
+    }
+  ],
+  "cooperates_with": [],
+  "schema_version": "icarus-coordination-event-v2",
+  "summary": "Required Sentinel MCP provenance event is locally committed and verified against the same-changeset contract. Existing draft awaits the exact one-file follow-up.",
+  "session_id": "codex-20261210-sentinel-dormancy-port",
+  "phase": "mcp-event-verified-offline",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "next_action": "Parent reads the verified shared handoff, reviews and fast-forwards the draft, then verifies hosted checks.",
+  "event_id": "20261210T080955Z-handoff-sentinel-provenance",
+  "evidence": [
+    "local-candidate:b1e486cb6d9ff80e5adf6cad3f5e69afd8c124d1",
+    "source-tree:46423b763330696860ee9abccbb3616777f06036",
+    "shared-handoff-sha256:7A37093CB48D6158DDFDABDD3BE5778E79CFAA10BCC9CBB6D96059F9A218ED14",
+    "MCP same-changeset gate passed for one critical file and one event",
+    "66 offline tests passed"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#332",
+    "capability:authorized-shared-workspace"
+  ],
+  "type": "HANDOFF",
+  "at_utc": "2026-12-10T08:09:55Z"
+}
