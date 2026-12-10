@@ -4724,6 +4724,32 @@
       "status": "active"
     },
     {
+      "actor": "OpenAI Codex",
+      "branch": "codex/native-icarus-ii-workbench",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/Icarus#607",
+        "pr:reppiks490/Icarus#625"
+      ],
+      "goal": "Unblock the native Icarus II workbench by assigning its HTTP and Chromium tests to the existing Workspace lane using the established path convention.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T00:25:51.120Z",
+      "latest_summary": "Unblock the native Icarus II workbench by assigning its HTTP and Chromium tests to the existing Workspace lane using the established path convention.",
+      "latest_type": "REGISTERED",
+      "model_family": "openai",
+      "phase": "registered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261210-native-workbench-test-routing",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "Buffy (Codebuff)",
       "branch": "freebuff/vercel-edge",
       "cooperates_with": [],
@@ -5285,12 +5311,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 82,
+    "active": 83,
     "collisions": 0,
     "stale": 67,
     "terminal": 54
   },
-  "generated_at_utc": "2026-12-10T00:24:25.627312Z",
+  "generated_at_utc": "2026-12-10T00:26:09.074568Z",
   "owner_status": {
     "claude": {
       "active": false,
