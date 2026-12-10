@@ -1,0 +1,104 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T023310Z-waiting-windows",
+  "session_id": "chatgpt-20261210-native-qlib-521b45",
+  "at_utc": "2026-12-10T02:33:10Z",
+  "type": "WAITING",
+  "phase": "final-windows-regression-verification",
+  "summary": "PR #631 at 0dfa99ca9f83d50058d5eb9e3e687ec3173bef78 is fully accepted for native Qlib execution, independent numeric/artifact/refusal verification, authenticated HTTP and rendered desktop/phone-width workspace. Both final hosted images passed two manual reviews; native and acceptance artifacts were downloaded and independently rehashed/reverified. All 18 ordinary Verify chunks and aggregate receipt, UI visual, both Linux regression jobs, Python 3.10–3.13 external contracts, source integrity and intelligence contracts passed. Only PR/push full Windows engine regression jobs remain running; no current failures. Final PR readiness and COMPLETE remain held for their actual results.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-qlib-native.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/requirements/qlib-native.txt"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/verify_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE_CI.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/capabilities.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_ui.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/rehearse_external_qlib_workspace.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_workspace_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-quant-contract.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#631@0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+    "github-run:48455486420",
+    "github-run:48455478466",
+    "policy:live-broker-arming-disabled",
+    "policy:full-restart-held"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/631",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486358",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486349",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486436",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486388",
+    "Native artifact16358157939 SHA25699c0a13d45d5d853f32142b7e89c7e484b7c56cba144fba90e591310f390ab1d; acceptance artifact16359056556 SHA256736210c28e6abc263860f7dce7ffded3d41dac2f33908de921d17fa6d22e3082; native receipt2f449379fc3631d143a53828c77feb005a37c57db11551fde9118f94a1cf719c.",
+    "Verify artifact16359436424 downloaded, ZIPsha2565ae2b94544bceed2666fee85cb0c502616c9ad4093941bf9fdf78a5117e8f95a; clean merge revisionee5d3e124cb6dd779e38070e4700af14aaae464a has same tree64b8b0226ec131ccbc5139bd698d23c8b56118ba as published head; 18 passed chunks, no failed/skipped chunks/problems.",
+    "All9 scroll targets unobscured at actual1280x900 and390x900; rendered columns4/1. Separate full-panel archive at1280x900 and390x1355; screenshots hashes verified. Real eight HTTP checks passed; model/market/forecasting/execution authority false. Owner deployment remains unverified/held."
+  ],
+  "coordination_mode": "independent"
+}
