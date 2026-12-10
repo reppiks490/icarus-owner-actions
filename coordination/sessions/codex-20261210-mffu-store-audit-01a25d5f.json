@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261210-mffu-store-audit-01a25d5f",
+  "actor": "Codex",
+  "model_family": "openai",
+  "goal": "Identify receipt, observation and fact discrepancies across matched MFFU SQLite readback copies before retry.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/mffu-readback-store-audit-20261210",
+  "pr": null,
+  "started_at_utc": "2026-12-10T08:12:10Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "python",
+    "github",
+    "offline-verification"
+  ],
+  "initial_dependencies": [
+    "policy:live-broker-arming-disabled"
+  ]
+}

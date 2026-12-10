@@ -1,0 +1,36 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T081210Z-plan-mffu-store-audit",
+  "session_id": "codex-20261210-mffu-store-audit-01a25d5f",
+  "at_utc": "2026-12-10T08:12:10Z",
+  "type": "PLAN",
+  "phase": "mffu-store-audit",
+  "summary": "Implement a bounded read-only MFFU consistency report for provenance-matched SQLite copies. Use synthetic temp fixtures. No current account state, strategy ledger reconciliation, broker commands, or repair.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_readback_store_audit.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_readback_store_audit.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/MFFU_DURABLE_READBACK_AUDIT.md"
+    }
+  ],
+  "dependencies": [
+    "policy:live-broker-arming-disabled"
+  ],
+  "evidence": [
+    "main:reppiks490/Icarus@a0734779bd7dd70afc32fa3222105ad559ac5154",
+    "gap:raw-readback-receipt-can-precede-normalized-fact"
+  ],
+  "next_action": "Build standalone offline report, verify scope/failure paths, and hand off a local candidate for parent review.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
