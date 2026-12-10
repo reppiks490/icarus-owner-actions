@@ -1,0 +1,103 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T021955Z-waiting",
+  "session_id": "chatgpt-20261210-native-qlib-521b45",
+  "at_utc": "2026-12-10T02:19:55Z",
+  "type": "WAITING",
+  "phase": "rendered-column-and-occlusion-final-verification",
+  "summary": "PR631 now0dfa99ca9f83d50058d5eb9e3e687ec3173bef78, reviewed tree64b8b0226ec131ccbc5139bd698d23c8b56118ba. Prior a2 native producer and independent numerical/refusal checks passed, but stricter browser test rejected desktop serialized grid-track count. Replaced token counting with actual nonzero tile rectangle x positions (0.5px tolerance), still requiring four desktop/one phone columns and exactly four tiles. All nine actual-height scroll/hit-test gates, separate archive qualifications, source identity and denied authority remain required. Ten local rehearsal tests pass; independent review approved the narrow correction. Fresh exact-head hosted verification pending.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-qlib-native.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/requirements/qlib-native.txt"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/verify_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE_CI.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/capabilities.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_ui.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/rehearse_external_qlib_workspace.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_workspace_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-quant-contract.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#631@0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+    "github-run:48455486358",
+    "github-run:48455486349",
+    "github-run:48455486436",
+    "github-run:48455486420",
+    "policy:live-broker-arming-disabled",
+    "policy:full-restart-held"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/631",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486358",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486436",
+    "a2 native artifact16358411895 SHA256bf00bc8cc7981a941094df40d17d3274be728a2f7954c669404d7700818a4689 was downloaded and reverified; source-bound independent consumer and real core-only HTTP rehearsal passed.",
+    "a2 browser diagnostic artifact16359140225 SHA256a17673ab5124b6d2b7652c4e55befe3c599760f933852c6d098cbc747b19b6ff downloaded; failure at VIEWPORT_1280_RELOAD with BROWSER_TILE_LAYOUT_INVALID, no page JavaScript errors."
+  ],
+  "coordination_mode": "independent"
+}
