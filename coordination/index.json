@@ -1760,223 +1760,11 @@
       "model_family": "openai",
       "phase": "parallel-source-implementation",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/ascendancy/aura_source_adapter.py",
-        "icarus_engine/ascendancy/aura_stage_worker.py",
-        "icarus_engine/ascendancy/aura_replay_worker.py",
-        "icarus_engine/ascendancy/aura_fitting_worker.py",
-        "icarus_engine/ascendancy/aura_comparison_worker.py",
-        "icarus_engine/ascendancy/aura_trial_ledger.py",
-        "icarus_engine/ascendancy/aura_diagnostics.py",
-        "icarus_engine/ascendancy/aura_experiment_queue.py",
-        "icarus_engine/ascendancy/aura_projection.py",
-        "icarus_engine/ascendancy/aura_capability_graph.py",
-        "tests_engine/test_aura_source_adapter.py",
-        "tests_engine/test_aura_stage_worker.py",
-        "tests_engine/test_aura_replay_worker.py",
-        "tests_engine/test_aura_fitting_worker.py",
-        "tests_engine/test_aura_comparison_worker.py",
-        "tests_engine/test_aura_trial_ledger.py",
-        "tests_engine/test_aura_diagnostics.py",
-        "tests_engine/test_aura_experiment_queue.py",
-        "tests_engine/test_aura_projection.py",
-        "tests_engine/test_aura_capability_graph.py",
-        "icarus_engine/ascendancy/aura_worker.py",
-        "icarus_engine/ascendancy/aura_worker_adapter.py",
-        "icarus_engine/ascendancy/aura_cli.py",
-        "tests_engine/test_aura_worker_adapter.py",
-        "tests_engine/test_aura_cli.py",
-        "tests_engine/test_aura_campaign.py",
-        "icarus_engine/backtest.py",
-        "tests_engine/test_backtest_readiness.py",
-        "tests_engine/test_aura_backtest.py",
-        "icarus_engine/verify.py",
-        "tests_engine/fixtures/aura",
-        "tests_engine/test_aura_projection_browser.cjs",
-        "docs/icarus/AURA_RESEARCH.md",
-        "docs/icarus/AURA_SOURCE_METHODS.md",
-        "docs/superpowers/specs/2026-12-10-aura-research-expansion-design.md",
-        "docs/superpowers/plans/2026-12-10-aura-research-expansion.md",
-        ".github/workflows/aura-windows-contract.yml",
-        ".github/workflows/aura-research-campaign.yml",
-        "icarus_engine/ascendancy/aura_dataset_io.py",
-        "icarus_engine/ascendancy/aura_source_contracts.py",
-        "tests_engine/test_aura_dataset_io.py",
-        "tests_engine/test_aura_source_contracts.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/ascendancy/aura_source_adapter.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/aura_stage_worker.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/aura_replay_worker.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/aura_fitting_worker.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/aura_comparison_worker.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/aura_trial_ledger.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/aura_diagnostics.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/aura_experiment_queue.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/aura_projection.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/aura_capability_graph.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_source_adapter.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_stage_worker.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_replay_worker.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_fitting_worker.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_comparison_worker.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_trial_ledger.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_diagnostics.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_experiment_queue.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_projection.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_capability_graph.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/aura_worker.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/aura_worker_adapter.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/aura_cli.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_worker_adapter.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_cli.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_campaign.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/backtest.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_backtest_readiness.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_backtest.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/verify.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/fixtures/aura",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_projection_browser.cjs",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/AURA_RESEARCH.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/AURA_SOURCE_METHODS.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/superpowers/specs/2026-12-10-aura-research-expansion-design.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/superpowers/plans/2026-12-10-aura-research-expansion.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/aura-windows-contract.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/aura-research-campaign.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/aura_dataset_io.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/aura_source_contracts.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_dataset_io.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_aura_source_contracts.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261210-aura-expansion-0a4241",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -4238,33 +4026,11 @@
       "model_family": "openai",
       "phase": "restore-federation-delivery",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        ".github/workflows/restored-five-durability-watchdog.yml",
-        "tools/restored_five_durability_watchdog.py",
-        "tests/test_restored_five_workflow_contract.py",
-        "automation_intelligence/mcp_interface/events/20261210-narrow-watchdog-checkout.json"
-      ],
-      "reserved_targets": [
-        {
-          "path": ".github/workflows/restored-five-durability-watchdog.yml",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tools/restored_five_durability_watchdog.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_restored_five_workflow_contract.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/20261210-narrow-watchdog-checkout.json",
-          "repo": "reppiks490/Icarus-engine"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261209-federation-delivery-recovery",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -4798,6 +4564,85 @@
     },
     {
       "actor": "Codex",
+      "branch": "codex/engine-evidence-pin-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "tests_engine/test_engine_evidence_catalog_pin.py",
+        "tests_engine/test_workspace_engine_evidence_catalog_pin.py",
+        "icarus_engine/engine_evidence_catalog.py",
+        "icarus_engine/engine_evidence_workspace.py",
+        "docs/integrations/ENGINE_EVIDENCE_WORKSPACE_PANEL.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "tests_engine/test_engine_evidence_catalog_pin.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_engine_evidence_catalog_pin.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/engine_evidence_catalog.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/engine_evidence_workspace.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/ENGINE_EVIDENCE_WORKSPACE_PANEL.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus#635"
+      ],
+      "goal": "Restore existing workspace routing for committed Engine evidence regressions and recover the released recorded CL evidence follow-on.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T13:07:47Z",
+      "latest_summary": "Reclaim released Engine evidence verification lane after worker termination. Route its seven offline regression cases into the existing workspace chunk, then qualify the recorded CL projection separately.",
+      "latest_type": "CLAIM",
+      "model_family": "openai",
+      "phase": "recover-engine-evidence-qualification",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "tests_engine/test_engine_evidence_catalog_pin.py",
+        "tests_engine/test_workspace_engine_evidence_catalog_pin.py",
+        "icarus_engine/engine_evidence_catalog.py",
+        "icarus_engine/engine_evidence_workspace.py",
+        "docs/integrations/ENGINE_EVIDENCE_WORKSPACE_PANEL.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "tests_engine/test_engine_evidence_catalog_pin.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_engine_evidence_catalog_pin.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/engine_evidence_catalog.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/engine_evidence_workspace.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/ENGINE_EVIDENCE_WORKSPACE_PANEL.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261210-engine-evidence-pin-root-recovery",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "Codex",
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -4979,11 +4824,11 @@
       "model_family": "openai",
       "phase": "mffu-durable-retry-local-handoff",
       "pr": 629,
-      "reclaimable": false,
+      "reclaimable": true,
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261210-mffu-retry-regressions-01a25d5f",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5021,28 +4866,11 @@
       "model_family": "openai",
       "phase": "mffu-store-audit",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/mffu_readback_store_audit.py",
-        "tests_engine/test_mffu_readback_store_audit.py",
-        "docs/integrations/MFFU_DURABLE_READBACK_AUDIT.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/mffu_readback_store_audit.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_readback_store_audit.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/integrations/MFFU_DURABLE_READBACK_AUDIT.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261210-mffu-store-audit-01a25d5f",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5194,28 +5022,11 @@
       "model_family": "openai",
       "phase": "mcp-event-verified-offline",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "tools/data_sentinel.py",
-        "tests/test_dormant_feed_health.py",
-        "automation_intelligence/mcp_interface/events/20261210-sentinel-dormancy-port.json"
-      ],
-      "reserved_targets": [
-        {
-          "path": "tools/data_sentinel.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_dormant_feed_health.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/20261210-sentinel-dormancy-port.json",
-          "repo": "reppiks490/Icarus-engine"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261210-sentinel-dormancy-port",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5780,12 +5591,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 95,
+    "active": 96,
     "collisions": 0,
-    "stale": 90,
+    "stale": 95,
     "terminal": 60
   },
-  "generated_at_utc": "2026-12-10T09:30:07.000400Z",
+  "generated_at_utc": "2026-12-10T13:08:02.537606Z",
   "owner_status": {
     "claude": {
       "active": false,
