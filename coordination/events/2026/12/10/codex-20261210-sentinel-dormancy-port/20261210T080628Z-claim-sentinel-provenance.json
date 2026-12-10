@@ -1,0 +1,37 @@
+{
+  "event_id": "20261210T080628Z-claim-sentinel-provenance",
+  "at_utc": "2026-12-10T08:06:28Z",
+  "session_id": "codex-20261210-sentinel-dormancy-port",
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#332",
+    "capability:authorized-shared-workspace"
+  ],
+  "schema_version": "icarus-coordination-event-v2",
+  "targets": [
+    {
+      "path": "tools/data_sentinel.py",
+      "repo": "reppiks490/Icarus-engine"
+    },
+    {
+      "path": "tests/test_dormant_feed_health.py",
+      "repo": "reppiks490/Icarus-engine"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261210-sentinel-dormancy-port.json"
+    }
+  ],
+  "evidence": [
+    "check-run:148993746481",
+    "first attempt reported critical code without a same-changeset event"
+  ],
+  "coordination_mode": "independent",
+  "next_action": "Record the observed offline tests and receipt replay, verify the same contract locally, and return the local follow-up commit.",
+  "phase": "same-changeset-provenance",
+  "cooperates_with": [],
+  "type": "CLAIM",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "summary": "Extend the existing Sentinel repair reservation to the one required MCP evidence event for Engine PR #332. Preserve other reservations and check behavior."
+}
