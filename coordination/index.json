@@ -5235,7 +5235,8 @@
       "coordination_mode": "independent",
       "declared_paths": [
         "tools/data_sentinel.py",
-        "tests/test_dormant_feed_health.py"
+        "tests/test_dormant_feed_health.py",
+        "automation_intelligence/mcp_interface/events/20261210-sentinel-dormancy-port.json"
       ],
       "declared_targets": [
         {
@@ -5245,25 +5246,29 @@
         {
           "path": "tests/test_dormant_feed_health.py",
           "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/20261210-sentinel-dormancy-port.json",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus-engine#299",
-        "capability:authorized-shared-workspace",
-        "review:parent-implementation-review"
+        "pr:reppiks490/Icarus-engine#332",
+        "capability:authorized-shared-workspace"
       ],
       "goal": "Port verified Sentinel distinction for policy-dormant Databento cache health onto current Engine main",
       "home_repo": "reppiks490/Icarus-engine",
-      "last_event_at_utc": "2026-12-10T08:00:20Z",
-      "latest_summary": "Current-main Sentinel dormancy port is locally committed and verified. It classifies policy-excluded stale Databento caches without changing collection or spending. Local implementation is ready for independent review.",
-      "latest_type": "HANDOFF",
+      "last_event_at_utc": "2026-12-10T08:06:28Z",
+      "latest_summary": "Extend the existing Sentinel repair reservation to the one required MCP evidence event for Engine PR #332. Preserve other reservations and check behavior.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "local-implementation-verified-parent-review",
+      "phase": "same-changeset-provenance",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
         "tools/data_sentinel.py",
-        "tests/test_dormant_feed_health.py"
+        "tests/test_dormant_feed_health.py",
+        "automation_intelligence/mcp_interface/events/20261210-sentinel-dormancy-port.json"
       ],
       "reserved_targets": [
         {
@@ -5272,6 +5277,10 @@
         },
         {
           "path": "tests/test_dormant_feed_health.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/20261210-sentinel-dormancy-port.json",
           "repo": "reppiks490/Icarus-engine"
         }
       ],
@@ -5846,7 +5855,7 @@
     "stale": 85,
     "terminal": 60
   },
-  "generated_at_utc": "2026-12-10T08:01:30.577393Z",
+  "generated_at_utc": "2026-12-10T08:08:09.869080Z",
   "owner_status": {
     "claude": {
       "active": false,
