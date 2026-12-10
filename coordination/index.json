@@ -4879,15 +4879,16 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#497",
-        "pr:reppiks490/Icarus#499"
+        "pr:reppiks490/Icarus#499",
+        "external:parent-verified-local-candidate"
       ],
       "goal": "Bind Icarus selected-workspace Engine evidence to regular Git blobs from its approved commit",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T07:59:26Z",
-      "latest_summary": "Correct the actual Engine evidence reader to consume bounded committed blobs while preserving the exact checkout HEAD gate. Prepare offline disposable Git regressions and a local candidate.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-10T08:08:09Z",
+      "latest_summary": "Local catalog candidate reads bounded regular Git blobs from the expected Engine commit. All seven offline regressions pass on the local commit. Parent owns any product publication; source reservations are handed back to the parent.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "engine-evidence-pin",
+      "phase": "local-catalog-pin-ready-for-parent-review",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5855,7 +5856,7 @@
     "stale": 85,
     "terminal": 60
   },
-  "generated_at_utc": "2026-12-10T08:08:09.869080Z",
+  "generated_at_utc": "2026-12-10T08:08:39.947540Z",
   "owner_status": {
     "claude": {
       "active": false,
