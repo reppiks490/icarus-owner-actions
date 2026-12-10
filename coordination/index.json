@@ -1334,198 +1334,11 @@
       "model_family": "openai",
       "phase": "publication-routing-and-hosted-verification",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "tests/test_github_native_provider_credentials.py",
-        "tools/provider_exhaustive_collection.py",
-        "tests/test_provider_exhaustive_collection.py",
-        "docs/research/provider-recovery-hybrid-methods-20261209.md",
-        "config/provider_catalog_supplement.json",
-        "config/provider_endpoint_catalog.json",
-        "tests/test_provider_bybit_catalog.py",
-        "automation_intelligence/mcp_interface/events/provider-recovery-adapters-20261209-f7956e.json",
-        "automation_intelligence/mcp_interface/events/provider-bybit-catalog-20261209-f7956e.json",
-        ".github/workflows/provider-exhaustive-collection.yml",
-        "tools/provider_publication_bundle.py",
-        "tests/test_provider_publication_bundle.py",
-        "automation_intelligence/mcp_interface/events/provider-recovery-publication-20261209-f7956e.json",
-        "automation_intelligence/mcp_interface/events/provider-receipts-recovered-48410900092-1.json",
-        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-massive/receipt.json",
-        "automation_intelligence/provider_collection_v1/latest/massive.json",
-        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-twelve/receipt.json",
-        "automation_intelligence/provider_collection_v1/latest/twelve.json",
-        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-fmp/receipt.json",
-        "automation_intelligence/provider_collection_v1/latest/fmp.json",
-        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-eodhd/receipt.json",
-        "automation_intelligence/provider_collection_v1/latest/eodhd.json",
-        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tiingo/receipt.json",
-        "automation_intelligence/provider_collection_v1/latest/tiingo.json",
-        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-intrinio/receipt.json",
-        "automation_intelligence/provider_collection_v1/latest/intrinio.json",
-        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-quiver/receipt.json",
-        "automation_intelligence/provider_collection_v1/latest/quiver.json",
-        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-fred/receipt.json",
-        "automation_intelligence/provider_collection_v1/latest/fred.json",
-        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-alpaca/receipt.json",
-        "automation_intelligence/provider_collection_v1/latest/alpaca.json",
-        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-bybit/receipt.json",
-        "automation_intelligence/provider_collection_v1/latest/bybit.json",
-        "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tickstream/receipt.json",
-        "automation_intelligence/provider_collection_v1/latest/tickstream.json",
-        "icarus_engine/verify.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "tests/test_github_native_provider_credentials.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tools/provider_exhaustive_collection.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_provider_exhaustive_collection.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "docs/research/provider-recovery-hybrid-methods-20261209.md",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "config/provider_catalog_supplement.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "config/provider_endpoint_catalog.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_provider_bybit_catalog.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/provider-recovery-adapters-20261209-f7956e.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/provider-bybit-catalog-20261209-f7956e.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": ".github/workflows/provider-exhaustive-collection.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tools/provider_publication_bundle.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests/test_provider_publication_bundle.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/provider-recovery-publication-20261209-f7956e.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/provider-receipts-recovered-48410900092-1.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-massive/receipt.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/latest/massive.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-twelve/receipt.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/latest/twelve.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-fmp/receipt.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/latest/fmp.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-eodhd/receipt.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/latest/eodhd.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tiingo/receipt.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/latest/tiingo.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-intrinio/receipt.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/latest/intrinio.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-quiver/receipt.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/latest/quiver.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-fred/receipt.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/latest/fred.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-alpaca/receipt.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/latest/alpaca.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-bybit/receipt.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/latest/bybit.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/cycles/providers-48410900092-1-tickstream/receipt.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "automation_intelligence/provider_collection_v1/latest/tickstream.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/verify.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261209-provider-recovery-hybrids-f7956e",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5379,10 +5192,10 @@
   "counts": {
     "active": 87,
     "collisions": 0,
-    "stale": 72,
+    "stale": 73,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T00:57:51.623423Z",
+  "generated_at_utc": "2026-12-10T01:02:53.566010Z",
   "owner_status": {
     "claude": {
       "active": false,
