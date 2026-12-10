@@ -1,0 +1,62 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T003232Z-waiting",
+  "session_id": "codex-20261210-native-workbench-test-routing",
+  "at_utc": "2026-12-10T00:32:32.476Z",
+  "type": "WAITING",
+  "phase": "native-release-final-workflow-routing",
+  "summary": "The renamed native tests now trigger both the Chromium and inventory compatibility workflows. Await fresh exact hosted verification for #607. The dashboard implementation and HTTP test bytes are unchanged, and verify.py is absent from the release diff.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/ui-visual-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus_ii.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/subsystem-connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_icarus_ii_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_icarus_ii_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/inventory-consumer-contract.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/Icarus#625",
+    "session:codex-20261209-icarus-ii-manifest-release",
+    "pr:reppiks490/Icarus#624"
+  ],
+  "coordination_mode": "independent",
+  "evidence": [
+    "Icarus #607 a9d33908d22e2e028cf07892e21ccb588398010f; base 6c70b7d17f6066a14d5b12bf48e8affbdd0954c8; tested tree 4cb469611643bf5bd768b33e4347a2c54c2242be; synthetic merge 3bc8c0c6c3df256c207822eba3167307160f2109.",
+    "Local staged test audit claimed all 368 files once. Native HTTP 3 pass and one hosted-only skip. All 17 archive/SQLite/report/impact cases ran against the exact staged adapter and passed. Both workflows matched tests_engine/test_workspace_icarus_ii_http.py.",
+    "github-run:48440575665 Chromium; github-run:48440575727 Verify; github-run:48440575753 inventory consumer; github-run:48440575705 platform tests."
+  ]
+}
