@@ -1,0 +1,12 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261210-b12-offline-handoff",
+  "completed_at_utc": "2026-12-10T05:40:26.173Z",
+  "result": "complete",
+  "evidence": [
+    "Owner Actions #182 exact head d67c68f2cb896722b5e77fa4441d527bd6f0fd71 passed three hosted Python versions in workflow 48440808254 and coordination check 48440808162. All three file blobs matched after merge e6ba5a08fd0fe11600fec447bf28023c35f7727d.",
+    "171 checks ran with two skips on a local composition with main 41ba1bd998f45396aebf0a091cedbdb6ec688d26. The independent interrupted-output regression demonstrated a clean retry after atomic publication fix.",
+    "Actual Divine artifact 16190802518 replayed under a Python socket deny guard. Stable pack SHA-256 31afd0943fe5518c3e2983f583566b57dcef05bca55f5b6a7b884408eec6dd4e and report SHA-256 be6398000ff9f09880fdc8481a16e68f655185395fd3e04ed62cc4218c9d99ed. Main run 48481231573 queued at readback."
+  ],
+  "next_action": "Cite I30 implementation and its hosted check in the separate dashboard evidence refresh. Track the main run and retain I29 ledger status and physical laptop results independently."
+}
