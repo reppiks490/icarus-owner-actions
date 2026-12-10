@@ -1,0 +1,24 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261210-icarus-continuation-0014",
+  "actor": "Codex",
+  "model_family": "openai",
+  "goal": "Continue Synthesis, Horizon, dashboard, provider recovery, Operational Arsenal, and EXOSPHERE with exact verification and an ongoing evidence handoff.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-10T00:16:34Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "python",
+    "javascript",
+    "browser-testing",
+    "provider-diagnostics"
+  ],
+  "initial_dependencies": [
+    "policy:preserve-provider-secrecy",
+    "policy:no-new-provider-spend",
+    "policy:full-restart-held",
+    "session:chatgpt-20261209-provider-recovery-hybrids-f7956e"
+  ]
+}

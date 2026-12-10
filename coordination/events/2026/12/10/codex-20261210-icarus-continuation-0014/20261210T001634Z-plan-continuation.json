@@ -1,0 +1,28 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T001634Z-plan-continuation",
+  "session_id": "codex-20261210-icarus-continuation-0014",
+  "at_utc": "2026-12-10T00:16:34Z",
+  "type": "PLAN",
+  "phase": "provider-recovery-and-six-workstreams",
+  "summary": "Owner requested continuation through completion of the six Icarus workstreams, prioritizing providers, with a live worklog. Recover exact prior sources, qualify isolated candidates and branch-head CI, and record concrete data, deployment, and external blockers.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [
+    "coordination/handoffs/codex-20261210-icarus-continuation-0014/ICARUS-Continuation-Worklog.md"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#613@0504d88a3e4fb15672a2254b9412804c4e522dde",
+    "pr:reppiks490/Icarus#616@906eb32372fc0df323b8216407181c861af8861a",
+    "session:chatgpt-20261209-provider-recovery-hybrids-f7956e"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/actions/runs/48412674370",
+    "https://github.com/reppiks490/Icarus/actions/runs/48413788059",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48415068355"
+  ],
+  "next_action": "Reproduce and repair provider publication routing in isolated checkout, qualify reviewed catalog follow-up, and document every result. Check existing leases before any source branch mutation.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
