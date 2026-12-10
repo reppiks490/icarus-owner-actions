@@ -1,0 +1,26 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T002235Z-complete",
+  "session_id": "codex-20261209-inventory-impact-callers",
+  "at_utc": "2026-12-10T00:22:35.037Z",
+  "type": "COMPLETE",
+  "phase": "deployed-repository-workflow-wiring",
+  "summary": "Producer and consumer premerge callers landed with verified candidate checks and matching landed workflow blobs. Complete for this bounded workflow-wiring scope.",
+  "result": "complete",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/divine-providence"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#178",
+    "pr:reppiks490/Icarus#624",
+    "pr:reppiks490/divine-providence#67"
+  ],
+  "evidence": [
+    "Divine #67 merged at 80e49fa7c5ac2d5e18ddfc8db1dceee6e1a19372. Candidate run 48433103570 verified its own uploaded archive 16347921122 and matched 28 exact-head dashboard observations. Landed workflow blob 7dd65cf2c20f3bd5abe74986fec74374cd4dafdf matched the verified candidate.",
+    "Icarus #624 exact head 20ab35e9c94c7b6cdd9e87985f4511c44f97987d passed 31 checks, including both Windows jobs and dedicated consumer contract run 48433088915. Merged at 6c70b7d17f6066a14d5b12bf48e8affbdd0954c8. Landed workflow blob c10b32f072f34bd4a1f95e07b109de9a30e60da5 matched the reviewed head.",
+    "Icarus main general tests 48439079851 and Verify 48439079912 were pending at readback. Divine's workflow provides PR and dispatch triggers."
+  ],
+  "coordination_mode": "independent"
+}
