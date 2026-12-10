@@ -1,0 +1,33 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T003056Z-plan",
+  "session_id": "codex-20261210-b04-workspace-trace",
+  "at_utc": "2026-12-10T00:30:56Z",
+  "type": "PLAN",
+  "phase": "b04-workspace-trace",
+  "summary": "Compare two separately named and isolated paper replay profiles against the exact same synthetic fixture. Report ordered configured, missing and changed trace stages, with canonical fixture and profile identity hashes. Use existing frozen replay. Stay independent of dashboard and runtime.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/workspace_trace.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_trace.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/WORKSPACE_TRACE_COMPARE.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#606"
+  ],
+  "evidence": [
+    "Catalog B04 I08 I09 and existing freeze_replay_port synthetic replay."
+  ],
+  "coordination_mode": "independent"
+}
