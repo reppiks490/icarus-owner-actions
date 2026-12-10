@@ -1,0 +1,166 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T015940Z-update-cache-admission",
+  "session_id": "chatgpt-20261210-aura-native-research-0a4241",
+  "at_utc": "2026-12-10T01:59:40Z",
+  "type": "UPDATE",
+  "phase": "corrected-pr630-verification-and-cache-admission",
+  "summary": "PR630 corrected head 992803182dd6f11707965710793ef4bb1b8afe0c passes final independent source review; 93 focused CLI/UTF8 cases and exact-head positive/null/retry demo pass; source integrity conformant with 0 errors and 98 warnings. Hosted gates pending. Extend narrowly into Engine for a cache-only admission auditor: verify exact retained IEX cache hashes, schema and timestamp coverage against four retained feature snapshots. No provider requests, credentials, raw vendor publication, scientific evaluation or development relabeling. Bar interval semantics and governing study enrollment remain explicit blockers; do not change protection rules.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [
+    "icarus_engine/unified_intelligence.py",
+    "tests_engine/test_unified_intelligence.py",
+    "tests_engine/test_intelligence_feed.py",
+    "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md",
+    "icarus_engine/ascendancy/aura_worker_adapter.py",
+    "icarus_engine/ascendancy/aura_worker.py",
+    "icarus_engine/ascendancy/aura_temporal.py",
+    "icarus_engine/ascendancy/aura_cli.py",
+    "tests_engine/test_aura_worker_adapter.py",
+    "tests_engine/test_aura_temporal.py",
+    "tests_engine/test_aura_cli.py",
+    "tests_engine/fixtures/aura",
+    "icarus_engine/verify.py",
+    "docs/icarus/AURA_RESEARCH.md",
+    "docs/superpowers/specs/2026-12-09-aura-native-research-design.md",
+    "docs/superpowers/plans/2026-12-09-aura-native-research.md",
+    "icarus_engine/backtest.py",
+    "icarus_engine/replay_readiness.py",
+    "tests_engine/test_backtest_readiness.py",
+    ".github/workflows/aura-windows-contract.yml",
+    "tools/aura_cache_admission.py",
+    "tests/test_aura_cache_admission.py",
+    "config/aura_cache_admission_v1.json",
+    "docs/AURA_CACHE_ADMISSION.md",
+    ".github/workflows/aura-cache-admission.yml",
+    "ICARUS_STATE.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/unified_intelligence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_unified_intelligence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_intelligence_feed.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_temporal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_temporal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/fixtures/aura"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/AURA_RESEARCH.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-aura-native-research-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-aura-native-research.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/backtest.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/replay_readiness.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_backtest_readiness.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/aura-windows-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/aura_cache_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_aura_cache_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "config/aura_cache_admission_v1.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/AURA_CACHE_ADMISSION.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/aura-cache-admission.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "ICARUS_STATE.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#630@992803182dd6f11707965710793ef4bb1b8afe0c",
+    "github-run:48452431862",
+    "github-run:48452431846",
+    "cache:reppiks490/Icarus-engine:external-data-48249409601",
+    "policy:full-restart-held",
+    "policy:live-broker-arming-disabled",
+    "policy:no-holdout-relabeling"
+  ],
+  "evidence": [
+    "independent-final-review:PASS",
+    "local-focused:93pass",
+    "source-integrity:0errors98warnings;3d14122fb705f4a4",
+    "git-tree:e07f7e6eb1804ae5952b2a7132910eda6ab8d3f3",
+    "cache-restored:run48327067259-job148384984854"
+  ],
+  "next_action": "Complete fresh PR630 hosted gates and source integration; implement and review six-file Engine cache-only admission audit, run its exact-key diagnostic, retain precise blockers without exposing prices or evaluating a hypothesis.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
