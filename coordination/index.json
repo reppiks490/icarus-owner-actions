@@ -5009,6 +5009,87 @@
     },
     {
       "actor": "Codex",
+      "branch": "codex/observatory-engine-evidence-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/server.py",
+        "icarus_engine/dashboard.html",
+        "tests_engine/test_federation_observatory_ui.cjs",
+        "tests_engine/test_workspace_api.py",
+        "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_federation_observatory_ui.cjs",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_api.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "pr:reppiks490/Icarus#632",
+        "pr:reppiks490/Icarus#635",
+        "pr:reppiks490/Icarus#636"
+      ],
+      "goal": "Integrate pinned Engine Sentinel and recorded CL evidence in the Main Federation Observatory draft.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T13:37:03Z",
+      "latest_summary": "Build and verify Main-only read access to pinned Engine Sentinel and historical CL delivery evidence on an isolated Observatory draft. No runtime deployment or provider collection.",
+      "latest_type": "CLAIM",
+      "model_family": "openai",
+      "phase": "main-observatory-source-integration",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/server.py",
+        "icarus_engine/dashboard.html",
+        "tests_engine/test_federation_observatory_ui.cjs",
+        "tests_engine/test_workspace_api.py",
+        "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_federation_observatory_ui.cjs",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_api.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261210-observatory-engine-evidence-01a25d5f",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "Codex",
       "branch": "codex/observatory-source-timestamp-20261210",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -5664,12 +5745,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 97,
+    "active": 98,
     "collisions": 0,
     "stale": 94,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-10T13:29:54.271906Z",
+  "generated_at_utc": "2026-12-10T13:37:15.712668Z",
   "owner_status": {
     "claude": {
       "active": false,
