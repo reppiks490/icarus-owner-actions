@@ -1,0 +1,28 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T000141Z-waiting",
+  "session_id": "codex-20261209-inventory-impact-callers",
+  "at_utc": "2026-12-10T00:01:41.824Z",
+  "type": "WAITING",
+  "phase": "core-two-windows-checks",
+  "summary": "The Core compatibility gate, Verify aggregate receipt and all Linux checks passed. The two full Windows engine jobs are still running. Preserve the draft until the exact revision is green. Divine producer verification is merged and source readback matched.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/divine-providence"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/inventory-consumer-contract.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#624",
+    "pr:reppiks490/divine-providence#67"
+  ],
+  "evidence": [
+    "Icarus #624 exact 20ab35e9c94c7b6cdd9e87985f4511c44f97987d has 29 successes and two Windows engine jobs running: 148764627363 and 148764579358. Verify run 48433088959 and dedicated contract run 48433088915 passed.",
+    "Divine #67 merge 80e49fa7c5ac2d5e18ddfc8db1dceee6e1a19372 verified via its landed blob and actual premerge producer job 148764679941."
+  ],
+  "coordination_mode": "independent"
+}
