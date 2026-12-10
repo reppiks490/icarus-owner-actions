@@ -1,0 +1,39 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T002619Z-plan",
+  "session_id": "codex-20261208-icarus-ii-composition",
+  "at_utc": "2026-12-10T00:26:19.218Z",
+  "type": "PLAN",
+  "phase": "verify-coverage-comparison",
+  "summary": "Implement B19/I47 as an independent offline comparison of native Verify chunk receipts. Use existing per-file JUnit evidence, enforce source digest and platform identity, and test omitted and skipped-only coverage. Shared verification routing remains outside this claim.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/VERIFY_COVERAGE_COMPARISON.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/2026-12-08-codex-30-day-worklog.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#624",
+    "pr:reppiks490/Icarus#625"
+  ],
+  "evidence": [
+    "Core #624 merged with 31 premerge checks. Native release and two additional offline blueprint slices have separate paths."
+  ],
+  "coordination_mode": "independent"
+}
