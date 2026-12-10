@@ -1,0 +1,33 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T054104Z-claim",
+  "session_id": "codex-20261210-umbra-scratch-admission",
+  "at_utc": "2026-12-10T05:41:04.041Z",
+  "type": "CLAIM",
+  "phase": "scratch-admission-integration",
+  "summary": "Resume B18/I44 review and integrate the verified #628 candidate after checking current main composed source and coordination.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/umbra_lab/scratch_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_umbra_scratch_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/UMBRA_SCRATCH_ADMISSION.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#628"
+  ],
+  "evidence": [
+    "Exact published candidate 258530e8cd366bb510cd0a0e59ec7aa4d4d94812 returned 30 successful GitHub checks. Current main changed Verify but did not touch the three feature paths."
+  ],
+  "coordination_mode": "independent"
+}
