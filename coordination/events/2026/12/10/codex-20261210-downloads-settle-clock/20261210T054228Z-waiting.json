@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T054228Z-waiting",
+  "session_id": "codex-20261210-downloads-settle-clock",
+  "at_utc": "2026-12-10T05:42:28.547Z",
+  "type": "WAITING",
+  "phase": "chart-settle-hosted-verification",
+  "summary": "Published the narrow Plant correction and demonstrated red then green with a future-mtime chart. Existing drop and registry checks passed by direct invocation. The separate Atlas Windows retry remains active.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#627",
+    "github-run:48440479449",
+    "pr:reppiks490/Icarus#634"
+  ],
+  "evidence": [
+    "Icarus #634 head 9a05d586c8f1d8c8fcdede0fb5179d87283e4060, tree 0337f5484955298a3cc242ad0d1d1e7a5640ec49 matches local. Verify audit routed 373 test files.",
+    "Atlas Windows retry accepted for Actions run 48440479449, now attempt 2. Identical candidate and synthetic merge file trees were observed."
+  ],
+  "coordination_mode": "independent"
+}
