@@ -5139,35 +5139,94 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "coordination/handoffs/codex-20261210-icarus-continuation-0014/ICARUS-Continuation-Worklog.md"
+        "tools/provider_exhaustive_collection.py",
+        "tests/test_provider_exhaustive_collection.py",
+        "config/provider_catalog_supplement.json",
+        "config/provider_endpoint_catalog.json",
+        "tests/test_provider_bybit_catalog.py",
+        "scripts/adopt_horizon_ui.py",
+        "tests_engine/test_workspace_horizon_adoption.py"
       ],
       "declared_targets": [
         {
-          "path": "coordination/handoffs/codex-20261210-icarus-continuation-0014/ICARUS-Continuation-Worklog.md",
-          "repo": "reppiks490/icarus-owner-actions"
+          "path": "tools/provider_exhaustive_collection.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_provider_exhaustive_collection.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "config/provider_catalog_supplement.json",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "config/provider_endpoint_catalog.json",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_provider_bybit_catalog.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "scripts/adopt_horizon_ui.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_horizon_adoption.py",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#613@0504d88a3e4fb15672a2254b9412804c4e522dde",
-        "pr:reppiks490/Icarus#616@906eb32372fc0df323b8216407181c861af8861a",
-        "session:chatgpt-20261209-provider-recovery-hybrids-f7956e"
+        "pr:reppiks490/Icarus-engine#327",
+        "pr:reppiks490/Icarus#620"
       ],
       "goal": "Continue Synthesis, Horizon, dashboard, provider recovery, Operational Arsenal, and EXOSPHERE with exact verification and an ongoing evidence handoff.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-10T00:16:34Z",
-      "latest_summary": "Owner requested continuation through completion of the six Icarus workstreams, prioritizing providers, with a live worklog. Recover exact prior sources, qualify isolated candidates and branch-head CI, and record concrete data, deployment, and external blockers.",
+      "last_event_at_utc": "2026-12-10T03:15:39Z",
+      "latest_summary": "Rebuild the reviewed Bybit endpoint catalog and verify the complete collector candidate.",
       "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "provider-recovery-and-six-workstreams",
+      "phase": "provider-catalog-review",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "coordination/handoffs/codex-20261210-icarus-continuation-0014/ICARUS-Continuation-Worklog.md"
+        "tools/provider_exhaustive_collection.py",
+        "tests/test_provider_exhaustive_collection.py",
+        "config/provider_catalog_supplement.json",
+        "config/provider_endpoint_catalog.json",
+        "tests/test_provider_bybit_catalog.py",
+        "scripts/adopt_horizon_ui.py",
+        "tests_engine/test_workspace_horizon_adoption.py"
       ],
       "reserved_targets": [
         {
-          "path": "coordination/handoffs/codex-20261210-icarus-continuation-0014/ICARUS-Continuation-Worklog.md",
-          "repo": "reppiks490/icarus-owner-actions"
+          "path": "tools/provider_exhaustive_collection.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_provider_exhaustive_collection.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "config/provider_catalog_supplement.json",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "config/provider_endpoint_catalog.json",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_provider_bybit_catalog.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "scripts/adopt_horizon_ui.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_horizon_adoption.py",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "session_id": "codex-20261210-icarus-continuation-0014",
@@ -6074,7 +6133,7 @@
     "stale": 78,
     "terminal": 57
   },
-  "generated_at_utc": "2026-12-10T03:13:44.266610Z",
+  "generated_at_utc": "2026-12-10T03:16:15.149072Z",
   "owner_status": {
     "claude": {
       "active": false,
