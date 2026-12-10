@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T233019Z-plan",
+  "session_id": "codex-20261210-mffu-sim-verification-2328",
+  "at_utc": "2026-12-10T23:30:19Z",
+  "type": "PLAN",
+  "phase": "compile-and-simulation-evidence",
+  "summary": "Own independent verification and this worklog. Coordinate the native editor and Sim101 readback with the existing practice worker. No changes to its reserved paths.",
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md"
+    }
+  ],
+  "dependencies": [
+    "session:codex-20261210-nt-sim101-01a26080",
+    "pr:reppiks490/Icarus#640"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#640@bac1648778ceb1e782e2992c0c018795f7b6e616"
+  ],
+  "coordination_mode": "cooperate",
+  "cooperates_with": [
+    "codex-20261210-nt-sim101-01a26080"
+  ]
+}
