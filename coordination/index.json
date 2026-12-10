@@ -4874,6 +4874,65 @@
       "status": "active"
     },
     {
+      "actor": "Codex",
+      "branch": "codex/mffu-readback-store-audit-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/mffu_readback_store_audit.py",
+        "tests_engine/test_mffu_readback_store_audit.py",
+        "docs/integrations/MFFU_DURABLE_READBACK_AUDIT.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/mffu_readback_store_audit.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mffu_readback_store_audit.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/MFFU_DURABLE_READBACK_AUDIT.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "policy:live-broker-arming-disabled"
+      ],
+      "goal": "Complete the offline readback store consistency audit.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T13:15:18Z",
+      "latest_summary": "Reclaim stale local audit lane for new operator command that compares matched, quiescent, digest-bound durable readback copies without changing them.",
+      "latest_type": "CLAIM",
+      "model_family": "openai",
+      "phase": "offline-mffu-store-audit-recovery",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/mffu_readback_store_audit.py",
+        "tests_engine/test_mffu_readback_store_audit.py",
+        "docs/integrations/MFFU_DURABLE_READBACK_AUDIT.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/mffu_readback_store_audit.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_mffu_readback_store_audit.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/MFFU_DURABLE_READBACK_AUDIT.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261210-mffu-store-audit-root-recovery",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "OpenAI Codex",
       "branch": "codex/native-icarus-ii-workbench",
       "cooperates_with": [],
@@ -5591,12 +5650,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 96,
+    "active": 97,
     "collisions": 0,
     "stale": 95,
     "terminal": 60
   },
-  "generated_at_utc": "2026-12-10T13:08:23.777139Z",
+  "generated_at_utc": "2026-12-10T13:15:37.377641Z",
   "owner_status": {
     "claude": {
       "active": false,
