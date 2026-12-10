@@ -1,0 +1,32 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261210-icarus-continuation-0014",
+  "event_id": "20261210T031258Z-horizon-adopter-review",
+  "at_utc": "2026-12-10T03:12:58Z",
+  "type": "PLAN",
+  "phase": "horizon-adopter-review",
+  "summary": "Publish the tested recovery correction on the existing Horizon adopter review branch.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "scripts/adopt_horizon_ui.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_horizon_adoption.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#620"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/620"
+  ],
+  "next_action": "Run repository verification on the updated review branch.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
