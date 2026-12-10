@@ -5219,8 +5219,8 @@
       ],
       "goal": "Add an integrated read-only Federation Observatory view to the ICARUS dashboard with independent runtime, native-subsystem, repository/CI, and structural evidence planes.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T03:01:56Z",
-      "latest_summary": "PR #632 exact head aa70162d215fc3ef1a72976bda30e28a6d68e717 now has 51 of 55 checks successful, 3 in progress, and 1 skipped. Browser validation has passed. The remaining jobs are engine and two Windows engine runs. No failures at this readback; continue monitoring and do not merge or deploy.",
+      "last_event_at_utc": "2026-12-10T03:12:14Z",
+      "latest_summary": "PR #632 exact head aa70162d215fc3ef1a72976bda30e28a6d68e717 now has 53 of 55 checks successful, 1 in progress, and 1 skipped. One Windows engine run passed; the final Windows engine run remains active. No failures at the latest readback. Continue monitoring; do not merge or deploy.",
       "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "draft-pr-hosted-checks",
@@ -6074,7 +6074,7 @@
     "stale": 78,
     "terminal": 57
   },
-  "generated_at_utc": "2026-12-10T03:12:23.519058Z",
+  "generated_at_utc": "2026-12-10T03:13:02.121564Z",
   "owner_status": {
     "claude": {
       "active": false,
