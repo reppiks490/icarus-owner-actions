@@ -4965,80 +4965,30 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "icarus_engine/mffu_command_journal.py",
-        "icarus_engine/mffu_ninjatrader_bridge.py",
-        "tests_engine/test_mffu_command_journal.py",
-        "tests_engine/test_mffu_strategy_routing.py",
-        "icarus_engine/nt_sim101_ticket.py",
-        "tests_engine/test_nt_sim101_ticket.py"
+        "tests_engine/test_mffu_ninjatrader_bridge.py"
       ],
       "declared_targets": [
         {
-          "path": "icarus_engine/mffu_command_journal.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/mffu_ninjatrader_bridge.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_command_journal.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_strategy_routing.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/nt_sim101_ticket.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_nt_sim101_ticket.py",
+          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [],
       "goal": "Qualify ICARUS practice order entry on the owner PC",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T21:32:23Z",
-      "latest_summary": "Wire durable strategy order intent and the operator practice ticket",
+      "last_event_at_utc": "2026-12-10T21:32:42Z",
+      "latest_summary": "Cover strategy receipt atomicity in bridge regression tests",
       "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "practice-order-entry",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "icarus_engine/mffu_command_journal.py",
-        "icarus_engine/mffu_ninjatrader_bridge.py",
-        "tests_engine/test_mffu_command_journal.py",
-        "tests_engine/test_mffu_strategy_routing.py",
-        "icarus_engine/nt_sim101_ticket.py",
-        "tests_engine/test_nt_sim101_ticket.py"
+        "tests_engine/test_mffu_ninjatrader_bridge.py"
       ],
       "reserved_targets": [
         {
-          "path": "icarus_engine/mffu_command_journal.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/mffu_ninjatrader_bridge.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_command_journal.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_strategy_routing.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/nt_sim101_ticket.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_nt_sim101_ticket.py",
+          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -5750,7 +5700,7 @@
     "stale": 98,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-10T21:32:35.109117Z",
+  "generated_at_utc": "2026-12-10T21:32:51.671519Z",
   "owner_status": {
     "claude": {
       "active": false,
