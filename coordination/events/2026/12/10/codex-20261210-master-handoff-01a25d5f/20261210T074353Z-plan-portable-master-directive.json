@@ -1,0 +1,37 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T074353Z-plan-portable-master-directive",
+  "session_id": "codex-20261210-master-handoff-01a25d5f",
+  "at_utc": "2026-12-10T07:43:53Z",
+  "type": "PLAN",
+  "phase": "portable-master-directive",
+  "summary": "Publish the owner-requested master worklog and accessible handoff directive and link it from the required starting docs. Policy only.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "AGENTS.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/START_HERE.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/README.md"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/directives/MASTER_AGENT_WORKLOG_AND_HANDOFF.md"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "coordination/directives currently has no master worklog and handoff directive"
+  ],
+  "next_action": "Prepare portable policy in an isolated worktree, verify it against the owner directive and publish an independently reviewed docs PR.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
