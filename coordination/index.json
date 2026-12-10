@@ -4277,20 +4277,64 @@
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        ".github/workflows/restored-five-durability-watchdog.yml",
+        "tools/restored_five_durability_watchdog.py",
+        "tests/test_restored_five_workflow_contract.py",
+        "automation_intelligence/mcp_interface/events/20261210-narrow-watchdog-checkout.json"
+      ],
+      "declared_targets": [
+        {
+          "path": ".github/workflows/restored-five-durability-watchdog.yml",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tools/restored_five_durability_watchdog.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_restored_five_workflow_contract.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/20261210-narrow-watchdog-checkout.json",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
       "dependencies": [],
       "goal": "Restore operational federation delivery and obtain a hosted GREEN verdict while preserving native cron evidence and delivery floors.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-10T05:40:25.084721Z",
-      "latest_summary": "Hosted watchdog run 48479318372 hit the exact 10-minute read-only checkout deadline, automatically releasing the slot. Same-repository GitHub bot run 48480835904 then completed successfully at 05:39:37 UTC. The qualified completion interval was 1035 seconds, within the 1800-second limit. The hosted rolling window still contains the December 9 gap. Continuing real delivery observation.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-10T05:42:18.144301Z",
+      "latest_summary": "Eliminate repeated all-branch bulk-blob checkout stalls on the restored watchdog. Keep complete commit history, explicitly fetch and verify all relevant historical receipt objects before reconciliation, preserve scope and time budgets, and compare outputs from full and sparse histories before protected CI.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
       "phase": "restore-federation-delivery",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        ".github/workflows/restored-five-durability-watchdog.yml",
+        "tools/restored_five_durability_watchdog.py",
+        "tests/test_restored_five_workflow_contract.py",
+        "automation_intelligence/mcp_interface/events/20261210-narrow-watchdog-checkout.json"
+      ],
+      "reserved_targets": [
+        {
+          "path": ".github/workflows/restored-five-durability-watchdog.yml",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tools/restored_five_durability_watchdog.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_restored_five_workflow_contract.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/20261210-narrow-watchdog-checkout.json",
+          "repo": "reppiks490/Icarus-engine"
+        }
+      ],
       "session_id": "codex-20261209-federation-delivery-recovery",
       "stale": false,
       "status": "active"
@@ -4762,15 +4806,16 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#627",
-        "github-run:48440479449"
+        "github-run:48440479449",
+        "pr:reppiks490/Icarus#634"
       ],
       "goal": "Fix the independently reproduced disabled-settle clock check affecting Plant chart-ingest verification.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T05:40:25.769Z",
-      "latest_summary": "Demonstrate and repair the no-settle path in local chart CSV ingestion. Keep ordinary positive-duration settling and Atlas files outside the patch.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-10T05:42:28.547Z",
+      "latest_summary": "Published the narrow Plant correction and demonstrated red then green with a future-mtime chart. Existing drop and registry checks passed by direct invocation. The separate Atlas Windows retry remains active.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "disabled-download-settle-clock",
+      "phase": "chart-settle-hosted-verification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5742,7 +5787,7 @@
     "stale": 82,
     "terminal": 58
   },
-  "generated_at_utc": "2026-12-10T05:41:40.893661Z",
+  "generated_at_utc": "2026-12-10T05:42:44.252412Z",
   "owner_status": {
     "claude": {
       "active": false,
