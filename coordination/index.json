@@ -895,58 +895,11 @@
       "model_family": "openai",
       "phase": "native-pr-ci-pending",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/horizon-evidence-origin-ui.js",
-        "icarus_engine/experience-ui.js",
-        "icarus_engine/experience-ui.css",
-        "icarus_engine/workspace-client.js",
-        "tests_engine/test_horizon_evidence_origin_ui.cjs",
-        "tests_engine/test_research_horizon_evidence_origin.py",
-        "docs/agent-handoffs/HORIZON_NATIVE_EVIDENCE_ORIGIN_20261209.md",
-        "docs/superpowers/specs/2026-12-09-horizon-native-source-origin-design.md",
-        "docs/superpowers/plans/2026-12-09-horizon-native-source-origin.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/horizon-evidence-origin-ui.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/experience-ui.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/experience-ui.css",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/workspace-client.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_horizon_evidence_origin_ui.cjs",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_research_horizon_evidence_origin.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/agent-handoffs/HORIZON_NATIVE_EVIDENCE_ORIGIN_20261209.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/superpowers/specs/2026-12-09-horizon-native-source-origin-design.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/superpowers/plans/2026-12-09-horizon-native-source-origin.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261209-investigation-evidence-gate-2136",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -1686,7 +1639,8 @@
         "docs/superpowers/plans/2026-12-09-aura-native-research.md",
         "icarus_engine/backtest.py",
         "icarus_engine/replay_readiness.py",
-        "tests_engine/test_backtest_readiness.py"
+        "tests_engine/test_backtest_readiness.py",
+        ".github/workflows/aura-windows-contract.yml"
       ],
       "declared_targets": [
         {
@@ -1764,6 +1718,10 @@
         {
           "path": "tests_engine/test_backtest_readiness.py",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/aura-windows-contract.yml",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
@@ -1772,11 +1730,11 @@
       ],
       "goal": "Implement source-grounded AURA scientific execution, causal evidence validation and overlap-aware consensus in canonical Icarus with tested native integration.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T01:34:48Z",
-      "latest_summary": "Native temporal gate implemented and independently reviewed; ancestry correction implemented with91 affected tests, review pending; scientific worker and CLI integration ongoing. Extend narrow scope to fix observed replay-readiness false acceptance of allocated HTF chains unsupported by actual cached bar granularity. Add regression and preserve existing frozen-source behavior. No server/UI, provider collection, running-PC, scheduler or execution changes.",
+      "last_event_at_utc": "2026-12-10T01:42:52Z",
+      "latest_summary": "Independent reviews approved ancestry, temporal and replay changes. Correcting reproduced fallback containment race and demo scope/database reporting issues before publication; source-integrity rules unchanged. Existing required verify lane runs Linux, and existing Windows test list does not include new AURA tests. Add a narrow Windows Python3.10/3.11 contract workflow for the new native handle path and AURA/replay tests. No provider credentials, scheduler expansion, owner-PC or broker changes.",
       "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "scientific-worker-and-replay-integration",
+      "phase": "independent-review-fixes-and-platform-verification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -1798,7 +1756,8 @@
         "docs/superpowers/plans/2026-12-09-aura-native-research.md",
         "icarus_engine/backtest.py",
         "icarus_engine/replay_readiness.py",
-        "tests_engine/test_backtest_readiness.py"
+        "tests_engine/test_backtest_readiness.py",
+        ".github/workflows/aura-windows-contract.yml"
       ],
       "reserved_targets": [
         {
@@ -1875,6 +1834,10 @@
         },
         {
           "path": "tests_engine/test_backtest_readiness.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/aura-windows-contract.yml",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -5652,10 +5615,10 @@
   "counts": {
     "active": 90,
     "collisions": 0,
-    "stale": 74,
+    "stale": 75,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T01:41:25.591139Z",
+  "generated_at_utc": "2026-12-10T01:43:16.543664Z",
   "owner_status": {
     "claude": {
       "active": false,
