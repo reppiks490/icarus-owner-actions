@@ -1,0 +1,12 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "summary": "Engine #332 merged and exact first main receipt observed all 34 excluded caches as stale. Four independent workflow failures remain.",
+  "result": "complete",
+  "evidence": [
+    "pr:reppiks490/Icarus-engine#332",
+    "github-run:48553124459",
+    "https://github.com/reppiks490/icarus-owner-actions/blob/main/coordination/handoffs/20261210T132204Z-icarus-federation-mffu-continuation.md (SHA-256 3548488DA39DD2BD47070A05306172F3D2AFB23A9CF3DD7C11FD9F0458185950)"
+  ],
+  "session_id": "codex-20261210-sentinel-dormancy-port",
+  "completed_at_utc": "2026-12-10T13:22:04Z"
+}

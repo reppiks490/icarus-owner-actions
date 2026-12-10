@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T132204Z-waiting-pinned-reader-and-recorded-cl-hosted-checks",
+  "session_id": "codex-20261210-engine-evidence-pin-root-recovery",
+  "at_utc": "2026-12-10T13:22:04Z",
+  "type": "WAITING",
+  "phase": "pinned-reader-and-recorded-cl-hosted-checks",
+  "summary": "Published pinned reader and its recorded CL follow-on. Focused tests and real committed metadata readback verified; hosted review pending.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "dependencies": [],
+  "evidence": [
+    "pr:reppiks490/Icarus#635",
+    "pr:reppiks490/Icarus#636",
+    "https://github.com/reppiks490/icarus-owner-actions/blob/main/coordination/handoffs/20261210T132204Z-icarus-federation-mffu-continuation.md (SHA-256 3548488DA39DD2BD47070A05306172F3D2AFB23A9CF3DD7C11FD9F0458185950)"
+  ],
+  "next_action": "Read exact hosted and independent review evidence before merging either draft.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

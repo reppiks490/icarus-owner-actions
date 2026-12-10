@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T132204Z-complete-sentinel-reclassification-observed",
+  "session_id": "codex-20261210-sentinel-dormancy-port",
+  "at_utc": "2026-12-10T13:22:04Z",
+  "type": "COMPLETE",
+  "phase": "sentinel-reclassification-observed",
+  "summary": "Engine #332 merged and exact first main receipt observed all 34 excluded caches as stale. Four independent workflow failures remain.",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "dependencies": [],
+  "evidence": [
+    "pr:reppiks490/Icarus-engine#332",
+    "github-run:48553124459",
+    "https://github.com/reppiks490/icarus-owner-actions/blob/main/coordination/handoffs/20261210T132204Z-icarus-federation-mffu-continuation.md (SHA-256 3548488DA39DD2BD47070A05306172F3D2AFB23A9CF3DD7C11FD9F0458185950)"
+  ],
+  "next_action": "Track independent provider and workflow failures through their current owners.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
