@@ -1,0 +1,55 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T002725Z-claim",
+  "session_id": "codex-20261210-native-workbench-test-routing",
+  "at_utc": "2026-12-10T00:27:25.997Z",
+  "type": "CLAIM",
+  "phase": "native-release-after-manifest-yield",
+  "summary": "Reserve the exact native workbench release paths for preparing and verifying #607. The manifest session released its overlapping paths in immutable commit 55852f2444eae9eef1fef83bca53c4b2ed768e40. The tested candidate retains verify.py byte for byte from current main, routes the renamed HTTP test through Workspace, and preserves its Chromium job.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/ui-visual-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus_ii.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/subsystem-connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_icarus_ii_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_icarus_ii_http.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/Icarus#625",
+    "session:codex-20261209-icarus-ii-manifest-release"
+  ],
+  "coordination_mode": "independent",
+  "evidence": [
+    "Main 6c70b7d1 had no changes in the existing #607 candidate files from old base 85a069f6. Local routing audit claimed all 368 files exactly once; 26 focused tests passed while one Chromium-only test was skipped. Tested tree 5da01b1505ede205db6eabc33108cca165e2be18."
+  ]
+}
