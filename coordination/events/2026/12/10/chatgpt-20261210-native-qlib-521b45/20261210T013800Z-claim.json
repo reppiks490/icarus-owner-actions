@@ -1,0 +1,84 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T013800Z-claim",
+  "session_id": "chatgpt-20261210-native-qlib-521b45",
+  "at_utc": "2026-12-10T01:38:00Z",
+  "type": "CLAIM",
+  "phase": "parallel-native-execution-ci-and-capability-projection",
+  "summary": "Owner explicitly requested continuing multiple implementation paths in parallel through completion. Implement actual pinned Qlib conversion and readback plus synthetic model fit/predict, independently verify the resulting artifact in CI, and expose truthful scoped evidence through the existing ASCENDANCY capability endpoint/UI. Keep existing AURA evaluator, workbench/server, verify router, provider collectors, owner runtime and live execution paths untouched. Synthetic interoperability is not empirical market validation.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-qlib-native.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/requirements/qlib-native.txt"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/verify_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE_CI.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/capabilities.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_ui.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md"
+    }
+  ],
+  "dependencies": [
+    "session:chatgpt-20261210-aura-native-research-0a4241",
+    "session:codex-20261210-native-workbench-test-routing",
+    "policy:live-broker-arming-disabled",
+    "policy:full-restart-held"
+  ],
+  "evidence": [
+    "Inspected Icarus main 6c70b7d17f6066a14d5b12bf48e8affbdd0954c8 and current compiled reservations; clone available; owner device discovery returned zero connected devices."
+  ],
+  "coordination_mode": "independent"
+}
