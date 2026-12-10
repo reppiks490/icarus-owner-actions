@@ -1,0 +1,36 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T233522Z-update-windows-tests",
+  "session_id": "codex-20261210-mffu-sim-verification-2328",
+  "at_utc": "2026-12-10T23:35:22Z",
+  "type": "UPDATE",
+  "phase": "windows-package-fixture-coverage",
+  "summary": "Claim the hosted Windows test-selection change on an isolated branch stacked on #640. The package PR's Windows allowlist omits its eight existing installer and preflight fixture cases. The practice worker retains all runtime paths.",
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/test.yml"
+    }
+  ],
+  "dependencies": [
+    "session:codex-20261210-nt-sim101-01a26080",
+    "pr:reppiks490/Icarus#640"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#640@bac1648778ceb1e782e2992c0c018795f7b6e616",
+    "github-run:48648705992",
+    "github-comment:reppiks490/Icarus#515-7604129876"
+  ],
+  "coordination_mode": "cooperate",
+  "cooperates_with": [
+    "codex-20261210-nt-sim101-01a26080"
+  ]
+}
