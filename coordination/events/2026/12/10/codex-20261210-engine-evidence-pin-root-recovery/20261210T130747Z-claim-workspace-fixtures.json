@@ -1,0 +1,42 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T130747Z-claim-workspace-fixtures",
+  "session_id": "codex-20261210-engine-evidence-pin-root-recovery",
+  "at_utc": "2026-12-10T13:07:47Z",
+  "type": "CLAIM",
+  "phase": "recover-engine-evidence-qualification",
+  "summary": "Reclaim released Engine evidence verification lane after worker termination. Route its seven offline regression cases into the existing workspace chunk, then qualify the recorded CL projection separately.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_engine_evidence_catalog_pin.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_engine_evidence_catalog_pin.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/engine_evidence_catalog.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/engine_evidence_workspace.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/ENGINE_EVIDENCE_WORKSPACE_PANEL.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#635"
+  ],
+  "evidence": [
+    "GitHub verification plan failed the core test budget; local coverage audit reproduced 72 files against 71. Prior catalog owner stale/released."
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
