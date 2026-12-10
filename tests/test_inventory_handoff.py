@@ -100,6 +100,14 @@ class InventoryHandoffTests(unittest.TestCase):
         self.assertFalse(touched[0].parent.exists())
         self.assertEqual(self.create(), handoff.verify(self.bundle))
 
+    def test_interrupted_output_preparation_leaves_no_destination_and_allows_retry(self):
+        before = set(self.root.iterdir())
+        with patch("os.fsync", side_effect=OSError("interrupted file preparation")):
+            with self.assertRaisesRegex(OSError, "interrupted file preparation"):
+                self.create()
+        self.assertEqual(set(self.root.iterdir()), before)
+        self.assertEqual(self.create(), handoff.verify(self.bundle))
+
     def test_invalid_container_and_existing_destination(self):
         self.create()
         before = self.bundle.read_bytes()

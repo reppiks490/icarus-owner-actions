@@ -24,7 +24,9 @@ into a fresh SQLite database, and compares the newly generated JSON with the
 packaged report. It exits nonzero and identifies the affected item when the
 handoff is missing a file, the digest disagrees, or the report cannot be
 reproduced. A failed import removes its temporary database. Creation requires a
-new output filename.
+new output filename on a filesystem that supports hard links. The completed ZIP
+is published atomically, so an interruption during preparation leaves the final
+filename available for a retry.
 
 Keep the expected handoff digest or the original artifact digest from a trusted
 source when passing the handoff to another operator. Reproduction verifies internal

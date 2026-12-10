@@ -4,6 +4,7 @@ from datetime import datetime
 import hashlib
 import io
 import json
+import os
 from pathlib import Path
 import sqlite3
 import sys
@@ -102,8 +103,17 @@ def create(archive_path, metadata_path, destination):
             member.external_attr = 0o100644 << 16
             bundle.writestr(member, payloads[name])
     pack = buffer.getvalue()
-    with Path(destination).open("xb") as stream:
-        stream.write(pack)
+    destination = Path(destination)
+    output = tempfile.NamedTemporaryFile(prefix=".icarus-handoff-", dir=destination.parent, delete=False)
+    staged = Path(output.name)
+    try:
+        with output:
+            output.write(pack)
+            output.flush()
+            os.fsync(output.fileno())
+        os.link(staged, destination)
+    finally:
+        staged.unlink(missing_ok=True)
     return _receipt(payloads, report, pack)
 
 
