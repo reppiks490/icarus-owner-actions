@@ -1,0 +1,37 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T054218Z-claim",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-10T05:42:18.144301Z",
+  "type": "CLAIM",
+  "phase": "restore-federation-delivery",
+  "summary": "Eliminate repeated all-branch bulk-blob checkout stalls on the restored watchdog. Keep complete commit history, explicitly fetch and verify all relevant historical receipt objects before reconciliation, preserve scope and time budgets, and compare outputs from full and sparse histories before protected CI.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/restored-five-durability-watchdog.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/restored_five_durability_watchdog.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_restored_five_workflow_contract.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261210-narrow-watchdog-checkout.json"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48479318372",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48480835904"
+  ],
+  "coordination_mode": "independent"
+}
