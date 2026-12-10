@@ -1,0 +1,28 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T213140Z-update-sim101",
+  "session_id": "codex-20261210-nt-sim101-01a26080",
+  "at_utc": "2026-12-10T21:31:40Z",
+  "type": "UPDATE",
+  "phase": "practice-order-entry",
+  "summary": "Include packaged Windows ATI transport and CLI resources",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/nt_sim101_transport.ps1"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "pyproject.toml"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Local practice only. Account qualification gates apply separately."
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
