@@ -1,0 +1,33 @@
+{
+  "targets": [
+    {
+      "path": "tools/data_sentinel.py",
+      "repo": "reppiks490/Icarus-engine"
+    },
+    {
+      "path": "tests/test_dormant_feed_health.py",
+      "repo": "reppiks490/Icarus-engine"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus-engine#299",
+    "session:chatgpt-20261203-trading-risk-numeric-qualification"
+  ],
+  "schema_version": "icarus-coordination-event-v2",
+  "at_utc": "2026-12-10T07:54:43Z",
+  "summary": "Take over the stale, open Engine PR #299 implementation on a new isolated current-main branch. Preserve the root spend policy. Correct only Sentinel classification and a focused regression.",
+  "repos": [
+    "reppiks490/Icarus-engine"
+  ],
+  "evidence": [
+    "main shows 34 policy-excluded stale Databento caches classified as FAILING",
+    "existing PR #299 uses a removed WORKFLOWS constant and requires a port"
+  ],
+  "type": "PLAN",
+  "session_id": "codex-20261210-sentinel-dormancy-port",
+  "event_id": "20261210T075443Z-plan-dormancy-port",
+  "next_action": "Use shared policy freshness, run synthetic and saved metadata verification, then provide a reviewable handoff.",
+  "phase": "implementation",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

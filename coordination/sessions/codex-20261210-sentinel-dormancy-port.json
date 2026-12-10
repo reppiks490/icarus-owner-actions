@@ -1,0 +1,20 @@
+{
+  "initial_dependencies": [
+    "policy:no-live-broker-arming",
+    "policy:no-provider-spend"
+  ],
+  "pr": null,
+  "model_family": "openai",
+  "branch": "codex/sentinel-dormancy-port-20261210",
+  "goal": "Port verified Sentinel distinction for policy-dormant Databento cache health onto current Engine main",
+  "started_at_utc": "2026-12-10T07:54:43Z",
+  "session_id": "codex-20261210-sentinel-dormancy-port",
+  "capabilities": [
+    "github",
+    "offline-tests"
+  ],
+  "home_repo": "reppiks490/Icarus-engine",
+  "schema_version": "icarus-coordination-session-v2",
+  "stale_after_minutes": 180,
+  "actor": "Codex"
+}
