@@ -1,0 +1,45 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T143100Z-plan-superpowers-github-handoff",
+  "session_id": "chatgpt-20261210-superpowers-github-handoff-0831",
+  "at_utc": "2026-12-10T14:31:00Z",
+  "type": "PLAN",
+  "phase": "cross-repo-evidence-publication",
+  "summary": "Owner explicitly requested that the previous Superpowers work be continued and comprehensively documented to GitHub so other ICARUS agents can pick up files and tasks. Publish a draft PR containing source-bound, read-only handoff and review-only artifacts. Full 166-test offline evidence suite re-executed successfully after restoring its required synthetic evidence fixture. Main has advanced; old PR queue numbers are historical.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/SUPERPOWERS_GITHUB_HANDOFF_20261210/"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/sessions/chatgpt-20261210-superpowers-github-handoff-0831.json"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/events/20261210T143100Z-plan-superpowers-github-handoff.json"
+    }
+  ],
+  "paths": [
+    "docs/agent-handoffs/SUPERPOWERS_GITHUB_HANDOFF_20261210/"
+  ],
+  "dependencies": [
+    "source:reppiks490/Icarus@257cb47f515fefe57d8c36b9d37400c882050601",
+    "source:standalone-assurance@96cc295d6cee9f96bd45627f0035bc2e5cc3c7b4",
+    "source:published-native-qlib@0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+    "policy:no-main-merge-or-runtime-deployment-or-broker-arming"
+  ],
+  "evidence": [
+    "Local extracted source and retained synthetic fixture: python -m unittest discover -q, Ran 166 tests, OK.",
+    "Portfolio source archive SHA-256 76870c24f6dfc7bdb48d7efad9ae0b09caf44f8e7e22c3ef2baa74d11e71033d.",
+    "Main observed 2026-12-10: 257cb47f515fefe57d8c36b9d37400c882050601.",
+    "Original causal source patch and Git bundle remain unavailable in this container; do not misrepresent the evidence ZIP as source."
+  ],
+  "next_action": "Publish machine-readable inventory, worker brief, source-limited verification, provenance and review-only patch to draft PR; verify readback and create handoff in coordination repo. Do not merge into main or make live runtime changes.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
