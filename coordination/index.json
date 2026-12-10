@@ -1594,7 +1594,8 @@
         "config/aura_cache_admission_v1.json",
         "docs/AURA_CACHE_ADMISSION.md",
         ".github/workflows/aura-cache-admission.yml",
-        "ICARUS_STATE.md"
+        "ICARUS_STATE.md",
+        "automation_intelligence/mcp_interface/events/aura-cache-admission-20261210-0a4241.json"
       ],
       "declared_targets": [
         {
@@ -1700,24 +1701,27 @@
         {
           "path": "ICARUS_STATE.md",
           "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/aura-cache-admission-20261210-0a4241.json",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#630@992803182dd6f11707965710793ef4bb1b8afe0c",
-        "github-run:48452431862",
-        "github-run:48452431846",
-        "cache:reppiks490/Icarus-engine:external-data-48249409601",
+        "github-run:48452431722",
+        "engine-source:89386ac15d7d6440c6a2c61b4220bca56c864250",
+        "policy:no-holdout-relabeling",
         "policy:full-restart-held",
-        "policy:live-broker-arming-disabled",
-        "policy:no-holdout-relabeling"
+        "policy:live-broker-arming-disabled"
       ],
       "goal": "Implement source-grounded AURA scientific execution, causal evidence validation and overlap-aware consensus in canonical Icarus with tested native integration.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T01:59:40Z",
-      "latest_summary": "PR630 corrected head 992803182dd6f11707965710793ef4bb1b8afe0c passes final independent source review; 93 focused CLI/UTF8 cases and exact-head positive/null/retry demo pass; source integrity conformant with 0 errors and 98 warnings. Hosted gates pending. Extend narrowly into Engine for a cache-only admission auditor: verify exact retained IEX cache hashes, schema and timestamp coverage against four retained feature snapshots. No provider requests, credentials, raw vendor publication, scientific evaluation or development relabeling. Bar interval semantics and governing study enrollment remain explicit blockers; do not change protection rules.",
+      "last_event_at_utc": "2026-12-10T02:07:43Z",
+      "latest_summary": "Native Icarus PR630 at992803182dd6f11707965710793ef4bb1b8afe0c now passes required verify-receipt, actual Windows3.10/3.11, source integrity, intelligence feed and browser workflow; full platform tests still completing. Engine cache-only auditor has38 passing focused tests and five verified public manifest blobs. Existing Engine MCP provenance gate requires one additive same-changeset event; reserve that exact seventh path. No scientific evaluation, development relabeling, provider collection, raw vendor publication, runtime adoption or broker authority.",
       "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "corrected-pr630-verification-and-cache-admission",
+      "phase": "native-gates-passing-engine-provenance",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -1746,7 +1750,8 @@
         "config/aura_cache_admission_v1.json",
         "docs/AURA_CACHE_ADMISSION.md",
         ".github/workflows/aura-cache-admission.yml",
-        "ICARUS_STATE.md"
+        "ICARUS_STATE.md",
+        "automation_intelligence/mcp_interface/events/aura-cache-admission-20261210-0a4241.json"
       ],
       "reserved_targets": [
         {
@@ -1851,6 +1856,10 @@
         },
         {
           "path": "ICARUS_STATE.md",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "automation_intelligence/mcp_interface/events/aura-cache-admission-20261210-0a4241.json",
           "repo": "reppiks490/Icarus-engine"
         }
       ],
@@ -5726,7 +5735,7 @@
     "stale": 77,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T02:04:55.643901Z",
+  "generated_at_utc": "2026-12-10T02:08:16.580186Z",
   "owner_status": {
     "claude": {
       "active": false,
