@@ -3988,22 +3988,57 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "icarus_engine/verify_compare.py",
-        "tests_engine/test_verify_compare.py",
-        "docs/icarus/VERIFY_COVERAGE_COMPARISON.md",
+        ".github/workflows/inventory-consumer-contract.yml",
+        ".github/workflows/ui-visual-contract.yml",
+        "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
+        "icarus_engine/icarus-ii.html",
+        "icarus_engine/icarus_ii.py",
+        "icarus_engine/server.py",
+        "icarus_engine/subsystem-connections-ui.js",
+        "tests_engine/test_workspace_icarus_ii_http.py",
+        "icarus_engine/icarus-ii-catalog.json",
+        "tests_engine/test_workspace_icarus_ii_evidence.py",
         "coordination/handoffs/2026-12-08-codex-30-day-worklog.md"
       ],
       "declared_targets": [
         {
-          "path": "icarus_engine/verify_compare.py",
+          "path": ".github/workflows/inventory-consumer-contract.yml",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_verify_compare.py",
+          "path": ".github/workflows/ui-visual-contract.yml",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "docs/icarus/VERIFY_COVERAGE_COMPARISON.md",
+          "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus_ii.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/subsystem-connections-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_icarus_ii_http.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii-catalog.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_icarus_ii_evidence.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -4012,22 +4047,81 @@
         }
       ],
       "dependencies": [
+        "pr:reppiks490/Icarus#607",
+        "pr:reppiks490/Icarus#625",
         "pr:reppiks490/Icarus#624",
-        "pr:reppiks490/Icarus#625"
+        "pr:reppiks490/divine-providence#68"
       ],
       "goal": "Publish 20 build blueprints and 50 integration contracts, then deliver the dependency catalog to the shared Icarus dashboard.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-10T00:26:19.218Z",
-      "latest_summary": "Implement B19/I47 as an independent offline comparison of native Verify chunk receipts. Use existing per-file JUnit evidence, enforce source digest and platform identity, and test omitted and skipped-only coverage. Shared verification routing remains outside this claim.",
+      "last_event_at_utc": "2026-12-10T05:37:55.557Z",
+      "latest_summary": "Take the exact green native workbench through normal protected merge after current-main composition verification. Then refresh the known four-file manifest on the landed workbench and verify the exact candidate. Previous native and manifest locks are released or stale and verify.py is outside the feature diff.",
       "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "verify-coverage-comparison",
+      "phase": "native-and-manifest-final-release",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        ".github/workflows/inventory-consumer-contract.yml",
+        ".github/workflows/ui-visual-contract.yml",
+        "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
+        "icarus_engine/icarus-ii.html",
+        "icarus_engine/icarus_ii.py",
+        "icarus_engine/server.py",
+        "icarus_engine/subsystem-connections-ui.js",
+        "tests_engine/test_workspace_icarus_ii_http.py",
+        "icarus_engine/icarus-ii-catalog.json",
+        "tests_engine/test_workspace_icarus_ii_evidence.py",
+        "coordination/handoffs/2026-12-08-codex-30-day-worklog.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": ".github/workflows/inventory-consumer-contract.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/ui-visual-contract.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus_ii.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/subsystem-connections-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_icarus_ii_http.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/icarus-ii-catalog.json",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_workspace_icarus_ii_evidence.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "coordination/handoffs/2026-12-08-codex-30-day-worklog.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
       "session_id": "codex-20261208-icarus-ii-composition",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -5590,10 +5684,10 @@
   "counts": {
     "active": 91,
     "collisions": 0,
-    "stale": 86,
+    "stale": 85,
     "terminal": 57
   },
-  "generated_at_utc": "2026-12-10T04:10:53.449061Z",
+  "generated_at_utc": "2026-12-10T05:38:11.575672Z",
   "owner_status": {
     "claude": {
       "active": false,
