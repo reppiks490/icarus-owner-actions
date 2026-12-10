@@ -1,0 +1,33 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T053845Z-claim",
+  "session_id": "codex-20261210-b12-offline-handoff",
+  "at_utc": "2026-12-10T05:38:45.232Z",
+  "type": "CLAIM",
+  "phase": "b12-i30-green-release",
+  "summary": "Resume the same offline handoff session for normal integration of the exact hosted-verified PR head. The three candidate paths have no other live reservation and the report and import dependencies match current main.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination_fabric/inventory_handoff.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "tests/test_inventory_handoff.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "docs/OFFLINE_INVENTORY_HANDOFF.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#182"
+  ],
+  "evidence": [
+    "All four hosted checks passed on d67c68f2cb896722b5e77fa4441d527bd6f0fd71. Workflow 48440808254 and board job 148791665867."
+  ],
+  "coordination_mode": "independent"
+}
