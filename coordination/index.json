@@ -959,48 +959,11 @@
       "model_family": "openai",
       "phase": "isolated-source-publication",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_merge_rehearsal",
-        "tests_merge_rehearsal",
-        "docs/superpowers/specs/2026-12-09-merge-rehearsal-design.md",
-        "docs/superpowers/plans/2026-12-09-merge-rehearsal.md",
-        "docs/agent-handoffs/ICARUS_MERGE_REHEARSAL_20261209.md",
-        "docs/agent-handoffs/ICARUS_MERGE_REHEARSAL_CASE_20261209.json",
-        ".github/workflows/merge-rehearsal-verify.yml"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_merge_rehearsal",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_merge_rehearsal",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/superpowers/specs/2026-12-09-merge-rehearsal-design.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/superpowers/plans/2026-12-09-merge-rehearsal.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/agent-handoffs/ICARUS_MERGE_REHEARSAL_20261209.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/agent-handoffs/ICARUS_MERGE_REHEARSAL_CASE_20261209.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/merge-rehearsal-verify.yml",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261209-merge-rehearsal-f47b7",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -1977,21 +1940,21 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#631@a2b75a2c17aec0c08ed7a8fd104ac50f87e24f9b",
-        "github-run:48454655469",
-        "github-run:48454655468",
-        "github-run:48454655453",
-        "github-run:48454655450",
+        "pr:reppiks490/Icarus#631@0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+        "github-run:48455486358",
+        "github-run:48455486349",
+        "github-run:48455486436",
+        "github-run:48455486420",
         "policy:live-broker-arming-disabled",
         "policy:full-restart-held"
       ],
       "goal": "Complete native Qlib synthetic conversion/readback and model fit/predict, independent CI acceptance, and truthful native ASCENDANCY capability projection.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T02:13:45Z",
-      "latest_summary": "PR631 now a2b75a2c17aec0c08ed7a8fd104ac50f87e24f9b, tree23b5be1873d71c0d01537f3ab1ab30e5e59d708b. Prior head b9b8bf1 passed the complete native/independent/browser lane, Python3.10\u20133.13 matrix, all18 Verify chunks and full Linux engine tests. Independent visual review nevertheless found phone screenshot header overlap and broken approval-label wrapping. Corrected only Qlib's grid and strengthened browser proof to nine fully visible hit-tested targets at actual900px height, with separate unobscured same-width archival capture. Fresh exact-head CI and screenshot review pending; current passes are not inferred from prior head.",
+      "last_event_at_utc": "2026-12-10T02:19:55Z",
+      "latest_summary": "PR631 now0dfa99ca9f83d50058d5eb9e3e687ec3173bef78, reviewed tree64b8b0226ec131ccbc5139bd698d23c8b56118ba. Prior a2 native producer and independent numerical/refusal checks passed, but stricter browser test rejected desktop serialized grid-track count. Replaced token counting with actual nonzero tile rectangle x positions (0.5px tolerance), still requiring four desktop/one phone columns and exactly four tiles. All nine actual-height scroll/hit-test gates, separate archive qualifications, source identity and denied authority remain required. Ten local rehearsal tests pass; independent review approved the narrow correction. Fresh exact-head hosted verification pending.",
       "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "unobscured-phone-workspace-qualification",
+      "phase": "rendered-column-and-occlusion-final-verification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5742,10 +5705,10 @@
   "counts": {
     "active": 91,
     "collisions": 0,
-    "stale": 77,
+    "stale": 78,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T02:19:15.497872Z",
+  "generated_at_utc": "2026-12-10T02:22:32.126171Z",
   "owner_status": {
     "claude": {
       "active": false,
