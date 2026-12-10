@@ -773,33 +773,11 @@
       "model_family": "openai",
       "phase": "isolated-browser-extension-implementation",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "exosphere",
-        "docs/superpowers/specs/2026-12-09-exosphere-extension-design.md",
-        "docs/superpowers/plans/2026-12-09-exosphere-extension.md",
-        ".github/workflows/exosphere-verify.yml"
-      ],
-      "reserved_targets": [
-        {
-          "path": "exosphere",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/superpowers/specs/2026-12-09-exosphere-extension-design.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/superpowers/plans/2026-12-09-exosphere-extension.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/exosphere-verify.yml",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261209-exosphere-2144",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -820,11 +798,11 @@
       "model_family": "openai",
       "phase": "source-merged-runtime-adoption-pending",
       "pr": null,
-      "reclaimable": false,
+      "reclaimable": true,
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "chatgpt-20261209-horizon-dashboard-design",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5462,10 +5440,10 @@
   "counts": {
     "active": 87,
     "collisions": 0,
-    "stale": 67,
+    "stale": 69,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T00:33:34.315973Z",
+  "generated_at_utc": "2026-12-10T00:51:36.365406Z",
   "owner_status": {
     "claude": {
       "active": false,
