@@ -5043,11 +5043,11 @@
       ],
       "goal": "Integrate pinned Engine Sentinel and recorded CL evidence in the Main Federation Observatory draft.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T13:43:28Z",
-      "latest_summary": "Add the previously root-held Engine catalog path to expose the validated Sentinel source timestamp through the Main Observatory draft.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-10T13:51:59Z",
+      "latest_summary": "Published isolated Main Observatory evidence draft. Local exact-pin HTTP, independent source review, and browser preview verified. Hosted status and live boundaries are in the shared report.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "main-observatory-source-integration",
+      "phase": "main-observatory-hosted-verification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5750,7 +5750,7 @@
     "stale": 94,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-10T13:44:12.448409Z",
+  "generated_at_utc": "2026-12-10T13:52:45.908936Z",
   "owner_status": {
     "claude": {
       "active": false,
