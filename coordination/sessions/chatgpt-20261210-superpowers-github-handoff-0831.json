@@ -1,0 +1,27 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "chatgpt-20261210-superpowers-github-handoff-0831",
+  "actor": "ChatGPT GPT-6",
+  "model_family": "openai",
+  "goal": "Publish reproducible Superpowers research/portfolio assurance artifacts, exact source identities, review-only workflow patch, independent test receipts and resumable multi-agent handoffs to GitHub; do not merge/deploy or arm brokers.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "chatgpt/superpowers-agent-handoff-20261210",
+  "started_at_utc": "2026-12-10T14:31:00Z",
+  "stale_after_minutes": 240,
+  "capabilities": [
+    "github",
+    "python",
+    "superpowers",
+    "independent-verification",
+    "evidence-publication",
+    "coordination"
+  ],
+  "initial_dependencies": [
+    "main:reppiks490/Icarus@257cb47f515fefe57d8c36b9d37400c882050601",
+    "coordination-main:reppiks490/icarus-owner-actions@04a3b2a3f6eb8b08f96fb1b4d808dbeb08c733be",
+    "pr:reppiks490/Icarus#631@0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+    "policy:live-broker-arming-disabled",
+    "policy:full-runtime-restart-held",
+    "publishing-only-on-new-reviewed-branch"
+  ]
+}
