@@ -1,0 +1,170 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T020743Z-update-mcp-provenance",
+  "session_id": "chatgpt-20261210-aura-native-research-0a4241",
+  "at_utc": "2026-12-10T02:07:43Z",
+  "type": "UPDATE",
+  "phase": "native-gates-passing-engine-provenance",
+  "summary": "Native Icarus PR630 at992803182dd6f11707965710793ef4bb1b8afe0c now passes required verify-receipt, actual Windows3.10/3.11, source integrity, intelligence feed and browser workflow; full platform tests still completing. Engine cache-only auditor has38 passing focused tests and five verified public manifest blobs. Existing Engine MCP provenance gate requires one additive same-changeset event; reserve that exact seventh path. No scientific evaluation, development relabeling, provider collection, raw vendor publication, runtime adoption or broker authority.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "paths": [
+    "icarus_engine/unified_intelligence.py",
+    "tests_engine/test_unified_intelligence.py",
+    "tests_engine/test_intelligence_feed.py",
+    "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md",
+    "icarus_engine/ascendancy/aura_worker_adapter.py",
+    "icarus_engine/ascendancy/aura_worker.py",
+    "icarus_engine/ascendancy/aura_temporal.py",
+    "icarus_engine/ascendancy/aura_cli.py",
+    "tests_engine/test_aura_worker_adapter.py",
+    "tests_engine/test_aura_temporal.py",
+    "tests_engine/test_aura_cli.py",
+    "tests_engine/fixtures/aura",
+    "icarus_engine/verify.py",
+    "docs/icarus/AURA_RESEARCH.md",
+    "docs/superpowers/specs/2026-12-09-aura-native-research-design.md",
+    "docs/superpowers/plans/2026-12-09-aura-native-research.md",
+    "icarus_engine/backtest.py",
+    "icarus_engine/replay_readiness.py",
+    "tests_engine/test_backtest_readiness.py",
+    ".github/workflows/aura-windows-contract.yml",
+    "tools/aura_cache_admission.py",
+    "tests/test_aura_cache_admission.py",
+    "config/aura_cache_admission_v1.json",
+    "docs/AURA_CACHE_ADMISSION.md",
+    ".github/workflows/aura-cache-admission.yml",
+    "ICARUS_STATE.md",
+    "automation_intelligence/mcp_interface/events/aura-cache-admission-20261210-0a4241.json"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/unified_intelligence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_unified_intelligence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_intelligence_feed.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_temporal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_temporal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/fixtures/aura"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/AURA_RESEARCH.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-aura-native-research-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-aura-native-research.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/backtest.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/replay_readiness.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_backtest_readiness.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/aura-windows-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/aura_cache_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_aura_cache_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "config/aura_cache_admission_v1.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "docs/AURA_CACHE_ADMISSION.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/aura-cache-admission.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "ICARUS_STATE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/aura-cache-admission-20261210-0a4241.json"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#630@992803182dd6f11707965710793ef4bb1b8afe0c",
+    "github-run:48452431722",
+    "engine-source:89386ac15d7d6440c6a2c61b4220bca56c864250",
+    "policy:no-holdout-relabeling",
+    "policy:full-restart-held",
+    "policy:live-broker-arming-disabled"
+  ],
+  "evidence": [
+    "github-run:48452431862:success",
+    "github-run:48452431846:success",
+    "independent-final-review:PASS",
+    "engine-local-focused:38pass",
+    "engine-public-manifests:5verified"
+  ],
+  "next_action": "Add exact required MCP provenance event, review and publish Engine auditor, run real exact-cache diagnostic; complete final native platform tests and normal source merge.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
