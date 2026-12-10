@@ -1902,7 +1902,9 @@
         "tests_engine/test_external_qlib_evidence.py",
         "tests_engine/test_external_qlib_ui.cjs",
         "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md",
-        "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md"
+        "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md",
+        "tools/rehearse_external_qlib_workspace.py",
+        "tests_engine/test_external_qlib_workspace_rehearsal.py"
       ],
       "declared_targets": [
         {
@@ -1964,6 +1966,14 @@
         {
           "path": "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/rehearse_external_qlib_workspace.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_external_qlib_workspace_rehearsal.py",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
@@ -1974,11 +1984,11 @@
       ],
       "goal": "Complete native Qlib synthetic conversion/readback and model fit/predict, independent CI acceptance, and truthful native ASCENDANCY capability projection.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T01:38:00Z",
-      "latest_summary": "Owner explicitly requested continuing multiple implementation paths in parallel through completion. Implement actual pinned Qlib conversion and readback plus synthetic model fit/predict, independently verify the resulting artifact in CI, and expose truthful scoped evidence through the existing ASCENDANCY capability endpoint/UI. Keep existing AURA evaluator, workbench/server, verify router, provider collectors, owner runtime and live execution paths untouched. Synthetic interoperability is not empirical market validation.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-10T01:40:46Z",
+      "latest_summary": "Three agents are implementing native Qlib execution, independent artifact acceptance/CI, and native ASCENDANCY evidence projection. Add an independent loopback workspace rehearsal against the actual produced artifact, including authenticated native HTTP and optional Chromium rendering, without touching the owner runtime or reserved server/workbench code.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "parallel-native-execution-ci-and-capability-projection",
+      "phase": "native-execution-and-loopback-product-acceptance",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -1996,7 +2006,9 @@
         "tests_engine/test_external_qlib_evidence.py",
         "tests_engine/test_external_qlib_ui.cjs",
         "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md",
-        "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md"
+        "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md",
+        "tools/rehearse_external_qlib_workspace.py",
+        "tests_engine/test_external_qlib_workspace_rehearsal.py"
       ],
       "reserved_targets": [
         {
@@ -2057,6 +2069,14 @@
         },
         {
           "path": "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/rehearse_external_qlib_workspace.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_external_qlib_workspace_rehearsal.py",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -5635,7 +5655,7 @@
     "stale": 74,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T01:39:03.978838Z",
+  "generated_at_utc": "2026-12-10T01:41:10.321986Z",
   "owner_status": {
     "claude": {
       "active": false,
