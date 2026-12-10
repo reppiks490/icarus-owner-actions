@@ -697,38 +697,11 @@
       "model_family": "openai",
       "phase": "published-reference-awaiting-review",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "docs/superpowers/specs/2026-12-09-discovery-engine-design.md",
-        "docs/superpowers/plans/2026-12-09-discovery-engine.md",
-        "docs/icarus/DISCOVERY_ENGINE_REFERENCE_RESULTS_20261209.md",
-        "docs/agent-handoffs/DISCOVERY_ENGINE_HANDOFF_20261209.md",
-        "research/discovery_reference"
-      ],
-      "reserved_targets": [
-        {
-          "path": "docs/superpowers/specs/2026-12-09-discovery-engine-design.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/superpowers/plans/2026-12-09-discovery-engine.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/DISCOVERY_ENGINE_REFERENCE_RESULTS_20261209.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/agent-handoffs/DISCOVERY_ENGINE_HANDOFF_20261209.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "research/discovery_reference",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261209-discovery-engine-publish-2141",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -1148,38 +1121,11 @@
       "model_family": "openai",
       "phase": "operational-arsenal-prototype-draft-pr",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_operational_arsenal",
-        "tests_operational_arsenal",
-        "docs/superpowers/specs/2026-12-09-operational-arsenal-design.md",
-        "docs/superpowers/plans/2026-12-09-operational-arsenal.md",
-        "docs/icarus/OPERATIONAL_ARSENAL_HANDOFF.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_operational_arsenal",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_operational_arsenal",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/superpowers/specs/2026-12-09-operational-arsenal-design.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/superpowers/plans/2026-12-09-operational-arsenal.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/OPERATIONAL_ARSENAL_HANDOFF.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261209-operational-arsenal-1534",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -1918,18 +1864,11 @@
       "model_family": "openai",
       "phase": "isolated-source-committed-ci-pending",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "tools/unified_ecosystem_replay.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "tools/unified_ecosystem_replay.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "chatgpt-20261209-unified-replay-utf8-2146",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5440,10 +5379,10 @@
   "counts": {
     "active": 87,
     "collisions": 0,
-    "stale": 69,
+    "stale": 72,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T00:51:36.365406Z",
+  "generated_at_utc": "2026-12-10T00:57:51.623423Z",
   "owner_status": {
     "claude": {
       "active": false,
