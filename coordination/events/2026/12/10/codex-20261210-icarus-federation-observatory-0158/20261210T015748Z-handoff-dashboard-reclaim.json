@@ -1,0 +1,27 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T015748Z-handoff-dashboard-reclaim",
+  "session_id": "codex-20261210-icarus-federation-observatory-0158",
+  "at_utc": "2026-12-10T01:57:48Z",
+  "type": "HANDOFF",
+  "phase": "reclaim-stale-dashboard-mount",
+  "summary": "Taking over the unclaimed dashboard mount from the stale/reclaimable investigation-evidence-gate session per the owner instruction to continue and take over ongoing tasks. Current coordination collisions are zero. Open PR #623 is green at head 7aaa09e0f86c34d186120f9687ded7a5170e33e9 and changes only Horizon evidence, experience-ui, and workspace-client files; it does not change dashboard.html. This session will leave PR #623 files and the active server.py/workbench paths untouched, and will modify only dashboard.html plus new, separately claimed observatory files.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/dashboard.html"
+  ],
+  "dependencies": [
+    "session:chatgpt-20261209-investigation-evidence-gate-2136",
+    "pr:reppiks490/Icarus#623"
+  ],
+  "evidence": [
+    "coordination/ACTIVE.md marks the prior session STALE/RECLAIMABLE with no reserved targets",
+    "coordination/collisions.json reports zero collisions",
+    "PR #623 current changed-file list excludes icarus_engine/dashboard.html"
+  ],
+  "next_action": "Publish the independent dashboard observatory PLAN and claim its narrow files before implementation.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
