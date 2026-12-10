@@ -1,0 +1,26 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T002635Z-plan",
+  "session_id": "codex-20261210-divine-windows-pinned-rehearsal",
+  "at_utc": "2026-12-10T00:26:35.885Z",
+  "type": "PLAN",
+  "phase": "pinned-windows-native-rehearsal",
+  "summary": "Add a standalone hosted Windows workflow in Divine. The workflow acquires the exact retained Divine archive through the same repository artifact API, then runs the existing native Icarus rehearsal twice from immutable code and inputs.",
+  "repos": [
+    "reppiks490/divine-providence"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/divine-providence",
+      "path": ".github/workflows/pinned-inventory-windows-rehearsal.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#181",
+    "artifact:reppiks490/divine-providence/16190802518"
+  ],
+  "evidence": [
+    "Artifact metadata reported 37037 bytes, unexpired through 2026-12-22 and the same checksum as the landed PIN; workflow validation will compare the existing Linux receipt."
+  ],
+  "coordination_mode": "independent"
+}
