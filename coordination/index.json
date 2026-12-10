@@ -4740,17 +4740,34 @@
       ],
       "goal": "Implement catalog B12/I30 portable offline inventory report verification from the original artifact bytes",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-10T00:29:58.435Z",
-      "latest_summary": "Published Owner Actions #182 with a portable handoff and offline verifier. The focused tests and full local suite passed. Awaiting hosted contract verification of the exact draft revision.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-10T05:38:45.232Z",
+      "latest_summary": "Resume the same offline handoff session for normal integration of the exact hosted-verified PR head. The three candidate paths have no other live reservation and the report and import dependencies match current main.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "b12-i30-hosted-verification",
+      "phase": "b12-i30-green-release",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "coordination_fabric/inventory_handoff.py",
+        "tests/test_inventory_handoff.py",
+        "docs/OFFLINE_INVENTORY_HANDOFF.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "coordination_fabric/inventory_handoff.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tests/test_inventory_handoff.py",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "docs/OFFLINE_INVENTORY_HANDOFF.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
       "session_id": "codex-20261210-b12-offline-handoff",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -5684,10 +5701,10 @@
   "counts": {
     "active": 91,
     "collisions": 0,
-    "stale": 85,
+    "stale": 84,
     "terminal": 57
   },
-  "generated_at_utc": "2026-12-10T05:38:26.399076Z",
+  "generated_at_utc": "2026-12-10T05:39:01.239976Z",
   "owner_status": {
     "claude": {
       "active": false,
