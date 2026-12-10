@@ -1,0 +1,22 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T054014Z-complete",
+  "session_id": "codex-20261210-b12-offline-handoff",
+  "at_utc": "2026-12-10T05:40:14.084Z",
+  "type": "COMPLETE",
+  "phase": "b12-i30-merged",
+  "summary": "The portable I30 archive handoff and offline report reproduction are merged. Hosted exact-head checks, current-main local tests and landed blob readback passed. Physical-laptop and I29 ledger indexing remain separately scoped.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/icarus-owner-actions#182"
+  ],
+  "evidence": [
+    "Owner Actions #182 exact head d67c68f2cb896722b5e77fa4441d527bd6f0fd71 passed three hosted Python versions in workflow 48440808254 and coordination check 48440808162. All three file blobs matched after merge e6ba5a08fd0fe11600fec447bf28023c35f7727d.",
+    "171 checks ran with two skips on a local composition with main 41ba1bd998f45396aebf0a091cedbdb6ec688d26. The independent interrupted-output regression demonstrated a clean retry after atomic publication fix.",
+    "Actual Divine artifact 16190802518 replayed under a Python socket deny guard. Stable pack SHA-256 31afd0943fe5518c3e2983f583566b57dcef05bca55f5b6a7b884408eec6dd4e and report SHA-256 be6398000ff9f09880fdc8481a16e68f655185395fd3e04ed62cc4218c9d99ed. Main run 48481231573 queued at readback."
+  ],
+  "coordination_mode": "independent"
+}
