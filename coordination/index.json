@@ -4601,11 +4601,11 @@
       ],
       "goal": "Restore existing workspace routing for committed Engine evidence regressions and recover the released recorded CL evidence follow-on.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T13:07:47Z",
-      "latest_summary": "Reclaim released Engine evidence verification lane after worker termination. Route its seven offline regression cases into the existing workspace chunk, then qualify the recorded CL projection separately.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-10T13:22:04Z",
+      "latest_summary": "Published pinned reader and its recorded CL follow-on. Focused tests and real committed metadata readback verified; hosted review pending.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "recover-engine-evidence-qualification",
+      "phase": "pinned-reader-and-recorded-cl-hosted-checks",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -4902,11 +4902,11 @@
       ],
       "goal": "Complete the offline readback store consistency audit.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T13:15:18Z",
-      "latest_summary": "Reclaim stale local audit lane for new operator command that compares matched, quiescent, digest-bound durable readback copies without changing them.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-10T13:22:04Z",
+      "latest_summary": "MFFU offline durable store audit published in draft with 90 focused offline tests; hosted verification and independent review pending.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "offline-mffu-store-audit-recovery",
+      "phase": "offline-audit-draft-review",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5042,49 +5042,6 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261210-observatory-source-timestamp-fhg",
-      "stale": true,
-      "status": "active"
-    },
-    {
-      "actor": "Codex",
-      "branch": "codex/sentinel-dormancy-port-20261210",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
-        "tools/data_sentinel.py",
-        "tests/test_dormant_feed_health.py",
-        "automation_intelligence/mcp_interface/events/20261210-sentinel-dormancy-port.json"
-      ],
-      "declared_targets": [
-        {
-          "path": "tools/data_sentinel.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_dormant_feed_health.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/20261210-sentinel-dormancy-port.json",
-          "repo": "reppiks490/Icarus-engine"
-        }
-      ],
-      "dependencies": [
-        "pr:reppiks490/Icarus-engine#332",
-        "capability:authorized-shared-workspace"
-      ],
-      "goal": "Port verified Sentinel distinction for policy-dormant Databento cache health onto current Engine main",
-      "home_repo": "reppiks490/Icarus-engine",
-      "last_event_at_utc": "2026-12-10T08:09:55Z",
-      "latest_summary": "Required Sentinel MCP provenance event is locally committed and verified against the same-changeset contract. Existing draft awaits the exact one-file follow-up.",
-      "latest_type": "HANDOFF",
-      "model_family": "openai",
-      "phase": "mcp-event-verified-offline",
-      "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
-      "session_id": "codex-20261210-sentinel-dormancy-port",
       "stale": true,
       "status": "active"
     },
@@ -5650,12 +5607,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 97,
+    "active": 96,
     "collisions": 0,
-    "stale": 95,
-    "terminal": 60
+    "stale": 94,
+    "terminal": 61
   },
-  "generated_at_utc": "2026-12-10T13:19:47.534008Z",
+  "generated_at_utc": "2026-12-10T13:23:00.354914Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -7143,6 +7100,32 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261210-master-handoff-01a25d5f",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "Codex",
+      "branch": "codex/sentinel-dormancy-port-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/Icarus-engine#332",
+        "capability:authorized-shared-workspace"
+      ],
+      "goal": "Port verified Sentinel distinction for policy-dormant Databento cache health onto current Engine main",
+      "home_repo": "reppiks490/Icarus-engine",
+      "last_event_at_utc": "2026-12-10T13:22:04Z",
+      "latest_summary": "Engine #332 merged and exact first main receipt observed all 34 excluded caches as stale. Four independent workflow failures remain.",
+      "latest_type": "COMPLETE",
+      "model_family": "openai",
+      "phase": "sentinel-reclassification-observed",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261210-sentinel-dormancy-port",
       "stale": false,
       "status": "complete"
     },
