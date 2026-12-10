@@ -1527,6 +1527,439 @@
       "status": "active"
     },
     {
+      "actor": "ChatGPT",
+      "branch": "aura/research-expansion-0a4241",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/ascendancy/aura_source_adapter.py",
+        "icarus_engine/ascendancy/aura_provenance.py",
+        "icarus_engine/ascendancy/aura_stage_worker.py",
+        "icarus_engine/ascendancy/aura_replay_worker.py",
+        "icarus_engine/ascendancy/aura_fitting_worker.py",
+        "icarus_engine/ascendancy/aura_comparison_worker.py",
+        "icarus_engine/ascendancy/aura_trial_ledger.py",
+        "icarus_engine/ascendancy/aura_diagnostics.py",
+        "icarus_engine/ascendancy/aura_experiment_queue.py",
+        "icarus_engine/ascendancy/aura_projection.py",
+        "icarus_engine/ascendancy/aura_capability_graph.py",
+        "tests_engine/test_aura_source_adapter.py",
+        "tests_engine/test_aura_provenance.py",
+        "tests_engine/test_aura_stage_worker.py",
+        "tests_engine/test_aura_replay_worker.py",
+        "tests_engine/test_aura_fitting_worker.py",
+        "tests_engine/test_aura_comparison_worker.py",
+        "tests_engine/test_aura_trial_ledger.py",
+        "tests_engine/test_aura_diagnostics.py",
+        "tests_engine/test_aura_experiment_queue.py",
+        "tests_engine/test_aura_projection.py",
+        "tests_engine/test_aura_capability_graph.py",
+        "icarus_engine/ascendancy/aura_worker.py",
+        "icarus_engine/ascendancy/aura_worker_adapter.py",
+        "icarus_engine/ascendancy/aura_cli.py",
+        "tests_engine/test_aura_worker_adapter.py",
+        "tests_engine/test_aura_cli.py",
+        "tests_engine/test_aura_campaign.py",
+        "icarus_engine/backtest.py",
+        "tests_engine/test_backtest_readiness.py",
+        "tests_engine/test_aura_backtest.py",
+        "icarus_engine/verify.py",
+        "tests_engine/fixtures/aura",
+        "tests_engine/test_aura_projection_browser.cjs",
+        "docs/icarus/AURA_RESEARCH.md",
+        "docs/icarus/AURA_SOURCE_METHODS.md",
+        "docs/superpowers/specs/2026-12-10-aura-research-expansion-design.md",
+        "docs/superpowers/plans/2026-12-10-aura-research-expansion.md",
+        ".github/workflows/aura-windows-contract.yml",
+        ".github/workflows/aura-research-campaign.yml"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/ascendancy/aura_source_adapter.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_provenance.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_stage_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_replay_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_fitting_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_comparison_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_trial_ledger.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_diagnostics.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_experiment_queue.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_projection.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_capability_graph.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_source_adapter.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_provenance.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_stage_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_replay_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_fitting_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_comparison_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_trial_ledger.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_diagnostics.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_experiment_queue.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_projection.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_capability_graph.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_worker_adapter.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_worker_adapter.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_campaign.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/backtest.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_backtest_readiness.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_backtest.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/verify.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/fixtures/aura",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_projection_browser.cjs",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/AURA_RESEARCH.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/AURA_SOURCE_METHODS.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-10-aura-research-expansion-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-10-aura-research-expansion.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/aura-windows-contract.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/aura-research-campaign.yml",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "policy:live-broker-arming-disabled",
+        "policy:full-restart-held",
+        "policy:no-holdout-relabeling",
+        "session:codex-20261210-native-workbench-test-routing",
+        "session:codex-20261210-icarus-federation-observatory-0158"
+      ],
+      "goal": "Continue source implementation across AURA data/provenance, actual native replay, fitting/walk-forward, ablations and trial accounting, uncertainty/drift/risk diagnostics, durable experiment execution, native operator projection and evidence-backed federation capability mapping. Deliver actual execution and reviewed integrations, not another plan-only handoff.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T03:03:49Z",
+      "latest_summary": "Owner explicitly directs much broader continued engineering across numerous paths after rejecting a future-worker-only handoff and a research-launch-only stop. Begin expanded native AURA program from merged4a14d547/tree1746cbae. Three independent read-only design workers are inspecting source adaptation, faithful candidate replay, fitting and comparison interfaces before implementation. Actual source and native receipt semantics govern scope: do not replay PulseStrategy while claiming weighted-sum evaluation, do not mutate candidate identity after admission, and preserve stage order. Claim narrow AURA/backend/verification/projection paths; leave occupied server.py, dashboard, native workbench and peer Qlib/ascendancy UI paths untouched. Current explicit source-work instruction supersedes historical subsystem pause for this isolated source work only; owner desktop/restart/live arming remain unchanged.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "parallel-contract-design-and-source-implementation",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/ascendancy/aura_source_adapter.py",
+        "icarus_engine/ascendancy/aura_provenance.py",
+        "icarus_engine/ascendancy/aura_stage_worker.py",
+        "icarus_engine/ascendancy/aura_replay_worker.py",
+        "icarus_engine/ascendancy/aura_fitting_worker.py",
+        "icarus_engine/ascendancy/aura_comparison_worker.py",
+        "icarus_engine/ascendancy/aura_trial_ledger.py",
+        "icarus_engine/ascendancy/aura_diagnostics.py",
+        "icarus_engine/ascendancy/aura_experiment_queue.py",
+        "icarus_engine/ascendancy/aura_projection.py",
+        "icarus_engine/ascendancy/aura_capability_graph.py",
+        "tests_engine/test_aura_source_adapter.py",
+        "tests_engine/test_aura_provenance.py",
+        "tests_engine/test_aura_stage_worker.py",
+        "tests_engine/test_aura_replay_worker.py",
+        "tests_engine/test_aura_fitting_worker.py",
+        "tests_engine/test_aura_comparison_worker.py",
+        "tests_engine/test_aura_trial_ledger.py",
+        "tests_engine/test_aura_diagnostics.py",
+        "tests_engine/test_aura_experiment_queue.py",
+        "tests_engine/test_aura_projection.py",
+        "tests_engine/test_aura_capability_graph.py",
+        "icarus_engine/ascendancy/aura_worker.py",
+        "icarus_engine/ascendancy/aura_worker_adapter.py",
+        "icarus_engine/ascendancy/aura_cli.py",
+        "tests_engine/test_aura_worker_adapter.py",
+        "tests_engine/test_aura_cli.py",
+        "tests_engine/test_aura_campaign.py",
+        "icarus_engine/backtest.py",
+        "tests_engine/test_backtest_readiness.py",
+        "tests_engine/test_aura_backtest.py",
+        "icarus_engine/verify.py",
+        "tests_engine/fixtures/aura",
+        "tests_engine/test_aura_projection_browser.cjs",
+        "docs/icarus/AURA_RESEARCH.md",
+        "docs/icarus/AURA_SOURCE_METHODS.md",
+        "docs/superpowers/specs/2026-12-10-aura-research-expansion-design.md",
+        "docs/superpowers/plans/2026-12-10-aura-research-expansion.md",
+        ".github/workflows/aura-windows-contract.yml",
+        ".github/workflows/aura-research-campaign.yml"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/ascendancy/aura_source_adapter.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_provenance.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_stage_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_replay_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_fitting_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_comparison_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_trial_ledger.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_diagnostics.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_experiment_queue.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_projection.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_capability_graph.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_source_adapter.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_provenance.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_stage_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_replay_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_fitting_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_comparison_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_trial_ledger.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_diagnostics.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_experiment_queue.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_projection.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_capability_graph.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_worker_adapter.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_worker_adapter.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_campaign.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/backtest.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_backtest_readiness.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_backtest.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/verify.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/fixtures/aura",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_projection_browser.cjs",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/AURA_RESEARCH.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/AURA_SOURCE_METHODS.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-10-aura-research-expansion-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-10-aura-research-expansion.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/aura-windows-contract.yml",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/aura-research-campaign.yml",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "chatgpt-20261210-aura-expansion-0a4241",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "ChatGPT parallel implementation team",
       "branch": "chatgpt/qlib-causal-research-521b45",
       "cooperates_with": [],
@@ -5406,12 +5839,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 90,
+    "active": 91,
     "collisions": 0,
     "stale": 78,
     "terminal": 57
   },
-  "generated_at_utc": "2026-12-10T03:02:58.148183Z",
+  "generated_at_utc": "2026-12-10T03:05:26.100235Z",
   "owner_status": {
     "claude": {
       "active": false,
