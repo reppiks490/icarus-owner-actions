@@ -1,5 +1,7 @@
 # ICARUS multi-chat START HERE
 
+Every ICARUS agent must follow the [master agent worklog and handoff directive](directives/MASTER_AGENT_WORKLOG_AND_HANDOFF.md). Start a unique log before edits, pass the directive to every delegated worker, and verify the handoff and evidence are accessible from the receiving workspace.
+
 ## Current working stopping point: begin phone pairing
 
 Owner's latest direction is to find a working stopping point and begin mobile connection now. Retain the currently working PC engine and settings; new subsystem/defaults work is paused. This supersedes the earlier order to wait for a full PC restart before reconnecting the phone.

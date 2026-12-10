@@ -4,7 +4,7 @@ This directory is the canonical cooperation bus for all ICARUS coding/research c
 
 ## Before substantial work
 
-1. Read `coordination/ACTIVE.md`, `coordination/collisions.json`, and applicable directives under `coordination/directives/`.
+1. Read `coordination/ACTIVE.md`, `coordination/collisions.json`, the [master agent worklog and handoff directive](directives/MASTER_AGENT_WORKLOG_AND_HANDOFF.md), and other applicable directives under `coordination/directives/`. Start the append-only worklog and include the master directive in each delegation.
 2. Create or resume exactly one `coordination/sessions/<session_id>.json` identity for this chat/workstream.
 3. Before modifying code, workflows, UI, data contracts, or shared documentation, publish a `PLAN` or `CLAIM` event naming the repository and intended paths.
 4. If another active session reserves an overlapping path, do not silently overwrite it. Either choose different paths or both sessions publish mutual `coordination_mode: cooperate` notes referencing each other.
@@ -24,6 +24,7 @@ A chat waiting on CI should say so explicitly, for example: `waiting on Icarus-e
 
 ## Before stopping or declaring completion
 
+- Give the next worker a verified handoff with the exact revisions, evidence, remaining work, and access requirements from the [master directive](directives/MASTER_AGENT_WORKLOG_AND_HANDOFF.md). Record the shared link and SHA-256 in the coordination event when they are safe for its audience, and deliver restricted handoffs through an authorized channel.
 - Publish `COMPLETE` only with concrete evidence: PR/head, test run, runtime receipt, artifact, or exact external blocker.
 - Publish `RELEASE` when abandoning reserved paths without completing the whole session.
 - Publish `CANCELLED` only when the workstream itself is intentionally abandoned.
