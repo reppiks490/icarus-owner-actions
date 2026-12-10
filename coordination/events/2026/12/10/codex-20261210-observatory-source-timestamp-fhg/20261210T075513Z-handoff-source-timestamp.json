@@ -1,0 +1,25 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T075513Z-handoff-source-timestamp",
+  "session_id": "codex-20261210-observatory-source-timestamp-fhg",
+  "at_utc": "2026-12-10T07:55:13Z",
+  "type": "HANDOFF",
+  "phase": "local-candidate-ready-for-parent-review",
+  "summary": "Committed a local follow-up to draft #632 that displays the native timestamp and accounts for its age. Parent owns review and any product publication. Release this session source reservations to the parent after handoff.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#632",
+    "external:separate-live-federation-health-endpoint"
+  ],
+  "evidence": [
+    "local:codex/observatory-source-timestamp-20261210@c60959fd0cbf7f421622cd6fac0747de5547765a",
+    "Base aa70162d215fc3ef1a72976bda30e28a6d68e717",
+    "Node Observatory test: baseline 5 passes / 3 expected failures, candidate 8 passes / 0 failures"
+  ],
+  "next_action": "Parent reads the hash-verified local handoff, reviews candidate diff, then decides whether to publish it to #632.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
