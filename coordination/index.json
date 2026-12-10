@@ -1683,7 +1683,10 @@
         "icarus_engine/verify.py",
         "docs/icarus/AURA_RESEARCH.md",
         "docs/superpowers/specs/2026-12-09-aura-native-research-design.md",
-        "docs/superpowers/plans/2026-12-09-aura-native-research.md"
+        "docs/superpowers/plans/2026-12-09-aura-native-research.md",
+        "icarus_engine/backtest.py",
+        "icarus_engine/replay_readiness.py",
+        "tests_engine/test_backtest_readiness.py"
       ],
       "declared_targets": [
         {
@@ -1749,6 +1752,18 @@
         {
           "path": "docs/superpowers/plans/2026-12-09-aura-native-research.md",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/backtest.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/replay_readiness.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_backtest_readiness.py",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
@@ -1757,11 +1772,11 @@
       ],
       "goal": "Implement source-grounded AURA scientific execution, causal evidence validation and overlap-aware consensus in canonical Icarus with tested native integration.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T01:27:33.604412Z",
-      "latest_summary": "Owner explicitly requests substantially more capable deep research and implementation inside Icarus. Implement bounded declarative SMOKE_NULLS worker with persisted evidence/retry integrity, temporal dataset validation, and partial/transitive lineage repair through existing ledger/API. Source base6c70b7d. Latest owner request authorizes isolated research source changes beyond historical subsystem pause; no running PC restart, default migration, live broker arming, provider spending or scheduler expansion. Independent workers use separate worktrees and disjoint files; server.py and active UI reservations untouched.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-10T01:34:48Z",
+      "latest_summary": "Native temporal gate implemented and independently reviewed; ancestry correction implemented with91 affected tests, review pending; scientific worker and CLI integration ongoing. Extend narrow scope to fix observed replay-readiness false acceptance of allocated HTF chains unsupported by actual cached bar granularity. Add regression and preserve existing frozen-source behavior. No server/UI, provider collection, running-PC, scheduler or execution changes.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "native-research-implementation",
+      "phase": "scientific-worker-and-replay-integration",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -1780,7 +1795,10 @@
         "icarus_engine/verify.py",
         "docs/icarus/AURA_RESEARCH.md",
         "docs/superpowers/specs/2026-12-09-aura-native-research-design.md",
-        "docs/superpowers/plans/2026-12-09-aura-native-research.md"
+        "docs/superpowers/plans/2026-12-09-aura-native-research.md",
+        "icarus_engine/backtest.py",
+        "icarus_engine/replay_readiness.py",
+        "tests_engine/test_backtest_readiness.py"
       ],
       "reserved_targets": [
         {
@@ -1845,6 +1863,18 @@
         },
         {
           "path": "docs/superpowers/plans/2026-12-09-aura-native-research.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/backtest.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/replay_readiness.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_backtest_readiness.py",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -5423,7 +5453,7 @@
     "stale": 74,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T01:28:37.278737Z",
+  "generated_at_utc": "2026-12-10T01:35:18.812996Z",
   "owner_status": {
     "claude": {
       "active": false,
