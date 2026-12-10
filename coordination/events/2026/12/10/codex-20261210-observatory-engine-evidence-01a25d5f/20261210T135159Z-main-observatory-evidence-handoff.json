@@ -1,0 +1,51 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T135159Z-main-observatory-evidence-handoff",
+  "session_id": "codex-20261210-observatory-engine-evidence-01a25d5f",
+  "at_utc": "2026-12-10T13:51:59Z",
+  "type": "HANDOFF",
+  "phase": "main-observatory-hosted-verification",
+  "summary": "Published isolated Main Observatory evidence draft. Local exact-pin HTTP, independent source review, and browser preview verified. Hosted status and live boundaries are in the shared report.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "path": "icarus_engine/server.py",
+      "repo": "reppiks490/Icarus"
+    },
+    {
+      "path": "icarus_engine/dashboard.html",
+      "repo": "reppiks490/Icarus"
+    },
+    {
+      "path": "tests_engine/test_federation_observatory_ui.cjs",
+      "repo": "reppiks490/Icarus"
+    },
+    {
+      "path": "tests_engine/test_workspace_api.py",
+      "repo": "reppiks490/Icarus"
+    },
+    {
+      "path": "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md",
+      "repo": "reppiks490/Icarus"
+    },
+    {
+      "path": "icarus_engine/engine_evidence_catalog.py",
+      "repo": "reppiks490/Icarus"
+    }
+  ],
+  "evidence": [
+    "coordination:reppiks490/icarus-owner-actions:coordination/handoffs/20261210T135159Z-main-observatory-evidence.md",
+    "sha256:2032028CBEB24D3943CB3F223210CB9BC195BCEF815D0388B6AEF85C0EF78B17",
+    "pr:reppiks490/Icarus#638",
+    "commit:reppiks490/Icarus@ac97b399ddd90b8976324152ec5b872e72de4824"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#632",
+    "pr:reppiks490/Icarus#635",
+    "pr:reppiks490/Icarus#636"
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
