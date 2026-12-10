@@ -4282,17 +4282,17 @@
       "dependencies": [],
       "goal": "Restore operational federation delivery and obtain a hosted GREEN verdict while preserving native cron evidence and delivery floors.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-09T23:53:46.336875Z",
-      "latest_summary": "The hosted assessment verifies both delivery floors and the canonical completion-gap bound. It counts three canonical successes, 144 watchdog successes, and only the historical 3,582-second watchdog interval as an operational blocker. If delivery continues, that interval can first clear at 22:14:18 UTC on December 10. The new peer writer published promptly and queued its successor. Native GitHub cron remains independently RED.",
+      "last_event_at_utc": "2026-12-10T05:40:25.084721Z",
+      "latest_summary": "Hosted watchdog run 48479318372 hit the exact 10-minute read-only checkout deadline, automatically releasing the slot. Same-repository GitHub bot run 48480835904 then completed successfully at 05:39:37 UTC. The qualified completion interval was 1035 seconds, within the 1800-second limit. The hosted rolling window still contains the December 9 gap. Continuing real delivery observation.",
       "latest_type": "WAITING",
       "model_family": "openai",
       "phase": "restore-federation-delivery",
       "pr": null,
-      "reclaimable": true,
+      "reclaimable": false,
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261209-federation-delivery-recovery",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -5145,17 +5145,34 @@
       ],
       "goal": "Implement and verify the B18/I44 laptop scratch reservation offline entry point",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T00:33:01.570Z",
-      "latest_summary": "B18/I44 implementation and offline docs published on Icarus #628. The focused suite and real disk CLI passed. Hosted Verify and platform tests are pending.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-10T05:41:04.041Z",
+      "latest_summary": "Resume B18/I44 review and integrate the verified #628 candidate after checking current main composed source and coordination.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "scratch-admission-hosted-checks",
+      "phase": "scratch-admission-integration",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/umbra_lab/scratch_admission.py",
+        "tests_engine/test_umbra_scratch_admission.py",
+        "docs/icarus/UMBRA_SCRATCH_ADMISSION.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/umbra_lab/scratch_admission.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_umbra_scratch_admission.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/UMBRA_SCRATCH_ADMISSION.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261210-umbra-scratch-admission",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -5722,10 +5739,10 @@
   "counts": {
     "active": 91,
     "collisions": 0,
-    "stale": 84,
+    "stale": 82,
     "terminal": 58
   },
-  "generated_at_utc": "2026-12-10T05:40:44.236056Z",
+  "generated_at_utc": "2026-12-10T05:41:40.893661Z",
   "owner_status": {
     "claude": {
       "active": false,
