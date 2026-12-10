@@ -1,0 +1,103 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T015203Z-waiting",
+  "session_id": "chatgpt-20261210-native-qlib-521b45",
+  "at_utc": "2026-12-10T01:52:03Z",
+  "type": "WAITING",
+  "phase": "published-exact-source-hosted-acceptance",
+  "summary": "Published Icarus draft PR631 at bc5a9e1815ab6c8724cf763068ae21663a153bdb with source tree6e356da0a80b00eb4cc165b018c3f9e5ef065d5d identical to reviewed local integration. Native Qlib, independent acceptance, real HTTP/browser workspace, and Python3.10–3.13 external contracts are now required hosted paths. Parallel reviewers monitor exact runs; root reruns native execution and HTTP from the published clean commit. No hosted pass, owner-PC adoption, or main runtime merge is claimed.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-qlib-native.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/requirements/qlib-native.txt"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/verify_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE_CI.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/capabilities.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_ui.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/rehearse_external_qlib_workspace.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_workspace_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-quant-contract.yml"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#631@bc5a9e1815ab6c8724cf763068ae21663a153bdb",
+    "github-run:48451791343",
+    "github-run:48451791095",
+    "github-run:48451791111",
+    "github-run:48451791122",
+    "policy:live-broker-arming-disabled",
+    "policy:full-restart-held"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/631",
+    "https://github.com/reppiks490/Icarus/actions/runs/48451791343",
+    "https://github.com/reppiks490/Icarus/actions/runs/48451791095",
+    "Local reviewed source:452Python tests passed,19optional skips,94subtests;6UIcontroller tests passed; sourceintegrity0errorsCONFORMANT.",
+    "Local native Qlib run at byte-identical development tree6fb4a2a8 passed with receipt6fd05c2e51960c8e82a0b75a7503761606d44199ac68f68aed26a1d81e86b9eb; publishedSHA rerun underway."
+  ],
+  "coordination_mode": "independent"
+}
