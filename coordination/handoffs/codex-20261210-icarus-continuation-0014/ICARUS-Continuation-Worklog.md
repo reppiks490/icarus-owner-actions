@@ -1,6 +1,6 @@
 # ICARUS continuation worklog
 
-Scope: Mission Studio/Synthesis, Horizon dashboard and provenance, portfolio dashboard workflow, provider recovery and hybrid research, Operational Arsenal, and EXOSPHERE. Provider recovery has priority. Times in this record are UTC.
+This work covers Mission Studio and Synthesis, the Horizon and portfolio dashboards, provider recovery and hybrid research, Operational Arsenal, and EXOSPHERE. Provider recovery has priority. Times are UTC.
 
 ## 2026-12-10 00:14 UTC
 
@@ -13,3 +13,9 @@ Scope: Mission Studio/Synthesis, Horizon dashboard and provenance, portfolio das
 - Horizon #623 still has the hosted Node summary-format assertion failure at `35b83424c0eea2af0a6f073bc5b6db47ba342361`. #620 and #614 are green in the exposed hosted workflow runs. Private dashboard adoption remains unverified.
 - Synthesis #622 has no checks on its final head `383f18975887617bfbe8e2ff954583b9a629a131`. The owner’s PR comment identifies the research test filename routing correction.
 - Operational Arsenal and EXOSPHERE are undergoing isolated qualification against owned fixtures.
+
+## 2026-12-10 00:19 UTC
+
+- Published this worklog and the continuation PLAN on the coordination repository at `8fe3b2c3b860b164ea9a4f117b81ebc061ec3481`. Read back the published blob.
+- Reproduced #616's hosted coverage-audit failure on exact branch head. Its new publication bundle test was unclaimed. Added one path to the existing engine chunk in the isolated checkout. The complete inventory passed with 364 routed files. The three provider test modules passed all 64 cases. Source integrity examined 806 files and returned zero errors. The workflow, request budgets, and credentials are identical to the current PR.
+- Verified that the proposed #613 Intrinio receipt is for run 48410900092, attempt 1. It records one authenticated attempt rejected by the provider and zero rows. The canonical main receipt is older, from December 5, and reports the same authentication state.
