@@ -10,6 +10,7 @@ Read these first:
 - `coordination/README.md`
 - `coordination/ACTIVE.md`
 - `coordination/collisions.json`
+- [Master agent worklog and handoff directive](coordination/directives/MASTER_AGENT_WORKLOG_AND_HANDOFF.md), required for every agent and delegation.
 - applicable files under `coordination/directives/`
 
 Create or resume a unique coordination session and publish a `PLAN` or `CLAIM` event before modifying shared code/workflows/UI/contracts. Publish `WAITING` while CI/review/external dependencies are pending, `UPDATE` when scope changes, `HANDOFF` when another worker can use/take over work, and `COMPLETE` only with fresh evidence. Path reservations prevent accidental collisions; they are not permanent ownership. Explicit mutual cooperation is allowed and encouraged.
