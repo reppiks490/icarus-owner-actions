@@ -1,0 +1,58 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "chatgpt-20261210-qlib-causal-521b45",
+  "completed_at_utc": "2026-12-10T04:09:56Z",
+  "result": "blocked",
+  "summary": "Recovered the interrupted handoff and verified original artifacts. Confirmed and repaired a corruption-rehearsal polling race with actual-controller deferred-response proof, minimal bounded Playwright wait and independent review. Clean source 99f1396c2a2838963918fe3652734dff83b7b24f: 9 actual native fits, 225 payload files, 3 attempt claims, 20 independent rehashed refusals, 8 actual HTTP checks, 17 Node and 4 Python tests pass. Actual browser remains unexecuted. Prior full local suite belongs only to 6e6692e8: 6122 passed, 2 missing-Chromium launch failures, 192 skipped and 256 passed subtests; NOT verified. Existing public native PR631 separately has 9 successful workflows/39 jobs at 0dfa99ca; inspected workflows do not establish production deployment. Current main c71aee8f has no path conflicts; calculated new integration tree 86a8bbaa661af772ddacd88c489d3758de4de239. Automatic approval review rejected generic Continue as insufficient consent for new source disclosure to public reppiks490/Icarus. Explicit approval requested, no answer observed. No bypass, provider collection, owner-runtime change or live execution. All source reservations released.",
+  "evidence": [
+    "local-commit:99f1396c2a2838963918fe3652734dff83b7b24f",
+    "local-tree:9420824336e5814ed0b57e7b4537fe1027e334ed",
+    "local-native-manifest-sha256:8031cd4611742c0a4a538f915ee8322c4a6e99c4c7eeb5b49e284324193a4b08",
+    "local-evidence-archive-sha256:5a52890890a0c836678483dc30b154b48e6f064f9953892407e2a8c1c1018aaf",
+    "local-complete-patch-sha256:fe2ea34f98bbb8358a10e7fc4681ccde2c4931589e4cf70cb20d903058121853",
+    "https://github.com/reppiks490/Icarus/pull/631",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486358",
+    "https://github.com/reppiks490/Icarus/actions/runs/48455486436"
+  ],
+  "verification": {
+    "local_source_revision": "99f1396c2a2838963918fe3652734dff83b7b24f",
+    "local_source_tree": "9420824336e5814ed0b57e7b4537fe1027e334ed",
+    "native_fit_count": 9,
+    "payload_files": 225,
+    "attempt_claims": 3,
+    "independent_refusals": 20,
+    "http_checks": 8,
+    "node_tests": 17,
+    "python_rehearsal_tests": 4,
+    "browser_executed": false,
+    "current_revision_full_suite_executed": false,
+    "prior_full_suite": {
+      "source_revision": "6e6692e8e138510340be965d121771f534814d7b",
+      "passed": 6122,
+      "failed": 2,
+      "skipped": 192,
+      "subtests_passed": 256,
+      "verdict": "NOT_VERIFIED",
+      "failure_cause": "Missing /usr/lib/chromium/chromium; browser launch failed before page assertions."
+    },
+    "existing_public_native_ci": {
+      "head": "0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+      "workflow_runs": 9,
+      "successful_jobs": 39,
+      "pull_request": 631,
+      "merged": false
+    },
+    "public_causal_branch": false,
+    "public_causal_pr": false,
+    "source_publication_blocked_by_automatic_review": true,
+    "source_reservations_released": true
+  },
+  "continuation": [
+    "Require explicit public source publication approval.",
+    "Read current main, ACTIVE, collisions and directives; create fresh claim.",
+    "Publish reviewed tree through normal GitHub connector to topic branch and draft PR.",
+    "Run source-pinned native/causal acceptance, actual rendered valid/rejected desktop/phone-width browser checks and all ordinary CI.",
+    "Do not merge main or deploy/restart the owner runtime under this handoff."
+  ],
+  "aura_handoff": "Future AURA implementation_hash input-list or private persisted-reader changes require coordinated independent-consumer/source-inventory verification. Current main c71aee8f has no such contract changes."
+}
