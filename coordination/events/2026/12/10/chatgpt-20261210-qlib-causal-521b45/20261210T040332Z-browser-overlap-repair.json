@@ -1,0 +1,191 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T040332Z-browser-overlap-repair",
+  "session_id": "chatgpt-20261210-qlib-causal-521b45",
+  "at_utc": "2026-12-10T04:03:32Z",
+  "type": "UPDATE",
+  "phase": "local-browser-overlap-repair",
+  "summary": "Automatic approval review again rejected new public Icarus source upload: generic Continue did not satisfy its explicit public-disclosure authorization requirement. No causal branch/PR exists; no bypass. Continue unaffected local work. Independent diagnosis reproduced three actual-controller request overlaps: awaiting a superseded refresh returns with prior VERIFIED/COMPATIBLE state while the newest corrupted response is pending. Repair only the rehearsal wait and add a focused controller overlap regression; retain all rejection/selection/no-delta checks. Current main c71aee8f integrates without conflicts, computed tree 972a5a8fda4f169499a5622cf234e4e8bc060ad4. Saved original source/evidence hashes verified intact. Future AURA cooperation seam: independent acceptance reproduces the current five-file implementation hash input list and adapter private reader methods; update/verify our consumer against any future AURA hash-input changes without changing their reserved files.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-qlib-causal.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-qlib-native.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/external-quant-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/agent-handoffs/QLIB_CAUSAL_DELIVERY_20261210.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/RESEARCH_EVIDENCE_REVIEW.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_CAUSAL.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_CAUSAL_CI.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_NATIVE_CI.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-10-qlib-causal-research.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-10-qlib-causal-research-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/capabilities.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/evaluator.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/evidence_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/qlib_causal_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_causal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_causal_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/fixtures/qlib_causal/cache_admission_reference.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_ascendancy_qlib_causal_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_causal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_causal_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_native_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_ui.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_external_qlib_workspace_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_evidence_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_evidence_review_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_evidence_review_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_evidence_review_ui.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/rehearse_external_qlib_workspace.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/rehearse_research_evidence_review.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/run_external_qlib_causal_rehearsal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/verify_external_qlib_causal_acceptance.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tools/verify_external_qlib_native_acceptance.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#631@0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
+    "main:reppiks490/Icarus@c71aee8f5774169b2531446e84b0a8f5a511b428",
+    "policy:full-restart-held",
+    "policy:live-broker-arming-disabled",
+    "session:chatgpt-20261210-aura-expansion-0a4241",
+    "external:explicit-public-source-publication-approval"
+  ],
+  "evidence": [
+    "local-commit:6e6692e8e138510340be965d121771f534814d7b",
+    "local-native-manifest-sha256:266a508d81de05afe0cf7004de334b01cc6d5b3f220366e68834e3126d5feadd",
+    "local-evidence-archive-sha256:0a1239c0df4ed038778ca6514f7f7549538f8acdaad7c47d4b0ec8354b76d226",
+    "https://github.com/reppiks490/icarus-owner-actions/commit/1cec157daf60299fdbecc3305c17cd126bd52d6a",
+    "local-reproduction:3-controlled-actual-controller-overlaps",
+    "current-main-integration-tree:972a5a8fda4f169499a5622cf234e4e8bc060ad4"
+  ],
+  "coordination_mode": "independent"
+}
