@@ -1663,6 +1663,196 @@
       "status": "active"
     },
     {
+      "actor": "ChatGPT",
+      "branch": "chatgpt/aura-native-research-0a4241",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "icarus_engine/unified_intelligence.py",
+        "tests_engine/test_unified_intelligence.py",
+        "tests_engine/test_intelligence_feed.py",
+        "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md",
+        "icarus_engine/ascendancy/aura_worker_adapter.py",
+        "icarus_engine/ascendancy/aura_worker.py",
+        "icarus_engine/ascendancy/aura_temporal.py",
+        "icarus_engine/ascendancy/aura_cli.py",
+        "tests_engine/test_aura_worker_adapter.py",
+        "tests_engine/test_aura_temporal.py",
+        "tests_engine/test_aura_cli.py",
+        "tests_engine/fixtures/aura",
+        "icarus_engine/verify.py",
+        "docs/icarus/AURA_RESEARCH.md",
+        "docs/superpowers/specs/2026-12-09-aura-native-research-design.md",
+        "docs/superpowers/plans/2026-12-09-aura-native-research.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/unified_intelligence.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_unified_intelligence.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_intelligence_feed.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_worker_adapter.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_temporal.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_worker_adapter.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_temporal.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/fixtures/aura",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/verify.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/AURA_RESEARCH.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-09-aura-native-research-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-aura-native-research.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "policy:live-broker-arming-disabled",
+        "policy:full-restart-held"
+      ],
+      "goal": "Implement source-grounded AURA scientific execution, causal evidence validation and overlap-aware consensus in canonical Icarus with tested native integration.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T01:27:33.604412Z",
+      "latest_summary": "Owner explicitly requests substantially more capable deep research and implementation inside Icarus. Implement bounded declarative SMOKE_NULLS worker with persisted evidence/retry integrity, temporal dataset validation, and partial/transitive lineage repair through existing ledger/API. Source base6c70b7d. Latest owner request authorizes isolated research source changes beyond historical subsystem pause; no running PC restart, default migration, live broker arming, provider spending or scheduler expansion. Independent workers use separate worktrees and disjoint files; server.py and active UI reservations untouched.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "native-research-implementation",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/unified_intelligence.py",
+        "tests_engine/test_unified_intelligence.py",
+        "tests_engine/test_intelligence_feed.py",
+        "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md",
+        "icarus_engine/ascendancy/aura_worker_adapter.py",
+        "icarus_engine/ascendancy/aura_worker.py",
+        "icarus_engine/ascendancy/aura_temporal.py",
+        "icarus_engine/ascendancy/aura_cli.py",
+        "tests_engine/test_aura_worker_adapter.py",
+        "tests_engine/test_aura_temporal.py",
+        "tests_engine/test_aura_cli.py",
+        "tests_engine/fixtures/aura",
+        "icarus_engine/verify.py",
+        "docs/icarus/AURA_RESEARCH.md",
+        "docs/superpowers/specs/2026-12-09-aura-native-research-design.md",
+        "docs/superpowers/plans/2026-12-09-aura-native-research.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/unified_intelligence.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_unified_intelligence.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_intelligence_feed.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_worker_adapter.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_worker.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_temporal.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/ascendancy/aura_cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_worker_adapter.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_temporal.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_aura_cli.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/fixtures/aura",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/verify.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/AURA_RESEARCH.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/specs/2026-12-09-aura-native-research-design.md",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/superpowers/plans/2026-12-09-aura-native-research.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "chatgpt-20261210-aura-native-research-0a4241",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "Codebuff",
       "branch": "codebuff/peer-heartbeat-20261203",
       "cooperates_with": [],
@@ -5228,12 +5418,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 88,
+    "active": 89,
     "collisions": 0,
     "stale": 74,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T01:18:15.841692Z",
+  "generated_at_utc": "2026-12-10T01:28:10.157733Z",
   "owner_status": {
     "claude": {
       "active": false,
