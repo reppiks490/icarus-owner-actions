@@ -1,0 +1,69 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T053755Z-plan",
+  "session_id": "codex-20261208-icarus-ii-composition",
+  "at_utc": "2026-12-10T05:37:55.557Z",
+  "type": "PLAN",
+  "phase": "native-and-manifest-final-release",
+  "summary": "Take the exact green native workbench through normal protected merge after current-main composition verification. Then refresh the known four-file manifest on the landed workbench and verify the exact candidate. Previous native and manifest locks are released or stale and verify.py is outside the feature diff.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/inventory-consumer-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/ui-visual-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus_ii.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/subsystem-connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_icarus_ii_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii-catalog.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_icarus_ii_evidence.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/2026-12-08-codex-30-day-worklog.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/Icarus#625",
+    "pr:reppiks490/Icarus#624",
+    "pr:reppiks490/divine-providence#68"
+  ],
+  "evidence": [
+    "Native head a9d33908d22e2e028cf07892e21ccb588398010f has 57 passing checks and one skipped; Chromium and consumer contract are green. No #607-touched blob is changed by current main drift. Will run native and manifest checks in isolated composition."
+  ],
+  "coordination_mode": "independent"
+}
