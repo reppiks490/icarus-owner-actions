@@ -1859,20 +1859,18 @@
       ],
       "dependencies": [
         "pr:reppiks490/Icarus#631@0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
-        "github-run:48455486358",
-        "github-run:48455486349",
-        "github-run:48455486436",
         "github-run:48455486420",
+        "github-run:48455478466",
         "policy:live-broker-arming-disabled",
         "policy:full-restart-held"
       ],
       "goal": "Complete native Qlib synthetic conversion/readback and model fit/predict, independent CI acceptance, and truthful native ASCENDANCY capability projection.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T02:19:55Z",
-      "latest_summary": "PR631 now0dfa99ca9f83d50058d5eb9e3e687ec3173bef78, reviewed tree64b8b0226ec131ccbc5139bd698d23c8b56118ba. Prior a2 native producer and independent numerical/refusal checks passed, but stricter browser test rejected desktop serialized grid-track count. Replaced token counting with actual nonzero tile rectangle x positions (0.5px tolerance), still requiring four desktop/one phone columns and exactly four tiles. All nine actual-height scroll/hit-test gates, separate archive qualifications, source identity and denied authority remain required. Ten local rehearsal tests pass; independent review approved the narrow correction. Fresh exact-head hosted verification pending.",
+      "last_event_at_utc": "2026-12-10T02:33:10Z",
+      "latest_summary": "PR #631 at 0dfa99ca9f83d50058d5eb9e3e687ec3173bef78 is fully accepted for native Qlib execution, independent numeric/artifact/refusal verification, authenticated HTTP and rendered desktop/phone-width workspace. Both final hosted images passed two manual reviews; native and acceptance artifacts were downloaded and independently rehashed/reverified. All 18 ordinary Verify chunks and aggregate receipt, UI visual, both Linux regression jobs, Python 3.10\u20133.13 external contracts, source integrity and intelligence contracts passed. Only PR/push full Windows engine regression jobs remain running; no current failures. Final PR readiness and COMPLETE remain held for their actual results.",
       "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "rendered-column-and-occlusion-final-verification",
+      "phase": "final-windows-regression-verification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5626,7 +5624,7 @@
     "stale": 78,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T02:31:09.477836Z",
+  "generated_at_utc": "2026-12-10T02:33:37.750456Z",
   "owner_status": {
     "claude": {
       "active": false,
