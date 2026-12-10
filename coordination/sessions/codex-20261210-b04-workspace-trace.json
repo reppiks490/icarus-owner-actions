@@ -1,0 +1,19 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261210-b04-workspace-trace",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Implement Icarus II B04 I08 dual isolated synthetic replay and I09 comparison receipt backend.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/b04-workspace-trace-20261210",
+  "started_at_utc": "2026-12-10T00:30:40Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "code",
+    "verification"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#606"
+  ]
+}
