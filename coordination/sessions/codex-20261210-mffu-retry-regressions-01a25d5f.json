@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261210-mffu-retry-regressions-01a25d5f",
+  "actor": "Codex",
+  "model_family": "openai",
+  "goal": "Extend the MFFU NinjaTrader bridge regression coverage for older execution-event duplicates after restart on draft PR 629.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/mffu-durable-retry-regressions-20261210",
+  "pr": 629,
+  "started_at_utc": "2026-12-10T07:55:39Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "python",
+    "github",
+    "readback-verification"
+  ],
+  "initial_dependencies": [
+    "policy:live-broker-arming-disabled"
+  ]
+}

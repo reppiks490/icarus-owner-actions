@@ -1,0 +1,28 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T075539Z-plan-durable-retry-regressions",
+  "session_id": "codex-20261210-mffu-retry-regressions-01a25d5f",
+  "at_utc": "2026-12-10T07:55:39Z",
+  "type": "PLAN",
+  "phase": "mffu-durable-retry-regressions",
+  "summary": "Continue the stale and unreserved PR 629 offline verification lane. Assert that an older duplicate returns the later durable projection after restart and that the duplicate response explicitly leaves ledger reconciliation false. Permit synthetic SQLite fixtures only.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_ninjatrader_bridge.py"
+    }
+  ],
+  "dependencies": [
+    "policy:live-broker-arming-disabled"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#629@4a54dd3e02663cfc1ae1e0a7ad287ffc4375d77d",
+    "session:codex-20261210-icarus-mffu-retry-projection-0112"
+  ],
+  "next_action": "Add regression assertions, run focused offline tests, and hand off the isolated candidate for parent review.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
