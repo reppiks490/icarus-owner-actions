@@ -4724,23 +4724,40 @@
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#592",
-        "pr:reppiks490/Icarus#597",
-        "pr:reppiks490/Icarus#627"
+        "pr:reppiks490/Icarus#627",
+        "pr:reppiks490/Icarus#634",
+        "github-run:48440479449"
       ],
       "goal": "Implement Icarus II B08 case locator and portable Atlas checkpoint from qualified local receipts.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T00:31:33.558Z",
-      "latest_summary": "Retested the portable Atlas checkpoint after adding Windows CRLF read compatibility. The hosted tree matches local output and the draft still awaits exact CI.",
+      "last_event_at_utc": "2026-12-10T05:43:02.297Z",
+      "latest_summary": "The Atlas Research chunk and 29 checks passed. The first Windows PR run failed the existing Plant download case. The same tree passed the push Windows run. Re-ran the single failed job and isolated the disabled settle clock behavior in a separate Plant draft.",
       "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "atlas-portable-case-hosted-checks",
+      "phase": "atlas-windows-exact-retry",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/atlas_handoff.py",
+        "tests_engine/test_research_atlas_handoff.py",
+        "docs/icarus/ATLAS_CASE_HANDOFF.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/atlas_handoff.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_research_atlas_handoff.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/ATLAS_CASE_HANDOFF.md",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261210-atlas-case-handoff",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -5784,10 +5801,10 @@
   "counts": {
     "active": 91,
     "collisions": 0,
-    "stale": 82,
+    "stale": 81,
     "terminal": 58
   },
-  "generated_at_utc": "2026-12-10T05:42:44.252412Z",
+  "generated_at_utc": "2026-12-10T05:43:10.675400Z",
   "owner_status": {
     "claude": {
       "active": false,
