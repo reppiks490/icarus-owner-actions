@@ -2193,15 +2193,16 @@
         "main:reppiks490/Icarus@c71aee8f5774169b2531446e84b0a8f5a511b428",
         "policy:full-restart-held",
         "policy:live-broker-arming-disabled",
-        "session:chatgpt-20261210-aura-expansion-0a4241"
+        "session:chatgpt-20261210-aura-expansion-0a4241",
+        "external:explicit-public-source-publication-approval"
       ],
       "goal": "Deepen native Qlib into causal purged walk-forward research with AURA/Evaluator receipts, independent acceptance and native candidate evidence dossiers; preserve scientific admission and owner runtime boundaries.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T04:01:09Z",
-      "latest_summary": "Owner replied Continue after the concrete prepared public branch/draft-PR/hosted-CI handoff and app interruption. Resume the existing reviewed causal source delivery at local 6e6692e8e138510340be965d121771f534814d7b, tree 0db056273b984b571bbea76a180407358c0099e0. Source is clean; evidence package and prior handoff persist. Check current main c71aee8f5774169b2531446e84b0a8f5a511b428 compatibility, publish the prepared branch and draft PR through normal approval, then inspect and repair exact-head hosted CI and required actual Chromium gates. Three parallel read-only audits cover CI/browser readiness, artifact continuity and main integration. No overwrite of other sessions, main merge, deployment, runtime restart or live execution.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-10T04:03:32Z",
+      "latest_summary": "Automatic approval review again rejected new public Icarus source upload: generic Continue did not satisfy its explicit public-disclosure authorization requirement. No causal branch/PR exists; no bypass. Continue unaffected local work. Independent diagnosis reproduced three actual-controller request overlaps: awaiting a superseded refresh returns with prior VERIFIED/COMPATIBLE state while the newest corrupted response is pending. Repair only the rehearsal wait and add a focused controller overlap regression; retain all rejection/selection/no-delta checks. Current main c71aee8f integrates without conflicts, computed tree 972a5a8fda4f169499a5622cf234e4e8bc060ad4. Saved original source/evidence hashes verified intact. Future AURA cooperation seam: independent acceptance reproduces the current five-file implementation hash input list and adapter private reader methods; update/verify our consumer against any future AURA hash-input changes without changing their reserved files.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "source-publication-and-hosted-verification",
+      "phase": "local-browser-overlap-repair",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5995,7 +5996,7 @@
     "stale": 86,
     "terminal": 57
   },
-  "generated_at_utc": "2026-12-10T04:02:06.211984Z",
+  "generated_at_utc": "2026-12-10T04:04:01.850245Z",
   "owner_status": {
     "claude": {
       "active": false,
