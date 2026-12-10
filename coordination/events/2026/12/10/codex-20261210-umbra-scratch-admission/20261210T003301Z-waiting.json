@@ -1,0 +1,35 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T003301Z-waiting",
+  "session_id": "codex-20261210-umbra-scratch-admission",
+  "at_utc": "2026-12-10T00:33:01.570Z",
+  "type": "WAITING",
+  "phase": "scratch-admission-hosted-checks",
+  "summary": "B18/I44 implementation and offline docs published on Icarus #628. The focused suite and real disk CLI passed. Hosted Verify and platform tests are pending.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/umbra_lab/scratch_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_umbra_scratch_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/UMBRA_SCRATCH_ADMISSION.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#628"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#628@258530e8cd366bb510cd0a0e59ec7aa4d4d94812",
+    "github-run:48440664383",
+    "Two separate spawned processes each requested 70 bytes against fixture 100. Exactly one reservation and stage directory survived. Real local disk CLI reserve/list/release passed. Verify routed 368 files."
+  ],
+  "coordination_mode": "independent"
+}
