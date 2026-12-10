@@ -1,0 +1,46 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T015749Z-plan-federation-observatory",
+  "session_id": "codex-20261210-icarus-federation-observatory-0158",
+  "at_utc": "2026-12-10T01:57:49Z",
+  "type": "PLAN",
+  "phase": "federation-observatory-dashboard",
+  "summary": "Add a responsive, read-only Federation Observatory view to the dashboard. Show the engine healthz response, authenticated Main subsystem snapshot, persisted repository/CI audit, and a structural-index boundary as separate evidence planes with per-plane timestamps and unavailable/stale states. Do not create a combined green score or any mutation/control action. Keep server.py, subsystem-connections-ui.js, experience-ui.js/css, and workspace-client.js untouched.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "path": "icarus_engine/dashboard.html",
+      "repo": "reppiks490/Icarus"
+    },
+    {
+      "path": "tests_engine/test_federation_observatory_ui.cjs",
+      "repo": "reppiks490/Icarus"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-12-10-federation-observatory-design.md",
+      "repo": "reppiks490/Icarus"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-12-10-federation-observatory.md",
+      "repo": "reppiks490/Icarus"
+    },
+    {
+      "path": "docs/icarus/FEDERATION_OBSERVATORY_HANDOFF.md",
+      "repo": "reppiks490/Icarus"
+    }
+  ],
+  "dependencies": [
+    "policy:live-broker-arming-disabled",
+    "external:separate-live-federation-health-endpoint"
+  ],
+  "evidence": [
+    "GET /healthz is only local engine warmth and asset inventory",
+    "GET /api/subsystem-connections is authenticated and reports the fixed Main snapshot with observation timestamps",
+    "GET /api/system/audit reads a persisted audit snapshot and may return a bundled fallback",
+    "federation_index.py is structural and cannot certify deployed runtime, provider freshness, or current coordination state",
+    "No live whole-federation health endpoint exists in the current Icarus server"
+  ],
+  "coordination_mode": "independent"
+}
