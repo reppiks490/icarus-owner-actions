@@ -4075,83 +4075,11 @@
       "model_family": "openai",
       "phase": "native-landed-and-verify-comparison",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        ".github/workflows/inventory-consumer-contract.yml",
-        ".github/workflows/ui-visual-contract.yml",
-        "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
-        "icarus_engine/icarus-ii.html",
-        "icarus_engine/icarus_ii.py",
-        "icarus_engine/server.py",
-        "icarus_engine/subsystem-connections-ui.js",
-        "tests_engine/test_workspace_icarus_ii_http.py",
-        "icarus_engine/icarus-ii-catalog.json",
-        "tests_engine/test_workspace_icarus_ii_evidence.py",
-        "coordination/handoffs/2026-12-08-codex-30-day-worklog.md",
-        "icarus_engine/verify_compare.py",
-        "tests_engine/test_verify_compare.py",
-        "docs/icarus/VERIFY_COVERAGE_COMPARISON.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": ".github/workflows/inventory-consumer-contract.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/ui-visual-contract.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus-ii.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus_ii.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/server.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/subsystem-connections-ui.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workspace_icarus_ii_http.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/icarus-ii-catalog.json",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_workspace_icarus_ii_evidence.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "coordination/handoffs/2026-12-08-codex-30-day-worklog.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "icarus_engine/verify_compare.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_verify_compare.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/VERIFY_COVERAGE_COMPARISON.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261208-icarus-ii-composition",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -4736,28 +4664,11 @@
       "model_family": "openai",
       "phase": "atlas-windows-exact-retry",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/atlas_handoff.py",
-        "tests_engine/test_research_atlas_handoff.py",
-        "docs/icarus/ATLAS_CASE_HANDOFF.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/atlas_handoff.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_research_atlas_handoff.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/ATLAS_CASE_HANDOFF.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261210-atlas-case-handoff",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -4834,23 +4745,11 @@
       "model_family": "openai",
       "phase": "chart-settle-hosted-verification",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_plant/downloads.py",
-        "tests_engine/test_plant.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_plant/downloads.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_plant.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261210-downloads-settle-clock",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -4890,28 +4789,11 @@
       "model_family": "openai",
       "phase": "local-catalog-pin-ready-for-parent-review",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/engine_evidence_catalog.py",
-        "tests_engine/test_engine_evidence_catalog_pin.py",
-        "docs/integrations/ENGINE_REAL_EVIDENCE_FEDERATION.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/engine_evidence_catalog.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_engine_evidence_catalog_pin.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/integrations/ENGINE_REAL_EVIDENCE_FEDERATION.md",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261210-engine-evidence-pin-fhg",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5269,23 +5151,11 @@
       "model_family": "openai",
       "phase": "local-candidate-ready-for-parent-review",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/dashboard.html",
-        "tests_engine/test_federation_observatory_ui.cjs"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/dashboard.html",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_federation_observatory_ui.cjs",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261210-observatory-source-timestamp-fhg",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5912,10 +5782,10 @@
   "counts": {
     "active": 95,
     "collisions": 0,
-    "stale": 85,
+    "stale": 90,
     "terminal": 60
   },
-  "generated_at_utc": "2026-12-10T08:18:10.799319Z",
+  "generated_at_utc": "2026-12-10T09:30:07.000400Z",
   "owner_status": {
     "claude": {
       "active": false,
