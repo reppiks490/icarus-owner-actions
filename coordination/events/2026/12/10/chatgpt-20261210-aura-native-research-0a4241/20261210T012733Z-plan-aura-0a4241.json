@@ -1,0 +1,107 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T012733Z-plan-aura-0a4241",
+  "session_id": "chatgpt-20261210-aura-native-research-0a4241",
+  "at_utc": "2026-12-10T01:27:33.604412Z",
+  "type": "PLAN",
+  "phase": "native-research-implementation",
+  "summary": "Owner explicitly requests substantially more capable deep research and implementation inside Icarus. Implement bounded declarative SMOKE_NULLS worker with persisted evidence/retry integrity, temporal dataset validation, and partial/transitive lineage repair through existing ledger/API. Source base6c70b7d. Latest owner request authorizes isolated research source changes beyond historical subsystem pause; no running PC restart, default migration, live broker arming, provider spending or scheduler expansion. Independent workers use separate worktrees and disjoint files; server.py and active UI reservations untouched.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/unified_intelligence.py",
+    "tests_engine/test_unified_intelligence.py",
+    "tests_engine/test_intelligence_feed.py",
+    "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md",
+    "icarus_engine/ascendancy/aura_worker_adapter.py",
+    "icarus_engine/ascendancy/aura_worker.py",
+    "icarus_engine/ascendancy/aura_temporal.py",
+    "icarus_engine/ascendancy/aura_cli.py",
+    "tests_engine/test_aura_worker_adapter.py",
+    "tests_engine/test_aura_temporal.py",
+    "tests_engine/test_aura_cli.py",
+    "tests_engine/fixtures/aura",
+    "icarus_engine/verify.py",
+    "docs/icarus/AURA_RESEARCH.md",
+    "docs/superpowers/specs/2026-12-09-aura-native-research-design.md",
+    "docs/superpowers/plans/2026-12-09-aura-native-research.md"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/unified_intelligence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_unified_intelligence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_intelligence_feed.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/UNIFIED_INTELLIGENCE_SPINE.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_temporal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_temporal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/fixtures/aura"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/AURA_RESEARCH.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-09-aura-native-research-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-09-aura-native-research.md"
+    }
+  ],
+  "dependencies": [
+    "policy:live-broker-arming-disabled",
+    "policy:full-restart-held"
+  ],
+  "evidence": [
+    "github:reppiks490/Icarus@6c70b7d17f6066a14d5b12bf48e8affbdd0954c8",
+    "local:ICARUS-AURA/SOURCE_INVENTORY.json"
+  ],
+  "next_action": "Implement isolated deterministic scientific worker and ancestry correction, run adversarial and native integration tests, independent review, publish PR and verify hosted gates.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
