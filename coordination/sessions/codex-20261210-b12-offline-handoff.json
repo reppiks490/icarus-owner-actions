@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261210-b12-offline-handoff",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Implement catalog B12/I30 portable offline inventory report verification from the original artifact bytes",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "codex/b12-offline-handoff-20261210",
+  "started_at_utc": "2026-12-10T00:26:10.035Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "python",
+    "tests"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/icarus-owner-actions#176",
+    "pr:reppiks490/icarus-owner-actions#181"
+  ]
+}
