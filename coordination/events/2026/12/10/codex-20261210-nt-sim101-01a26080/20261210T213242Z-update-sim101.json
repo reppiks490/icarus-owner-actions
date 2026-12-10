@@ -1,0 +1,24 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T213242Z-update-sim101",
+  "session_id": "codex-20261210-nt-sim101-01a26080",
+  "at_utc": "2026-12-10T21:32:42Z",
+  "type": "UPDATE",
+  "phase": "practice-order-entry",
+  "summary": "Cover strategy receipt atomicity in bridge regression tests",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_ninjatrader_bridge.py"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Local practice only. Account qualification gates apply separately."
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
