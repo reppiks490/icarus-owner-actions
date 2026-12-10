@@ -1527,219 +1527,6 @@
       "status": "active"
     },
     {
-      "actor": "ChatGPT parallel implementation team",
-      "branch": "chatgpt/native-qlib-workspace-521b45",
-      "cooperates_with": [],
-      "coordination_mode": "independent",
-      "declared_paths": [
-        "icarus_engine/external_qlib_native.py",
-        "tests_engine/test_external_qlib_native.py",
-        "docs/integrations/EXTERNAL_QLIB_NATIVE.md",
-        ".github/workflows/external-qlib-native.yml",
-        ".github/requirements/qlib-native.txt",
-        "tools/verify_external_qlib_native_acceptance.py",
-        "tests_engine/test_external_qlib_native_acceptance.py",
-        "docs/integrations/EXTERNAL_QLIB_NATIVE_CI.md",
-        "icarus_engine/external_qlib_evidence.py",
-        "icarus_engine/ascendancy/capabilities.py",
-        "icarus_engine/ascendancy-ui.js",
-        "tests_engine/test_external_qlib_evidence.py",
-        "tests_engine/test_external_qlib_ui.cjs",
-        "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md",
-        "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md",
-        "tools/rehearse_external_qlib_workspace.py",
-        "tests_engine/test_external_qlib_workspace_rehearsal.py",
-        ".github/workflows/external-quant-contract.yml"
-      ],
-      "declared_targets": [
-        {
-          "path": "icarus_engine/external_qlib_native.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_external_qlib_native.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/integrations/EXTERNAL_QLIB_NATIVE.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/external-qlib-native.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/requirements/qlib-native.txt",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tools/verify_external_qlib_native_acceptance.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_external_qlib_native_acceptance.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/integrations/EXTERNAL_QLIB_NATIVE_CI.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/external_qlib_evidence.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/capabilities.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy-ui.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_external_qlib_evidence.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_external_qlib_ui.cjs",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tools/rehearse_external_qlib_workspace.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_external_qlib_workspace_rehearsal.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/external-quant-contract.yml",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
-      "dependencies": [
-        "pr:reppiks490/Icarus#631@0dfa99ca9f83d50058d5eb9e3e687ec3173bef78",
-        "github-run:48455486420",
-        "github-run:48455478466",
-        "policy:live-broker-arming-disabled",
-        "policy:full-restart-held"
-      ],
-      "goal": "Complete native Qlib synthetic conversion/readback and model fit/predict, independent CI acceptance, and truthful native ASCENDANCY capability projection.",
-      "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T02:33:10Z",
-      "latest_summary": "PR #631 at 0dfa99ca9f83d50058d5eb9e3e687ec3173bef78 is fully accepted for native Qlib execution, independent numeric/artifact/refusal verification, authenticated HTTP and rendered desktop/phone-width workspace. Both final hosted images passed two manual reviews; native and acceptance artifacts were downloaded and independently rehashed/reverified. All 18 ordinary Verify chunks and aggregate receipt, UI visual, both Linux regression jobs, Python 3.10\u20133.13 external contracts, source integrity and intelligence contracts passed. Only PR/push full Windows engine regression jobs remain running; no current failures. Final PR readiness and COMPLETE remain held for their actual results.",
-      "latest_type": "WAITING",
-      "model_family": "openai",
-      "phase": "final-windows-regression-verification",
-      "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/external_qlib_native.py",
-        "tests_engine/test_external_qlib_native.py",
-        "docs/integrations/EXTERNAL_QLIB_NATIVE.md",
-        ".github/workflows/external-qlib-native.yml",
-        ".github/requirements/qlib-native.txt",
-        "tools/verify_external_qlib_native_acceptance.py",
-        "tests_engine/test_external_qlib_native_acceptance.py",
-        "docs/integrations/EXTERNAL_QLIB_NATIVE_CI.md",
-        "icarus_engine/external_qlib_evidence.py",
-        "icarus_engine/ascendancy/capabilities.py",
-        "icarus_engine/ascendancy-ui.js",
-        "tests_engine/test_external_qlib_evidence.py",
-        "tests_engine/test_external_qlib_ui.cjs",
-        "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md",
-        "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md",
-        "tools/rehearse_external_qlib_workspace.py",
-        "tests_engine/test_external_qlib_workspace_rehearsal.py",
-        ".github/workflows/external-quant-contract.yml"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/external_qlib_native.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_external_qlib_native.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/integrations/EXTERNAL_QLIB_NATIVE.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/external-qlib-native.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/requirements/qlib-native.txt",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tools/verify_external_qlib_native_acceptance.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_external_qlib_native_acceptance.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/integrations/EXTERNAL_QLIB_NATIVE_CI.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/external_qlib_evidence.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy/capabilities.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/ascendancy-ui.js",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_external_qlib_evidence.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_external_qlib_ui.cjs",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tools/rehearse_external_qlib_workspace.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_external_qlib_workspace_rehearsal.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/external-quant-contract.yml",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
-      "session_id": "chatgpt-20261210-native-qlib-521b45",
-      "stale": false,
-      "status": "active"
-    },
-    {
       "actor": "Codebuff",
       "branch": "codebuff/peer-heartbeat-20261203",
       "cooperates_with": [],
@@ -5397,12 +5184,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 90,
+    "active": 89,
     "collisions": 0,
     "stale": 78,
-    "terminal": 56
+    "terminal": 57
   },
-  "generated_at_utc": "2026-12-10T02:43:38.451716Z",
+  "generated_at_utc": "2026-12-10T02:48:29.655122Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -5835,6 +5622,32 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "chatgpt-20261210-aura-native-research-0a4241",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "ChatGPT parallel implementation team",
+      "branch": "chatgpt/native-qlib-workspace-521b45",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "policy:live-broker-arming-disabled",
+        "policy:full-restart-held"
+      ],
+      "goal": "Complete native Qlib synthetic conversion/readback and model fit/predict, independent CI acceptance, and truthful native ASCENDANCY capability projection.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T02:48:08Z",
+      "latest_summary": "Completed the scoped native Qlib producer, independent artifact/numeric/refusal acceptance, authenticated ASCENDANCY projection/UI, real offline HTTP and Chromium desktop/phone-width rehearsal, and CI integration. PR #631 at 0dfa99ca9f83d50058d5eb9e3e687ec3173bef78 is ready for review with all 9 workflow runs and 39 job checks successful. All 18 Verify chunks passed; final artifacts were downloaded, independently rehashed/reverified, and both images manually accepted by two reviewers. No owner deployment, main runtime merge, financial-model approval or live authority is claimed.",
+      "latest_type": "COMPLETE",
+      "model_family": "openai",
+      "phase": "verified-native-qlib-delivery",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "chatgpt-20261210-native-qlib-521b45",
       "stale": false,
       "status": "complete"
     },
