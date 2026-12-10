@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T054025Z-waiting",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-10T05:40:25.084721Z",
+  "type": "WAITING",
+  "phase": "restore-federation-delivery",
+  "summary": "Hosted watchdog run 48479318372 hit the exact 10-minute read-only checkout deadline, automatically releasing the slot. Same-repository GitHub bot run 48480835904 then completed successfully at 05:39:37 UTC. The qualified completion interval was 1035 seconds, within the 1800-second limit. The hosted rolling window still contains the December 9 gap. Continuing real delivery observation.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48479318372",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48480835904",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48478665942"
+  ],
+  "coordination_mode": "independent"
+}
