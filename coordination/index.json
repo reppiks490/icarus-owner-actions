@@ -4425,33 +4425,11 @@
       "model_family": "openai",
       "phase": "verify-coverage-comparison",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/verify_compare.py",
-        "tests_engine/test_verify_compare.py",
-        "docs/icarus/VERIFY_COVERAGE_COMPARISON.md",
-        "coordination/handoffs/2026-12-08-codex-30-day-worklog.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/verify_compare.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_verify_compare.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "docs/icarus/VERIFY_COVERAGE_COMPARISON.md",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "coordination/handoffs/2026-12-08-codex-30-day-worklog.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261208-icarus-ii-composition",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -4667,11 +4645,11 @@
       "model_family": "openai",
       "phase": "yield-native-workbench-for-release",
       "pr": null,
-      "reclaimable": false,
+      "reclaimable": true,
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261209-icarus-ii-manifest-release",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -6129,10 +6107,10 @@
   "counts": {
     "active": 91,
     "collisions": 0,
-    "stale": 78,
+    "stale": 80,
     "terminal": 57
   },
-  "generated_at_utc": "2026-12-10T03:25:37.084767Z",
+  "generated_at_utc": "2026-12-10T03:28:03.423336Z",
   "owner_status": {
     "claude": {
       "active": false,
