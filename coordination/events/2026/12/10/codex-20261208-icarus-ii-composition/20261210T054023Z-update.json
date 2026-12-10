@@ -1,0 +1,83 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T054023Z-update",
+  "session_id": "codex-20261208-icarus-ii-composition",
+  "at_utc": "2026-12-10T05:40:23.914Z",
+  "type": "UPDATE",
+  "phase": "native-landed-and-verify-comparison",
+  "summary": "Native workbench landed with exact verified revision and matching current-main composition tree. Retargeted four-file manifest and started fresh CI. Reclaim the previously tested B19 comparator paths for independent exact-head merge.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/inventory-consumer-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/ui-visual-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/ICARUS_II_BUILD_PROGRAM.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus_ii.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/subsystem-connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_icarus_ii_http.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/icarus-ii-catalog.json"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_workspace_icarus_ii_evidence.py"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/2026-12-08-codex-30-day-worklog.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_verify_compare.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/VERIFY_COVERAGE_COMPARISON.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#607",
+    "pr:reppiks490/Icarus#625",
+    "pr:reppiks490/Icarus#624",
+    "pr:reppiks490/divine-providence#68"
+  ],
+  "evidence": [
+    "#607 merged 645502f9b8c4ce6da2c3428e840a11e882f856fa; prep tree 02d0c2f55fca531bdf302c8eebd864c9edaac688 matched exactly.",
+    "#625 exact refreshed 972fcbb18b619c36ccd0c6d8981e481f67c67b76, 15 focused checks passed; audit assigned 374 files.",
+    "#626 exact b58b37bada4bb543fed3f5233f1f223509b3c372 had 30 successful checks, no failures."
+  ],
+  "coordination_mode": "independent"
+}
