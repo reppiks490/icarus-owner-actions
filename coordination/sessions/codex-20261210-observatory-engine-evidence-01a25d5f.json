@@ -1,0 +1,22 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261210-observatory-engine-evidence-01a25d5f",
+  "actor": "Codex",
+  "model_family": "openai",
+  "goal": "Integrate pinned Engine Sentinel and recorded CL evidence in the Main Federation Observatory draft.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/observatory-engine-evidence-20261210",
+  "started_at_utc": "2026-12-10T13:37:03Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "python",
+    "node",
+    "browser"
+  ],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#632",
+    "pr:reppiks490/Icarus#635",
+    "pr:reppiks490/Icarus#636"
+  ]
+}
