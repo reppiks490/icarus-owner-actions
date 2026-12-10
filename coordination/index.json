@@ -1867,7 +1867,8 @@
         "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md",
         "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md",
         "tools/rehearse_external_qlib_workspace.py",
-        "tests_engine/test_external_qlib_workspace_rehearsal.py"
+        "tests_engine/test_external_qlib_workspace_rehearsal.py",
+        ".github/workflows/external-quant-contract.yml"
       ],
       "declared_targets": [
         {
@@ -1937,6 +1938,10 @@
         {
           "path": "tests_engine/test_external_qlib_workspace_rehearsal.py",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/external-quant-contract.yml",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
@@ -1947,11 +1952,11 @@
       ],
       "goal": "Complete native Qlib synthetic conversion/readback and model fit/predict, independent CI acceptance, and truthful native ASCENDANCY capability projection.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T01:40:46Z",
-      "latest_summary": "Three agents are implementing native Qlib execution, independent artifact acceptance/CI, and native ASCENDANCY evidence projection. Add an independent loopback workspace rehearsal against the actual produced artifact, including authenticated native HTTP and optional Chromium rendering, without touching the owner runtime or reserved server/workbench code.",
+      "last_event_at_utc": "2026-12-10T01:48:19Z",
+      "latest_summary": "Native Qlib, independent consumer, and ASCENDANCY integration are committed locally; real Qlib execution and 452 Python plus six UI tests passed. Extend narrow scope to existing external-quant-contract workflow: its unittest-only discovery cannot import or execute the newly added pytest cases on clean runners. Install declared test/core dependencies and run the complete external pytest selection; require hosted rendered browser acceptance because local Chromium is unavailable.",
       "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "native-execution-and-loopback-product-acceptance",
+      "phase": "integration-publication-preflight",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -1971,7 +1976,8 @@
         "docs/integrations/EXTERNAL_QLIB_WORKSPACE.md",
         "docs/agent-handoffs/NATIVE_QLIB_DELIVERY_20261210.md",
         "tools/rehearse_external_qlib_workspace.py",
-        "tests_engine/test_external_qlib_workspace_rehearsal.py"
+        "tests_engine/test_external_qlib_workspace_rehearsal.py",
+        ".github/workflows/external-quant-contract.yml"
       ],
       "reserved_targets": [
         {
@@ -2040,6 +2046,10 @@
         },
         {
           "path": "tests_engine/test_external_qlib_workspace_rehearsal.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": ".github/workflows/external-quant-contract.yml",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -5620,7 +5630,7 @@
     "stale": 75,
     "terminal": 55
   },
-  "generated_at_utc": "2026-12-10T01:47:03.086723Z",
+  "generated_at_utc": "2026-12-10T01:49:00.298259Z",
   "owner_status": {
     "claude": {
       "active": false,
