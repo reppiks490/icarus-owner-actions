@@ -1,0 +1,245 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T031134Z-update-shared-reader-contract",
+  "session_id": "chatgpt-20261210-aura-expansion-0a4241",
+  "at_utc": "2026-12-10T03:11:34Z",
+  "type": "UPDATE",
+  "phase": "parallel-source-implementation",
+  "summary": "Implementation dispatch has begun in isolated worktrees. Accept shared-reader/provenance design using aura_dataset_io.py and aura_source_contracts.py instead of a combined aura_provenance.py; extend narrow claims to their tests. Reader preserves exact existing POSIX/Windows containment and v1 compatibility, while v2 provenance is independently bound and consumed by the child. Faithful native replay implementer is active on backtest.py/newreplayworker only. Frozen metadata protocols and actual stage order bind all tasks. Keep occupied QLib/UI/server paths untouched; current real December scientific export remains blocked.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/ascendancy/aura_source_adapter.py",
+    "icarus_engine/ascendancy/aura_stage_worker.py",
+    "icarus_engine/ascendancy/aura_replay_worker.py",
+    "icarus_engine/ascendancy/aura_fitting_worker.py",
+    "icarus_engine/ascendancy/aura_comparison_worker.py",
+    "icarus_engine/ascendancy/aura_trial_ledger.py",
+    "icarus_engine/ascendancy/aura_diagnostics.py",
+    "icarus_engine/ascendancy/aura_experiment_queue.py",
+    "icarus_engine/ascendancy/aura_projection.py",
+    "icarus_engine/ascendancy/aura_capability_graph.py",
+    "tests_engine/test_aura_source_adapter.py",
+    "tests_engine/test_aura_stage_worker.py",
+    "tests_engine/test_aura_replay_worker.py",
+    "tests_engine/test_aura_fitting_worker.py",
+    "tests_engine/test_aura_comparison_worker.py",
+    "tests_engine/test_aura_trial_ledger.py",
+    "tests_engine/test_aura_diagnostics.py",
+    "tests_engine/test_aura_experiment_queue.py",
+    "tests_engine/test_aura_projection.py",
+    "tests_engine/test_aura_capability_graph.py",
+    "icarus_engine/ascendancy/aura_worker.py",
+    "icarus_engine/ascendancy/aura_worker_adapter.py",
+    "icarus_engine/ascendancy/aura_cli.py",
+    "tests_engine/test_aura_worker_adapter.py",
+    "tests_engine/test_aura_cli.py",
+    "tests_engine/test_aura_campaign.py",
+    "icarus_engine/backtest.py",
+    "tests_engine/test_backtest_readiness.py",
+    "tests_engine/test_aura_backtest.py",
+    "icarus_engine/verify.py",
+    "tests_engine/fixtures/aura",
+    "tests_engine/test_aura_projection_browser.cjs",
+    "docs/icarus/AURA_RESEARCH.md",
+    "docs/icarus/AURA_SOURCE_METHODS.md",
+    "docs/superpowers/specs/2026-12-10-aura-research-expansion-design.md",
+    "docs/superpowers/plans/2026-12-10-aura-research-expansion.md",
+    ".github/workflows/aura-windows-contract.yml",
+    ".github/workflows/aura-research-campaign.yml",
+    "icarus_engine/ascendancy/aura_dataset_io.py",
+    "icarus_engine/ascendancy/aura_source_contracts.py",
+    "tests_engine/test_aura_dataset_io.py",
+    "tests_engine/test_aura_source_contracts.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_source_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_stage_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_replay_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_fitting_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_comparison_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_trial_ledger.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_diagnostics.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_experiment_queue.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_projection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_capability_graph.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_source_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_stage_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_replay_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_fitting_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_comparison_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_trial_ledger.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_diagnostics.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_experiment_queue.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_projection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_capability_graph.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_campaign.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/backtest.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_backtest_readiness.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_backtest.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/fixtures/aura"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_projection_browser.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/AURA_RESEARCH.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/AURA_SOURCE_METHODS.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-10-aura-research-expansion-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-10-aura-research-expansion.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/aura-windows-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/aura-research-campaign.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_dataset_io.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_source_contracts.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_dataset_io.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_source_contracts.py"
+    }
+  ],
+  "dependencies": [
+    "policy:live-broker-arming-disabled",
+    "policy:full-restart-held",
+    "policy:no-holdout-relabeling",
+    "session:codex-20261210-native-workbench-test-routing",
+    "session:codex-20261210-icarus-federation-observatory-0158"
+  ],
+  "evidence": [
+    "base:4a14d547a9939866d95a4656c1bc11a673f6dc33;tree:1746cbae962c6f6ba83fbdb5568f61fb2ec30677",
+    "prior-closeout:d273768111dbb16dd8a3314885cd9ad79ba40ceb",
+    "owner-instruction:continue-numerous-paths-and-expand-beyond-five-lanes",
+    "native-replay-contract-finding:current-backtest-installs-PulseStrategy;explicit-faithful-policy-seam-required",
+    "local-plan-commit:5c9e873",
+    "baseline-smoke-temporal-tests:exit0;one-existing-Windows-only-skip",
+    "design:adapter-source-contract-reader;faithful-replay-policy;paired-native-fitting"
+  ],
+  "next_action": "Implement source producer/consumer, native replay and actual fitting in parallel; root integrates shared durable stage execution, trial accounting, diagnostics, bounded queue, projection and federation graph with independent reviews.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
