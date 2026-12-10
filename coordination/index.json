@@ -2020,7 +2020,7 @@
         "icarus_engine/ascendancy/qlib_causal_adapter.py",
         "tools/run_external_qlib_causal_rehearsal.py",
         "tools/rehearse_research_evidence_review.py",
-        "tests_engine/test_qlib_causal_adapter.py",
+        "tests_engine/test_ascendancy_qlib_causal_adapter.py",
         "tests_engine/test_research_evidence_review_http.py",
         "tests_engine/test_research_evidence_review_rehearsal.py",
         "docs/agent-handoffs/QLIB_CAUSAL_DELIVERY_20261210.md",
@@ -2168,7 +2168,7 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_qlib_causal_adapter.py",
+          "path": "tests_engine/test_ascendancy_qlib_causal_adapter.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -2197,11 +2197,11 @@
       ],
       "goal": "Deepen native Qlib into causal purged walk-forward research with AURA/Evaluator receipts, independent acceptance and native candidate evidence dossiers; preserve scientific admission and owner runtime boundaries.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T03:16:47Z",
-      "latest_summary": "Native producer committed locally119f7329; protocol SHA256 b07ba37f0ae60d968f1134f948ab5563a03d8b37128976c4dc309812e8ecd13b frozen before runs. Actual Qlib helper conversion/readback and fitting checked; public nine-fit artifact awaits clean combined commit. Fresh combined core tests143passed3native-onlyskips. Root implemented atomic research_artifact_attachments in existing evaluator DB and optional record(evidence_attachment=...) plus readonly snapshot evidence_review; new QlibCausalWorker consumes actual AURA._read_run/_read_dataset/_exclusive APIs without changing AURA-owned files. Consumer independently reconstructs numeric and DB evidence. Read AURA expansion03:11 shared-reader contract; no path collisions. Preserve v1 private method compatibility or coordinate adapter seam before joint integration. No source merge/deployment/provider or data-enrollment changes.",
+      "last_event_at_utc": "2026-12-10T03:18:58Z",
+      "latest_summary": "Coverage audit found the newly named test_qlib_causal_adapter.py would exceed core catch-all budget72>71. Route this owned new test by renaming it test_ascendancy_qlib_causal_adapter.py, matching existing ascendancy routing; no edit to occupied verify.py or gate budgets. Replacing exact claim accordingly. Native source-binding review fix and numeric threshold hardening ongoing; protocol unchanged. Actual browser verification remains hosted because local Chromium CDN returned403.",
       "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "native-dossier-independent-integration",
+      "phase": "coverage-routing-integration",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -2240,7 +2240,7 @@
         "icarus_engine/ascendancy/qlib_causal_adapter.py",
         "tools/run_external_qlib_causal_rehearsal.py",
         "tools/rehearse_research_evidence_review.py",
-        "tests_engine/test_qlib_causal_adapter.py",
+        "tests_engine/test_ascendancy_qlib_causal_adapter.py",
         "tests_engine/test_research_evidence_review_http.py",
         "tests_engine/test_research_evidence_review_rehearsal.py",
         "docs/agent-handoffs/QLIB_CAUSAL_DELIVERY_20261210.md",
@@ -2388,7 +2388,7 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_qlib_causal_adapter.py",
+          "path": "tests_engine/test_ascendancy_qlib_causal_adapter.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -6132,7 +6132,7 @@
     "stale": 78,
     "terminal": 57
   },
-  "generated_at_utc": "2026-12-10T03:18:26.726082Z",
+  "generated_at_utc": "2026-12-10T03:19:33.957963Z",
   "owner_status": {
     "claude": {
       "active": false,
