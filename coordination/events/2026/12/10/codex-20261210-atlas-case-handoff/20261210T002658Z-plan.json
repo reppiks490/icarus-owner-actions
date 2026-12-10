@@ -1,0 +1,34 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T002658Z-plan",
+  "session_id": "codex-20261210-atlas-case-handoff",
+  "at_utc": "2026-12-10T00:26:58.451Z",
+  "type": "PLAN",
+  "phase": "atlas-portable-case",
+  "summary": "Implement a local portable case locator and reviewed checkpoint draft from the qualified Atlas snapshot. Reuse immutable receipt validation. Add replay, scoped source references, independent receipt drift and missing-audit evidence tests. Keep browser, server, registry and Ledger mutations out of scope.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/atlas_handoff.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_research_atlas_handoff.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/ATLAS_CASE_HANDOFF.md"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#592",
+    "pr:reppiks490/Icarus#597"
+  ],
+  "evidence": [
+    "Existing packaged snapshot resolves the Atlas Blackbox parent, qualified Horizon family signatures and RIOS archived REJECTED outcome."
+  ],
+  "coordination_mode": "independent"
+}
