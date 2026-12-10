@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261210-umbra-scratch-admission",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Implement and verify the B18/I44 laptop scratch reservation offline entry point",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/umbra-scratch-admission-20261210",
+  "started_at_utc": "2026-12-10T00:30:05.546Z",
+  "stale_after_minutes": 180,
+  "capabilities": [
+    "github",
+    "offline",
+    "code",
+    "verification"
+  ],
+  "initial_dependencies": [
+    "repo:reppiks490/Icarus"
+  ]
+}
