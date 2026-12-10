@@ -3998,7 +3998,10 @@
         "tests_engine/test_workspace_icarus_ii_http.py",
         "icarus_engine/icarus-ii-catalog.json",
         "tests_engine/test_workspace_icarus_ii_evidence.py",
-        "coordination/handoffs/2026-12-08-codex-30-day-worklog.md"
+        "coordination/handoffs/2026-12-08-codex-30-day-worklog.md",
+        "icarus_engine/verify_compare.py",
+        "tests_engine/test_verify_compare.py",
+        "docs/icarus/VERIFY_COVERAGE_COMPARISON.md"
       ],
       "declared_targets": [
         {
@@ -4044,6 +4047,18 @@
         {
           "path": "coordination/handoffs/2026-12-08-codex-30-day-worklog.md",
           "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "icarus_engine/verify_compare.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_verify_compare.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/VERIFY_COVERAGE_COMPARISON.md",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
@@ -4054,11 +4069,11 @@
       ],
       "goal": "Publish 20 build blueprints and 50 integration contracts, then deliver the dependency catalog to the shared Icarus dashboard.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-10T05:37:55.557Z",
-      "latest_summary": "Take the exact green native workbench through normal protected merge after current-main composition verification. Then refresh the known four-file manifest on the landed workbench and verify the exact candidate. Previous native and manifest locks are released or stale and verify.py is outside the feature diff.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-10T05:40:23.914Z",
+      "latest_summary": "Native workbench landed with exact verified revision and matching current-main composition tree. Retargeted four-file manifest and started fresh CI. Reclaim the previously tested B19 comparator paths for independent exact-head merge.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "native-and-manifest-final-release",
+      "phase": "native-landed-and-verify-comparison",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -4072,7 +4087,10 @@
         "tests_engine/test_workspace_icarus_ii_http.py",
         "icarus_engine/icarus-ii-catalog.json",
         "tests_engine/test_workspace_icarus_ii_evidence.py",
-        "coordination/handoffs/2026-12-08-codex-30-day-worklog.md"
+        "coordination/handoffs/2026-12-08-codex-30-day-worklog.md",
+        "icarus_engine/verify_compare.py",
+        "tests_engine/test_verify_compare.py",
+        "docs/icarus/VERIFY_COVERAGE_COMPARISON.md"
       ],
       "reserved_targets": [
         {
@@ -4118,6 +4136,18 @@
         {
           "path": "coordination/handoffs/2026-12-08-codex-30-day-worklog.md",
           "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "icarus_engine/verify_compare.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_verify_compare.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/icarus/VERIFY_COVERAGE_COMPARISON.md",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "session_id": "codex-20261208-icarus-ii-composition",
@@ -4713,60 +4743,51 @@
     },
     {
       "actor": "OpenAI Codex",
-      "branch": "codex/b12-offline-handoff-20261210",
+      "branch": "codex/downloads-settle-clock-20261210",
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "coordination_fabric/inventory_handoff.py",
-        "tests/test_inventory_handoff.py",
-        "docs/OFFLINE_INVENTORY_HANDOFF.md"
+        "icarus_plant/downloads.py",
+        "tests_engine/test_plant.py"
       ],
       "declared_targets": [
         {
-          "path": "coordination_fabric/inventory_handoff.py",
-          "repo": "reppiks490/icarus-owner-actions"
+          "path": "icarus_plant/downloads.py",
+          "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests/test_inventory_handoff.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "docs/OFFLINE_INVENTORY_HANDOFF.md",
-          "repo": "reppiks490/icarus-owner-actions"
+          "path": "tests_engine/test_plant.py",
+          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/icarus-owner-actions#182"
+        "pr:reppiks490/Icarus#627",
+        "github-run:48440479449"
       ],
-      "goal": "Implement catalog B12/I30 portable offline inventory report verification from the original artifact bytes",
-      "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-10T05:38:45.232Z",
-      "latest_summary": "Resume the same offline handoff session for normal integration of the exact hosted-verified PR head. The three candidate paths have no other live reservation and the report and import dependencies match current main.",
-      "latest_type": "CLAIM",
+      "goal": "Fix the independently reproduced disabled-settle clock check affecting Plant chart-ingest verification.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T05:40:25.769Z",
+      "latest_summary": "Demonstrate and repair the no-settle path in local chart CSV ingestion. Keep ordinary positive-duration settling and Atlas files outside the patch.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "b12-i30-green-release",
+      "phase": "disabled-download-settle-clock",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "coordination_fabric/inventory_handoff.py",
-        "tests/test_inventory_handoff.py",
-        "docs/OFFLINE_INVENTORY_HANDOFF.md"
+        "icarus_plant/downloads.py",
+        "tests_engine/test_plant.py"
       ],
       "reserved_targets": [
         {
-          "path": "coordination_fabric/inventory_handoff.py",
-          "repo": "reppiks490/icarus-owner-actions"
+          "path": "icarus_plant/downloads.py",
+          "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests/test_inventory_handoff.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "docs/OFFLINE_INVENTORY_HANDOFF.md",
-          "repo": "reppiks490/icarus-owner-actions"
+          "path": "tests_engine/test_plant.py",
+          "repo": "reppiks490/Icarus"
         }
       ],
-      "session_id": "codex-20261210-b12-offline-handoff",
+      "session_id": "codex-20261210-downloads-settle-clock",
       "stale": false,
       "status": "active"
     },
@@ -5702,9 +5723,9 @@
     "active": 91,
     "collisions": 0,
     "stale": 84,
-    "terminal": 57
+    "terminal": 58
   },
-  "generated_at_utc": "2026-12-10T05:39:22.397143Z",
+  "generated_at_utc": "2026-12-10T05:40:44.236056Z",
   "owner_status": {
     "claude": {
       "active": false,
@@ -7117,6 +7138,31 @@
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "codex-20261209-workspace-input-preview",
+      "stale": false,
+      "status": "complete"
+    },
+    {
+      "actor": "OpenAI Codex",
+      "branch": "codex/b12-offline-handoff-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "pr:reppiks490/icarus-owner-actions#182"
+      ],
+      "goal": "Implement catalog B12/I30 portable offline inventory report verification from the original artifact bytes",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-10T05:40:14.084Z",
+      "latest_summary": "The portable I30 archive handoff and offline report reproduction are merged. Hosted exact-head checks, current-main local tests and landed blob readback passed. Physical-laptop and I29 ledger indexing remain separately scoped.",
+      "latest_type": "COMPLETE",
+      "model_family": "openai",
+      "phase": "b12-i30-merged",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261210-b12-offline-handoff",
       "stale": false,
       "status": "complete"
     },
