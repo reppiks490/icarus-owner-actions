@@ -5018,6 +5018,45 @@
       "status": "active"
     },
     {
+      "actor": "Codex",
+      "branch": "codex/mffu-durable-retry-regressions-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "tests_engine/test_mffu_ninjatrader_bridge.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "dependencies": [
+        "policy:live-broker-arming-disabled"
+      ],
+      "goal": "Extend the MFFU NinjaTrader bridge regression coverage for older execution-event duplicates after restart on draft PR 629.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-10T07:55:39Z",
+      "latest_summary": "Continue the stale and unreserved PR 629 offline verification lane. Assert that an older duplicate returns the later durable projection after restart and that the duplicate response explicitly leaves ledger reconciliation false. Permit synthetic SQLite fixtures only.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "mffu-durable-retry-regressions",
+      "pr": 629,
+      "reclaimable": false,
+      "reserved_paths": [
+        "tests_engine/test_mffu_ninjatrader_bridge.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
+      "session_id": "codex-20261210-mffu-retry-regressions-01a25d5f",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "OpenAI Codex",
       "branch": "codex/native-icarus-ii-workbench",
       "cooperates_with": [],
@@ -5754,12 +5793,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 92,
+    "active": 93,
     "collisions": 0,
     "stale": 85,
     "terminal": 60
   },
-  "generated_at_utc": "2026-12-10T07:55:49.221729Z",
+  "generated_at_utc": "2026-12-10T07:56:33.118631Z",
   "owner_status": {
     "claude": {
       "active": false,
