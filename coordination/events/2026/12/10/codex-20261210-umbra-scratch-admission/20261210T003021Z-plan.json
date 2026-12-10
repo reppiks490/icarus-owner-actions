@@ -1,0 +1,31 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T003021Z-plan",
+  "session_id": "codex-20261210-umbra-scratch-admission",
+  "at_utc": "2026-12-10T00:30:21.363Z",
+  "type": "PLAN",
+  "phase": "laptop-storage-admission",
+  "summary": "Implement a standalone offline UMBRA scratch reservation CLI and SQLite admission API for B18/I44. Preserve existing campaign and Verify routing. Exercise concurrent portable admission and held-space recovery.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/umbra_lab/scratch_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_umbra_scratch_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/UMBRA_SCRATCH_ADMISSION.md"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Current main UMBRA agent_lab and campaign schedule against RAM only. Host preflight probes disk usage without coordinating concurrent reservations."
+  ],
+  "coordination_mode": "independent"
+}
