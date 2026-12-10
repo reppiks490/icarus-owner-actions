@@ -2003,11 +2003,11 @@
       "model_family": "openai",
       "phase": "source-ready-explicit-publication-approval",
       "pr": null,
-      "reclaimable": false,
+      "reclaimable": true,
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "chatgpt-20261210-qlib-causal-521b45",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5018,6 +5018,73 @@
       "status": "active"
     },
     {
+      "actor": "Codex",
+      "branch": "codex/master-agent-handoff-directive-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [
+        "AGENTS.md",
+        "coordination/START_HERE.md",
+        "coordination/README.md",
+        "coordination/directives/MASTER_AGENT_WORKLOG_AND_HANDOFF.md"
+      ],
+      "declared_targets": [
+        {
+          "path": "AGENTS.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/START_HERE.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/README.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/directives/MASTER_AGENT_WORKLOG_AND_HANDOFF.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
+      "dependencies": [],
+      "goal": "Publish a portable master ICARUS worklog and handoff directive for all agents and expose it from the canonical coordination entry points.",
+      "home_repo": "reppiks490/icarus-owner-actions",
+      "last_event_at_utc": "2026-12-10T07:43:53Z",
+      "latest_summary": "Publish the owner-requested master worklog and accessible handoff directive and link it from the required starting docs. Policy only.",
+      "latest_type": "PLAN",
+      "model_family": "openai",
+      "phase": "portable-master-directive",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [
+        "AGENTS.md",
+        "coordination/START_HERE.md",
+        "coordination/README.md",
+        "coordination/directives/MASTER_AGENT_WORKLOG_AND_HANDOFF.md"
+      ],
+      "reserved_targets": [
+        {
+          "path": "AGENTS.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/START_HERE.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/README.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "coordination/directives/MASTER_AGENT_WORKLOG_AND_HANDOFF.md",
+          "repo": "reppiks490/icarus-owner-actions"
+        }
+      ],
+      "session_id": "codex-20261210-master-handoff-01a25d5f",
+      "stale": false,
+      "status": "active"
+    },
+    {
       "actor": "OpenAI Codex",
       "branch": "codex/native-icarus-ii-workbench",
       "cooperates_with": [],
@@ -5654,12 +5721,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 90,
+    "active": 91,
     "collisions": 0,
-    "stale": 84,
+    "stale": 85,
     "terminal": 59
   },
-  "generated_at_utc": "2026-12-10T06:39:11.601434Z",
+  "generated_at_utc": "2026-12-10T07:44:31.234996Z",
   "owner_status": {
     "claude": {
       "active": false,
