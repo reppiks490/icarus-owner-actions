@@ -1,0 +1,44 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T213223Z-update-sim101",
+  "session_id": "codex-20261210-nt-sim101-01a26080",
+  "at_utc": "2026-12-10T21:32:23Z",
+  "type": "UPDATE",
+  "phase": "practice-order-entry",
+  "summary": "Wire durable strategy order intent and the operator practice ticket",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_command_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_command_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_strategy_routing.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/nt_sim101_ticket.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_nt_sim101_ticket.py"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "Local practice only. Account qualification gates apply separately."
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
