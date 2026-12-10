@@ -1,0 +1,24 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T003027Z-waiting",
+  "session_id": "codex-20261210-atlas-case-handoff",
+  "at_utc": "2026-12-10T00:30:27.546Z",
+  "type": "WAITING",
+  "phase": "atlas-portable-case-hosted-checks",
+  "summary": "Published the tested offline Atlas case handoff on a narrow draft. Wait for hosted Verify and engine platform acceptance before merge. Atlas browser and Ledger submission remain follow-up work.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#592",
+    "pr:reppiks490/Icarus#597",
+    "pr:reppiks490/Icarus#627"
+  ],
+  "evidence": [
+    "Icarus PR #627 head 16ad14452e34e7f93fe3bb71196c59d7c4515265; exact hosted tree 681bbe9536d16865690f55452a8dd71b0552e101 matched local.",
+    "Seven focused local tests passed and the 368-file routing audit passed. Three pinned Atlas assets match source revision d4df5cd032ec3e68599efc09d8a2d84fe9996390.",
+    "provider_latency:2 checkpoint SHA-256 78e07a9916f21747a22844cabd86ce499262d6badf3e300f8724b836a8f5e249."
+  ],
+  "coordination_mode": "independent"
+}
