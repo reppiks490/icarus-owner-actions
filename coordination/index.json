@@ -5007,40 +5007,42 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "icarus_engine/connections-ui.js",
-        "tests_engine/test_connections_layout_browser.py"
+        "icarus_engine/nt_sim101.py",
+        "scripts/Open-IcarusPracticeTicket.ps1"
       ],
       "declared_targets": [
         {
-          "path": "icarus_engine/connections-ui.js",
+          "path": "icarus_engine/nt_sim101.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_connections_layout_browser.py",
+          "path": "scripts/Open-IcarusPracticeTicket.ps1",
           "repo": "reppiks490/Icarus"
         }
       ],
-      "dependencies": [],
+      "dependencies": [
+        "external:owner-operated-ninjatrader-simulation"
+      ],
       "goal": "Qualify ICARUS practice order entry on the owner PC",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-11T02:17:21Z",
-      "latest_summary": "Select MFFU Evaluation first with 25K and 50K size defaults",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-11T03:13:43Z",
+      "latest_summary": "Resume owner-approved NinjaTrader Sim101 readiness: verify exact installed package, native compile/editor state and ATI. No orders or MFFU/live arming; preserve evaluation-default edits.",
+      "latest_type": "PLAN",
       "model_family": "openai",
       "phase": "practice-order-entry",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "icarus_engine/connections-ui.js",
-        "tests_engine/test_connections_layout_browser.py"
+        "icarus_engine/nt_sim101.py",
+        "scripts/Open-IcarusPracticeTicket.ps1"
       ],
       "reserved_targets": [
         {
-          "path": "icarus_engine/connections-ui.js",
+          "path": "icarus_engine/nt_sim101.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_connections_layout_browser.py",
+          "path": "scripts/Open-IcarusPracticeTicket.ps1",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -5752,7 +5754,7 @@
     "stale": 98,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-11T02:17:56.257966Z",
+  "generated_at_utc": "2026-12-11T03:14:00.841586Z",
   "owner_status": {
     "claude": {
       "active": false,
