@@ -1,5 +1,34 @@
 {
-  "collisions": [],
-  "generated_at_utc": "2026-12-11T04:20:44.066059Z",
+  "collisions": [
+    {
+      "path_pairs": [
+        [
+          "icarus_engine/nt_sim101.py",
+          "icarus_engine/nt_sim101.py"
+        ],
+        [
+          "scripts/Open-IcarusPracticeTicket.ps1",
+          "scripts/Open-IcarusPracticeTicket.ps1"
+        ]
+      ],
+      "repo": "reppiks490/Icarus",
+      "sessions": [
+        "codex-20261210-mffu-sim101-completion-01a26080",
+        "codex-20261210-nt-sim101-01a26080"
+      ],
+      "severity": "collision",
+      "target_pairs": [
+        [
+          "icarus_engine/nt_sim101.py",
+          "icarus_engine/nt_sim101.py"
+        ],
+        [
+          "scripts/Open-IcarusPracticeTicket.ps1",
+          "scripts/Open-IcarusPracticeTicket.ps1"
+        ]
+      ]
+    }
+  ],
+  "generated_at_utc": "2026-12-11T04:21:00.384057Z",
   "schema_version": "icarus-coordination-collisions-v2"
 }
