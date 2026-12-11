@@ -1,0 +1,32 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261211T152700Z-update-command-acknowledgements",
+  "session_id": "codex-20261210-mffu-sim101-completion-01a26080",
+  "at_utc": "2026-12-11T15:27:00Z",
+  "type": "UPDATE",
+  "phase": "production-adapter-and-operation-acknowledgements",
+  "summary": "Entry adapter connected to real observer and verified66 tests; exact disabled AddOn source installed/csc compiled/native DLL observed. Add durable operation dispatch receipts to separate cancel/change/flatten request acknowledgements from original submit IDs. Account not purchased; no orders or arming.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "integration/mffu-ninjatrader/IcarusMffuBridge.cs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_ninjatrader_mode.py"
+    }
+  ],
+  "dependencies": [
+    "external:MFFU-evaluation-purchase-and-connection",
+    "constraint:live_broker_arming=false"
+  ],
+  "evidence": [
+    "SDKcompile source6F0B0288 exit0; native Custom.dll finalized15:14:56Z; runtime account unverified.",
+    "Entry observer/journal47 and bridge66 checks; independent findings remediation in progress."
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
