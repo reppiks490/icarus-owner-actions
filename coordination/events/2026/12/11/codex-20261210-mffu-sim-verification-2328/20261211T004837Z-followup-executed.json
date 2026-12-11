@@ -1,0 +1,33 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261211T004837Z-followup-executed",
+  "session_id": "codex-20261210-mffu-sim-verification-2328",
+  "at_utc": "2026-12-11T00:48:37Z",
+  "type": "WAITING",
+  "phase": "awaiting-owner-pc-results",
+  "summary": "Triggered the overdue three-hour follow-up inline after its scheduled automation showed no run record. The fresh read found no new owner-PC session events, PR #640 replies, or advertised practice branch. The selected Linux environment has no NinjaTrader, PowerShell, .NET or C# compiler. Existing native compile receipt remains valid for the identical source, while Editor load and actual MFFU Simulation callbacks require the owner-PC session.",
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md"
+    }
+  ],
+  "dependencies": [
+    "session:codex-20261210-nt-sim101-01a26080",
+    "external:owner-windows-ninjatrader"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#640#comment-7604314117",
+    "pr:reppiks490/Icarus#641@a54353d1f49473e6ccae2093ef912dda89c07e19",
+    "coordination:peer-events=2026-12-10T21:32:42Z-through-latest-check",
+    "environment:Linux-no-NinjaTrader-No-PowerShell-No-dotnet-No-csc"
+  ],
+  "coordination_mode": "cooperate",
+  "cooperates_with": [
+    "codex-20261210-nt-sim101-01a26080"
+  ]
+}
