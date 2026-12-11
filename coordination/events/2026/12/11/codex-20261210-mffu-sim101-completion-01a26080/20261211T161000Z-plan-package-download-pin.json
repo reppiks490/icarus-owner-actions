@@ -1,0 +1,33 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261211T161000Z-plan-package-download-pin",
+  "session_id": "codex-20261210-mffu-sim101-completion-01a26080",
+  "at_utc": "2026-12-11T16:10:00Z",
+  "type": "PLAN",
+  "phase": "pr643-package-download-pin-repair",
+  "summary": "Hosted mffu chunk found UI still pinned old58e package while current source changed. Update immutable dashboard sourceBase to reviewed997f2202 and package-blob tests; preserve all other Connections UI behavior and other worktree dirty files.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/connections-ui.js"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_order_lifecycle.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#643",
+    "github-job:150107222144",
+    "constraint:live_broker_arming=false"
+  ],
+  "evidence": [
+    "Hosted443 MFFU tests:1failed442passed9skipped; mismatch old0361blob vs canonicala6f3.",
+    "Current ACTIVE/collisions read generated2026-12-11T16:07:33.927560Z, zero collisions; current route worktree UI clean."
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
