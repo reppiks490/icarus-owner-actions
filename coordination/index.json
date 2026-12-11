@@ -4817,15 +4817,15 @@
       ],
       "dependencies": [
         "session:codex-20261210-nt-sim101-01a26080",
-        "external:owner-windows-ninjatrader"
+        "external:owner-ninjatrader-editor-and-source-qualified-sim101"
       ],
       "goal": "Independently verify MFFU NinjaTrader compile and simulation evidence and coordinate with the existing practice session.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-11T00:48:37Z",
-      "latest_summary": "Triggered the overdue three-hour follow-up inline after its scheduled automation showed no run record. The fresh read found no new owner-PC session events, PR #640 replies, or advertised practice branch. The selected Linux environment has no NinjaTrader, PowerShell, .NET or C# compiler. Existing native compile receipt remains valid for the identical source, while Editor load and actual MFFU Simulation callbacks require the owner-PC session.",
+      "last_event_at_utc": "2026-12-11T02:10:45Z",
+      "latest_summary": "PR #640 merged at 8a368b15f9f54aeb051a40c01271ae04d2dd226a. Main still contains the same AddOn Git blob. No new owner-PC session event, advertised branch, PR #640 reply, Editor compile/load receipt or Sim101 callbacks were found. Post-merge GitHub Actions are still running. Waiting for owner-device evidence.",
       "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "awaiting-owner-pc-results",
+      "phase": "owner-pc-native-simulation-evidence",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5735,7 +5735,7 @@
     "stale": 99,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-11T00:55:44.437221Z",
+  "generated_at_utc": "2026-12-11T02:11:10.478166Z",
   "owner_status": {
     "claude": {
       "active": false,
