@@ -4817,15 +4817,15 @@
       ],
       "dependencies": [
         "session:codex-20261210-nt-sim101-01a26080",
-        "external:owner-windows-ninjatrader-editor-and-sim101"
+        "external:owner-windows-ninjatrader"
       ],
       "goal": "Independently verify MFFU NinjaTrader compile and simulation evidence and coordinate with the existing practice session.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-11T00:46:00Z",
-      "latest_summary": "Ran the overdue MFFU follow-up inline after run_now returned its prompt. Re-read shared activity and PR discussion. No new owner-PC receipt, event or practice branch has appeared. The selected project environment is Linux without NinjaTrader, PowerShell or a C# compiler, so continue waiting for the claimed owner-PC observer.",
+      "last_event_at_utc": "2026-12-11T00:48:37Z",
+      "latest_summary": "Triggered the overdue three-hour follow-up inline after its scheduled automation showed no run record. The fresh read found no new owner-PC session events, PR #640 replies, or advertised practice branch. The selected Linux environment has no NinjaTrader, PowerShell, .NET or C# compiler. Existing native compile receipt remains valid for the identical source, while Editor load and actual MFFU Simulation callbacks require the owner-PC session.",
       "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "awaiting-native-ninjatrader-receipt",
+      "phase": "awaiting-owner-pc-results",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5735,7 +5735,7 @@
     "stale": 99,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-11T00:46:36.037809Z",
+  "generated_at_utc": "2026-12-11T00:48:53.584341Z",
   "owner_status": {
     "claude": {
       "active": false,
