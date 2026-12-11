@@ -4849,86 +4849,95 @@
       ],
       "coordination_mode": "independent",
       "declared_paths": [
-        "icarus_engine/mffu_policy.py",
-        "icarus_engine/propfirm-rules.json",
-        "tests_engine/test_mffu_policy.py",
-        "icarus_engine/verify.py",
-        "icarus_engine/nt_sim101.py",
-        "icarus_engine/nt_sim101_ticket.py"
+        "icarus_engine/mffu_ninjatrader_bridge.py",
+        "icarus_engine/mffu_command_journal.py",
+        "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
+        "tests_engine/test_mffu_ninjatrader_bridge.py",
+        "tests_engine/test_mffu_command_journal.py",
+        "tests_engine/test_mffu_order_lifecycle.py",
+        "docs/integrations/MFFU.md"
       ],
       "declared_targets": [
         {
-          "path": "icarus_engine/mffu_policy.py",
+          "path": "icarus_engine/mffu_ninjatrader_bridge.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/propfirm-rules.json",
+          "path": "icarus_engine/mffu_command_journal.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_mffu_policy.py",
+          "path": "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/verify.py",
+          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/nt_sim101.py",
+          "path": "tests_engine/test_mffu_command_journal.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/nt_sim101_ticket.py",
+          "path": "tests_engine/test_mffu_order_lifecycle.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/MFFU.md",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
-        "github-run:48719851276",
-        "github-run:48719851323",
-        "github-run:48719845567",
-        "external:exact-MFFU-account-and-agreement",
-        "external:owner-device-exact-addon-install-compile-and-simulation"
+        "main:f4438cd469f84bbda754697435ca7a495abbc2ee",
+        "external:exact-MFFU-account-agreement-and-identity",
+        "constraint:live_broker_arming=false",
+        "handoff:architect-mffu-execution-gates-20261211T0533Z"
       ],
       "goal": "Complete owner-operated NinjaTrader Sim101 trading readiness and advance MFFU plan-safe trading functionality; no live broker arming.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-11T05:23:27Z",
-      "latest_summary": "PR #642 is published at exact head while required hosted CI completes; continue independent MFFU-specific implementation audit and preserve all account/live broker gates.",
-      "latest_type": "WAITING",
+      "last_event_at_utc": "2026-12-11T05:46:02Z",
+      "latest_summary": "Begin the next isolated MFFU Evaluation Simulation route phase from merged current main. Preserve exact account and live arming gates; design and implement durable qualification, command and reconciliation contracts only after fresh collision review.",
+      "latest_type": "PLAN",
       "model_family": "codex",
-      "phase": "exact-head-ci-running-and-mffu-route-audit",
+      "phase": "mffu-simulation-route-design-and-implementation",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "icarus_engine/mffu_policy.py",
-        "icarus_engine/propfirm-rules.json",
-        "tests_engine/test_mffu_policy.py",
-        "icarus_engine/verify.py",
-        "icarus_engine/nt_sim101.py",
-        "icarus_engine/nt_sim101_ticket.py"
+        "icarus_engine/mffu_ninjatrader_bridge.py",
+        "icarus_engine/mffu_command_journal.py",
+        "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
+        "tests_engine/test_mffu_ninjatrader_bridge.py",
+        "tests_engine/test_mffu_command_journal.py",
+        "tests_engine/test_mffu_order_lifecycle.py",
+        "docs/integrations/MFFU.md"
       ],
       "reserved_targets": [
         {
-          "path": "icarus_engine/mffu_policy.py",
+          "path": "icarus_engine/mffu_ninjatrader_bridge.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/propfirm-rules.json",
+          "path": "icarus_engine/mffu_command_journal.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_mffu_policy.py",
+          "path": "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/verify.py",
+          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/nt_sim101.py",
+          "path": "tests_engine/test_mffu_command_journal.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/nt_sim101_ticket.py",
+          "path": "tests_engine/test_mffu_order_lifecycle.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "docs/integrations/MFFU.md",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -5842,35 +5851,14 @@
       "status": "active"
     }
   ],
-  "collisions": [
-    {
-      "path_pairs": [
-        [
-          "icarus_engine/nt_sim101.py",
-          "icarus_engine/nt_sim101.py"
-        ]
-      ],
-      "repo": "reppiks490/Icarus",
-      "sessions": [
-        "codex-20261210-mffu-sim101-completion-01a26080",
-        "codex-20261210-nt-sim101-01a26080"
-      ],
-      "severity": "collision",
-      "target_pairs": [
-        [
-          "icarus_engine/nt_sim101.py",
-          "icarus_engine/nt_sim101.py"
-        ]
-      ]
-    }
-  ],
+  "collisions": [],
   "counts": {
     "active": 101,
-    "collisions": 1,
+    "collisions": 0,
     "stale": 98,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-11T05:24:57.248035Z",
+  "generated_at_utc": "2026-12-11T05:46:44.742958Z",
   "owner_status": {
     "claude": {
       "active": false,
