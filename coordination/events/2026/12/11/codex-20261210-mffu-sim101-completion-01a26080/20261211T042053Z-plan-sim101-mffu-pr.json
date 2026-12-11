@@ -1,0 +1,93 @@
+{
+  "type": "PLAN",
+  "evidence": [
+    "PR #640 is merged at current main 8a368b15.",
+    "Current branch is two commits ahead of main, 0 behind; only unrelated evaluation-default paths are dirty and remain untouched.",
+    "Sim101 owner ticket reports Connected to the local NinjaTrader ATI; no order sent.",
+    "Focused local suite passed 101 tests; exact native NinjaScript compile remains unverified."
+  ],
+  "summary": "Publish the independently reviewed Sim101 practice ticket and durable MFFU proposal-term receipts after exact-main refresh; preserve all live broker gates and user-owned evaluation-default changes.",
+  "cooperates_with": [],
+  "at_utc": "2026-12-11T04:20:53Z",
+  "event_id": "20261211T042053Z-plan-sim101-mffu-pr",
+  "paths": [
+    "docs/integrations/NT_SIM101.md",
+    "icarus_engine/mffu_command_journal.py",
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "icarus_engine/nt_sim101.py",
+    "icarus_engine/nt_sim101_ticket.py",
+    "icarus_engine/nt_sim101_transport.ps1",
+    "pyproject.toml",
+    "scripts/Open-IcarusPracticeTicket.ps1",
+    "tests_engine/test_mffu_command_journal.py",
+    "tests_engine/test_mffu_ninjatrader_bridge.py",
+    "tests_engine/test_nt_sim101.py",
+    "tests_engine/test_nt_sim101_ticket.py"
+  ],
+  "session_id": "codex-20261210-mffu-sim101-completion-01a26080",
+  "next_action": "Push the reviewed branch and open an exact-head PR; wait for all checks, merge only if required checks pass, then continue plan-specific MFFU gates without enabling live broker arming.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "dependencies": [
+    "main:8a368b15f9f54aeb051a40c01271ae04d2dd226a",
+    "review:APPROVE",
+    "local:101-focused-tests-passed",
+    "owner-runtime:ATI-connected-Sim101",
+    "constraint:live-broker-arming-disabled",
+    "external:exact-MFFU-plan-and-account-qualification"
+  ],
+  "phase": "sim101-owner-ticket-and-mffu-proposal-receipts",
+  "schema_version": "icarus-coordination-event-v2",
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/NT_SIM101.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_command_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/nt_sim101.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/nt_sim101_ticket.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/nt_sim101_transport.ps1"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "pyproject.toml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "scripts/Open-IcarusPracticeTicket.ps1"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_command_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_nt_sim101.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_nt_sim101_ticket.py"
+    }
+  ],
+  "coordination_mode": "independent"
+}
