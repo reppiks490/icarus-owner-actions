@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261211T031343Z-plan-sim101",
+  "session_id": "codex-20261210-nt-sim101-01a26080",
+  "at_utc": "2026-12-11T03:13:43Z",
+  "type": "PLAN",
+  "phase": "practice-order-entry",
+  "summary": "Resume owner-approved NinjaTrader Sim101 readiness: verify exact installed package, native compile/editor state and ATI. No orders or MFFU/live arming; preserve evaluation-default edits.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "path": "icarus_engine/nt_sim101.py",
+      "repo": "reppiks490/Icarus"
+    },
+    {
+      "path": "scripts/Open-IcarusPracticeTicket.ps1",
+      "repo": "reppiks490/Icarus"
+    }
+  ],
+  "dependencies": [
+    "external:owner-operated-ninjatrader-simulation"
+  ],
+  "evidence": [
+    "Practice-only; user explicitly authorized ATI for Sim101 test; user executes any order."
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
