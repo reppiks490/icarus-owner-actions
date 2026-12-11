@@ -1,0 +1,33 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261211T021045Z-pr640-merged",
+  "session_id": "codex-20261210-mffu-sim-verification-2328",
+  "at_utc": "2026-12-11T02:10:45Z",
+  "type": "WAITING",
+  "phase": "owner-pc-native-simulation-evidence",
+  "summary": "PR #640 merged at 8a368b15f9f54aeb051a40c01271ae04d2dd226a. Main still contains the same AddOn Git blob. No new owner-PC session event, advertised branch, PR #640 reply, Editor compile/load receipt or Sim101 callbacks were found. Post-merge GitHub Actions are still running. Waiting for owner-device evidence.",
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md"
+    }
+  ],
+  "dependencies": [
+    "session:codex-20261210-nt-sim101-01a26080",
+    "external:owner-ninjatrader-editor-and-source-qualified-sim101"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#640 merged 2026-12-11T02:08:29Z",
+    "commit:8a368b15f9f54aeb051a40c01271ae04d2dd226a",
+    "blob:integration/mffu-ninjatrader/IcarusMffuBridge.cs@main=0361a10bab115558ae7516cf51729a6d6d73737f",
+    "github-runs:post-merge-running"
+  ],
+  "coordination_mode": "cooperate",
+  "cooperates_with": [
+    "codex-20261210-nt-sim101-01a26080"
+  ]
+}
