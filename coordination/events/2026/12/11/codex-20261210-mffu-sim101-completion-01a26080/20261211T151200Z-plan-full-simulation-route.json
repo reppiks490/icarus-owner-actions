@@ -1,0 +1,73 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261211T151200Z-plan-full-simulation-route",
+  "session_id": "codex-20261210-mffu-sim101-completion-01a26080",
+  "at_utc": "2026-12-11T15:12:00Z",
+  "type": "PLAN",
+  "phase": "full-simulation-route-implementation",
+  "summary": "Resume failed qualification fixes and implement bounded Simulation-only route with exact-package verification. Owner confirms no MFFU account purchased yet; actual firm-account proof remains external.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_command_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_qualification_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_simulation_route.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "integration/mffu-ninjatrader/IcarusMffuBridge.cs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "integration/mffu-ninjatrader/README.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_command_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_order_lifecycle.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_qualification_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_simulation_route.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/MFFU.md"
+    }
+  ],
+  "dependencies": [
+    "main:f4438cd469f84bbda754697435ca7a495abbc2ee",
+    "external:MFFU-evaluation-purchase-and-connection",
+    "constraint:live_broker_arming=false"
+  ],
+  "evidence": [
+    "Prior focused route 111 passed; prior MFFU-wide 230 passed before interrupted validator remediation.",
+    "Shared handoff full-trade-continuation-20261211T1505Z.md; no fresh order authorized."
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
