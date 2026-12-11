@@ -4854,16 +4854,17 @@
         }
       ],
       "dependencies": [
-        "external:MFFU-evaluation-purchase-and-connection",
+        "pr:reppiks490/Icarus#643@997f22029b648823a9bed4e0cd4de06183dbc7f0",
+        "external:MFFU-account-not-purchased",
         "constraint:live_broker_arming=false"
       ],
       "goal": "Complete owner-operated NinjaTrader Sim101 trading readiness and advance MFFU plan-safe trading functionality; no live broker arming.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-11T15:27:00Z",
-      "latest_summary": "Entry adapter connected to real observer and verified66 tests; exact disabled AddOn source installed/csc compiled/native DLL observed. Add durable operation dispatch receipts to separate cancel/change/flatten request acknowledgements from original submit IDs. Account not purchased; no orders or arming.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-11T16:07:00Z",
+      "latest_summary": "Published reviewed disabled MFFU candidate PR643 at997f2202;459 local MFFU tests passed and exact canonical Git AddOn source4703A8E7 installed/nativecompiled. Hosted checks running; no merge yet. Continue read-only risk/ledger reuse mapping while waiting.",
+      "latest_type": "WAITING",
       "model_family": "codex",
-      "phase": "production-adapter-and-operation-acknowledgements",
+      "phase": "pr643-hosted-checks-next-admission-ledger-context",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5785,7 +5786,7 @@
     "stale": 100,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-11T15:59:08.722146Z",
+  "generated_at_utc": "2026-12-11T16:07:10.528883Z",
   "owner_status": {
     "claude": {
       "active": false,
