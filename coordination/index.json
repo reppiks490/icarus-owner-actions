@@ -4840,44 +4840,55 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "icarus_engine/connections-ui.js",
-        "tests_engine/test_mffu_order_lifecycle.py"
+        "icarus_futures/risk.py",
+        "icarus_futures/engine.py",
+        "tests_engine/test_portfolio_risk.py"
       ],
       "declared_targets": [
         {
-          "path": "icarus_engine/connections-ui.js",
+          "path": "icarus_futures/risk.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_mffu_order_lifecycle.py",
+          "path": "icarus_futures/engine.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_portfolio_risk.py",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
-        "pr:reppiks490/Icarus#643",
-        "github-job:150107222144",
-        "constraint:live_broker_arming=false"
+        "pr:reppiks490/Icarus#643@a2f66936608091c9e51291618b538fe14b362a6d",
+        "constraint:live_broker_arming=false",
+        "handoff:broker-ledger-seam-20261211T1700Z",
+        "handoff:admission-reuse-map-20261211-agent"
       ],
       "goal": "Complete owner-operated NinjaTrader Sim101 trading readiness and advance MFFU plan-safe trading functionality; no live broker arming.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-11T16:10:00Z",
-      "latest_summary": "Hosted mffu chunk found UI still pinned old58e package while current source changed. Update immutable dashboard sourceBase to reviewed997f2202 and package-blob tests; preserve all other Connections UI behavior and other worktree dirty files.",
+      "last_event_at_utc": "2026-12-11T17:03:39Z",
+      "latest_summary": "Fix futures RiskGovernor/ExecutionEngine admission so already-working unfilled quantities reserve capacity, preventing separate same-side orders from each passing the full contract cap. Preserve fail-closed behavior for cancel-pending and ambiguous orders. This is internal simulation risk hardening and does not qualify or arm MFFU.",
       "latest_type": "PLAN",
       "model_family": "codex",
-      "phase": "pr643-package-download-pin-repair",
+      "phase": "futures-pending-order-risk-reservation",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "icarus_engine/connections-ui.js",
-        "tests_engine/test_mffu_order_lifecycle.py"
+        "icarus_futures/risk.py",
+        "icarus_futures/engine.py",
+        "tests_engine/test_portfolio_risk.py"
       ],
       "reserved_targets": [
         {
-          "path": "icarus_engine/connections-ui.js",
+          "path": "icarus_futures/risk.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests_engine/test_mffu_order_lifecycle.py",
+          "path": "icarus_futures/engine.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_portfolio_risk.py",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -5786,7 +5797,7 @@
     "stale": 100,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-11T16:09:50.990578Z",
+  "generated_at_utc": "2026-12-11T17:03:52.688109Z",
   "owner_status": {
     "claude": {
       "active": false,
