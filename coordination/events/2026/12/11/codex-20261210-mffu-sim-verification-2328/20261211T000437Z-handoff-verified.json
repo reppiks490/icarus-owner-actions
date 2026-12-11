@@ -1,0 +1,36 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261211T000437Z-handoff-verified",
+  "session_id": "codex-20261210-mffu-sim-verification-2328",
+  "at_utc": "2026-12-11T00:04:37Z",
+  "type": "HANDOFF",
+  "phase": "awaiting-owner-editor-and-sim101-receipts",
+  "summary": "Package and independent simulation verification are complete. All 30 exact-head checks passed, including all eight Windows package fixtures on both runs. Final handoff is verified from a second checkout. The owner-PC session retains the genuine Editor compile/load and native Sim101 callbacks, with local practice and MFFU account qualification kept distinct.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md"
+    }
+  ],
+  "dependencies": [
+    "session:codex-20261210-nt-sim101-01a26080",
+    "external:owner-ninjatrader-editor-and-simulation"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#641@a54353d1f49473e6ccae2093ef912dda89c07e19",
+    "github-run:48674179836",
+    "github-run:48674115265",
+    "github-run:48674180443",
+    "https://github.com/reppiks490/icarus-owner-actions/blob/51aad4e7f00b8e3715315796a5eed435588365a5/coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md",
+    "sha256:cfdc9a84142b288525f6b552ea8a2a6bd563ce40acdbe7fe922f93527d76c4df",
+    "https://github.com/reppiks490/Icarus/pull/640#issuecomment-7604314117"
+  ],
+  "coordination_mode": "cooperate",
+  "cooperates_with": [
+    "codex-20261210-nt-sim101-01a26080"
+  ]
+}
