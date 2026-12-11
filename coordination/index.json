@@ -5136,23 +5136,11 @@
       "model_family": "openai",
       "phase": "practice-order-entry",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/nt_sim101.py",
-        "scripts/Open-IcarusPracticeTicket.ps1"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/nt_sim101.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "scripts/Open-IcarusPracticeTicket.ps1",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261210-nt-sim101-01a26080",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5856,10 +5844,10 @@
   "counts": {
     "active": 101,
     "collisions": 0,
-    "stale": 98,
+    "stale": 99,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-11T06:12:18.148931Z",
+  "generated_at_utc": "2026-12-11T08:00:39.304079Z",
   "owner_status": {
     "claude": {
       "active": false,
