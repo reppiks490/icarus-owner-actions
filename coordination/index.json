@@ -4843,6 +4843,32 @@
     },
     {
       "actor": "Codex",
+      "branch": "codex/nt-sim101-orders-20261210",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "constraint:live-broker-arming-disabled",
+        "external:exact-MFFU-plan-and-account-qualification"
+      ],
+      "goal": "Complete owner-operated NinjaTrader Sim101 trading readiness and advance MFFU plan-safe trading functionality; no live broker arming.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-11T04:20:29Z",
+      "latest_summary": "Complete owner-operated NinjaTrader Sim101 trading readiness and advance MFFU plan-safe trading functionality; no live broker arming.",
+      "latest_type": "REGISTERED",
+      "model_family": "codex",
+      "phase": "registered",
+      "pr": null,
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261210-mffu-sim101-completion-01a26080",
+      "stale": false,
+      "status": "active"
+    },
+    {
+      "actor": "Codex",
       "branch": "codex/mffu-readback-store-audit-20261210",
       "cooperates_with": [],
       "coordination_mode": "independent",
@@ -5749,12 +5775,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 100,
+    "active": 101,
     "collisions": 0,
     "stale": 98,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-11T03:14:23.799307Z",
+  "generated_at_utc": "2026-12-11T04:20:44.066059Z",
   "owner_status": {
     "claude": {
       "active": false,
