@@ -5007,28 +5007,45 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "tests_engine/test_mffu_ninjatrader_bridge.py"
+        "icarus_engine/connections-ui.js",
+        "tests_engine/test_connections_layout_browser.py"
       ],
       "declared_targets": [
         {
-          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
+          "path": "icarus_engine/connections-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_connections_layout_browser.py",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [],
       "goal": "Qualify ICARUS practice order entry on the owner PC",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-10T21:32:42Z",
-      "latest_summary": "Cover strategy receipt atomicity in bridge regression tests",
+      "last_event_at_utc": "2026-12-11T02:17:21Z",
+      "latest_summary": "Select MFFU Evaluation first with 25K and 50K size defaults",
       "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "practice-order-entry",
       "pr": null,
-      "reclaimable": true,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reclaimable": false,
+      "reserved_paths": [
+        "icarus_engine/connections-ui.js",
+        "tests_engine/test_connections_layout_browser.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/connections-ui.js",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_connections_layout_browser.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261210-nt-sim101-01a26080",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -5732,10 +5749,10 @@
   "counts": {
     "active": 100,
     "collisions": 0,
-    "stale": 99,
+    "stale": 98,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-11T02:13:56.537095Z",
+  "generated_at_utc": "2026-12-11T02:17:38.655398Z",
   "owner_status": {
     "claude": {
       "active": false,
