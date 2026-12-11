@@ -1,0 +1,21 @@
+{
+  "goal": "Complete owner-operated NinjaTrader Sim101 trading readiness and advance MFFU plan-safe trading functionality; no live broker arming.",
+  "stale_after_minutes": 240,
+  "branch": "codex/nt-sim101-orders-20261210",
+  "actor": "Codex",
+  "home_repo": "reppiks490/Icarus",
+  "pr": null,
+  "initial_dependencies": [
+    "constraint:live-broker-arming-disabled",
+    "external:exact-MFFU-plan-and-account-qualification"
+  ],
+  "session_id": "codex-20261210-mffu-sim101-completion-01a26080",
+  "schema_version": "icarus-coordination-session-v2",
+  "model_family": "codex",
+  "started_at_utc": "2026-12-11T04:20:29Z",
+  "capabilities": [
+    "owner-pc",
+    "local-tests",
+    "ninjatrader-simulation"
+  ]
+}
