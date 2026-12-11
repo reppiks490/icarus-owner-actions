@@ -64,3 +64,18 @@ I checked why no update from the owner-PC session had appeared. The original one
 - Published a new `WAITING` event in the shared coordination board for this post-reset check. The live dependency remains owner-PC verification of the installed-file digest, Editor compile and load, and actual source-qualified Sim101 callbacks and final positions/orders.
 
 No new MFFU qualification is being claimed. The existing verified Windows fixtures, synthetic replay, and 30 successful GitHub checks are linked above. The current handoff and outstanding native evidence are tracked by [#640](https://github.com/reppiks490/Icarus/pull/640#issuecomment-7604314117).
+
+
+## PR #640 merge webhook review — 2026-12-11 02:12 UTC
+
+**Status: still waiting on owner-PC native qualification.** The matching GitHub webhook reported PR #640 closed and merged by `reppiks490`. I re-read #640's discussion, #641, the shared coordination board, the owner-PC session record and its event directory.
+
+- #640 merged at **2026-12-11 02:08:29 UTC** as `8a368b15f9f54aeb051a40c01271ae04d2dd226a`. The AddOn at `main` remains Git blob `0361a10bab115558ae7516cf51729a6d6d73737f`. This verifies the merged source identity only; it does not establish the installed-file SHA-256.
+- #640 has three discussion entries. The newest is still the independent verification comment at `2026-12-10 23:42:46 UTC`; no owner-PC reply or newly supplied evidence followed it. The advertised owner branch `codex/nt-sim101-orders-20261210` is still absent from the Icarus branch search.
+- The owner-PC session's shared record remains marked stale/reclaimable and its event directory still contains only the four Dec 10 claim/update events. No event supplies an installed AddOn hash, NinjaScript Editor compile/load result, fresh source-qualified Sim101 OrderUpdate or ExecutionUpdate callback, or reconciled final position and working-order state.
+- #641 remains open. Its newest review comment (Dec 10 23:57:50 UTC) says the Windows guard checks nonempty/zero skips but may not assert every named case; a synthetic missing-case example passed that guard. The reviewer explicitly says this does not establish an omission in the hosted Windows run. This is a separate CI coverage follow-up, not native qualification evidence.
+- On the merge commit, post-merge `tests` and `verify` were still in progress at the latest read; `source-integrity` and `aura-research-campaign` had succeeded. These hosted checks do not provide owner-device observations.
+- Keep the evidence classes separate: the #581 historical SDK compiler receipt is source-level compile evidence; #641 Windows tests and the loopback replay are synthetic; native Sim101 practice remains unverified; MFFU account/plan qualification remains a separate future gate. Final native position and working orders have not been supplied.
+- No raw logs, credentials, pairing values, or account identifiers were read or published. Live execution remains disabled.
+
+The PR #640 merge and current waiting state are recorded in [the shared WAITING event](https://github.com/reppiks490/icarus-owner-actions/blob/main/coordination/events/2026/12/11/codex-20261210-mffu-sim-verification-2328/20261211T021045Z-pr640-merged.json). Continue on the next matching PR update and stop only when the native qualification is verified and documented.
