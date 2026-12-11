@@ -4847,147 +4847,54 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "docs/integrations/NT_SIM101.md",
-        "icarus_engine/mffu_command_journal.py",
-        "icarus_engine/mffu_ninjatrader_bridge.py",
-        "icarus_engine/nt_sim101.py",
-        "icarus_engine/nt_sim101_ticket.py",
-        "icarus_engine/nt_sim101_transport.ps1",
-        "pyproject.toml",
-        "scripts/Open-IcarusPracticeTicket.ps1",
-        "tests_engine/test_mffu_command_journal.py",
-        "tests_engine/test_mffu_ninjatrader_bridge.py",
-        "tests_engine/test_nt_sim101.py",
-        "tests_engine/test_nt_sim101_ticket.py"
+        "icarus_engine/mffu_policy.py",
+        "tests_engine/test_mffu_policy.py",
+        "icarus_engine/verify.py"
       ],
       "declared_targets": [
         {
-          "path": "docs/integrations/NT_SIM101.md",
+          "path": "icarus_engine/mffu_policy.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/mffu_command_journal.py",
+          "path": "tests_engine/test_mffu_policy.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/mffu_ninjatrader_bridge.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/nt_sim101.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/nt_sim101_ticket.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/nt_sim101_transport.ps1",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "pyproject.toml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "scripts/Open-IcarusPracticeTicket.ps1",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_command_journal.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_nt_sim101.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_nt_sim101_ticket.py",
+          "path": "icarus_engine/verify.py",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
         "main:8a368b15f9f54aeb051a40c01271ae04d2dd226a",
-        "review:APPROVE",
-        "local:101-focused-tests-passed",
-        "owner-runtime:ATI-connected-Sim101",
-        "constraint:live-broker-arming-disabled",
-        "external:exact-MFFU-plan-and-account-qualification"
+        "external:exact-MFFU-plan-and-account-qualification",
+        "constraint:live-broker-arming-disabled"
       ],
       "goal": "Complete owner-operated NinjaTrader Sim101 trading readiness and advance MFFU plan-safe trading functionality; no live broker arming.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-11T04:20:53Z",
-      "latest_summary": "Publish the independently reviewed Sim101 practice ticket and durable MFFU proposal-term receipts after exact-main refresh; preserve all live broker gates and user-owned evaluation-default changes.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-11T04:28:48Z",
+      "latest_summary": "Repair date-stamped MFFU public preview gaps and explicit CI test routing while preserving unverified account, route, and execution blockers.",
+      "latest_type": "UPDATE",
       "model_family": "codex",
-      "phase": "sim101-owner-ticket-and-mffu-proposal-receipts",
+      "phase": "mffu-public-rule-preview-and-ci-routing",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "docs/integrations/NT_SIM101.md",
-        "icarus_engine/mffu_command_journal.py",
-        "icarus_engine/mffu_ninjatrader_bridge.py",
-        "icarus_engine/nt_sim101.py",
-        "icarus_engine/nt_sim101_ticket.py",
-        "icarus_engine/nt_sim101_transport.ps1",
-        "pyproject.toml",
-        "scripts/Open-IcarusPracticeTicket.ps1",
-        "tests_engine/test_mffu_command_journal.py",
-        "tests_engine/test_mffu_ninjatrader_bridge.py",
-        "tests_engine/test_nt_sim101.py",
-        "tests_engine/test_nt_sim101_ticket.py"
+        "icarus_engine/mffu_policy.py",
+        "tests_engine/test_mffu_policy.py",
+        "icarus_engine/verify.py"
       ],
       "reserved_targets": [
         {
-          "path": "docs/integrations/NT_SIM101.md",
+          "path": "icarus_engine/mffu_policy.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/mffu_command_journal.py",
+          "path": "tests_engine/test_mffu_policy.py",
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/mffu_ninjatrader_bridge.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/nt_sim101.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/nt_sim101_ticket.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/nt_sim101_transport.ps1",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "pyproject.toml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "scripts/Open-IcarusPracticeTicket.ps1",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_command_journal.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_nt_sim101.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_nt_sim101_ticket.py",
+          "path": "icarus_engine/verify.py",
           "repo": "reppiks490/Icarus"
         }
       ],
@@ -5901,43 +5808,14 @@
       "status": "active"
     }
   ],
-  "collisions": [
-    {
-      "path_pairs": [
-        [
-          "icarus_engine/nt_sim101.py",
-          "icarus_engine/nt_sim101.py"
-        ],
-        [
-          "scripts/Open-IcarusPracticeTicket.ps1",
-          "scripts/Open-IcarusPracticeTicket.ps1"
-        ]
-      ],
-      "repo": "reppiks490/Icarus",
-      "sessions": [
-        "codex-20261210-mffu-sim101-completion-01a26080",
-        "codex-20261210-nt-sim101-01a26080"
-      ],
-      "severity": "collision",
-      "target_pairs": [
-        [
-          "icarus_engine/nt_sim101.py",
-          "icarus_engine/nt_sim101.py"
-        ],
-        [
-          "scripts/Open-IcarusPracticeTicket.ps1",
-          "scripts/Open-IcarusPracticeTicket.ps1"
-        ]
-      ]
-    }
-  ],
+  "collisions": [],
   "counts": {
     "active": 101,
-    "collisions": 1,
+    "collisions": 0,
     "stale": 98,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-11T04:21:25.674338Z",
+  "generated_at_utc": "2026-12-11T04:29:01.208706Z",
   "owner_status": {
     "claude": {
       "active": false,
