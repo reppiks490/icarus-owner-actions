@@ -4883,17 +4883,19 @@
         }
       ],
       "dependencies": [
-        "main:8a368b15f9f54aeb051a40c01271ae04d2dd226a",
-        "external:exact-MFFU-plan-stage-size-variant-account-and-agreement",
-        "constraint:live_broker_arming=false"
+        "github-run:48719851276",
+        "github-run:48719851323",
+        "github-run:48719845567",
+        "external:exact-MFFU-account-and-agreement",
+        "external:owner-device-exact-addon-install-compile-and-simulation"
       ],
       "goal": "Complete owner-operated NinjaTrader Sim101 trading readiness and advance MFFU plan-safe trading functionality; no live broker arming.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-11T05:09:00Z",
-      "latest_summary": "Record successful owner-authorized Sim101 fill, completion of the source-backed MFFU Rapid preview and CI-routing fixes, independent review, and exact state of the still-unqualified MFFU execution path.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-11T05:23:27Z",
+      "latest_summary": "PR #642 is published at exact head while required hosted CI completes; continue independent MFFU-specific implementation audit and preserve all account/live broker gates.",
+      "latest_type": "WAITING",
       "model_family": "codex",
-      "phase": "independent-review-and-pr-ci-repair",
+      "phase": "exact-head-ci-running-and-mffu-route-audit",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5868,7 +5870,7 @@
     "stale": 98,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-11T05:12:52.111162Z",
+  "generated_at_utc": "2026-12-11T05:24:42.289883Z",
   "owner_status": {
     "claude": {
       "active": false,
