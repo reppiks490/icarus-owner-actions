@@ -1,0 +1,25 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261211T160700Z-waiting-pr643-ci",
+  "session_id": "codex-20261210-mffu-sim101-completion-01a26080",
+  "at_utc": "2026-12-11T16:07:00Z",
+  "type": "WAITING",
+  "phase": "pr643-hosted-checks-next-admission-ledger-context",
+  "summary": "Published reviewed disabled MFFU candidate PR643 at997f2202;459 local MFFU tests passed and exact canonical Git AddOn source4703A8E7 installed/nativecompiled. Hosted checks running; no merge yet. Continue read-only risk/ledger reuse mapping while waiting.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#643@997f22029b648823a9bed4e0cd4de06183dbc7f0",
+    "external:MFFU-account-not-purchased",
+    "constraint:live_broker_arming=false"
+  ],
+  "evidence": [
+    "459passed6245deselected307.56s; independent code review no remaining new correctness blockers.",
+    "Canonical AddOn4703A8E74FD21B537CDBA387EF30AFDAF2AFB702E04DA2D2AAAA32599A8D5C91 / Gita6f3f5602caf8e8eff526cec06502631cb8fafef; nativeDLL06452B6B17816DC2B367DFD1B1479027CA1123DCE6F1FE349E3D172FFEA1D26A.",
+    "Wheel2514E2445F8032F7DC9C3762345D3CCB9A53959E2E07C2F1E7834513631A6118; independent provenance PASS handoff6A2AA818D1A1D23CC9734A59A2678376A3E524EF62E6C306E572FB2ADD57D604."
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
