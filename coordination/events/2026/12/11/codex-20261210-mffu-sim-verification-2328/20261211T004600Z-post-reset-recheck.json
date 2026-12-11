@@ -1,0 +1,33 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261211T004600Z-post-reset-recheck",
+  "session_id": "codex-20261210-mffu-sim-verification-2328",
+  "at_utc": "2026-12-11T00:46:00Z",
+  "type": "WAITING",
+  "phase": "awaiting-native-ninjatrader-receipt",
+  "summary": "Ran the overdue MFFU follow-up inline after run_now returned its prompt. Re-read shared activity and PR discussion. No new owner-PC receipt, event or practice branch has appeared. The selected project environment is Linux without NinjaTrader, PowerShell or a C# compiler, so continue waiting for the claimed owner-PC observer.",
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md"
+    }
+  ],
+  "dependencies": [
+    "session:codex-20261210-nt-sim101-01a26080",
+    "external:owner-windows-ninjatrader-editor-and-sim101"
+  ],
+  "evidence": [
+    "pr:reppiks490/Icarus#640",
+    "pr:reppiks490/Icarus#641@a54353d1f49473e6ccae2093ef912dda89c07e19",
+    "coordination:peer-events=4-through-2026-12-10T21:32:42Z",
+    "environment:linux-no-ninjatrader-powershell-dotnet-csc"
+  ],
+  "coordination_mode": "cooperate",
+  "cooperates_with": [
+    "codex-20261210-nt-sim101-01a26080"
+  ]
+}
