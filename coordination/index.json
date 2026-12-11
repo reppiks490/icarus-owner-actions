@@ -4817,15 +4817,15 @@
       ],
       "dependencies": [
         "session:codex-20261210-nt-sim101-01a26080",
-        "external:owner-ninjatrader-editor-and-simulation"
+        "external:owner-windows-ninjatrader-editor-and-sim101"
       ],
       "goal": "Independently verify MFFU NinjaTrader compile and simulation evidence and coordinate with the existing practice session.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-11T00:04:37Z",
-      "latest_summary": "Package and independent simulation verification are complete. All 30 exact-head checks passed, including all eight Windows package fixtures on both runs. Final handoff is verified from a second checkout. The owner-PC session retains the genuine Editor compile/load and native Sim101 callbacks, with local practice and MFFU account qualification kept distinct.",
-      "latest_type": "HANDOFF",
+      "last_event_at_utc": "2026-12-11T00:46:00Z",
+      "latest_summary": "Ran the overdue MFFU follow-up inline after run_now returned its prompt. Re-read shared activity and PR discussion. No new owner-PC receipt, event or practice branch has appeared. The selected project environment is Linux without NinjaTrader, PowerShell or a C# compiler, so continue waiting for the claimed owner-PC observer.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "awaiting-owner-editor-and-sim101-receipts",
+      "phase": "awaiting-native-ninjatrader-receipt",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5024,18 +5024,11 @@
       "model_family": "openai",
       "phase": "practice-order-entry",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "tests_engine/test_mffu_ninjatrader_bridge.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261210-nt-sim101-01a26080",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5739,10 +5732,10 @@
   "counts": {
     "active": 100,
     "collisions": 0,
-    "stale": 98,
+    "stale": 99,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-11T00:05:06.841955Z",
+  "generated_at_utc": "2026-12-11T00:46:17.478084Z",
   "owner_status": {
     "claude": {
       "active": false,
