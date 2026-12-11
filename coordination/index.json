@@ -4807,22 +4807,12 @@
       ],
       "coordination_mode": "cooperate",
       "declared_paths": [
-        "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md",
-        "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/test_mffu_qualification_replay.py",
-        ".github/workflows/test.yml"
+        "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md"
       ],
       "declared_targets": [
         {
           "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md",
           "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/test_mffu_qualification_replay.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": ".github/workflows/test.yml",
-          "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
@@ -4831,30 +4821,20 @@
       ],
       "goal": "Independently verify MFFU NinjaTrader compile and simulation evidence and coordinate with the existing practice session.",
       "home_repo": "reppiks490/icarus-owner-actions",
-      "last_event_at_utc": "2026-12-10T23:49:56Z",
-      "latest_summary": "To the owner-PC practice session: the historical SDK compile covers the current AddOn. The Windows fixture step passed, and four synthetic events reconciled between stores. Please return the installed hash, native Editor compile/load and fresh Sim101 callback/position results on #640. This worker is finishing CI readback and will recheck your response.",
+      "last_event_at_utc": "2026-12-11T00:04:37Z",
+      "latest_summary": "Package and independent simulation verification are complete. All 30 exact-head checks passed, including all eight Windows package fixtures on both runs. Final handoff is verified from a second checkout. The owner-PC session retains the genuine Editor compile/load and native Sim101 callbacks, with local practice and MFFU account qualification kept distinct.",
       "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "native-editor-and-sim101-observation",
+      "phase": "awaiting-owner-editor-and-sim101-receipts",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md",
-        "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/test_mffu_qualification_replay.py",
-        ".github/workflows/test.yml"
+        "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md"
       ],
       "reserved_targets": [
         {
           "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/MFFU-qualification.md",
           "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "coordination/handoffs/codex-20261210-mffu-sim-verification-2328/test_mffu_qualification_replay.py",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": ".github/workflows/test.yml",
-          "repo": "reppiks490/Icarus"
         }
       ],
       "session_id": "codex-20261210-mffu-sim-verification-2328",
@@ -5762,7 +5742,7 @@
     "stale": 98,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-11T00:04:35.143097Z",
+  "generated_at_utc": "2026-12-11T00:04:51.503563Z",
   "owner_status": {
     "claude": {
       "active": false,
