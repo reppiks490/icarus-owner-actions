@@ -1,0 +1,70 @@
+{
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "at_utc": "2026-12-11T06:11:22Z",
+  "summary": "Implemented and verified a bounded MFFU command-journal and NinjaTrader callback-correlation slice; route remains fail-closed and no MFFU command can yet be issued.",
+  "phase": "durable-command-correlation-slice-review-pending",
+  "type": "UPDATE",
+  "coordination_mode": "independent",
+  "next_action": "Complete independent review and event-recovery/strategy-ledger integration. Keep execution_authorized=false and AddOn dispatch disabled until exact MFFU Evaluation agreement, risk gates, complete reconciliation, owner-device compile, and owner-authorized MFFU Simulation proof are satisfied.",
+  "session_id": "codex-20261210-mffu-sim101-completion-01a26080",
+  "event_id": "20261211T061122Z-update-durable-command-correlation",
+  "schema_version": "icarus-coordination-event-v2",
+  "dependencies": [
+    "main:f4438cd469f84bbda754697435ca7a495abbc2ee",
+    "external:exact-MFFU-account-agreement-and-identity",
+    "constraint:live_broker_arming=false",
+    "review:independent-slice-review-pending",
+    "external:owner-device-MFFU-Simulation-account"
+  ],
+  "evidence": [
+    "Current origin/main remains f4438cd469f84bbda754697435ca7a495abbc2ee; ACTIVE read at 2026-12-11T05:46:55Z reports zero collisions and the route session reservation remains present.",
+    "Parent changes add atomic SQLite one-shot command claims, durable ATTEMPTED state before command exposure, and ATTEMPTED-to-OBSERVED transition in the same transaction as a matching new broker fact.",
+    "NinjaTrader AddOn changes tag orders with ICARUS-CMD-<full command_id> and emit exact tag/ID under event schema /2; compile-time dispatch remains false.",
+    "Python bridge accepts exact v1 and v2 event schemas and checks full command ID/name tag consistency.",
+    "Focused suite passed: 102 tests in 3.25s across MFFU journal, bridge, readback reconciliation, and AddOn source-contract tests. git diff --check passed.",
+    "The command producer is still absent, commands() still returns no commands, C# dispatch remains disabled, and broker events remain unreconciled to the ICARUS strategy ledger.",
+    "Read-only Control Center screenshot at 2026-12-11T06:08Z displayed Sim101 on Simulation; it did not show an MFFU account. No account or order action was taken.",
+    "Independent code review is pending; native NinjaScript compile and owner-operated MFFU Simulation are unverified."
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_command_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "integration/mffu-ninjatrader/IcarusMffuBridge.cs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_command_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_order_lifecycle.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/integrations/MFFU.md"
+    }
+  ],
+  "paths": [
+    "icarus_engine/mffu_ninjatrader_bridge.py",
+    "icarus_engine/mffu_command_journal.py",
+    "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
+    "tests_engine/test_mffu_ninjatrader_bridge.py",
+    "tests_engine/test_mffu_command_journal.py",
+    "tests_engine/test_mffu_order_lifecycle.py",
+    "docs/integrations/MFFU.md"
+  ]
+}
