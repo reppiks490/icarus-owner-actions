@@ -1,0 +1,39 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261211170339-plan-pending-order-reservations",
+  "session_id": "codex-20261210-mffu-sim101-completion-01a26080",
+  "at_utc": "2026-12-11T17:03:39Z",
+  "type": "PLAN",
+  "phase": "futures-pending-order-risk-reservation",
+  "summary": "Fix futures RiskGovernor/ExecutionEngine admission so already-working unfilled quantities reserve capacity, preventing separate same-side orders from each passing the full contract cap. Preserve fail-closed behavior for cancel-pending and ambiguous orders. This is internal simulation risk hardening and does not qualify or arm MFFU.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_futures/risk.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_futures/engine.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_portfolio_risk.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#643@a2f66936608091c9e51291618b538fe14b362a6d",
+    "constraint:live_broker_arming=false",
+    "handoff:broker-ledger-seam-20261211T1700Z",
+    "handoff:admission-reuse-map-20261211-agent"
+  ],
+  "evidence": [
+    "Admission reuse review: current futures ExecutionEngine portfolio passes filled positions and ambiguous state but omits OrderBook.live().remaining.",
+    "SimVenue tests can verify pending exposure without account, broker or live order access.",
+    "Current canonical owner-actions main collisions snapshot at 2026-12-11T16:09:50.990578Z reported zero collisions; only current session; new target files are disjoint from existing reservation."
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
