@@ -1,0 +1,60 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261211173029-plan-mffu-operation-ack",
+  "session_id": "codex-20261210-mffu-sim101-completion-01a26080",
+  "at_utc": "2026-12-11T17:30:29Z",
+  "type": "PLAN",
+  "phase": "mffu-operation-specific-broker-acknowledgements",
+  "summary": "Implement durable operation-specific broker-state acknowledgements for NinjaTrader Simulation cancel/change/flatten commands, correlated to exact command IDs and target orders. Local API CALL_RETURNED remains non-terminal; execution/admission/arming gates stay disabled.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "integration/mffu-ninjatrader/IcarusMffuBridge.cs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_command_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/mffu_simulation_route.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_order_lifecycle.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_command_journal.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_ninjatrader_bridge.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_mffu_simulation_route.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#643@a2f66936608091c9e51291618b538fe14b362a6d",
+    "constraint:live_broker_arming=false",
+    "constraint:mffu_account_not_purchased",
+    "handoff:20261211-mffu-route-architecture-01a26080",
+    "handoff:risk-reservation-review-20261211"
+  ],
+  "evidence": [
+    "Current exact-head source review found AddOn local call receipts do not confirm broker completion for cancel/change/flatten; order callbacks retain original submit tag.",
+    "Synthetic/unit tests and non-installing SDK compilation can validate this slice without a connected account or order submission.",
+    "Current coordination snapshot generated 2026-12-11T17:04:11.531708Z reported zero collisions and the current session's only explicit source targets were the separate futures risk files; recheck before publication because snapshot is stale."
+  ],
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
