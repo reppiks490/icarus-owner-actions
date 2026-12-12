@@ -5199,22 +5199,76 @@
       "branch": "codex/adapter-recovery-20261212",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "work/handoffs/icarus-20261212",
+        "tools/provider_exhaustive_collection.py",
+        "tests/test_provider_exhaustive_collection.py",
+        "icarus_futures/engine.py",
+        "tests/test_paper_recovery_pause.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "work/handoffs/icarus-20261212",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tools/provider_exhaustive_collection.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_provider_exhaustive_collection.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "icarus_futures/engine.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests/test_paper_recovery_pause.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
         "constraint:no-live-actions"
       ],
       "goal": "Reconcile federation work and qualify existing offline adapters. Preserve MFFU package ownership and all execution gates.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-12T06:32:09Z",
-      "latest_summary": "Reconcile federation work and qualify existing offline adapters. Preserve MFFU package ownership and all execution gates.",
-      "latest_type": "REGISTERED",
+      "last_event_at_utc": "2026-12-12T06:34:10Z",
+      "latest_summary": "Review and repair empty provider receipts and paper restart state on isolated branches. Inventory federation PRs and contract evidence. MFFU installer and live routes excluded.",
+      "latest_type": "CLAIM",
       "model_family": "codex",
-      "phase": "registered",
+      "phase": "offline-adapter-review",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "work/handoffs/icarus-20261212",
+        "tools/provider_exhaustive_collection.py",
+        "tests/test_provider_exhaustive_collection.py",
+        "icarus_futures/engine.py",
+        "tests/test_paper_recovery_pause.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "work/handoffs/icarus-20261212",
+          "repo": "reppiks490/icarus-owner-actions"
+        },
+        {
+          "path": "tools/provider_exhaustive_collection.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_provider_exhaustive_collection.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "icarus_futures/engine.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests/test_paper_recovery_pause.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261212-adapter-recovery-0632",
       "stale": false,
       "status": "active"
@@ -5786,7 +5840,7 @@
     "stale": 100,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-12T06:34:08.581432Z",
+  "generated_at_utc": "2026-12-12T06:34:20.672525Z",
   "owner_status": {
     "claude": {
       "active": false,
