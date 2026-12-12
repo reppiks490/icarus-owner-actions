@@ -1,0 +1,18 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261212-adapter-recovery-0632",
+  "actor": "Codex",
+  "model_family": "codex",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/adapter-recovery-20261212",
+  "started_at_utc": "2026-12-12T06:32:09Z",
+  "stale_after_minutes": 240,
+  "goal": "Reconcile federation work and qualify existing offline adapters. Preserve MFFU package ownership and all execution gates.",
+  "capabilities": [
+    "source-review",
+    "offline-tests"
+  ],
+  "initial_dependencies": [
+    "constraint:no-live-actions"
+  ]
+}
