@@ -1,0 +1,54 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261212-adapter-recovery-0632",
+  "event_id": "20261212T063453Z-adapter-paths",
+  "type": "UPDATE",
+  "at_utc": "2026-12-12T06:34:53Z",
+  "phase": "adapter-paths",
+  "summary": "Correct paper test location to tests_engine and include isolated B18 pressure and depth receipt adapters. No runtime wiring, provider collection or broker activity.",
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "work/handoffs/icarus-20261212"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/provider_exhaustive_collection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_provider_exhaustive_collection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_futures/engine.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_paper_recovery_pause.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/umbra_lab/pressure_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_umbra_pressure_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/databento_depth_research_context.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_databento_depth_research_context.py"
+    }
+  ],
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus"
+  ],
+  "evidence": [],
+  "dependencies": []
+}
