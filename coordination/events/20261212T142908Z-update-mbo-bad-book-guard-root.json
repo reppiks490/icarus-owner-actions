@@ -1,0 +1,39 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261212T142908Z-update-mbo-bad-book-guard-root",
+  "session_id": "codex-20261212-mbo-http-coverage-root",
+  "at_utc": "2026-12-12T14:29:08Z",
+  "type": "UPDATE",
+  "phase": "snapshot-integrity-guard",
+  "summary": "Expand the PR #650 workstream to close the prior conditional F_MAYBE_BAD_BOOK residual. Databento defines this flag as an unrecoverable channel gap; live snapshots transition from snapshot rows into realtime rows, and the adapter may consume realtime rows until the F_LAST barrier. Reject flagged rows before publishing a purportedly complete book and cover this path offline.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/feeds/databento.py",
+    "tests_engine/test_databento.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/feeds/databento.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_databento.py"
+    }
+  ],
+  "dependencies": [
+    "official-docs:Databento common MBO flags; F_MAYBE_BAD_BOOK=4 means unrecoverable channel gap",
+    "official-docs:Databento live snapshot sequence is snapshot records followed by realtime; first F_LAST closes validity barrier",
+    "constraint:no-provider-runtime-account-native-or-order-actions"
+  ],
+  "evidence": [
+    "https://databento.com/docs/conventions/common-fields-enums-types",
+    "https://databento.com/docs/conventions/mbo-snapshot",
+    "local-sdk:databento 0.87.0 exposes F_LAST=128, F_SNAPSHOT=32, F_MAYBE_BAD_BOOK=4"
+  ],
+  "next_action": "Add fail-closed SDK flag availability and record rejection, update fake SDK to actual bit values, add realtime-gap-before-F_LAST regression, and rerun adapter tests.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
