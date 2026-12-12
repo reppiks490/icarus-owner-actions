@@ -5274,72 +5274,38 @@
       "model_family": "codex",
       "phase": "provider-evidence",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "work/handoffs/icarus-20261212",
-        "tools/provider_exhaustive_collection.py",
-        "tests/test_provider_exhaustive_collection.py",
-        "icarus_futures/engine.py",
-        "tests_engine/test_paper_recovery_pause.py",
-        "icarus_engine/umbra_lab/pressure_admission.py",
-        "tests_engine/test_umbra_pressure_admission.py",
-        "tools/databento_depth_research_context.py",
-        "tests/test_databento_depth_research_context.py",
-        "tools/provider_research_context.py",
-        "tests/test_provider_page_evidence.py",
-        "tools/provider_archive_intake.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "work/handoffs/icarus-20261212",
-          "repo": "reppiks490/icarus-owner-actions"
-        },
-        {
-          "path": "tools/provider_exhaustive_collection.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_provider_exhaustive_collection.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "icarus_futures/engine.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_paper_recovery_pause.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/umbra_lab/pressure_admission.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_umbra_pressure_admission.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tools/databento_depth_research_context.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_databento_depth_research_context.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tools/provider_research_context.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_provider_page_evidence.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tools/provider_archive_intake.py",
-          "repo": "reppiks490/Icarus-engine"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261212-adapter-recovery-0632",
+      "stale": true,
+      "status": "active"
+    },
+    {
+      "actor": "Codex",
+      "branch": "codex/databento-mbo-snapshot-completeness",
+      "cooperates_with": [],
+      "coordination_mode": "independent",
+      "declared_paths": [],
+      "declared_targets": [],
+      "dependencies": [
+        "review:PR650-exact-two-file-diff",
+        "constraint:edit-tests_engine/test_databento.py-only",
+        "constraint:no-provider-runtime-account-or-order-actions",
+        "constraint:preserve-source-and-serena-worktree-edits"
+      ],
+      "goal": "Close the independent PR #650 test-coverage findings for missing and explicit-null receive timestamps and undefined MBP-10 HTTP price serialization, then run exact adapter tests and obtain fresh review without changing runtime or provider state.",
+      "home_repo": "reppiks490/Icarus",
+      "last_event_at_utc": "2026-12-12T14:15:19Z",
+      "latest_summary": "Close the independent PR #650 test-coverage findings for missing and explicit-null receive timestamps and undefined MBP-10 HTTP price serialization, then run exact adapter tests and obtain fresh review without changing runtime or provider state.",
+      "latest_type": "REGISTERED",
+      "model_family": "openai",
+      "phase": "registered",
+      "pr": "650",
+      "reclaimable": false,
+      "reserved_paths": [],
+      "reserved_targets": [],
+      "session_id": "codex-20261212-mbo-http-coverage-root",
       "stale": false,
       "status": "active"
     },
@@ -5905,12 +5871,12 @@
   ],
   "collisions": [],
   "counts": {
-    "active": 101,
+    "active": 102,
     "collisions": 0,
-    "stale": 100,
+    "stale": 101,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-12T08:05:06.657515Z",
+  "generated_at_utc": "2026-12-12T14:16:31.308122Z",
   "owner_status": {
     "claude": {
       "active": false,
