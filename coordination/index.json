@@ -5204,7 +5204,11 @@
         "tools/provider_exhaustive_collection.py",
         "tests/test_provider_exhaustive_collection.py",
         "icarus_futures/engine.py",
-        "tests/test_paper_recovery_pause.py"
+        "tests_engine/test_paper_recovery_pause.py",
+        "icarus_engine/umbra_lab/pressure_admission.py",
+        "tests_engine/test_umbra_pressure_admission.py",
+        "tools/databento_depth_research_context.py",
+        "tests/test_databento_depth_research_context.py"
       ],
       "declared_targets": [
         {
@@ -5224,8 +5228,24 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests/test_paper_recovery_pause.py",
+          "path": "tests_engine/test_paper_recovery_pause.py",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/umbra_lab/pressure_admission.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_umbra_pressure_admission.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/databento_depth_research_context.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_databento_depth_research_context.py",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "dependencies": [
@@ -5233,11 +5253,11 @@
       ],
       "goal": "Reconcile federation work and qualify existing offline adapters. Preserve MFFU package ownership and all execution gates.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-12T06:34:10Z",
-      "latest_summary": "Review and repair empty provider receipts and paper restart state on isolated branches. Inventory federation PRs and contract evidence. MFFU installer and live routes excluded.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-12T06:34:53Z",
+      "latest_summary": "Correct paper test location to tests_engine and include isolated B18 pressure and depth receipt adapters. No runtime wiring, provider collection or broker activity.",
+      "latest_type": "UPDATE",
       "model_family": "codex",
-      "phase": "offline-adapter-review",
+      "phase": "adapter-paths",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5245,7 +5265,11 @@
         "tools/provider_exhaustive_collection.py",
         "tests/test_provider_exhaustive_collection.py",
         "icarus_futures/engine.py",
-        "tests/test_paper_recovery_pause.py"
+        "tests_engine/test_paper_recovery_pause.py",
+        "icarus_engine/umbra_lab/pressure_admission.py",
+        "tests_engine/test_umbra_pressure_admission.py",
+        "tools/databento_depth_research_context.py",
+        "tests/test_databento_depth_research_context.py"
       ],
       "reserved_targets": [
         {
@@ -5265,8 +5289,24 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "tests/test_paper_recovery_pause.py",
+          "path": "tests_engine/test_paper_recovery_pause.py",
           "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_engine/umbra_lab/pressure_admission.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tests_engine/test_umbra_pressure_admission.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "tools/databento_depth_research_context.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_databento_depth_research_context.py",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "session_id": "codex-20261212-adapter-recovery-0632",
@@ -5840,7 +5880,7 @@
     "stale": 100,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-12T06:34:41.720922Z",
+  "generated_at_utc": "2026-12-12T06:35:04.809014Z",
   "owner_status": {
     "claude": {
       "active": false,
