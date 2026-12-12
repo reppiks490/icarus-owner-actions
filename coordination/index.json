@@ -5287,32 +5287,42 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
+        "icarus_engine/feeds/databento.py",
         "tests_engine/test_databento.py"
       ],
       "declared_targets": [
+        {
+          "path": "icarus_engine/feeds/databento.py",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": "tests_engine/test_databento.py",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
-        "review:PR650 exact review handoff SHA-256 9FAA8DF5640AA34253BB8A15D1D13587A38A86B481A409FA82734F37B280B12D",
-        "constraint:source-file-change already present and outside this continuation's edit scope",
-        "constraint:no-provider-runtime-account-or-order-actions"
+        "official-docs:Databento common MBO flags; F_MAYBE_BAD_BOOK=4 means unrecoverable channel gap",
+        "official-docs:Databento live snapshot sequence is snapshot records followed by realtime; first F_LAST closes validity barrier",
+        "constraint:no-provider-runtime-account-native-or-order-actions"
       ],
       "goal": "Close the independent PR #650 test-coverage findings for missing and explicit-null receive timestamps and undefined MBP-10 HTTP price serialization, then run exact adapter tests and obtain fresh review without changing runtime or provider state.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-12T14:15:19Z",
-      "latest_summary": "Repair two independent review findings in the existing PR #650 adapter tests: exercise truly absent and explicit-null ts_recv fallback separately, and restore HTTP-route JSON-null coverage for an undefined MBP-10 level while retaining the full ten-level route assertion.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-12T14:29:08Z",
+      "latest_summary": "Expand the PR #650 workstream to close the prior conditional F_MAYBE_BAD_BOOK residual. Databento defines this flag as an unrecoverable channel gap; live snapshots transition from snapshot rows into realtime rows, and the adapter may consume realtime rows until the F_LAST barrier. Reject flagged rows before publishing a purportedly complete book and cover this path offline.",
+      "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "test-gap-repair",
+      "phase": "snapshot-integrity-guard",
       "pr": "650",
       "reclaimable": false,
       "reserved_paths": [
+        "icarus_engine/feeds/databento.py",
         "tests_engine/test_databento.py"
       ],
       "reserved_targets": [
+        {
+          "path": "icarus_engine/feeds/databento.py",
+          "repo": "reppiks490/Icarus"
+        },
         {
           "path": "tests_engine/test_databento.py",
           "repo": "reppiks490/Icarus"
@@ -5889,7 +5899,7 @@
     "stale": 101,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-12T14:17:12.876384Z",
+  "generated_at_utc": "2026-12-12T14:29:45.324799Z",
   "owner_status": {
     "claude": {
       "active": false,
