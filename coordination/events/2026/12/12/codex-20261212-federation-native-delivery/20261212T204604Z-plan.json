@@ -1,0 +1,49 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261212T204604Z-plan",
+  "session_id": "codex-20261212-federation-native-delivery",
+  "at_utc": "2026-12-12T20:46:04.332557Z",
+  "type": "PLAN",
+  "phase": "restore-federation-delivery",
+  "summary": "Verify and finish PR #331, diagnose low event=schedule creation and test a bounded native scheduling improvement if supported by evidence. Preserve the 288 declared slots, 144 minimum successes, qualified delivery checks and execution locks.",
+  "repos": [
+    "reppiks490/Icarus-engine",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/restored-five-durability-watchdog.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/restored_five_durability_watchdog.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_restored_five_workflow_contract.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261210-narrow-watchdog-checkout.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch_policy.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261212-watchdog-native-schedule.json"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/codex-20261212-federation-native-delivery/worklog.md"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/pull/331",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/49018977723"
+  ],
+  "coordination_mode": "independent"
+}

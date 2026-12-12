@@ -1,0 +1,16 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261212-federation-native-delivery",
+  "actor": "OpenAI Codex",
+  "model_family": "openai",
+  "goal": "Improve genuine GitHub native watchdog delivery while preserving operational GREEN, same-repository recovery and the 144/24h floor.",
+  "home_repo": "reppiks490/icarus-owner-actions",
+  "branch": "main",
+  "started_at_utc": "2026-12-12T20:46:04.332557Z",
+  "stale_after_minutes": 240,
+  "capabilities": [
+    "github",
+    "offline-verification"
+  ],
+  "initial_dependencies": []
+}
