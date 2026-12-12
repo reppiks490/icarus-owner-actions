@@ -1,0 +1,68 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261212-adapter-recovery-0632",
+  "event_id": "20261212T063827Z-provider-evidence",
+  "type": "UPDATE",
+  "at_utc": "2026-12-12T06:38:27Z",
+  "phase": "provider-evidence",
+  "summary": "Include offline page-evidence tests, receipt projection and compatible archive count verification. Twelve Data main snapshot reports 0 rows. No remote API requests for vendor data.",
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "work/handoffs/icarus-20261212"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/provider_exhaustive_collection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_provider_exhaustive_collection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_futures/engine.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_paper_recovery_pause.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/umbra_lab/pressure_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_umbra_pressure_admission.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/databento_depth_research_context.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_databento_depth_research_context.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/provider_research_context.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_provider_page_evidence.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/provider_archive_intake.py"
+    }
+  ],
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus"
+  ],
+  "evidence": [
+    "blob:cfdc73ec41179079e631e1b348e0ff0e0da82696"
+  ],
+  "dependencies": []
+}
