@@ -5286,25 +5286,38 @@
       "branch": "codex/databento-mbo-snapshot-completeness",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "tests_engine/test_databento.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "tests_engine/test_databento.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
-        "review:PR650-exact-two-file-diff",
-        "constraint:edit-tests_engine/test_databento.py-only",
-        "constraint:no-provider-runtime-account-or-order-actions",
-        "constraint:preserve-source-and-serena-worktree-edits"
+        "review:PR650 exact review handoff SHA-256 9FAA8DF5640AA34253BB8A15D1D13587A38A86B481A409FA82734F37B280B12D",
+        "constraint:source-file-change already present and outside this continuation's edit scope",
+        "constraint:no-provider-runtime-account-or-order-actions"
       ],
       "goal": "Close the independent PR #650 test-coverage findings for missing and explicit-null receive timestamps and undefined MBP-10 HTTP price serialization, then run exact adapter tests and obtain fresh review without changing runtime or provider state.",
       "home_repo": "reppiks490/Icarus",
       "last_event_at_utc": "2026-12-12T14:15:19Z",
-      "latest_summary": "Close the independent PR #650 test-coverage findings for missing and explicit-null receive timestamps and undefined MBP-10 HTTP price serialization, then run exact adapter tests and obtain fresh review without changing runtime or provider state.",
-      "latest_type": "REGISTERED",
+      "latest_summary": "Repair two independent review findings in the existing PR #650 adapter tests: exercise truly absent and explicit-null ts_recv fallback separately, and restore HTTP-route JSON-null coverage for an undefined MBP-10 level while retaining the full ten-level route assertion.",
+      "latest_type": "PLAN",
       "model_family": "openai",
-      "phase": "registered",
+      "phase": "test-gap-repair",
       "pr": "650",
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "tests_engine/test_databento.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "tests_engine/test_databento.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "codex-20261212-mbo-http-coverage-root",
       "stale": false,
       "status": "active"
@@ -5876,7 +5889,7 @@
     "stale": 101,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-12T14:16:31.308122Z",
+  "generated_at_utc": "2026-12-12T14:16:45.983327Z",
   "owner_status": {
     "claude": {
       "active": false,
