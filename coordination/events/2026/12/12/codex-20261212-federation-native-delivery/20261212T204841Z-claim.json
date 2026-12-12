@@ -1,0 +1,58 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261212T204841Z-claim",
+  "session_id": "codex-20261212-federation-native-delivery",
+  "at_utc": "2026-12-12T20:48:41.481299Z",
+  "type": "CLAIM",
+  "phase": "restore-federation-delivery",
+  "summary": "PR #331 merged after 18 hosted checks and 87 local checks. Verify the main run. Test independent UTC slots in both workflows, with identical existing cadence and no change to qualification or authorization.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/live-engine-federation-gate.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_federation_gate_clock.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": ".github/workflows/restored-five-durability-watchdog.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/restored_five_durability_watchdog.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_restored_five_workflow_contract.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261210-narrow-watchdog-checkout.json"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests_cl/test_watch_policy.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "automation_intelligence/mcp_interface/events/20261212-watchdog-native-schedule.json"
+    },
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "coordination/handoffs/codex-20261212-federation-native-delivery/worklog.md"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/pull/331",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/49024274031"
+  ],
+  "coordination_mode": "independent"
+}
