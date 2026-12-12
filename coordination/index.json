@@ -5208,7 +5208,10 @@
         "icarus_engine/umbra_lab/pressure_admission.py",
         "tests_engine/test_umbra_pressure_admission.py",
         "tools/databento_depth_research_context.py",
-        "tests/test_databento_depth_research_context.py"
+        "tests/test_databento_depth_research_context.py",
+        "tools/provider_research_context.py",
+        "tests/test_provider_page_evidence.py",
+        "tools/provider_archive_intake.py"
       ],
       "declared_targets": [
         {
@@ -5246,6 +5249,18 @@
         {
           "path": "tests/test_databento_depth_research_context.py",
           "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tools/provider_research_context.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_provider_page_evidence.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tools/provider_archive_intake.py",
+          "repo": "reppiks490/Icarus-engine"
         }
       ],
       "dependencies": [
@@ -5253,11 +5268,11 @@
       ],
       "goal": "Reconcile federation work and qualify existing offline adapters. Preserve MFFU package ownership and all execution gates.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-12T06:34:53Z",
-      "latest_summary": "Correct paper test location to tests_engine and include isolated B18 pressure and depth receipt adapters. No runtime wiring, provider collection or broker activity.",
+      "last_event_at_utc": "2026-12-12T06:38:27Z",
+      "latest_summary": "Include offline page-evidence tests, receipt projection and compatible archive count verification. Twelve Data main snapshot reports 0 rows. No remote API requests for vendor data.",
       "latest_type": "UPDATE",
       "model_family": "codex",
-      "phase": "adapter-paths",
+      "phase": "provider-evidence",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5269,7 +5284,10 @@
         "icarus_engine/umbra_lab/pressure_admission.py",
         "tests_engine/test_umbra_pressure_admission.py",
         "tools/databento_depth_research_context.py",
-        "tests/test_databento_depth_research_context.py"
+        "tests/test_databento_depth_research_context.py",
+        "tools/provider_research_context.py",
+        "tests/test_provider_page_evidence.py",
+        "tools/provider_archive_intake.py"
       ],
       "reserved_targets": [
         {
@@ -5306,6 +5324,18 @@
         },
         {
           "path": "tests/test_databento_depth_research_context.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tools/provider_research_context.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tests/test_provider_page_evidence.py",
+          "repo": "reppiks490/Icarus-engine"
+        },
+        {
+          "path": "tools/provider_archive_intake.py",
           "repo": "reppiks490/Icarus-engine"
         }
       ],
@@ -5880,7 +5910,7 @@
     "stale": 100,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-12T06:35:27.274151Z",
+  "generated_at_utc": "2026-12-12T06:38:43.856877Z",
   "owner_status": {
     "claude": {
       "active": false,
