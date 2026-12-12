@@ -4898,53 +4898,11 @@
       "model_family": "codex",
       "phase": "mffu-operation-specific-broker-acknowledgements",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
-        "icarus_engine/mffu_command_journal.py",
-        "icarus_engine/mffu_ninjatrader_bridge.py",
-        "icarus_engine/mffu_simulation_route.py",
-        "tests_engine/test_mffu_order_lifecycle.py",
-        "tests_engine/test_mffu_command_journal.py",
-        "tests_engine/test_mffu_ninjatrader_bridge.py",
-        "tests_engine/test_mffu_simulation_route.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "integration/mffu-ninjatrader/IcarusMffuBridge.cs",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/mffu_command_journal.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/mffu_ninjatrader_bridge.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/mffu_simulation_route.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_order_lifecycle.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_command_journal.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_ninjatrader_bridge.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_mffu_simulation_route.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261210-mffu-sim101-completion-01a26080",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -5845,10 +5803,10 @@
   "counts": {
     "active": 101,
     "collisions": 0,
-    "stale": 100,
+    "stale": 101,
     "terminal": 61
   },
-  "generated_at_utc": "2026-12-11T17:31:32.426159Z",
+  "generated_at_utc": "2026-12-12T01:25:28.886580Z",
   "owner_status": {
     "claude": {
       "active": false,
