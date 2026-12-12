@@ -1,0 +1,41 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261212-adapter-recovery-0632",
+  "event_id": "20261212T063410Z-offline-adapter-review",
+  "type": "CLAIM",
+  "at_utc": "2026-12-12T06:34:10Z",
+  "phase": "offline-adapter-review",
+  "summary": "Review and repair empty provider receipts and paper restart state on isolated branches. Inventory federation PRs and contract evidence. MFFU installer and live routes excluded.",
+  "targets": [
+    {
+      "repo": "reppiks490/icarus-owner-actions",
+      "path": "work/handoffs/icarus-20261212"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tools/provider_exhaustive_collection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus-engine",
+      "path": "tests/test_provider_exhaustive_collection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_futures/engine.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests/test_paper_recovery_pause.py"
+    }
+  ],
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus-engine",
+    "reppiks490/Icarus"
+  ],
+  "evidence": [
+    "Icarus@53fae4c8ba7e33c3a251473c610bb6a93617db69",
+    "Icarus-engine@08bd627719387be4430337eee27e32ca2d28d08d"
+  ],
+  "dependencies": []
+}
