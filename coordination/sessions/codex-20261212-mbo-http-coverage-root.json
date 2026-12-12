@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261212-mbo-http-coverage-root",
+  "actor": "Codex",
+  "model_family": "openai",
+  "goal": "Close the independent PR #650 test-coverage findings for missing and explicit-null receive timestamps and undefined MBP-10 HTTP price serialization, then run exact adapter tests and obtain fresh review without changing runtime or provider state.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/databento-mbo-snapshot-completeness",
+  "pr": "650",
+  "started_at_utc": "2026-12-12T14:15:19Z",
+  "stale_after_minutes": 240,
+  "capabilities": [
+    "serena",
+    "github",
+    "offline-tests"
+  ],
+  "initial_dependencies": [
+    "review:PR650-exact-two-file-diff",
+    "constraint:edit-tests_engine/test_databento.py-only",
+    "constraint:no-provider-runtime-account-or-order-actions",
+    "constraint:preserve-source-and-serena-worktree-edits"
+  ]
+}
