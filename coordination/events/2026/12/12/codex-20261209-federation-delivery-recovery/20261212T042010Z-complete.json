@@ -1,0 +1,24 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261212T042010Z-complete",
+  "session_id": "codex-20261209-federation-delivery-recovery",
+  "at_utc": "2026-12-12T04:20:10.959880Z",
+  "type": "COMPLETE",
+  "phase": "restore-federation-delivery",
+  "summary": "The hosted Engine assessment at 03:44:32 UTC December 12 published operational GREEN with no reasons. Independent GitHub Actions replay reproduced 5 qualified canonical successes (floor 2, largest gap 18347 seconds, limit 43200) and 261 qualified watchdog successes (floor 144, largest gap 1062 seconds, limit 1800) in the same 24-hour window. Peer packet age was 17.5 seconds and execution_authorized was false. Canonical same-repository automatic delivery and the watchdog automatic recovery immediately after a timed-out checkout were independently verified. Native cron remains RED (canonical 1/2, watchdog 3/144). The hosted monitor closed Engine issue #300 as completed. Checkout optimization PR #331 passed 18 checks and remains a follow-up.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine"
+  ],
+  "targets": [],
+  "dependencies": [],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48926784926",
+    "https://github.com/reppiks490/Icarus-engine/commit/d49390706383ab0500a30a809fc1087a5599b246",
+    "https://github.com/reppiks490/Icarus-engine/issues/300",
+    "https://github.com/reppiks490/Icarus/actions/runs/48911426555",
+    "https://github.com/reppiks490/Icarus-engine/actions/runs/48480835904",
+    "https://github.com/reppiks490/Icarus-engine/pull/331"
+  ],
+  "coordination_mode": "independent"
+}
