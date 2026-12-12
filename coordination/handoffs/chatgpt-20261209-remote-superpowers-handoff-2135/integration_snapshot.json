@@ -1,0 +1,157 @@
+{
+  "schema_version": "icarus-remote-pr-integration-audit-v1",
+  "captured_date": "2026-12-09",
+  "scope": "historical snapshot from the preceding read-only remote audit; statuses can change; this session publishes documentation only to owner-actions",
+  "source_repository": "reppiks490/Icarus",
+  "observed_main_sha": "85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+  "coordination": {
+    "repository": "reppiks490/icarus-owner-actions",
+    "compiled_at_utc": "2026-12-09T21:26:47.582790Z",
+    "active_sessions": 6,
+    "stale_reclaimable_sessions": 66,
+    "compiled_collisions": 0,
+    "data_scope_note": "Compiled reservation collisions exclude unmerged PR diff overlaps."
+  },
+  "pull_requests": [
+    {
+      "number": 611,
+      "head_sha": "759e7f01004bbd2861197f75987bd8ff413f554f",
+      "base_sha": "85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+      "draft": false,
+      "changed_file_count": 1,
+      "workflows": {
+        "success": 1,
+        "in_progress": 2
+      },
+      "source": "https://github.com/reppiks490/Icarus/pull/611"
+    },
+    {
+      "number": 610,
+      "head_sha": "fe426e5b7299f78ecbff15b84bc4703cb022f046",
+      "base_sha": "85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+      "draft": true,
+      "changed_file_count": 4,
+      "workflows": {
+        "success": 3
+      },
+      "source": "https://github.com/reppiks490/Icarus/pull/610"
+    },
+    {
+      "number": 609,
+      "head_sha": "b5534631b9df9d6a384d80976130b552bf72bfce",
+      "base_sha": "85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+      "draft": false,
+      "changed_file_count": 10,
+      "workflows": {
+        "success": 4,
+        "in_progress": 2
+      },
+      "source": "https://github.com/reppiks490/Icarus/pull/609"
+    },
+    {
+      "number": 607,
+      "head_sha": "792bc0281b8aa6dbc94b0d7b2039edf70b7de393",
+      "base_sha": "85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+      "draft": true,
+      "changed_file_count": 8,
+      "workflows": {
+        "success": 8
+      },
+      "source": "https://github.com/reppiks490/Icarus/pull/607"
+    },
+    {
+      "number": 606,
+      "head_sha": "47e07a6939b63623f0dc954dc7e6b057de021c61",
+      "base_sha": "85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+      "draft": true,
+      "changed_file_count": 2,
+      "workflows": {
+        "success": 5
+      },
+      "source": "https://github.com/reppiks490/Icarus/pull/606"
+    },
+    {
+      "number": 605,
+      "head_sha": "994ee19979a561b5591907f07744d162d49555ea",
+      "base_sha": "85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+      "draft": true,
+      "changed_file_count": 2,
+      "workflows": {
+        "success": 3
+      },
+      "source": "https://github.com/reppiks490/Icarus/pull/605"
+    },
+    {
+      "number": 602,
+      "head_sha": "563d644211882c86bdf69be6ad57805b50ae820a",
+      "base_sha": "700ab60e07152e24ceb5a9e411f6df730c665cd0",
+      "draft": true,
+      "changed_file_count": 13,
+      "workflows": {
+        "success": 6,
+        "failure": 2
+      },
+      "source": "https://github.com/reppiks490/Icarus/pull/602"
+    },
+    {
+      "number": 601,
+      "head_sha": "b6449cc1ac7395a7e9ee358fe36ccb486d2df2ee",
+      "base_sha": "85a069f6c45273c8a6c2ce350b23a9129d80eb76",
+      "draft": true,
+      "changed_file_count": 6,
+      "workflows": {
+        "success": 3
+      },
+      "source": "https://github.com/reppiks490/Icarus/pull/601"
+    }
+  ],
+  "exact_path_overlaps": [
+    {
+      "prs": [
+        602,
+        607
+      ],
+      "path": "icarus_engine/server.py",
+      "risk": "Both add HTTP resource/API routes; compose and test together without bypassing owner authorization."
+    }
+  ],
+  "verified_ci_failure": {
+    "pr": 602,
+    "file": "tools/unified_ecosystem_replay.py",
+    "line": 48,
+    "test": "tests_engine/test_source_text_encoding.py::test_production_tree_pins_literal_utf8",
+    "reason": "subprocess text I/O must pin a literal UTF-8 encoding",
+    "run_ids": [
+      48242109393,
+      48242109321
+    ],
+    "job_ids": [
+      148096555323,
+      148091442729
+    ],
+    "patch_file": "ICARUS_PR_602_UTF8_FIX.patch",
+    "local_proof": {
+      "tests": 3,
+      "passed": 3,
+      "scope": "isolated synthetic fixture and real local Git readback, not full Icarus CI"
+    }
+  },
+  "actions_performed_in_prior_audit": [
+    "read GitHub PR metadata",
+    "read changed file lists",
+    "read exact-head workflow status",
+    "read failed job logs",
+    "read relevant patches/source",
+    "construct isolated patch",
+    "run 3 synthetic patch checks"
+  ],
+  "actions_not_performed_in_prior_audit": [
+    "write to Icarus source repository",
+    "merge a PR",
+    "deploy",
+    "run on owner PC",
+    "execute trading",
+    "invoke paid provider",
+    "run entire Icarus suite"
+  ]
+}
