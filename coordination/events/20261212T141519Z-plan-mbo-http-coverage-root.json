@@ -1,0 +1,34 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261212T141519Z-plan-mbo-http-coverage-root",
+  "session_id": "codex-20261212-mbo-http-coverage-root",
+  "at_utc": "2026-12-12T14:15:19Z",
+  "type": "PLAN",
+  "phase": "test-gap-repair",
+  "summary": "Repair two independent review findings in the existing PR #650 adapter tests: exercise truly absent and explicit-null ts_recv fallback separately, and restore HTTP-route JSON-null coverage for an undefined MBP-10 level while retaining the full ten-level route assertion.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "tests_engine/test_databento.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_databento.py"
+    }
+  ],
+  "dependencies": [
+    "review:PR650 exact review handoff SHA-256 9FAA8DF5640AA34253BB8A15D1D13587A38A86B481A409FA82734F37B280B12D",
+    "constraint:source-file-change already present and outside this continuation's edit scope",
+    "constraint:no-provider-runtime-account-or-order-actions"
+  ],
+  "evidence": [
+    "offline-worktree:branch codex/databento-mbo-snapshot-completeness",
+    "offline-worktree:HEAD 16c59cee53804950be0b1cda9da5b58c15258e7d",
+    "review-verdict:COMMENT with two LOW-confidence-HIGH test gaps and one conditional protocol question"
+  ],
+  "next_action": "Repair only tests_engine/test_databento.py, run focused and full adapter tests when resource headroom permits, and request fresh independent review on the resulting exact hash.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
