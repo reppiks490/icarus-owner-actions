@@ -5344,58 +5344,11 @@
       "model_family": "openai",
       "phase": "restore-federation-delivery",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        ".github/workflows/live-engine-federation-gate.yml",
-        "tests_engine/test_federation_gate_clock.py",
-        ".github/workflows/restored-five-durability-watchdog.yml",
-        "tools/restored_five_durability_watchdog.py",
-        "tests/test_restored_five_workflow_contract.py",
-        "automation_intelligence/mcp_interface/events/20261210-narrow-watchdog-checkout.json",
-        "tests_cl/test_watch_policy.py",
-        "automation_intelligence/mcp_interface/events/20261212-watchdog-native-schedule.json",
-        "coordination/handoffs/codex-20261212-federation-native-delivery/worklog.md"
-      ],
-      "reserved_targets": [
-        {
-          "path": ".github/workflows/live-engine-federation-gate.yml",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_federation_gate_clock.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": ".github/workflows/restored-five-durability-watchdog.yml",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tools/restored_five_durability_watchdog.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests/test_restored_five_workflow_contract.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/20261210-narrow-watchdog-checkout.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "tests_cl/test_watch_policy.py",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "automation_intelligence/mcp_interface/events/20261212-watchdog-native-schedule.json",
-          "repo": "reppiks490/Icarus-engine"
-        },
-        {
-          "path": "coordination/handoffs/codex-20261212-federation-native-delivery/worklog.md",
-          "repo": "reppiks490/icarus-owner-actions"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261212-federation-native-delivery",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -6001,10 +5954,10 @@
   "counts": {
     "active": 103,
     "collisions": 0,
-    "stale": 102,
+    "stale": 103,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-13T00:22:17.734869Z",
+  "generated_at_utc": "2026-12-13T06:20:50.739048Z",
   "owner_status": {
     "claude": {
       "active": false,
