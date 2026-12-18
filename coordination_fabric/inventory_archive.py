@@ -123,11 +123,19 @@ def store_receipt(connection, receipt, raw):
                            "(artifact_id INTEGER PRIMARY KEY, sha256 TEXT NOT NULL REFERENCES blobs, receipt TEXT NOT NULL)")
         encoded = json.dumps(receipt, sort_keys=True)
         connection.execute("INSERT OR IGNORE INTO blobs VALUES (?, ?)", (receipt["sha256"], raw))
+        # Replays must still point to the original bytes. INSERT OR IGNORE alone
+        # hides corruption of an existing digest row and can publish a new
+        # artifact receipt that the report reader immediately rejects. Compare
+        # inside SQLite so a damaged, oversized stored blob is not loaded here.
+        intact = connection.execute("SELECT 1 FROM blobs WHERE sha256 = ? AND zip = ?",
+                                    (receipt["sha256"], raw)).fetchone()
+        if intact is None:
+            raise ValueError("stored archive bytes disagree with the input digest")
         connection.execute("INSERT OR IGNORE INTO imports VALUES (?, ?, ?)",
                            (receipt["artifact_id"], receipt["sha256"], encoded))
-        saved = connection.execute("SELECT receipt FROM imports WHERE artifact_id = ?",
-                                   (receipt["artifact_id"],)).fetchone()[0]
-        if saved != encoded:
+        saved = connection.execute("SELECT sha256, receipt FROM imports WHERE artifact_id = ?",
+                                   (receipt["artifact_id"],)).fetchone()
+        if saved != (receipt["sha256"], encoded):
             raise ValueError("artifact identity already exists with different evidence")
 
 

@@ -53,6 +53,58 @@ class InventoryArchiveTests(unittest.TestCase):
             self.assertEqual(conn.execute("SELECT zip FROM blobs").fetchall(), [(self.zip.read_bytes(),)])
             self.assertEqual(conn.execute("SELECT count(*) FROM imports").fetchone(), (1,))
 
+    def test_replay_rejects_corrupt_stored_blob_without_repairing_it(self):
+        self.prepare()
+        self.ingest()
+        with contextlib.closing(sqlite3.connect(self.db)) as conn:
+            conn.execute("UPDATE blobs SET zip = ?", (b"damaged archive",))
+            conn.commit()
+        with self.assertRaisesRegex(ValueError, "stored archive bytes"):
+            self.ingest()
+        with contextlib.closing(sqlite3.connect(self.db)) as conn:
+            self.assertEqual(conn.execute("SELECT zip FROM blobs").fetchall(), [(b"damaged archive",)])
+            self.assertEqual(conn.execute("SELECT count(*) FROM imports").fetchone(), (1,))
+
+    def test_new_artifact_cannot_reuse_corrupt_blob(self):
+        self.prepare()
+        self.ingest()
+        with contextlib.closing(sqlite3.connect(self.db)) as conn:
+            conn.execute("UPDATE blobs SET zip = ?", (b"damaged archive",))
+            conn.commit()
+        metadata = json.loads(self.metadata.read_text())
+        metadata["id"] = 8
+        metadata["url"] = f"https://api.github.com/repos/{archive.REPO}/actions/artifacts/8"
+        self.metadata.write_text(json.dumps(metadata))
+        with self.assertRaisesRegex(ValueError, "stored archive bytes"):
+            self.ingest()
+        with contextlib.closing(sqlite3.connect(self.db)) as conn:
+            self.assertEqual(conn.execute("SELECT artifact_id FROM imports").fetchall(), [(7,)])
+
+    def test_replay_rejects_mismatched_import_blob_reference(self):
+        self.prepare()
+        self.ingest()
+        with contextlib.closing(sqlite3.connect(self.db)) as conn:
+            # A corrupt index must not be hidden by an otherwise intact receipt.
+            conn.execute("UPDATE imports SET sha256 = ?", ("0" * 64,))
+            conn.commit()
+        with self.assertRaisesRegex(ValueError, "artifact identity"):
+            self.ingest()
+        with contextlib.closing(sqlite3.connect(self.db)) as conn:
+            self.assertEqual(conn.execute("SELECT sha256 FROM imports").fetchone(), ("0" * 64,))
+
+    def test_two_artifacts_can_share_one_intact_blob(self):
+        self.prepare()
+        first = self.ingest()
+        metadata = json.loads(self.metadata.read_text())
+        metadata["id"] = 8
+        metadata["url"] = f"https://api.github.com/repos/{archive.REPO}/actions/artifacts/8"
+        self.metadata.write_text(json.dumps(metadata))
+        second = self.ingest()
+        self.assertEqual(first["sha256"], second["sha256"])
+        with contextlib.closing(sqlite3.connect(self.db)) as conn:
+            self.assertEqual(conn.execute("SELECT count(*) FROM blobs").fetchone(), (1,))
+            self.assertEqual(conn.execute("SELECT count(*) FROM imports").fetchone(), (2,))
+
     def test_digest_mismatch_and_truncated_zip_do_not_publish(self):
         self.prepare()
         self.zip.write_bytes(self.zip.read_bytes()[:-5])
