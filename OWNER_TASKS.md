@@ -2,6 +2,10 @@
 
 Prepared by CA / Codex, 2026-09-23.
 
+This file defines the tasks and the proof each one requires. For current
+checkmarks and progress, use the [live owner checklist in issue #1](https://github.com/reppiks490/icarus-owner-actions/issues/1).
+The unchecked boxes below are a reference template, not a status report.
+
 Check a box only after its **proof to provide** is available. `P0` tasks are
 needed for like-for-like parity; `P1` tasks come before live paper futures;
 `P2` tasks are optional research or later execution preparation. Monetary
