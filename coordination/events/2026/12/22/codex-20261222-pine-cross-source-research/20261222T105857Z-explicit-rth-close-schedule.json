@@ -1,0 +1,30 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T105857Z-explicit-rth-close-schedule",
+  "type": "UPDATE",
+  "at_utc": "2026-12-22T10:58:57Z",
+  "phase": "pine-session-parity-and-risk-audit",
+  "summary": "Independent Pine review found that NQ futures may use ETH as TradingView's named regular session, so session.islastbar_regular cannot safely identify the user's 13:00 RTH early close. Replace that assumption with an explicit ET early-close schedule input, defaulting to the verified 2026-09-07 13:00 close in the supplied NQ tape. Block entries and flatten at the configured time; disclose that future dates must be maintained and do not claim automatic holiday detection.",
+  "targets": [
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "pine/icarus_free_1m_supertrend_candidate.pine"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/test_free_pine_candidate_static.py"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "README.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/2026-12-22_cross_source_research_followup.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/2026-12-22_free_1m_pine_parity_audit.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"}
+  ],
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/pine-script-holy-grail"
+  ],
+  "evidence": [
+    "pine-review@2026-12-22T10:57Z",
+    "pine-session-source@f1e193e162b0bd25d35864a1e53cd3508c9b491026a59003e78f13c35539c4f5"
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "preserve:preexisting-icarus-engine-dirty-files"
+  ]
+}
