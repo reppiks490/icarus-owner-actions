@@ -1,0 +1,25 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261222T200523Z-update-release-evidence",
+  "session_id": "chatgpt-20261222-live-mobile-dashboard",
+  "at_utc": "2026-12-22T20:05:23Z",
+  "type": "UPDATE",
+  "phase": "owner-device-pairing",
+  "summary": "Narrow the release evidence: the latest exact-main CI run has no uploaded artifacts and the GitHub Releases endpoint is empty. This establishes no installable release from those checked surfaces; it does not claim that every possible EAS build record was enumerated.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "dependencies": [
+    "external:owner-pc-and-phone-pairing",
+    "external:Expo-project-link-and-signing-access"
+  ],
+  "evidence": [
+    "GitHub artifact listing for Icarus Actions run 48868753986 returned an empty artifacts array.",
+    "GitHub repository releases listing returned an empty array.",
+    "No mobile-eas-build workflow run was started from this session."
+  ],
+  "next_action": "Wait for an authorized owner-device connection and Expo project linkage, then continue the existing native app preview and pairing path.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
