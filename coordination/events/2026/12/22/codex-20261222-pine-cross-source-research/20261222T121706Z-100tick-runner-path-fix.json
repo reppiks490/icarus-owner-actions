@@ -1,0 +1,28 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T121706Z-100tick-runner-path-fix",
+  "type": "PLAN",
+  "at_utc": "2026-12-22T12:17:06Z",
+  "phase": "repo-audit-runner-reproducibility",
+  "summary": "Repair the repository copy of the NQ 100-tick exit audit so it resolves the Pine source from the repository's pine/ directory and user-export CSVs from the shared workspace, then writes its refreshed evidence beside the research runner. The current failure is reproduced: `python -B research/nq_1m_100tick_exit_audit.py` raises FileNotFoundError for research/icarus_free_1m_supertrend_candidate.pine because the runner was copied under research/ without updating its source root. Add a regression test before the one-root path fix, rerun the audit and verify its frozen data hashes plus current Pine hash. This does not change strategy logic.",
+  "targets": [
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/nq_1m_100tick_exit_audit.py"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/test_nq_1m_100tick_exit_audit_paths.py"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/nq_1m_100tick_exit_audit.json"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/nq_1m_100tick_exit_audit.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"}
+  ],
+  "repos": ["reppiks490/icarus-owner-actions", "reppiks490/pine-script-holy-grail"],
+  "evidence": [
+    "reproduced failure: FileNotFoundError research/icarus_free_1m_supertrend_candidate.pine",
+    "runnable reference: /workspace/nq_1m_100tick_exit_audit.py",
+    "frozen export manifest in research/nq_1m_100tick_exit_audit.py"
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "external:TradingView-compile-and-emulator-parity-unverified",
+    "preserve:preexisting-icarus-engine-dirty-files"
+  ]
+}

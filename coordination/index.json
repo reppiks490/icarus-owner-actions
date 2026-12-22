@@ -5396,12 +5396,27 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "README.md",
+        "research/nq_1m_100tick_exit_audit.py",
+        "research/test_nq_1m_100tick_exit_audit_paths.py",
+        "research/nq_1m_100tick_exit_audit.json",
+        "research/nq_1m_100tick_exit_audit.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "declared_targets": [
         {
-          "path": "README.md",
+          "path": "research/nq_1m_100tick_exit_audit.py",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/test_nq_1m_100tick_exit_audit_paths.py",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_1m_100tick_exit_audit.json",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_1m_100tick_exit_audit.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -5412,24 +5427,40 @@
       "dependencies": [
         "constraint:no-live-broker-arming",
         "constraint:no-provider-spend-or-secret-access",
+        "external:TradingView-compile-and-emulator-parity-unverified",
         "preserve:preexisting-icarus-engine-dirty-files"
       ],
       "goal": "Continue source-qualified Pine strategy research for regular-candle NQ/MNQ entries with confirmed higher-timeframe HA context; audit recent and high-resolution evidence without overstating edge.",
       "home_repo": "reppiks490/pine-script-holy-grail",
-      "last_event_at_utc": "2026-12-22T12:13:05Z",
-      "latest_summary": "Expanded the goal-contract documentation update with the exact current top-screen row, chronological split, Wilson interval, weekly counts, and an explicit non-qualification decision. The frozen 14/3.5 20m-HA TP20/risk80/360m row was 15/16 wins and PF16.929 pooled, but 10/11 in training, 5/5 on only five later trades, and ET-week counts 5/5/5/1. The older compact replay artifact is a different 10/3/60m-standard profile and is not Pine parity evidence. Static source checks were freshly rerun 7/7; TradingView compile and emulator parity remain unverified.",
-      "latest_type": "UPDATE",
+      "last_event_at_utc": "2026-12-22T12:17:06Z",
+      "latest_summary": "Repair the repository copy of the NQ 100-tick exit audit so it resolves the Pine source from the repository's pine/ directory and user-export CSVs from the shared workspace, then writes its refreshed evidence beside the research runner. The current failure is reproduced: `python -B research/nq_1m_100tick_exit_audit.py` raises FileNotFoundError for research/icarus_free_1m_supertrend_candidate.pine because the runner was copied under research/ without updating its source root. Add a regression test before the one-root path fix, rerun the audit and verify its frozen data hashes plus current Pine hash. This does not change strategy logic.",
+      "latest_type": "PLAN",
       "model_family": "codex",
-      "phase": "candidate-scorecard-refresh",
+      "phase": "repo-audit-runner-reproducibility",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "README.md",
+        "research/nq_1m_100tick_exit_audit.py",
+        "research/test_nq_1m_100tick_exit_audit_paths.py",
+        "research/nq_1m_100tick_exit_audit.json",
+        "research/nq_1m_100tick_exit_audit.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "reserved_targets": [
         {
-          "path": "README.md",
+          "path": "research/nq_1m_100tick_exit_audit.py",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/test_nq_1m_100tick_exit_audit_paths.py",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_1m_100tick_exit_audit.json",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_1m_100tick_exit_audit.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -6008,7 +6039,7 @@
     "stale": 103,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-22T12:14:34.071429Z",
+  "generated_at_utc": "2026-12-22T12:17:36.754805Z",
   "owner_status": {
     "claude": {
       "active": false,
