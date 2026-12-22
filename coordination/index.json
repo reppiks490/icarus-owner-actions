@@ -5396,23 +5396,13 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "research/mnq_5m_session_window_screen.py",
-        "research/mnq_5m_session_window_screen_2026-12-22.json",
-        "handoffs/2026-12-22_mnq_5m_session_window_screen.md",
+        "handoffs/2026-12-22_accessible_nq_es_data_inventory.md",
         "README.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "declared_targets": [
         {
-          "path": "research/mnq_5m_session_window_screen.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/mnq_5m_session_window_screen_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_mnq_5m_session_window_screen.md",
+          "path": "handoffs/2026-12-22_accessible_nq_es_data_inventory.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -5431,31 +5421,21 @@
       ],
       "goal": "Continue source-qualified Pine strategy research for regular-candle NQ/MNQ entries with confirmed higher-timeframe HA context; audit recent and high-resolution evidence without overstating edge.",
       "home_repo": "reppiks490/pine-script-holy-grail",
-      "last_event_at_utc": "2026-12-22T11:42:02Z",
-      "latest_summary": "Reserve archival of the predeclared 5m MNQ session-window ablation, full aggregate JSON, source runner, README, and worklog. It changes only entry-time eligibility across three predeclared windows while holding the existing Supertrend/HTF/bracket/cost profile fixed. The 2-year MNQ proxy remains distinct from NQ 1m evidence; all variants lose in train and miss the operating targets.",
+      "last_event_at_utc": "2026-12-22T11:44:30Z",
+      "latest_summary": "Reserve an archival inventory of accessible local NQ/MNQ/ES 1m, seconds, tick-count and 5m tapes, including exact hashes, ranges and the unmaterialized Databento manifest boundary. The key new usable asset is ES1! 1m over the same dates; an untuned frozen-profile ES transfer replay is now underway.",
       "latest_type": "UPDATE",
       "model_family": "codex",
-      "phase": "longer-mnq-session-window-ablation",
+      "phase": "data-availability-and-cross-asset-validation",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "research/mnq_5m_session_window_screen.py",
-        "research/mnq_5m_session_window_screen_2026-12-22.json",
-        "handoffs/2026-12-22_mnq_5m_session_window_screen.md",
+        "handoffs/2026-12-22_accessible_nq_es_data_inventory.md",
         "README.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "reserved_targets": [
         {
-          "path": "research/mnq_5m_session_window_screen.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/mnq_5m_session_window_screen_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_mnq_5m_session_window_screen.md",
+          "path": "handoffs/2026-12-22_accessible_nq_es_data_inventory.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -6038,7 +6018,7 @@
     "stale": 103,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-22T11:43:25.694742Z",
+  "generated_at_utc": "2026-12-22T11:45:10.327951Z",
   "owner_status": {
     "claude": {
       "active": false,
