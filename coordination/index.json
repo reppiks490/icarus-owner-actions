@@ -5401,7 +5401,13 @@
         "README.md",
         "handoffs/2026-12-22_cross_source_research_followup.md",
         "handoffs/2026-12-22_free_1m_pine_parity_audit.md",
-        "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
+        "handoffs/codex-20261222-pine-cross-source-research-worklog.md",
+        "research/nq_1m_macro_calendar_stress.py",
+        "research/nq_1m_macro_calendar_stress_2026-12-22.json",
+        "research/nq_1m_macro_calendar_stress_2026-12-22.md",
+        "handoffs/2026-12-22_nq_1m_macro_calendar_stress.md",
+        "research/nq_yahoo_1m_30d_followup_2026-12-22.json",
+        "handoffs/2026-12-22_nq_yahoo_30d_availability_probe.md"
       ],
       "declared_targets": [
         {
@@ -5427,6 +5433,30 @@
         {
           "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md",
           "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_1m_macro_calendar_stress.py",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_1m_macro_calendar_stress_2026-12-22.json",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_1m_macro_calendar_stress_2026-12-22.md",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "handoffs/2026-12-22_nq_1m_macro_calendar_stress.md",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_yahoo_1m_30d_followup_2026-12-22.json",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "handoffs/2026-12-22_nq_yahoo_30d_availability_probe.md",
+          "repo": "reppiks490/pine-script-holy-grail"
         }
       ],
       "dependencies": [
@@ -5436,11 +5466,11 @@
       ],
       "goal": "Continue source-qualified Pine strategy research for regular-candle NQ/MNQ entries with confirmed higher-timeframe HA context; audit recent and high-resolution evidence without overstating edge.",
       "home_repo": "reppiks490/pine-script-holy-grail",
-      "last_event_at_utc": "2026-12-22T10:58:57Z",
-      "latest_summary": "Independent Pine review found that NQ futures may use ETH as TradingView's named regular session, so session.islastbar_regular cannot safely identify the user's 13:00 RTH early close. Replace that assumption with an explicit ET early-close schedule input, defaulting to the verified 2026-09-07 13:00 close in the supplied NQ tape. Block entries and flatten at the configured time; disclose that future dates must be maintained and do not claim automatic holiday detection.",
+      "last_event_at_utc": "2026-12-22T11:23:00Z",
+      "latest_summary": "Current Pine review follow-up hardened the manual ET early-close parser: exact zero-padded timestamps, fail-fast invalid-input handling, earlier duplicate close, a one-minute order cutoff, and cancellation whenever the close bar is available. The latest independent review confirms Pine v6 source-level syntax but notes that arbitrary chart gaps can defer market-order cancellation because Pine has no market-order time-in-force; that limitation is documented. The 7 static checks pass. Added source-qualified BLS/BEA/Fed event stress results (0/16 NQ endpoint matches; removing one of six recent Yahoo trades worsens the remainder to 4/5, PF 0.978, -$35) and the no-retry 30-day Yahoo HTTP 429 record; no new sessions were returned. Neither study proves the user\u2019s performance goal.",
       "latest_type": "UPDATE",
       "model_family": "codex",
-      "phase": "pine-session-parity-and-risk-audit",
+      "phase": "pine-session-parity-and-cross-source-research",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -5449,7 +5479,13 @@
         "README.md",
         "handoffs/2026-12-22_cross_source_research_followup.md",
         "handoffs/2026-12-22_free_1m_pine_parity_audit.md",
-        "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
+        "handoffs/codex-20261222-pine-cross-source-research-worklog.md",
+        "research/nq_1m_macro_calendar_stress.py",
+        "research/nq_1m_macro_calendar_stress_2026-12-22.json",
+        "research/nq_1m_macro_calendar_stress_2026-12-22.md",
+        "handoffs/2026-12-22_nq_1m_macro_calendar_stress.md",
+        "research/nq_yahoo_1m_30d_followup_2026-12-22.json",
+        "handoffs/2026-12-22_nq_yahoo_30d_availability_probe.md"
       ],
       "reserved_targets": [
         {
@@ -5474,6 +5510,30 @@
         },
         {
           "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_1m_macro_calendar_stress.py",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_1m_macro_calendar_stress_2026-12-22.json",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_1m_macro_calendar_stress_2026-12-22.md",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "handoffs/2026-12-22_nq_1m_macro_calendar_stress.md",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_yahoo_1m_30d_followup_2026-12-22.json",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "handoffs/2026-12-22_nq_yahoo_30d_availability_probe.md",
           "repo": "reppiks490/pine-script-holy-grail"
         }
       ],
@@ -6048,7 +6108,7 @@
     "stale": 103,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-22T11:00:12.424807Z",
+  "generated_at_utc": "2026-12-22T11:24:14.469980Z",
   "owner_status": {
     "claude": {
       "active": false,
