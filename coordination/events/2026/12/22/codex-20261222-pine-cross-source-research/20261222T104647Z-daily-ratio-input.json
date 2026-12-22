@@ -1,0 +1,31 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T104647Z-daily-ratio-input",
+  "type": "UPDATE",
+  "at_utc": "2026-12-22T10:46:47Z",
+  "phase": "pine-session-parity-and-risk-audit",
+  "summary": "Add the derived 20m-HA target/risk sensitivity JSON consumed by the new daily-ratio diagnostic, so the ratios are reproducible from the published aggregate without republishing raw market bars.",
+  "targets": [
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/nq_1m_20mha_cap_sensitivity_2026-12-22.json"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/nq_1m_daily_risk_ratio_diagnostic.py"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/nq_1m_daily_risk_ratio_diagnostic_2026-12-22.json"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/2026-12-22_nq_1m_daily_risk_ratio_diagnostic.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/2026-12-22_cross_source_research_followup.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "README.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"}
+  ],
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/pine-script-holy-grail"
+  ],
+  "evidence": [
+    "pine-script-holy-grail@919e58e5055de9bb31ca3f2abf148ba8bd3619c7",
+    "daily-risk-ratio-diagnostic@local-replay-success-2026-12-22"
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "preserve:preexisting-icarus-engine-dirty-files"
+  ]
+}
