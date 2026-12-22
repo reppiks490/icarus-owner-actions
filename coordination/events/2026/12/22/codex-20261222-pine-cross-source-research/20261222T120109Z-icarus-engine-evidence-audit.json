@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T120109Z-icarus-engine-evidence-audit",
+  "type": "UPDATE",
+  "at_utc": "2026-12-22T12:01:09Z",
+  "phase": "icarus-engine-evidence-audit",
+  "summary": "Reserve a source-linked handoff of the user's Icarus-engine MAX/PULSE research relevant to the Pine goal. MAX Pine is design-only/unfinished; the N-003 progressive HTF-to-LTF geometry is an execution hypothesis without directional or costed trade edge; PULSE held-out 5m/20m results are about 48–50% wins and fail saved permutation null checks. This review is read-only and will not modify the engine or publish private source code.",
+  "targets": [
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/2026-12-22_icarus_engine_strategy_audit.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "README.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"}
+  ],
+  "repos": ["reppiks490/icarus-owner-actions", "reppiks490/pine-script-holy-grail"],
+  "evidence": ["MAX-Pine@design-only", "N-003@structure-not-direction", "PULSE-20m-HOLD@50.2pct-PF1.07-null-p0.377", "no-local-Icarus-modification@true"],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "preserve:preexisting-icarus-engine-dirty-files"
+  ]
+}
