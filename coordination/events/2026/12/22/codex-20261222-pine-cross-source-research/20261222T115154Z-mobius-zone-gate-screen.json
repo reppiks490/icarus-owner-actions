@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T115154Z-mobius-zone-gate-screen",
+  "type": "UPDATE",
+  "at_utc": "2026-12-22T11:51:54Z",
+  "phase": "mobius-zone-causal-filter-ablation",
+  "summary": "Reserve a same-sample, no-tuning Mobius zone filter ablation against the frozen 1m Supertrend/20m HA Pine candidate profile, including updated-zone and prior-bar snapshots. The 0.25 proximity gate reduces the 16-trade baseline to one trade (one win) and the earlier timing snapshot gives the same ledger; this misses weekly pace and does not estimate long-run accuracy.",
+  "targets": [
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/nq_1m_mobius_zone_gate_followup.py"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/nq_1m_mobius_zone_gate_followup_2026-12-22.json"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/2026-12-22_nq_1m_mobius_zone_gate_followup.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "README.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"}
+  ],
+  "repos": ["reppiks490/icarus-owner-actions", "reppiks490/pine-script-holy-grail"],
+  "evidence": ["candidate-baseline@16-trades-15-wins", "zone-gated@1-trade-1-win", "previous-zone-snapshot@same-ledger", "selection@no-tuning"],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "preserve:preexisting-icarus-engine-dirty-files"
+  ]
+}
