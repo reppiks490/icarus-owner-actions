@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T114202Z-mnq-session-window-screen",
+  "type": "UPDATE",
+  "at_utc": "2026-12-22T11:42:02Z",
+  "phase": "longer-mnq-session-window-ablation",
+  "summary": "Reserve archival of the predeclared 5m MNQ session-window ablation, full aggregate JSON, source runner, README, and worklog. It changes only entry-time eligibility across three predeclared windows while holding the existing Supertrend/HTF/bracket/cost profile fixed. The 2-year MNQ proxy remains distinct from NQ 1m evidence; all variants lose in train and miss the operating targets.",
+  "targets": [
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/mnq_5m_session_window_screen.py"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/mnq_5m_session_window_screen_2026-12-22.json"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/2026-12-22_mnq_5m_session_window_screen.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "README.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"}
+  ],
+  "repos": ["reppiks490/icarus-owner-actions", "reppiks490/pine-script-holy-grail"],
+  "evidence": ["MNQ-5m-bars@140609", "sessions@514", "variants@3-predeclared", "train-result@all-negative", "later-not-untouched@true"],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "preserve:preexisting-icarus-engine-dirty-files"
+  ]
+}
