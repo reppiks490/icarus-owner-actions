@@ -5396,14 +5396,21 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
+        "README.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md",
         "handoffs/2026-12-22_cross_source_research_followup.md",
-        "research/nq_yahoo_refresh_frozen_replay.py",
-        "research/nq_yahoo_refresh_frozen_replay_2026-12-22.json",
-        "research/nq_1m_highres_execution_audit.py",
-        "research/nq_1m_highres_execution_audit_2026-12-22.json"
+        "handoffs/2026-12-22_nq_1m_multires_execution_audit.md",
+        "research/nq_1m_multires_execution_audit.py",
+        "research/nq_1m_multires_execution_audit_2026-12-22.json",
+        "research/nq_1m_cross_asset_gate_screen.py",
+        "research/nq_1m_cross_asset_gate_screen_2026-12-22.json",
+        "handoffs/2026-12-22_nq_1m_cross_asset_gate_screen.md"
       ],
       "declared_targets": [
+        {
+          "path": "README.md",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
         {
           "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md",
           "repo": "reppiks490/pine-script-holy-grail"
@@ -5413,19 +5420,27 @@
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/nq_yahoo_refresh_frozen_replay.py",
+          "path": "handoffs/2026-12-22_nq_1m_multires_execution_audit.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/nq_yahoo_refresh_frozen_replay_2026-12-22.json",
+          "path": "research/nq_1m_multires_execution_audit.py",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/nq_1m_highres_execution_audit.py",
+          "path": "research/nq_1m_multires_execution_audit_2026-12-22.json",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/nq_1m_highres_execution_audit_2026-12-22.json",
+          "path": "research/nq_1m_cross_asset_gate_screen.py",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_1m_cross_asset_gate_screen_2026-12-22.json",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "handoffs/2026-12-22_nq_1m_cross_asset_gate_screen.md",
           "repo": "reppiks490/pine-script-holy-grail"
         }
       ],
@@ -5436,22 +5451,29 @@
       ],
       "goal": "Continue source-qualified Pine strategy research for regular-candle NQ/MNQ entries with confirmed higher-timeframe HA context; audit recent and high-resolution evidence without overstating edge.",
       "home_repo": "reppiks490/pine-script-holy-grail",
-      "last_event_at_utc": "2026-12-22T10:07:21Z",
-      "latest_summary": "Audit the frozen Free-plan Pine candidate against the refreshed recent NQ feed and available high-resolution bar exports, then publish only source-qualified replay evidence to the Pine workshop. No tuning on validation data, Icarus/Engine source edits, provider requests, credential access, or broker actions.",
-      "latest_type": "PLAN",
+      "last_event_at_utc": "2026-12-22T10:18:52Z",
+      "latest_summary": "Extend the read-only source audit to a predeclared NQ 1m cross-asset 20m-HA alignment screen using exact user-owned standard-OHLC futures exports. Preserve indicator columns as non-evidence and keep the shared Engine checkout untouched. Add the actual multires artifact paths returned by the independent execution auditor.",
+      "latest_type": "UPDATE",
       "model_family": "codex",
-      "phase": "cross-source-replay",
+      "phase": "cross-asset-gate-screen",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
+        "README.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md",
         "handoffs/2026-12-22_cross_source_research_followup.md",
-        "research/nq_yahoo_refresh_frozen_replay.py",
-        "research/nq_yahoo_refresh_frozen_replay_2026-12-22.json",
-        "research/nq_1m_highres_execution_audit.py",
-        "research/nq_1m_highres_execution_audit_2026-12-22.json"
+        "handoffs/2026-12-22_nq_1m_multires_execution_audit.md",
+        "research/nq_1m_multires_execution_audit.py",
+        "research/nq_1m_multires_execution_audit_2026-12-22.json",
+        "research/nq_1m_cross_asset_gate_screen.py",
+        "research/nq_1m_cross_asset_gate_screen_2026-12-22.json",
+        "handoffs/2026-12-22_nq_1m_cross_asset_gate_screen.md"
       ],
       "reserved_targets": [
+        {
+          "path": "README.md",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
         {
           "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md",
           "repo": "reppiks490/pine-script-holy-grail"
@@ -5461,19 +5483,27 @@
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/nq_yahoo_refresh_frozen_replay.py",
+          "path": "handoffs/2026-12-22_nq_1m_multires_execution_audit.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/nq_yahoo_refresh_frozen_replay_2026-12-22.json",
+          "path": "research/nq_1m_multires_execution_audit.py",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/nq_1m_highres_execution_audit.py",
+          "path": "research/nq_1m_multires_execution_audit_2026-12-22.json",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/nq_1m_highres_execution_audit_2026-12-22.json",
+          "path": "research/nq_1m_cross_asset_gate_screen.py",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_1m_cross_asset_gate_screen_2026-12-22.json",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "handoffs/2026-12-22_nq_1m_cross_asset_gate_screen.md",
           "repo": "reppiks490/pine-script-holy-grail"
         }
       ],
@@ -6048,7 +6078,7 @@
     "stale": 103,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-22T10:08:40.969232Z",
+  "generated_at_utc": "2026-12-22T10:19:39.588769Z",
   "owner_status": {
     "claude": {
       "active": false,
