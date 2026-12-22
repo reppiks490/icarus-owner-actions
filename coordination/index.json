@@ -5397,46 +5397,16 @@
       "coordination_mode": "independent",
       "declared_paths": [
         "README.md",
-        "pine/icarus_free_1m_supertrend_candidate.pine",
-        "research/test_free_pine_candidate_static.py",
-        "research/test_nq_1m_100tick_exit_audit_paths.py",
-        "research/nq_1m_100tick_exit_audit.py",
-        "research/nq_1m_100tick_exit_audit.json",
-        "research/nq_1m_100tick_exit_audit.md",
         "research/mnq_5m_continuation_pullback.py",
         "research/mnq_5m_continuation_pullback.json",
         "research/mnq_5m_continuation_trade_ledger.csv",
-        "handoffs/2026-12-22_cross_asset_data_inventory.md",
+        "research/test_mnq_5m_continuation_ledger_format.py",
         "handoffs/2026-12-22_mnq_5m_continuation_pullback.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "declared_targets": [
         {
           "path": "README.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "pine/icarus_free_1m_supertrend_candidate.pine",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/test_free_pine_candidate_static.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/test_nq_1m_100tick_exit_audit_paths.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_100tick_exit_audit.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_100tick_exit_audit.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_100tick_exit_audit.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -5452,7 +5422,7 @@
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "handoffs/2026-12-22_cross_asset_data_inventory.md",
+          "path": "research/test_mnq_5m_continuation_ledger_format.py",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -5472,55 +5442,25 @@
       ],
       "goal": "Continue source-qualified Pine strategy research for regular-candle NQ/MNQ entries with confirmed higher-timeframe HA context; audit recent and high-resolution evidence without overstating edge.",
       "home_repo": "reppiks490/pine-script-holy-grail",
-      "last_event_at_utc": "2026-12-22T12:34:11Z",
-      "latest_summary": "Published and read back the final research/tooling update at reppiks490/pine-script-holy-grail main commit daf09e36a278c7f00bd64011bcfaefbcaf2b659f. All 13 changed paths match remote bytes. Pine source SHA-256 is b48be3d0ffc38d442d859f7f50165a393247b36e0437cab965a76cc5dd316b1b. The nine static/path tests pass. The 100-tick OHLC replay is 12 trades / 11 wins, PF 12.414, +$3,995, $350 closed-trade DD; contained bars changed zero outcomes and are same-period corroboration, not tick-tape/OOS evidence. The fixed MNQ 5m EMA20 continuation comparator is rejected: 446 trades, 70.40% wins, PF 0.804, -$30,145, $32,580 daily DD at 4.28 trades/week. The data inventory finds no accessible later untouched NQ/MNQ 1m-or-finer holdout. No raw market bars were committed. The strategy goal remains unqualified; TradingView compilation and native emulator parity remain unverified.",
+      "last_event_at_utc": "2026-12-22T12:38:40Z",
+      "latest_summary": "A final run from pine-script-holy-grail main exposed CRLF regeneration in the continuation CSV. The writer now explicitly emits LF, and a new regression checks the writer and output artifact. Test-first red was reproduced; after the fix the complete suite passes 11/11 and git diff --check is clean. The continuation replay metrics are unchanged; it remains a rejected MNQ 5m proxy, not NQ 1m evidence. Pine repo commit 786c8d97612cd7e9ced03aba7ae46bdb7e25b178 is pushed to main; seven affected result/document paths were read back from origin and matched. Current Pine is unchanged from daf09e36; hash b48be3d0ffc38d442d859f7f50165a393247b36e0437cab965a76cc5dd316b1b. No raw data was committed. TradingView compilation/native emulator parity remain unverified.",
       "latest_type": "UPDATE",
       "model_family": "codex",
-      "phase": "repo-research-pushed-readback",
+      "phase": "continuation-ledger-reproducibility",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
         "README.md",
-        "pine/icarus_free_1m_supertrend_candidate.pine",
-        "research/test_free_pine_candidate_static.py",
-        "research/test_nq_1m_100tick_exit_audit_paths.py",
-        "research/nq_1m_100tick_exit_audit.py",
-        "research/nq_1m_100tick_exit_audit.json",
-        "research/nq_1m_100tick_exit_audit.md",
         "research/mnq_5m_continuation_pullback.py",
         "research/mnq_5m_continuation_pullback.json",
         "research/mnq_5m_continuation_trade_ledger.csv",
-        "handoffs/2026-12-22_cross_asset_data_inventory.md",
+        "research/test_mnq_5m_continuation_ledger_format.py",
         "handoffs/2026-12-22_mnq_5m_continuation_pullback.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "reserved_targets": [
         {
           "path": "README.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "pine/icarus_free_1m_supertrend_candidate.pine",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/test_free_pine_candidate_static.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/test_nq_1m_100tick_exit_audit_paths.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_100tick_exit_audit.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_100tick_exit_audit.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_100tick_exit_audit.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -5536,7 +5476,7 @@
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "handoffs/2026-12-22_cross_asset_data_inventory.md",
+          "path": "research/test_mnq_5m_continuation_ledger_format.py",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -6119,7 +6059,7 @@
     "stale": 103,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-22T12:36:20.908626Z",
+  "generated_at_utc": "2026-12-22T12:39:22.452016Z",
   "owner_status": {
     "claude": {
       "active": false,

@@ -1,0 +1,59 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T123840Z-continuation-ledger-readback",
+  "type": "UPDATE",
+  "at_utc": "2026-12-22T12:38:40Z",
+  "phase": "continuation-ledger-reproducibility",
+  "summary": "A final run from pine-script-holy-grail main exposed CRLF regeneration in the continuation CSV. The writer now explicitly emits LF, and a new regression checks the writer and output artifact. Test-first red was reproduced; after the fix the complete suite passes 11/11 and git diff --check is clean. The continuation replay metrics are unchanged; it remains a rejected MNQ 5m proxy, not NQ 1m evidence. Pine repo commit 786c8d97612cd7e9ced03aba7ae46bdb7e25b178 is pushed to main; seven affected result/document paths were read back from origin and matched. Current Pine is unchanged from daf09e36; hash b48be3d0ffc38d442d859f7f50165a393247b36e0437cab965a76cc5dd316b1b. No raw data was committed. TradingView compilation/native emulator parity remain unverified.",
+  "targets": [
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/mnq_5m_continuation_pullback.py"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/mnq_5m_continuation_pullback.json"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/mnq_5m_continuation_trade_ledger.csv"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/test_mnq_5m_continuation_ledger_format.py"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "handoffs/2026-12-22_mnq_5m_continuation_pullback.md"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
+    }
+  ],
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/pine-script-holy-grail"
+  ],
+  "evidence": [
+    "pine-repo-commit@786c8d97612cd7e9ced03aba7ae46bdb7e25b178",
+    "pine-source-sha256@b48be3d0ffc38d442d859f7f50165a393247b36e0437cab965a76cc5dd316b1b",
+    "continuation-runner-sha256@6c25c7dfc052213422ec0eb73ef10a9642ae73965589ba75480846c7a93874bd",
+    "continuation-json-sha256@bbb1b8713af542ce303b2c943da5c3dd09404136df90b87436f4a5b5dcd0c30f",
+    "continuation-ledger-sha256@66386584568b63802ee6b90688398d72d86458b2e1c77c8176530d75ab0376a4",
+    "tests@11-passed",
+    "diff-check@clean",
+    "remote-readback@7-paths-matched"
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "external:TradingView-compile-and-emulator-parity-unverified",
+    "external:no-untouched-NQ-MNQ-1m-holdout"
+  ]
+}
