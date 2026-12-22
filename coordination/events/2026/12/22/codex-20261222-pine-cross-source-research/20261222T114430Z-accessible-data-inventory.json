@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T114430Z-accessible-data-inventory",
+  "type": "UPDATE",
+  "at_utc": "2026-12-22T11:44:30Z",
+  "phase": "data-availability-and-cross-asset-validation",
+  "summary": "Reserve an archival inventory of accessible local NQ/MNQ/ES 1m, seconds, tick-count and 5m tapes, including exact hashes, ranges and the unmaterialized Databento manifest boundary. The key new usable asset is ES1! 1m over the same dates; an untuned frozen-profile ES transfer replay is now underway.",
+  "targets": [
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/2026-12-22_accessible_nq_es_data_inventory.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "README.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"}
+  ],
+  "repos": ["reppiks490/icarus-owner-actions", "reppiks490/pine-script-holy-grail"],
+  "evidence": ["NQ-1m@16-RTH-sessions", "ES-1m@same-window", "tick-files@overlap-only", "databento-manifest@no-local-file"],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "preserve:preexisting-icarus-engine-dirty-files"
+  ]
+}
