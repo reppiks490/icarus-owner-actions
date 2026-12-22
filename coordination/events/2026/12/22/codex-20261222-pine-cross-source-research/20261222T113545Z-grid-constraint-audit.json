@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T113545Z-grid-constraint-audit",
+  "type": "UPDATE",
+  "at_utc": "2026-12-22T11:35:45Z",
+  "phase": "grid-constraint-audit",
+  "summary": "Reserve a reproducible audit of the complete 14,400-row NQ 1m parameter screen, requiring chronological train and later-split accuracy, PF, and trade pace together; publish code, machine-readable counts, and a handoff in the Pine strategy repository. This is a diagnostic of already-screened data, not a fresh independent validation set.",
+  "targets": [
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/chronological_constraint_audit.py"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/chronological_constraint_audit_2026-12-22.json"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/2026-12-22_chronological_constraint_audit.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "README.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"}
+  ],
+  "repos": ["reppiks490/icarus-owner-actions", "reppiks490/pine-script-holy-grail"],
+  "evidence": ["input@research/icarus_1m_st_mtf_grid_14400.csv.gz", "rows@14400", "criterion@train-and-holdout-joint"] ,
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "preserve:preexisting-icarus-engine-dirty-files"
+  ]
+}
