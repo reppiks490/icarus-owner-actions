@@ -5396,23 +5396,23 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "research/nq_1m_mobius_zone_gate_followup.py",
-        "research/nq_1m_mobius_zone_gate_followup_2026-12-22.json",
-        "handoffs/2026-12-22_nq_1m_mobius_zone_gate_followup.md",
+        "research/nq_1m_es_transfer_study.py",
+        "research/nq_1m_es_transfer_study_2026-12-22.json",
+        "handoffs/2026-12-22_es_frozen_nq_candidate_transfer.md",
         "README.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "declared_targets": [
         {
-          "path": "research/nq_1m_mobius_zone_gate_followup.py",
+          "path": "research/nq_1m_es_transfer_study.py",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/nq_1m_mobius_zone_gate_followup_2026-12-22.json",
+          "path": "research/nq_1m_es_transfer_study_2026-12-22.json",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "handoffs/2026-12-22_nq_1m_mobius_zone_gate_followup.md",
+          "path": "handoffs/2026-12-22_es_frozen_nq_candidate_transfer.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -5431,31 +5431,31 @@
       ],
       "goal": "Continue source-qualified Pine strategy research for regular-candle NQ/MNQ entries with confirmed higher-timeframe HA context; audit recent and high-resolution evidence without overstating edge.",
       "home_repo": "reppiks490/pine-script-holy-grail",
-      "last_event_at_utc": "2026-12-22T11:51:54Z",
-      "latest_summary": "Reserve a same-sample, no-tuning Mobius zone filter ablation against the frozen 1m Supertrend/20m HA Pine candidate profile, including updated-zone and prior-bar snapshots. The 0.25 proximity gate reduces the 16-trade baseline to one trade (one win) and the earlier timing snapshot gives the same ledger; this misses weekly pace and does not estimate long-run accuracy.",
+      "last_event_at_utc": "2026-12-22T11:55:10Z",
+      "latest_summary": "Reserve a no-tuning replay of the frozen NQ 1m/20mHA candidate profile transferred to ES 1m with ES-specific point value and explicit costs. ES yields 18 trades/11 wins overall (61.11%, PF2.467) but only 2/5 wins and PF1.328 in the five-session later split; ungated ES baseline is stronger there at 4/7 and PF2.630. ES context dates were already used, so this is not an untouched asset holdout.",
       "latest_type": "UPDATE",
       "model_family": "codex",
-      "phase": "mobius-zone-causal-filter-ablation",
+      "phase": "frozen-es-cross-asset-transfer",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "research/nq_1m_mobius_zone_gate_followup.py",
-        "research/nq_1m_mobius_zone_gate_followup_2026-12-22.json",
-        "handoffs/2026-12-22_nq_1m_mobius_zone_gate_followup.md",
+        "research/nq_1m_es_transfer_study.py",
+        "research/nq_1m_es_transfer_study_2026-12-22.json",
+        "handoffs/2026-12-22_es_frozen_nq_candidate_transfer.md",
         "README.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "reserved_targets": [
         {
-          "path": "research/nq_1m_mobius_zone_gate_followup.py",
+          "path": "research/nq_1m_es_transfer_study.py",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/nq_1m_mobius_zone_gate_followup_2026-12-22.json",
+          "path": "research/nq_1m_es_transfer_study_2026-12-22.json",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "handoffs/2026-12-22_nq_1m_mobius_zone_gate_followup.md",
+          "path": "handoffs/2026-12-22_es_frozen_nq_candidate_transfer.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -6038,7 +6038,7 @@
     "stale": 103,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-22T11:53:17.576024Z",
+  "generated_at_utc": "2026-12-22T11:55:47.718229Z",
   "owner_status": {
     "claude": {
       "active": false,
