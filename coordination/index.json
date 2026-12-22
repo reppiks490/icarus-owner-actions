@@ -5396,52 +5396,27 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
+        "research/nq_1m_mobius_zone_gate_followup.py",
+        "research/nq_1m_mobius_zone_gate_followup_2026-12-22.json",
+        "handoffs/2026-12-22_nq_1m_mobius_zone_gate_followup.md",
         "README.md",
-        "research/chronological_constraint_audit.py",
-        "research/chronological_constraint_audit_2026-12-22.json",
-        "research/mnq_5m_session_window_screen.py",
-        "research/mnq_5m_session_window_screen_2026-12-22.json",
-        "handoffs/2026-12-22_chronological_constraint_audit.md",
-        "handoffs/2026-12-22_mnq_5m_session_window_screen.md",
-        "handoffs/2026-12-22_accessible_nq_es_data_inventory.md",
-        "handoffs/2026-12-22_original_mobius_script_audit.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "declared_targets": [
         {
+          "path": "research/nq_1m_mobius_zone_gate_followup.py",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_1m_mobius_zone_gate_followup_2026-12-22.json",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "handoffs/2026-12-22_nq_1m_mobius_zone_gate_followup.md",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
           "path": "README.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/chronological_constraint_audit.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/chronological_constraint_audit_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/mnq_5m_session_window_screen.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/mnq_5m_session_window_screen_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_chronological_constraint_audit.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_mnq_5m_session_window_screen.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_accessible_nq_es_data_inventory.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_original_mobius_script_audit.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -5456,60 +5431,35 @@
       ],
       "goal": "Continue source-qualified Pine strategy research for regular-candle NQ/MNQ entries with confirmed higher-timeframe HA context; audit recent and high-resolution evidence without overstating edge.",
       "home_repo": "reppiks490/pine-script-holy-grail",
-      "last_event_at_utc": "2026-12-22T11:50:25Z",
-      "latest_summary": "The current research tranche is committed and pushed to the Pine workshop repository: joint split recount of the complete 14,400-case NQ 1m grid; two-year MNQ 5m session-window runner and results; accessible NQ/ES/seconds/tick inventory; and Mobius indicator accounting/timing audit. This adds no new winning candidate; all new performance checks miss the requested joint profile. Black Box and frozen ES transfer audits are continuing.",
+      "last_event_at_utc": "2026-12-22T11:51:54Z",
+      "latest_summary": "Reserve a same-sample, no-tuning Mobius zone filter ablation against the frozen 1m Supertrend/20m HA Pine candidate profile, including updated-zone and prior-bar snapshots. The 0.25 proximity gate reduces the 16-trade baseline to one trade (one win) and the earlier timing snapshot gives the same ledger; this misses weekly pace and does not estimate long-run accuracy.",
       "latest_type": "UPDATE",
       "model_family": "codex",
-      "phase": "independent-evidence-and-data-inventory",
+      "phase": "mobius-zone-causal-filter-ablation",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
+        "research/nq_1m_mobius_zone_gate_followup.py",
+        "research/nq_1m_mobius_zone_gate_followup_2026-12-22.json",
+        "handoffs/2026-12-22_nq_1m_mobius_zone_gate_followup.md",
         "README.md",
-        "research/chronological_constraint_audit.py",
-        "research/chronological_constraint_audit_2026-12-22.json",
-        "research/mnq_5m_session_window_screen.py",
-        "research/mnq_5m_session_window_screen_2026-12-22.json",
-        "handoffs/2026-12-22_chronological_constraint_audit.md",
-        "handoffs/2026-12-22_mnq_5m_session_window_screen.md",
-        "handoffs/2026-12-22_accessible_nq_es_data_inventory.md",
-        "handoffs/2026-12-22_original_mobius_script_audit.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "reserved_targets": [
         {
+          "path": "research/nq_1m_mobius_zone_gate_followup.py",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/nq_1m_mobius_zone_gate_followup_2026-12-22.json",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "handoffs/2026-12-22_nq_1m_mobius_zone_gate_followup.md",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
           "path": "README.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/chronological_constraint_audit.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/chronological_constraint_audit_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/mnq_5m_session_window_screen.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/mnq_5m_session_window_screen_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_chronological_constraint_audit.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_mnq_5m_session_window_screen.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_accessible_nq_es_data_inventory.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_original_mobius_script_audit.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -6088,7 +6038,7 @@
     "stale": 103,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-22T11:51:37.527962Z",
+  "generated_at_utc": "2026-12-22T11:52:35.468915Z",
   "owner_status": {
     "claude": {
       "active": false,
