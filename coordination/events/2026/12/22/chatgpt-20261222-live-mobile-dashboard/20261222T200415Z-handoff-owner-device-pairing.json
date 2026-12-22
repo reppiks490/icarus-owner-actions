@@ -1,0 +1,26 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261222T200415Z-handoff-owner-device-pairing",
+  "session_id": "chatgpt-20261222-live-mobile-dashboard",
+  "at_utc": "2026-12-22T20:04:15Z",
+  "type": "HANDOFF",
+  "phase": "owner-device-pairing",
+  "summary": "Handoff the live mobile dashboard path to the current thread pending owner-device and Expo project access. The existing mobile app and CI bundles are ready; the live connection and installable binary have not been completed.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [],
+  "dependencies": [
+    "external:owner-pc-and-phone-pairing",
+    "external:Expo-project-link-and-signing-access"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/icarus-owner-actions/blob/main/coordination/handoffs/chatgpt-20261222-live-mobile-dashboard.md",
+    "sha256:9928e0c5ddba9e4df947c497bf3f47c52719ad918c49385f06bec112424e42c2",
+    "Icarus exact-main CI mobile job: https://github.com/reppiks490/Icarus/actions/runs/48868753986"
+  ],
+  "next_action": "Resume when the owner PC/phone and Expo project are available; first verify the gateway on the running PC, then build a preview and pair the phone.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
