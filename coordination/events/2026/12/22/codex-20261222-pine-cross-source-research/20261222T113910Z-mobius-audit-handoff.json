@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T113910Z-mobius-audit-handoff",
+  "type": "UPDATE",
+  "at_utc": "2026-12-22T11:39:10Z",
+  "phase": "original-indicator-state-audit",
+  "summary": "Reserve an archival handoff of the pasted Reversal + Mobius S/D indicator audit, including pivot timing, signal-volume/state-overwrite and OHLC execution ambiguities, plus the limits of its approximate 16-session replay. The pasted indicator is distinct from the attached PULSE v4 text and from the current Supertrend strategy.",
+  "targets": [
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/2026-12-22_original_mobius_script_audit.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "README.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"}
+  ],
+  "repos": ["reppiks490/icarus-owner-actions", "reppiks490/pine-script-holy-grail"],
+  "evidence": ["source@user-pasted-Reversal-Mobius-v4", "candidate-sha256@5269fbd2de0d12ef8121fc7da9d8ca6ba3afb3ed7699f63ae9001148d110c0d1", "classification@diagnostic-not-win-rate-validation"],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "preserve:preexisting-icarus-engine-dirty-files"
+  ]
+}
