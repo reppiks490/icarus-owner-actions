@@ -1811,11 +1811,11 @@
       ],
       "goal": "Make the existing live ICARUS dashboard accessible on the owner's phone via the current secure read-only mobile path, and build/package the existing native mobile app where authorized.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-22T20:01:05Z",
-      "latest_summary": "Make the existing live ICARUS dashboard accessible on the owner's phone via the current secure read-only mobile path, and build/package the existing native mobile app where authorized.",
-      "latest_type": "REGISTERED",
+      "last_event_at_utc": "2026-12-22T20:02:58Z",
+      "latest_summary": "The native ICARUS mobile dashboard is present and its exact-main CI exports passed, but the live engine-to-phone path cannot be paired from this Cloud workspace. No owner PC/phone is connected to Remote Desktop Commander, and this workspace has no EAS project link or EXPO_TOKEN. Do not claim live pairing, start a paid EAS build, expose the loopback engine, or restart the owner PC.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "registered",
+      "phase": "owner-device-pairing",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [],
@@ -6048,7 +6048,7 @@
     "stale": 104,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-22T20:02:21.241532Z",
+  "generated_at_utc": "2026-12-22T20:03:08.215557Z",
   "owner_status": {
     "claude": {
       "active": false,
