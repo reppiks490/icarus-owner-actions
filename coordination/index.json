@@ -5396,23 +5396,13 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "research/nq_1m_es_transfer_study.py",
-        "research/nq_1m_es_transfer_study_2026-12-22.json",
-        "handoffs/2026-12-22_es_frozen_nq_candidate_transfer.md",
+        "docs/GOAL_SPEC.md",
         "README.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "declared_targets": [
         {
-          "path": "research/nq_1m_es_transfer_study.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_es_transfer_study_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_es_frozen_nq_candidate_transfer.md",
+          "path": "docs/GOAL_SPEC.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -5431,31 +5421,21 @@
       ],
       "goal": "Continue source-qualified Pine strategy research for regular-candle NQ/MNQ entries with confirmed higher-timeframe HA context; audit recent and high-resolution evidence without overstating edge.",
       "home_repo": "reppiks490/pine-script-holy-grail",
-      "last_event_at_utc": "2026-12-22T11:55:10Z",
-      "latest_summary": "Reserve a no-tuning replay of the frozen NQ 1m/20mHA candidate profile transferred to ES 1m with ES-specific point value and explicit costs. ES yields 18 trades/11 wins overall (61.11%, PF2.467) but only 2/5 wins and PF1.328 in the five-session later split; ungated ES baseline is stronger there at 4/7 and PF2.630. ES context dates were already used, so this is not an untouched asset holdout.",
+      "last_event_at_utc": "2026-12-22T11:57:44Z",
+      "latest_summary": "Reserve README and GOAL_SPEC updates so the durable workshop contract reflects the user's latest criteria: \u226592% minimum, 95% long-run goal, \u22653 trades per full ET week, \u226513 NQ-point target, PF\u22652.1 with PF9 stretch goal, \u22654h same-day spacing, and standard-OHLC execution informed by confirmed 10m/20m HA/higher-timeframe direction and overnight/macro/relative-value context. This is goal transcription, not evidence of performance.",
       "latest_type": "UPDATE",
       "model_family": "codex",
-      "phase": "frozen-es-cross-asset-transfer",
+      "phase": "current-owner-goal-contract",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "research/nq_1m_es_transfer_study.py",
-        "research/nq_1m_es_transfer_study_2026-12-22.json",
-        "handoffs/2026-12-22_es_frozen_nq_candidate_transfer.md",
+        "docs/GOAL_SPEC.md",
         "README.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "reserved_targets": [
         {
-          "path": "research/nq_1m_es_transfer_study.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_es_transfer_study_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_es_frozen_nq_candidate_transfer.md",
+          "path": "docs/GOAL_SPEC.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -6038,7 +6018,7 @@
     "stale": 103,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-22T11:56:10.118816Z",
+  "generated_at_utc": "2026-12-22T11:58:40.030971Z",
   "owner_status": {
     "claude": {
       "active": false,
