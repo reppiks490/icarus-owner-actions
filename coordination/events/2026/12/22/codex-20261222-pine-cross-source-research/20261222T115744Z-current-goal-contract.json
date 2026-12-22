@@ -1,0 +1,21 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T115744Z-current-goal-contract",
+  "type": "UPDATE",
+  "at_utc": "2026-12-22T11:57:44Z",
+  "phase": "current-owner-goal-contract",
+  "summary": "Reserve README and GOAL_SPEC updates so the durable workshop contract reflects the user's latest criteria: ≥92% minimum, 95% long-run goal, ≥3 trades per full ET week, ≥13 NQ-point target, PF≥2.1 with PF9 stretch goal, ≥4h same-day spacing, and standard-OHLC execution informed by confirmed 10m/20m HA/higher-timeframe direction and overnight/macro/relative-value context. This is goal transcription, not evidence of performance.",
+  "targets": [
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "docs/GOAL_SPEC.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "README.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"}
+  ],
+  "repos": ["reppiks490/icarus-owner-actions", "reppiks490/pine-script-holy-grail"],
+  "evidence": ["request@current-user-goal", "change@documentation-only", "status@not-qualified"],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "preserve:preexisting-icarus-engine-dirty-files"
+  ]
+}
