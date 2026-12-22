@@ -1,0 +1,28 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T122043Z-order-fill-alert-payloads",
+  "type": "PLAN",
+  "at_utc": "2026-12-22T12:20:43Z",
+  "phase": "order-fill-alert-completeness",
+  "summary": "Fix the Pine candidate's missing alert_message on strategy.exit stop/target orders, blocked-reversal strategy.close, and RTH strategy.close_all. The read-only audit tied this gap to the script's recommended {{strategy.order.alert_message}} template. Add a regression that fails while any entry or exit order lacks an alert payload, add concise side/exit-class messages, then rerun all static tests and the source-hashed 100-tick audit. No signal, entry, stop, target, session, or sizing rules will change; actual TradingView alert UI delivery remains unverified.",
+  "targets": [
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "pine/icarus_free_1m_supertrend_candidate.pine"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/test_free_pine_candidate_static.py"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/nq_1m_100tick_exit_audit.json"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/nq_1m_100tick_exit_audit.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"}
+  ],
+  "repos": ["reppiks490/icarus-owner-actions", "reppiks490/pine-script-holy-grail"],
+  "evidence": [
+    "/workspace/work/handoffs/candidate-pine-audit/README.md",
+    "current Pine source SHA-256 5269fbd2de0d12ef8121fc7da9d8ca6ba3afb3ed7699f63ae9001148d110c0d1",
+    "reproduced repo 100-tick audit path failure; path repair is isolated on fix/100tick-audit-paths"
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "external:TradingView-compile-and-alert-UI-unverified",
+    "preserve:preexisting-icarus-engine-dirty-files"
+  ]
+}

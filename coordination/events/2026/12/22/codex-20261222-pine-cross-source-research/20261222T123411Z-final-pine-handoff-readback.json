@@ -1,0 +1,81 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T123411Z-final-pine-handoff-readback",
+  "type": "UPDATE",
+  "at_utc": "2026-12-22T12:34:11Z",
+  "phase": "repo-research-pushed-readback",
+  "summary": "Published and read back the final research/tooling update at reppiks490/pine-script-holy-grail main commit daf09e36a278c7f00bd64011bcfaefbcaf2b659f. All 13 changed paths match remote bytes. Pine source SHA-256 is b48be3d0ffc38d442d859f7f50165a393247b36e0437cab965a76cc5dd316b1b. The nine static/path tests pass. The 100-tick OHLC replay is 12 trades / 11 wins, PF 12.414, +$3,995, $350 closed-trade DD; contained bars changed zero outcomes and are same-period corroboration, not tick-tape/OOS evidence. The fixed MNQ 5m EMA20 continuation comparator is rejected: 446 trades, 70.40% wins, PF 0.804, -$30,145, $32,580 daily DD at 4.28 trades/week. The data inventory finds no accessible later untouched NQ/MNQ 1m-or-finer holdout. No raw market bars were committed. The strategy goal remains unqualified; TradingView compilation and native emulator parity remain unverified.",
+  "targets": [
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "pine/icarus_free_1m_supertrend_candidate.pine"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/test_free_pine_candidate_static.py"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/test_nq_1m_100tick_exit_audit_paths.py"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/nq_1m_100tick_exit_audit.py"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/nq_1m_100tick_exit_audit.json"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/nq_1m_100tick_exit_audit.md"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/mnq_5m_continuation_pullback.py"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/mnq_5m_continuation_pullback.json"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/mnq_5m_continuation_trade_ledger.csv"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "handoffs/2026-12-22_cross_asset_data_inventory.md"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "handoffs/2026-12-22_mnq_5m_continuation_pullback.md"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
+    }
+  ],
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/pine-script-holy-grail"
+  ],
+  "evidence": [
+    "pine-repo-commit@daf09e36a278c7f00bd64011bcfaefbcaf2b659f",
+    "pine-source-sha256@b48be3d0ffc38d442d859f7f50165a393247b36e0437cab965a76cc5dd316b1b",
+    "local-tests@9-passed",
+    "100tick-replay@12-trades-11-wins-PF12.414-net3995-DD350-unchanged",
+    "continuation-screen@446-trades-70.40-percent-PF0.804-net-minus30145",
+    "remote-readback@13-paths-matched"
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "external:TradingView-compile-and-emulator-parity-unverified",
+    "external:no-untouched-NQ-MNQ-1m-holdout"
+  ]
+}
