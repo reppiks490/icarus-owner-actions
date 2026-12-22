@@ -1,0 +1,25 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261222T200221Z-plan-live-mobile-dashboard",
+  "session_id": "chatgpt-20261222-live-mobile-dashboard",
+  "at_utc": "2026-12-22T20:02:21Z",
+  "type": "PLAN",
+  "phase": "live-mobile-path-audit",
+  "summary": "Use the existing native ICARUS mobile dashboard and approved secure observation gateway to provide phone access. Verify the mobile build path and exact owner-device dependency; preserve read-only trade-state boundary, avoid restarting the owner PC runtime, and do not submit or publish store builds without the required project/account setup.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "dependencies": [
+    "external:owner-pc-and-phone-pairing",
+    "external:Expo-project-link-and-signing-access"
+  ],
+  "evidence": [
+    "Current main contains the native dashboard and gateway client; exact-head GitHub CI run 48868753986 passed the mobile iOS and Android bundle exports.",
+    "Current mobile app config has no EAS project ID; MOBILE_RELEASE.md requires owner Expo project linkage and EXPO_TOKEN for signed preview builds.",
+    "Cloud environment status confirms no owner runtime secrets or PC access; Remote Desktop Commander lists no connected devices."
+  ],
+  "next_action": "Check the existing private mobile dashboard route and retain the handoff until owner-PC pairing or an authorized device connection is available.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
