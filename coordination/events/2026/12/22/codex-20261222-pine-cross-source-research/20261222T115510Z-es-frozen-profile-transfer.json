@@ -1,0 +1,23 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T115510Z-es-frozen-profile-transfer",
+  "type": "UPDATE",
+  "at_utc": "2026-12-22T11:55:10Z",
+  "phase": "frozen-es-cross-asset-transfer",
+  "summary": "Reserve a no-tuning replay of the frozen NQ 1m/20mHA candidate profile transferred to ES 1m with ES-specific point value and explicit costs. ES yields 18 trades/11 wins overall (61.11%, PF2.467) but only 2/5 wins and PF1.328 in the five-session later split; ungated ES baseline is stronger there at 4/7 and PF2.630. ES context dates were already used, so this is not an untouched asset holdout.",
+  "targets": [
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/nq_1m_es_transfer_study.py"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "research/nq_1m_es_transfer_study_2026-12-22.json"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/2026-12-22_es_frozen_nq_candidate_transfer.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "README.md"},
+    {"repo": "reppiks490/pine-script-holy-grail", "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"}
+  ],
+  "repos": ["reppiks490/icarus-owner-actions", "reppiks490/pine-script-holy-grail"],
+  "evidence": ["ES-1m@22049-bars", "frozen-profile@ATR14-factor3.5-20mHA-TP20-risk80", "ES-overall@11/18-PF2.467", "ES-later@2/5-PF1.328", "no-tuning@true"],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "preserve:preexisting-icarus-engine-dirty-files"
+  ]
+}
