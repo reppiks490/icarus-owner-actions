@@ -1,0 +1,74 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T112300Z-pine-close-parity-macro-update",
+  "type": "UPDATE",
+  "at_utc": "2026-12-22T11:23:00Z",
+  "phase": "pine-session-parity-and-cross-source-research",
+  "summary": "Current Pine review follow-up hardened the manual ET early-close parser: exact zero-padded timestamps, fail-fast invalid-input handling, earlier duplicate close, a one-minute order cutoff, and cancellation whenever the close bar is available. The latest independent review confirms Pine v6 source-level syntax but notes that arbitrary chart gaps can defer market-order cancellation because Pine has no market-order time-in-force; that limitation is documented. The 7 static checks pass. Added source-qualified BLS/BEA/Fed event stress results (0/16 NQ endpoint matches; removing one of six recent Yahoo trades worsens the remainder to 4/5, PF 0.978, -$35) and the no-retry 30-day Yahoo HTTP 429 record; no new sessions were returned. Neither study proves the user\u2019s performance goal.",
+  "targets": [
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "pine/icarus_free_1m_supertrend_candidate.pine"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/test_free_pine_candidate_static.py"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "README.md"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "handoffs/2026-12-22_cross_source_research_followup.md"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "handoffs/2026-12-22_free_1m_pine_parity_audit.md"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/nq_1m_macro_calendar_stress.py"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/nq_1m_macro_calendar_stress_2026-12-22.json"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/nq_1m_macro_calendar_stress_2026-12-22.md"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "handoffs/2026-12-22_nq_1m_macro_calendar_stress.md"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/nq_yahoo_1m_30d_followup_2026-12-22.json"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "handoffs/2026-12-22_nq_yahoo_30d_availability_probe.md"
+    }
+  ],
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/pine-script-holy-grail"
+  ],
+  "evidence": [
+    "current-pine-sha256@5269fbd2de0d12ef8121fc7da9d8ca6ba3afb3ed7699f63ae9001148d110c0d1",
+    "pine-static-tests@7-passed",
+    "macro-calendar-json-sha256@57af456be01760a5deeb18bd5e5daecd1cd19c0eee47b97c5a8bbe5931e9421a",
+    "yahoo-30d-request@HTTP-429-no-retry-no-bars"
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "preserve:preexisting-icarus-engine-dirty-files"
+  ]
+}
