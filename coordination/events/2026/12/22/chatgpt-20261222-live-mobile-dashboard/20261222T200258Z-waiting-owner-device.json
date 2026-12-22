@@ -1,0 +1,26 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261222T200258Z-waiting-owner-device",
+  "session_id": "chatgpt-20261222-live-mobile-dashboard",
+  "at_utc": "2026-12-22T20:02:58Z",
+  "type": "WAITING",
+  "phase": "owner-device-pairing",
+  "summary": "The native ICARUS mobile dashboard is present and its exact-main CI exports passed, but the live engine-to-phone path cannot be paired from this Cloud workspace. No owner PC/phone is connected to Remote Desktop Commander, and this workspace has no EAS project link or EXPO_TOKEN. Do not claim live pairing, start a paid EAS build, expose the loopback engine, or restart the owner PC.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [],
+  "dependencies": [
+    "external:owner-pc-and-phone-pairing",
+    "external:Expo-project-link-and-signing-access"
+  ],
+  "evidence": [
+    "Remote Desktop Commander list_devices returned no connected devices.",
+    "Cloud environment status reports no secrets/runtime variables and the Cloud machine is separate from the owner PC.",
+    "mobile/app.json has no EAS extra.eas.projectId; docs/icarus/MOBILE_RELEASE.md requires EAS project linkage and the repository EXPO_TOKEN secret before manual signed builds.",
+    "Icarus main CI run 48868753986 succeeded including the mobile job and both iOS and Android bundle exports; no GitHub mobile release artifacts exist."
+  ],
+  "next_action": "Resume device pairing and the signed preview build only after an authorized owner PC/phone connection and the operator-owned Expo project are reachable; otherwise keep the dashboard code unchanged.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
