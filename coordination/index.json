@@ -5397,10 +5397,9 @@
       "coordination_mode": "independent",
       "declared_paths": [
         "pine/icarus_free_1m_supertrend_candidate.pine",
-        "research/test_free_pine_candidate_static.py",
         "README.md",
+        "research/test_free_pine_candidate_static.py",
         "handoffs/2026-12-22_cross_source_research_followup.md",
-        "handoffs/2026-12-22_free_1m_pine_parity_audit.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md",
         "research/nq_1m_macro_calendar_stress.py",
         "research/nq_1m_macro_calendar_stress_2026-12-22.json",
@@ -5415,19 +5414,15 @@
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/test_free_pine_candidate_static.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
           "path": "README.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "handoffs/2026-12-22_cross_source_research_followup.md",
+          "path": "research/test_free_pine_candidate_static.py",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "handoffs/2026-12-22_free_1m_pine_parity_audit.md",
+          "path": "handoffs/2026-12-22_cross_source_research_followup.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -5466,8 +5461,8 @@
       ],
       "goal": "Continue source-qualified Pine strategy research for regular-candle NQ/MNQ entries with confirmed higher-timeframe HA context; audit recent and high-resolution evidence without overstating edge.",
       "home_repo": "reppiks490/pine-script-holy-grail",
-      "last_event_at_utc": "2026-12-22T11:23:00Z",
-      "latest_summary": "Current Pine review follow-up hardened the manual ET early-close parser: exact zero-padded timestamps, fail-fast invalid-input handling, earlier duplicate close, a one-minute order cutoff, and cancellation whenever the close bar is available. The latest independent review confirms Pine v6 source-level syntax but notes that arbitrary chart gaps can defer market-order cancellation because Pine has no market-order time-in-force; that limitation is documented. The 7 static checks pass. Added source-qualified BLS/BEA/Fed event stress results (0/16 NQ endpoint matches; removing one of six recent Yahoo trades worsens the remainder to 4/5, PF 0.978, -$35) and the no-retry 30-day Yahoo HTTP 429 record; no new sessions were returned. Neither study proves the user\u2019s performance goal.",
+      "last_event_at_utc": "2026-12-22T11:27:18Z",
+      "latest_summary": "The 30-file Pine parity and cross-source research update is pushed to reppiks490/pine-script-holy-grail main at f954f84d75560df56d488fbf3a5913c9ba7cd15b; a final append-only handoff readback is at 1de0435a81f5f2ab0e0579672d7116ec2c070358. Remote hashes match local for the candidate, README, tests, research runner/results, handoffs, and worklog; worktree is clean. Candidate is 271 lines, 4 security calls, 8 plot/marker calls, static tests 7/7. User goal remains unqualified; no TradingView compiler, long independent sample, or no-gap fill guarantee.",
       "latest_type": "UPDATE",
       "model_family": "codex",
       "phase": "pine-session-parity-and-cross-source-research",
@@ -5475,10 +5470,9 @@
       "reclaimable": false,
       "reserved_paths": [
         "pine/icarus_free_1m_supertrend_candidate.pine",
-        "research/test_free_pine_candidate_static.py",
         "README.md",
+        "research/test_free_pine_candidate_static.py",
         "handoffs/2026-12-22_cross_source_research_followup.md",
-        "handoffs/2026-12-22_free_1m_pine_parity_audit.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md",
         "research/nq_1m_macro_calendar_stress.py",
         "research/nq_1m_macro_calendar_stress_2026-12-22.json",
@@ -5493,19 +5487,15 @@
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/test_free_pine_candidate_static.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
           "path": "README.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "handoffs/2026-12-22_cross_source_research_followup.md",
+          "path": "research/test_free_pine_candidate_static.py",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "handoffs/2026-12-22_free_1m_pine_parity_audit.md",
+          "path": "handoffs/2026-12-22_cross_source_research_followup.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -6108,7 +6098,7 @@
     "stale": 103,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-22T11:24:45.010624Z",
+  "generated_at_utc": "2026-12-22T11:27:56.186451Z",
   "owner_status": {
     "claude": {
       "active": false,
