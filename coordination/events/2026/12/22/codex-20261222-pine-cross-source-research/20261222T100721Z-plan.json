@@ -1,0 +1,52 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "session_id": "codex-20261222-pine-cross-source-research",
+  "event_id": "20261222T100721Z-plan",
+  "type": "PLAN",
+  "at_utc": "2026-12-22T10:07:21Z",
+  "phase": "cross-source-replay",
+  "summary": "Audit the frozen Free-plan Pine candidate against the refreshed recent NQ feed and available high-resolution bar exports, then publish only source-qualified replay evidence to the Pine workshop. No tuning on validation data, Icarus/Engine source edits, provider requests, credential access, or broker actions.",
+  "targets": [
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "handoffs/2026-12-22_cross_source_research_followup.md"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/nq_yahoo_refresh_frozen_replay.py"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/nq_yahoo_refresh_frozen_replay_2026-12-22.json"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/nq_1m_highres_execution_audit.py"
+    },
+    {
+      "repo": "reppiks490/pine-script-holy-grail",
+      "path": "research/nq_1m_highres_execution_audit_2026-12-22.json"
+    }
+  ],
+  "repos": [
+    "reppiks490/icarus-owner-actions",
+    "reppiks490/Icarus",
+    "reppiks490/Icarus-engine",
+    "reppiks490/pine-script-holy-grail"
+  ],
+  "evidence": [
+    "Icarus@53fae4c8ba7e33c3a251473c610bb6a93617db69",
+    "Icarus-engine@83808a80d83de484ba08be4ac3de8c64cf1933ca",
+    "pine-script-holy-grail@919e58e5055de9bb31ca3f2abf148ba8bd3619c7",
+    "coordination-bus@045904543146b05cbd87234c54a5e12bc6f5a37d"
+  ],
+  "dependencies": [
+    "constraint:no-live-broker-arming",
+    "constraint:no-provider-spend-or-secret-access",
+    "preserve:preexisting-icarus-engine-dirty-files"
+  ]
+}
