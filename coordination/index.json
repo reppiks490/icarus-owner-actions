@@ -5396,21 +5396,23 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "pine/icarus_free_1m_supertrend_candidate.pine",
+        "research/chronological_constraint_audit.py",
+        "research/chronological_constraint_audit_2026-12-22.json",
+        "handoffs/2026-12-22_chronological_constraint_audit.md",
         "README.md",
-        "research/test_free_pine_candidate_static.py",
-        "handoffs/2026-12-22_cross_source_research_followup.md",
-        "handoffs/codex-20261222-pine-cross-source-research-worklog.md",
-        "research/nq_1m_macro_calendar_stress.py",
-        "research/nq_1m_macro_calendar_stress_2026-12-22.json",
-        "research/nq_1m_macro_calendar_stress_2026-12-22.md",
-        "handoffs/2026-12-22_nq_1m_macro_calendar_stress.md",
-        "research/nq_yahoo_1m_30d_followup_2026-12-22.json",
-        "handoffs/2026-12-22_nq_yahoo_30d_availability_probe.md"
+        "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "declared_targets": [
         {
-          "path": "pine/icarus_free_1m_supertrend_candidate.pine",
+          "path": "research/chronological_constraint_audit.py",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/chronological_constraint_audit_2026-12-22.json",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "handoffs/2026-12-22_chronological_constraint_audit.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -5418,39 +5420,7 @@
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/test_free_pine_candidate_static.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_cross_source_research_followup.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
           "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_macro_calendar_stress.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_macro_calendar_stress_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_macro_calendar_stress_2026-12-22.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_nq_1m_macro_calendar_stress.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_yahoo_1m_30d_followup_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_nq_yahoo_30d_availability_probe.md",
           "repo": "reppiks490/pine-script-holy-grail"
         }
       ],
@@ -5461,29 +5431,31 @@
       ],
       "goal": "Continue source-qualified Pine strategy research for regular-candle NQ/MNQ entries with confirmed higher-timeframe HA context; audit recent and high-resolution evidence without overstating edge.",
       "home_repo": "reppiks490/pine-script-holy-grail",
-      "last_event_at_utc": "2026-12-22T11:27:18Z",
-      "latest_summary": "The 30-file Pine parity and cross-source research update is pushed to reppiks490/pine-script-holy-grail main at f954f84d75560df56d488fbf3a5913c9ba7cd15b; a final append-only handoff readback is at 1de0435a81f5f2ab0e0579672d7116ec2c070358. Remote hashes match local for the candidate, README, tests, research runner/results, handoffs, and worklog; worktree is clean. Candidate is 271 lines, 4 security calls, 8 plot/marker calls, static tests 7/7. User goal remains unqualified; no TradingView compiler, long independent sample, or no-gap fill guarantee.",
+      "last_event_at_utc": "2026-12-22T11:35:45Z",
+      "latest_summary": "Reserve a reproducible audit of the complete 14,400-row NQ 1m parameter screen, requiring chronological train and later-split accuracy, PF, and trade pace together; publish code, machine-readable counts, and a handoff in the Pine strategy repository. This is a diagnostic of already-screened data, not a fresh independent validation set.",
       "latest_type": "UPDATE",
       "model_family": "codex",
-      "phase": "pine-session-parity-and-cross-source-research",
+      "phase": "grid-constraint-audit",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "pine/icarus_free_1m_supertrend_candidate.pine",
+        "research/chronological_constraint_audit.py",
+        "research/chronological_constraint_audit_2026-12-22.json",
+        "handoffs/2026-12-22_chronological_constraint_audit.md",
         "README.md",
-        "research/test_free_pine_candidate_static.py",
-        "handoffs/2026-12-22_cross_source_research_followup.md",
-        "handoffs/codex-20261222-pine-cross-source-research-worklog.md",
-        "research/nq_1m_macro_calendar_stress.py",
-        "research/nq_1m_macro_calendar_stress_2026-12-22.json",
-        "research/nq_1m_macro_calendar_stress_2026-12-22.md",
-        "handoffs/2026-12-22_nq_1m_macro_calendar_stress.md",
-        "research/nq_yahoo_1m_30d_followup_2026-12-22.json",
-        "handoffs/2026-12-22_nq_yahoo_30d_availability_probe.md"
+        "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "reserved_targets": [
         {
-          "path": "pine/icarus_free_1m_supertrend_candidate.pine",
+          "path": "research/chronological_constraint_audit.py",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/chronological_constraint_audit_2026-12-22.json",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "handoffs/2026-12-22_chronological_constraint_audit.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -5491,39 +5463,7 @@
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/test_free_pine_candidate_static.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_cross_source_research_followup.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
           "path": "handoffs/codex-20261222-pine-cross-source-research-worklog.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_macro_calendar_stress.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_macro_calendar_stress_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_macro_calendar_stress_2026-12-22.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_nq_1m_macro_calendar_stress.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_yahoo_1m_30d_followup_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_nq_yahoo_30d_availability_probe.md",
           "repo": "reppiks490/pine-script-holy-grail"
         }
       ],
@@ -6098,7 +6038,7 @@
     "stale": 103,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-22T11:28:14.958302Z",
+  "generated_at_utc": "2026-12-22T11:36:45.448582Z",
   "owner_status": {
     "claude": {
       "active": false,
