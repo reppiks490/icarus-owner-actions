@@ -5396,13 +5396,23 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "handoffs/2026-12-22_original_mobius_script_audit.md",
+        "research/mnq_5m_session_window_screen.py",
+        "research/mnq_5m_session_window_screen_2026-12-22.json",
+        "handoffs/2026-12-22_mnq_5m_session_window_screen.md",
         "README.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "declared_targets": [
         {
-          "path": "handoffs/2026-12-22_original_mobius_script_audit.md",
+          "path": "research/mnq_5m_session_window_screen.py",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/mnq_5m_session_window_screen_2026-12-22.json",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "handoffs/2026-12-22_mnq_5m_session_window_screen.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -5421,21 +5431,31 @@
       ],
       "goal": "Continue source-qualified Pine strategy research for regular-candle NQ/MNQ entries with confirmed higher-timeframe HA context; audit recent and high-resolution evidence without overstating edge.",
       "home_repo": "reppiks490/pine-script-holy-grail",
-      "last_event_at_utc": "2026-12-22T11:39:10Z",
-      "latest_summary": "Reserve an archival handoff of the pasted Reversal + Mobius S/D indicator audit, including pivot timing, signal-volume/state-overwrite and OHLC execution ambiguities, plus the limits of its approximate 16-session replay. The pasted indicator is distinct from the attached PULSE v4 text and from the current Supertrend strategy.",
+      "last_event_at_utc": "2026-12-22T11:42:02Z",
+      "latest_summary": "Reserve archival of the predeclared 5m MNQ session-window ablation, full aggregate JSON, source runner, README, and worklog. It changes only entry-time eligibility across three predeclared windows while holding the existing Supertrend/HTF/bracket/cost profile fixed. The 2-year MNQ proxy remains distinct from NQ 1m evidence; all variants lose in train and miss the operating targets.",
       "latest_type": "UPDATE",
       "model_family": "codex",
-      "phase": "original-indicator-state-audit",
+      "phase": "longer-mnq-session-window-ablation",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "handoffs/2026-12-22_original_mobius_script_audit.md",
+        "research/mnq_5m_session_window_screen.py",
+        "research/mnq_5m_session_window_screen_2026-12-22.json",
+        "handoffs/2026-12-22_mnq_5m_session_window_screen.md",
         "README.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "reserved_targets": [
         {
-          "path": "handoffs/2026-12-22_original_mobius_script_audit.md",
+          "path": "research/mnq_5m_session_window_screen.py",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "research/mnq_5m_session_window_screen_2026-12-22.json",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "handoffs/2026-12-22_mnq_5m_session_window_screen.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -6018,7 +6038,7 @@
     "stale": 103,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-22T11:40:27.782033Z",
+  "generated_at_utc": "2026-12-22T11:43:00.375709Z",
   "owner_status": {
     "claude": {
       "active": false,
