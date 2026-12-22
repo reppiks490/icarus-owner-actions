@@ -5396,64 +5396,17 @@
       "cooperates_with": [],
       "coordination_mode": "independent",
       "declared_paths": [
-        "README.md",
-        "pine/icarus_free_1m_supertrend_candidate.pine",
-        "research/test_free_pine_candidate_static.py",
-        "research/nq_1m_cross_asset_gate_screen.py",
-        "research/nq_1m_cross_asset_gate_screen_2026-12-22.json",
-        "handoffs/2026-12-22_nq_1m_cross_asset_gate_screen.md",
-        "research/overnight_context_ablation_followup.py",
-        "research/overnight_context_ablation_followup_2026-12-22.json",
-        "handoffs/2026-12-22_overnight_context_ablation_followup.md",
+        "research/nq_1m_20mha_cap_sensitivity_2026-12-22.json",
         "research/nq_1m_daily_risk_ratio_diagnostic.py",
         "research/nq_1m_daily_risk_ratio_diagnostic_2026-12-22.json",
         "handoffs/2026-12-22_nq_1m_daily_risk_ratio_diagnostic.md",
-        "research/pine_free_candidate_audit_2026-12-22.json",
-        "handoffs/2026-12-22_free_1m_pine_parity_audit.md",
-        "research/nq_yahoo_refresh_frozen_replay.py",
-        "research/nq_yahoo_refresh_frozen_replay_2026-12-22.json",
-        "handoffs/2026-12-22_nq_yahoo_refresh_frozen_replay.md",
-        "research/nq_1m_multires_execution_audit.py",
-        "research/nq_1m_multires_execution_audit_2026-12-22.json",
-        "handoffs/2026-12-22_nq_1m_multires_execution_audit.md",
         "handoffs/2026-12-22_cross_source_research_followup.md",
+        "README.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "declared_targets": [
         {
-          "path": "README.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "pine/icarus_free_1m_supertrend_candidate.pine",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/test_free_pine_candidate_static.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_cross_asset_gate_screen.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_cross_asset_gate_screen_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_nq_1m_cross_asset_gate_screen.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/overnight_context_ablation_followup.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/overnight_context_ablation_followup_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_overnight_context_ablation_followup.md",
+          "path": "research/nq_1m_20mha_cap_sensitivity_2026-12-22.json",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -5469,39 +5422,11 @@
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/pine_free_candidate_audit_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_free_1m_pine_parity_audit.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_yahoo_refresh_frozen_replay.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_yahoo_refresh_frozen_replay_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_nq_yahoo_refresh_frozen_replay.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_multires_execution_audit.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_multires_execution_audit_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_nq_1m_multires_execution_audit.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
           "path": "handoffs/2026-12-22_cross_source_research_followup.md",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "README.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -5516,72 +5441,25 @@
       ],
       "goal": "Continue source-qualified Pine strategy research for regular-candle NQ/MNQ entries with confirmed higher-timeframe HA context; audit recent and high-resolution evidence without overstating edge.",
       "home_repo": "reppiks490/pine-script-holy-grail",
-      "last_event_at_utc": "2026-12-22T10:38:12Z",
-      "latest_summary": "Expand the existing read-only research reservation to include the completed cross-asset screen, a four-cell ETH/RTH context ablation, a daily risk-ratio diagnostic, and a Free-plan Pine parity correction. The Pine audit found that 1m Supertrend state depended on chart session and fixed 16:00 flattening missed an observed shortened session. Add explicit extended-session standard 1m inputs, exchange-aware final regular-bar handling, and static checks. Publish derived code/reports only; keep all raw bars private and Engine untouched.",
+      "last_event_at_utc": "2026-12-22T10:46:47Z",
+      "latest_summary": "Add the derived 20m-HA target/risk sensitivity JSON consumed by the new daily-ratio diagnostic, so the ratios are reproducible from the published aggregate without republishing raw market bars.",
       "latest_type": "UPDATE",
       "model_family": "codex",
       "phase": "pine-session-parity-and-risk-audit",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
-        "README.md",
-        "pine/icarus_free_1m_supertrend_candidate.pine",
-        "research/test_free_pine_candidate_static.py",
-        "research/nq_1m_cross_asset_gate_screen.py",
-        "research/nq_1m_cross_asset_gate_screen_2026-12-22.json",
-        "handoffs/2026-12-22_nq_1m_cross_asset_gate_screen.md",
-        "research/overnight_context_ablation_followup.py",
-        "research/overnight_context_ablation_followup_2026-12-22.json",
-        "handoffs/2026-12-22_overnight_context_ablation_followup.md",
+        "research/nq_1m_20mha_cap_sensitivity_2026-12-22.json",
         "research/nq_1m_daily_risk_ratio_diagnostic.py",
         "research/nq_1m_daily_risk_ratio_diagnostic_2026-12-22.json",
         "handoffs/2026-12-22_nq_1m_daily_risk_ratio_diagnostic.md",
-        "research/pine_free_candidate_audit_2026-12-22.json",
-        "handoffs/2026-12-22_free_1m_pine_parity_audit.md",
-        "research/nq_yahoo_refresh_frozen_replay.py",
-        "research/nq_yahoo_refresh_frozen_replay_2026-12-22.json",
-        "handoffs/2026-12-22_nq_yahoo_refresh_frozen_replay.md",
-        "research/nq_1m_multires_execution_audit.py",
-        "research/nq_1m_multires_execution_audit_2026-12-22.json",
-        "handoffs/2026-12-22_nq_1m_multires_execution_audit.md",
         "handoffs/2026-12-22_cross_source_research_followup.md",
+        "README.md",
         "handoffs/codex-20261222-pine-cross-source-research-worklog.md"
       ],
       "reserved_targets": [
         {
-          "path": "README.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "pine/icarus_free_1m_supertrend_candidate.pine",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/test_free_pine_candidate_static.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_cross_asset_gate_screen.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_cross_asset_gate_screen_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_nq_1m_cross_asset_gate_screen.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/overnight_context_ablation_followup.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/overnight_context_ablation_followup_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_overnight_context_ablation_followup.md",
+          "path": "research/nq_1m_20mha_cap_sensitivity_2026-12-22.json",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -5597,39 +5475,11 @@
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
-          "path": "research/pine_free_candidate_audit_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_free_1m_pine_parity_audit.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_yahoo_refresh_frozen_replay.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_yahoo_refresh_frozen_replay_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_nq_yahoo_refresh_frozen_replay.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_multires_execution_audit.py",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "research/nq_1m_multires_execution_audit_2026-12-22.json",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
-          "path": "handoffs/2026-12-22_nq_1m_multires_execution_audit.md",
-          "repo": "reppiks490/pine-script-holy-grail"
-        },
-        {
           "path": "handoffs/2026-12-22_cross_source_research_followup.md",
+          "repo": "reppiks490/pine-script-holy-grail"
+        },
+        {
+          "path": "README.md",
           "repo": "reppiks490/pine-script-holy-grail"
         },
         {
@@ -6208,7 +6058,7 @@
     "stale": 103,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-22T10:39:44.073766Z",
+  "generated_at_utc": "2026-12-22T10:47:35.027305Z",
   "owner_status": {
     "claude": {
       "active": false,
