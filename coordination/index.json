@@ -1811,17 +1811,17 @@
       ],
       "goal": "Make the existing live ICARUS dashboard accessible on the owner's phone via the current secure read-only mobile path, and build/package the existing native mobile app where authorized.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-22T20:05:23Z",
-      "latest_summary": "Narrow the release evidence: the latest exact-main CI run has no uploaded artifacts and the GitHub Releases endpoint is empty. This establishes no installable release from those checked surfaces; it does not claim that every possible EAS build record was enumerated.",
+      "last_event_at_utc": "2026-12-23T03:21:00Z",
+      "latest_summary": "Resumed the live dashboard work after an owner continuation and rechecked current GitHub state. Icarus main is unchanged; the native app remains present but has no EAS project link or completed EAS build, and the owner PC is still not connected to this environment.",
       "latest_type": "UPDATE",
       "model_family": "openai",
       "phase": "owner-device-pairing",
       "pr": null,
-      "reclaimable": true,
+      "reclaimable": false,
       "reserved_paths": [],
       "reserved_targets": [],
       "session_id": "chatgpt-20261222-live-mobile-dashboard",
-      "stale": true,
+      "stale": false,
       "status": "active"
     },
     {
@@ -6045,10 +6045,10 @@
   "counts": {
     "active": 105,
     "collisions": 0,
-    "stale": 105,
+    "stale": 104,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-23T00:57:43.829759Z",
+  "generated_at_utc": "2026-12-23T03:22:16.191841Z",
   "owner_status": {
     "claude": {
       "active": false,
