@@ -1,0 +1,34 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261223T033614Z-handoff-owner-device",
+  "session_id": "chatgpt-20261222-live-mobile-dashboard",
+  "at_utc": "2026-12-23T03:36:14Z",
+  "type": "HANDOFF",
+  "phase": "owner-device-pairing",
+  "summary": "Source audit is complete. The full desktop dashboard remains private because it contains admin-token controls. Use the existing native mobile dashboard through the read-only gateway; the gateway-hosted /observe browser view is limited to cached telemetry. No source, Site, gateway, build, pairing, or runtime changes were made. The owner-PC device is not connected to this Cloud workspace, the gateway hostname is unavailable here, and the EAS project link is absent.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [],
+  "targets": [
+    {"repo": "reppiks490/Icarus", "path": "icarus_engine/dashboard.html"},
+    {"repo": "reppiks490/Icarus", "path": "mobile/App.tsx"},
+    {"repo": "reppiks490/Icarus", "path": "mobile/src/api.ts"},
+    {"repo": "reppiks490/Icarus", "path": "icarus_mobile_gateway/server.py"},
+    {"repo": "reppiks490/Icarus", "path": "icarus_mobile_gateway/browser_observer.py"}
+  ],
+  "dependencies": [
+    "external:owner-pc-and-phone-pairing",
+    "external:Expo-project-link-and-signing-access"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/icarus-owner-actions/blob/main/coordination/handoffs/chatgpt-20261222-live-mobile-dashboard.md",
+    "sha256:7c5a86c8878647988ed32365a4f0cc22c18771a229e96561efdf9c41d9cf0468",
+    "Icarus main remains at 53fae4c8ba7e33c3a251473c610bb6a93617db69; mobile exact-main JS export CI passed at https://github.com/reppiks490/Icarus/actions/runs/48868753986.",
+    "Remote Desktop Commander returned no connected devices; Cloud environment has no runtime variables or secrets."
+  ],
+  "next_action": "When owner-PC/phone and Expo project access are connected, verify the running gateway without restarting the engine and pair the existing native dashboard. The browser observer is available at /observe on the gateway's HTTPS/private-network host. Keep trade-state mutations disabled.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
