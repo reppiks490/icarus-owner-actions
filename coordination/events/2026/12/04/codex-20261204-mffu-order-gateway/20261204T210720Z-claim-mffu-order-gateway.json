@@ -1,0 +1,31 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261204T210720Z-claim-mffu-order-gateway",
+  "session_id": "codex-20261204-mffu-order-gateway",
+  "at_utc": "2026-12-04T21:07:20Z",
+  "type": "CLAIM",
+  "phase": "simulation-command-ledger-backend",
+  "summary": "Own a new isolated backend module and tests for idempotent MFFU Simulation command state/ledger handoff. This is not a broker transport and must remain disabled until the separately reserved NinjaTrader AddOn lane cooperates and wires the contract. Preserve all existing files and keep live arming false.",
+  "repos": ["reppiks490/Icarus"],
+  "paths": [
+    "icarus_engine/mffu_order_gateway.py",
+    "tests_engine/test_mffu_order_gateway.py"
+  ],
+  "targets": [
+    {"repo":"reppiks490/Icarus","path":"icarus_engine/mffu_order_gateway.py"},
+    {"repo":"reppiks490/Icarus","path":"tests_engine/test_mffu_order_gateway.py"}
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#530@d9ee61e08cb11da463654e509b654d72cc95c7ea",
+    "constraint:no-live-broker-arming",
+    "external:ninjatrader-simulation-add-on-transport-cooperation"
+  ],
+  "evidence": [
+    "owner_status.live_broker_arming=false",
+    "PR530 changed paths omit AddOn order-command transport",
+    "Coordination issue #515 has no execution owner claim"
+  ],
+  "next_action": "Read latest main and exact MFFU schemas, implement the isolated command/ledger contract with fail-closed state, then request explicit AddOn/server cooperation before integration.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}

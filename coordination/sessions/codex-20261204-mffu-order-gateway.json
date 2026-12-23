@@ -1,0 +1,18 @@
+{
+  "schema_version": "icarus-coordination-session-v2",
+  "session_id": "codex-20261204-mffu-order-gateway",
+  "actor": "Codex",
+  "model_family": "openai",
+  "goal": "Implement a non-overlapping, fail-closed MFFU Simulation command/ledger backend component as a handoff for the active AddOn integration lane; no live arming or credential handling.",
+  "home_repo": "reppiks490/Icarus",
+  "branch": "codex/mffu-order-gateway-20261204",
+  "pr": null,
+  "started_at_utc": "2026-12-04T21:07:20Z",
+  "stale_after_minutes": 120,
+  "capabilities": ["github", "local-shell"],
+  "initial_dependencies": [
+    "pr:reppiks490/Icarus#530@d9ee61e08cb11da463654e509b654d72cc95c7ea",
+    "constraint:no-live-broker-arming",
+    "handoff:chat1-addon-order-transport-required"
+  ]
+}
