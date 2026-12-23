@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261205T171158Z-update-merge-refresh",
+  "session_id": "codebuff-20261205-verify-runner",
+  "at_utc": "2026-12-05T17:11:58Z",
+  "type": "UPDATE",
+  "phase": "verification-runner",
+  "summary": "The red contract matrix on this claim came from a pre-existing 2026-12-04 MFFU PLAN, not from these files. #127 qualified its three paths to Icarus and merged as 4d46ec5d; main validates at 538 events, 81 sessions, 33 summaries, and coordination-maintenance published ec62d348 after both main workflows went green. This update refreshes the merge ref so the matrix runs against that repaired base; the Icarus verify-runner scope is unchanged.",
+  "repos": [
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [],
+  "targets": [],
+  "dependencies": [
+    "pr:reppiks490/Icarus#536",
+    "github:pull/127@4d46ec5d99d17366696b6301c8dd7a5068aa3031"
+  ],
+  "evidence": [
+    "before: contract 3.11/3.12/3.13 failed on 2026-12-04T163000Z-plan-mffu-owner-readiness with unqualified paths",
+    "repair-merge:4d46ec5d99d17366696b6301c8dd7a5068aa3031",
+    "github-run:47546178383 coordination-fabric success on main",
+    "github-run:47546178335 coordination-maintenance success on main",
+    "main-validate:538-events-81-sessions-33-summaries-valid",
+    "maint-publish:ec62d348"
+  ],
+  "next_action": "Confirm this PR's contract matrix is green on the repaired merge ref, then merge the claim.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
