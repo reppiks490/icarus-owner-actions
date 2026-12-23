@@ -1,0 +1,49 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261223T033424Z-update-live-dashboard-target",
+  "session_id": "chatgpt-20261222-live-mobile-dashboard",
+  "at_utc": "2026-12-23T03:34:24Z",
+  "type": "UPDATE",
+  "phase": "dashboard-target-correction",
+  "summary": "Owner clarified that the requested target is the existing live Icarus dashboard. The full desktop dashboard contains admin-token control routes and must remain private. The existing phone-safe dashboard path is the native app through the read-only mobile gateway; the gateway also provides the same-origin /observe browser page with observer scope for cached telemetry. No source, site, gateway, build, or runtime state was changed. The connected Cloud workspace still has no owner-PC device connection or Expo project link.",
+  "repos": [
+    "reppiks490/Icarus",
+    "reppiks490/icarus-owner-actions"
+  ],
+  "paths": [],
+  "dependencies": [
+    "external:owner-pc-and-phone-pairing",
+    "external:Expo-project-link-and-signing-access"
+  ],
+  "evidence": [
+    "Icarus main remains at 53fae4c8ba7e33c3a251473c610bb6a93617db69.",
+    "The engine dashboard includes write/control routes; mobile gateway observer scope allows only cached snapshot/events and revoke.",
+    "Remote Desktop Commander returned no connected devices; the Cloud environment exposes no Icarus runtime variables or secrets.",
+    "mobile/app.json has no extra.eas.projectId; the mobile-eas-build workflow requires EXPO_TOKEN. Exact-main mobile JavaScript export run 48868753986 passed, but no signed installable build exists."
+  ],
+  "next_action": "When authorized owner-PC/phone and Expo project access is connected, verify the running gateway and pair the existing native app; the browser observer is available at the gateway host's /observe path. Keep the full desktop control dashboard private and trade mutations disabled.",
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/dashboard.html"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "mobile/App.tsx"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "mobile/src/api.ts"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/server.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_mobile_gateway/browser_observer.py"
+    }
+  ]
+}

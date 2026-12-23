@@ -1803,23 +1803,77 @@
       "branch": "main",
       "cooperates_with": [],
       "coordination_mode": "independent",
-      "declared_paths": [],
-      "declared_targets": [],
+      "declared_paths": [
+        "icarus_engine/dashboard.html",
+        "mobile/App.tsx",
+        "mobile/src/api.ts",
+        "icarus_mobile_gateway/server.py",
+        "icarus_mobile_gateway/browser_observer.py"
+      ],
+      "declared_targets": [
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "mobile/App.tsx",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "mobile/src/api.ts",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/browser_observer.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "dependencies": [
         "external:owner-pc-and-phone-pairing",
         "external:Expo-project-link-and-signing-access"
       ],
       "goal": "Make the existing live ICARUS dashboard accessible on the owner's phone via the current secure read-only mobile path, and build/package the existing native mobile app where authorized.",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-23T03:21:00Z",
-      "latest_summary": "Resumed the live dashboard work after an owner continuation and rechecked current GitHub state. Icarus main is unchanged; the native app remains present but has no EAS project link or completed EAS build, and the owner PC is still not connected to this environment.",
+      "last_event_at_utc": "2026-12-23T03:34:24Z",
+      "latest_summary": "Owner clarified that the requested target is the existing live Icarus dashboard. The full desktop dashboard contains admin-token control routes and must remain private. The existing phone-safe dashboard path is the native app through the read-only mobile gateway; the gateway also provides the same-origin /observe browser page with observer scope for cached telemetry. No source, site, gateway, build, or runtime state was changed. The connected Cloud workspace still has no owner-PC device connection or Expo project link.",
       "latest_type": "UPDATE",
       "model_family": "openai",
-      "phase": "owner-device-pairing",
+      "phase": "dashboard-target-correction",
       "pr": null,
       "reclaimable": false,
-      "reserved_paths": [],
-      "reserved_targets": [],
+      "reserved_paths": [
+        "icarus_engine/dashboard.html",
+        "mobile/App.tsx",
+        "mobile/src/api.ts",
+        "icarus_mobile_gateway/server.py",
+        "icarus_mobile_gateway/browser_observer.py"
+      ],
+      "reserved_targets": [
+        {
+          "path": "icarus_engine/dashboard.html",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "mobile/App.tsx",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "mobile/src/api.ts",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/server.py",
+          "repo": "reppiks490/Icarus"
+        },
+        {
+          "path": "icarus_mobile_gateway/browser_observer.py",
+          "repo": "reppiks490/Icarus"
+        }
+      ],
       "session_id": "chatgpt-20261222-live-mobile-dashboard",
       "stale": false,
       "status": "active"
@@ -6048,7 +6102,7 @@
     "stale": 104,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-23T03:22:36.065510Z",
+  "generated_at_utc": "2026-12-23T03:35:02.481557Z",
   "owner_status": {
     "claude": {
       "active": false,
