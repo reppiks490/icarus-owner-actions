@@ -1,0 +1,255 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261210T074736Z-waiting-verified-merge-delivery",
+  "session_id": "chatgpt-20261210-aura-expansion-0a4241",
+  "at_utc": "2026-12-10T07:47:36Z",
+  "type": "WAITING",
+  "phase": "merged-source-verified-delivery-offline",
+  "summary": "Icarus PR633 is merged at a0734779bd7dd70afc32fa3222105ad559ac5154 (tree e11f10cd90e4ec0f4482e1d980738459ab73a251). Ten native AURA implementation tracks completed independent review. All five workflows and 28 jobs on the actual merged revision passed; 18 Verify chunks and aggregate retain 6229 passed,193 skipped pytest items plus251 passing subtests separately. Actual merged campaign retained16 receipts and real Chromium proof. Twenty further worker contracts are prepared, not implemented. Final log persistence, release-package assembly and durable delivery are blocked by the task workspace being offline. This is a proposed progress record; it is not a completion or deployment certificate.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "paths": [
+    "icarus_engine/ascendancy/aura_source_adapter.py",
+    "icarus_engine/ascendancy/aura_stage_worker.py",
+    "icarus_engine/ascendancy/aura_replay_worker.py",
+    "icarus_engine/ascendancy/aura_fitting_worker.py",
+    "icarus_engine/ascendancy/aura_comparison_worker.py",
+    "icarus_engine/ascendancy/aura_trial_ledger.py",
+    "icarus_engine/ascendancy/aura_diagnostics.py",
+    "icarus_engine/ascendancy/aura_experiment_queue.py",
+    "icarus_engine/ascendancy/aura_projection.py",
+    "icarus_engine/ascendancy/aura_capability_graph.py",
+    "tests_engine/test_aura_source_adapter.py",
+    "tests_engine/test_aura_stage_worker.py",
+    "tests_engine/test_aura_replay_worker.py",
+    "tests_engine/test_aura_fitting_worker.py",
+    "tests_engine/test_aura_comparison_worker.py",
+    "tests_engine/test_aura_trial_ledger.py",
+    "tests_engine/test_aura_diagnostics.py",
+    "tests_engine/test_aura_experiment_queue.py",
+    "tests_engine/test_aura_projection.py",
+    "tests_engine/test_aura_capability_graph.py",
+    "icarus_engine/ascendancy/aura_worker.py",
+    "icarus_engine/ascendancy/aura_worker_adapter.py",
+    "icarus_engine/ascendancy/aura_cli.py",
+    "tests_engine/test_aura_worker_adapter.py",
+    "tests_engine/test_aura_cli.py",
+    "tests_engine/test_aura_campaign.py",
+    "icarus_engine/backtest.py",
+    "tests_engine/test_backtest_readiness.py",
+    "tests_engine/test_aura_backtest.py",
+    "icarus_engine/verify.py",
+    "tests_engine/fixtures/aura",
+    "tests_engine/test_aura_projection_browser.cjs",
+    "docs/icarus/AURA_RESEARCH.md",
+    "docs/icarus/AURA_SOURCE_METHODS.md",
+    "docs/superpowers/specs/2026-12-10-aura-research-expansion-design.md",
+    "docs/superpowers/plans/2026-12-10-aura-research-expansion.md",
+    ".github/workflows/aura-windows-contract.yml",
+    ".github/workflows/aura-research-campaign.yml",
+    "icarus_engine/ascendancy/aura_dataset_io.py",
+    "icarus_engine/ascendancy/aura_source_contracts.py",
+    "tests_engine/test_aura_dataset_io.py",
+    "tests_engine/test_aura_source_contracts.py"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_source_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_stage_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_replay_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_fitting_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_comparison_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_trial_ledger.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_diagnostics.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_experiment_queue.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_projection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_capability_graph.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_source_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_stage_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_replay_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_fitting_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_comparison_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_trial_ledger.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_diagnostics.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_experiment_queue.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_projection.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_capability_graph.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_worker_adapter.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_cli.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_campaign.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/backtest.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_backtest_readiness.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_backtest.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/verify.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/fixtures/aura"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_projection_browser.cjs"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/AURA_RESEARCH.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/icarus/AURA_SOURCE_METHODS.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/specs/2026-12-10-aura-research-expansion-design.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "docs/superpowers/plans/2026-12-10-aura-research-expansion.md"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/aura-windows-contract.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": ".github/workflows/aura-research-campaign.yml"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_dataset_io.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/ascendancy/aura_source_contracts.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_dataset_io.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_aura_source_contracts.py"
+    }
+  ],
+  "dependencies": [
+    "policy:live-broker-arming-disabled",
+    "policy:full-restart-held",
+    "external:task-workspace-offline",
+    "approval:coordination-default-branch-update-rejected"
+  ],
+  "evidence": [
+    "merged:reppiks490/Icarus#633@a0734779bd7dd70afc32fa3222105ad559ac5154",
+    "tree:e11f10cd90e4ec0f4482e1d980738459ab73a251",
+    "native-python-inventory:342;sha256:7f8b9080c60e7994de71bb811ab670aa848301d5a282fb303a281d809a061375",
+    "github-run:reppiks490/Icarus#48489026300;verify:18chunks+aggregate;6229pass;193skip;251passing-subtests;391routed-files;5explicit-exclusions",
+    "github-run:reppiks490/Icarus#48489026196;actual-Windows-Python3.10.11-and3.11.9:success",
+    "github-run:reppiks490/Icarus#48489026367;Linux-engine+Windows-engine+Windows-restart-setup+mobile:success",
+    "github-run:reppiks490/Icarus#48489026350;source-integrity:855files;0errors;98warnings;CONFORMANT",
+    "github-run:reppiks490/Icarus#48489026399;native-campaign+Chromium+retained-retry:success",
+    "github-artifact:16374586360;sha256:245c47a36d60165c5b23e6daea23dd481bedfabe12c71648c126e2def01c3f82",
+    "campaign:304fff5f1be9a6cc38fc37acfb7dc99f759020346128645f42eeaf9cbdec4123;16receipts;12PASS;3FAIL;1INCONCLUSIVE;36replays;8fits;96predictions",
+    "closure:0e3f35e46d450e404946a9104f39f0e93ad2e2053b2dd88b71037b26270f5a5b",
+    "local-retained-retry:724bce2a2b906f49fa176ca7554672fe1f3eaf53;237operational-input-source-files-removed;7main-SQLite-hashes-unchanged;0forbidden-invocations",
+    "scope:no-OOS;no-protected-holdout;no-historical-enrollment-override;no-market-qualification;no-PC-adoption;execution_authorized=false",
+    "delivery-state:20proposed-contracts;60separate-proposed-paths;4dependency-layers;final-ZIP-not-yet-created",
+    "workspace-file-transfer:failed-before-upload;environment_offline;no-new-Library-file-created",
+    "earlier-coordination-main-update:automatic-approval-rejected-for-insufficient-explicit-default-branch-authorization;not-retried"
+  ],
+  "next_action": "Restore the task workspace connection; persist the final cloud logs/gate snapshots, finalize status/hash bindings, assemble and verify the evidence bundle, save the delivery and update its entry guide. Publish a final terminal event and durable summary only after that work is actually complete. This draft proposes no change to the default branch until separately approved.",
+  "coordination_mode": "independent",
+  "cooperates_with": [],
+  "execution_authorized": false,
+  "all_icarus_requirements_complete": false
+}
