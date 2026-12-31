@@ -5532,14 +5532,17 @@
           "repo": "reppiks490/Icarus"
         }
       ],
-      "dependencies": [],
+      "dependencies": [
+        "pr:reppiks490/Icarus#670",
+        "external:owner-PC-runtime-access"
+      ],
       "goal": "Restore usable Yahoo futures candles and preserve truthful Icarus paper feed health",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-31T05:02:14Z",
-      "latest_summary": "Reproduced metadata-only Yahoo futures responses. Repair bounded same-provider candle recovery and runtime health, then verify a private paper smoke.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-31T05:08:07Z",
+      "latest_summary": "Candidate recovered recent Yahoo candles in isolated Cloud paper runtime. A compatibility check from the broader suite showed the fresh-data rule needed CME futures scope. Focused rerun and hosted checks pending; owner remote machine offline.",
+      "latest_type": "WAITING",
       "model_family": "openai",
-      "phase": "yahoo-paper-feed-repair",
+      "phase": "focused-regression-and-runtime-verification",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -6132,7 +6135,7 @@
     "stale": 105,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-31T05:03:02.445904Z",
+  "generated_at_utc": "2026-12-31T05:08:47.416823Z",
   "owner_status": {
     "claude": {
       "active": false,
