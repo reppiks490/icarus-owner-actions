@@ -5515,7 +5515,6 @@
       "coordination_mode": "independent",
       "declared_paths": [
         "icarus_engine/feeds/yahoo.py",
-        "icarus_engine/runtime.py",
         "tests_engine/test_yahoo_request_pacing.py"
       ],
       "declared_targets": [
@@ -5524,40 +5523,29 @@
           "repo": "reppiks490/Icarus"
         },
         {
-          "path": "icarus_engine/runtime.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
           "path": "tests_engine/test_yahoo_request_pacing.py",
           "repo": "reppiks490/Icarus"
         }
       ],
       "dependencies": [
-        "external:owner-PC-runtime-access",
-        "external:Yahoo-futures-data-freshness",
         "pr:reppiks490/Icarus#670"
       ],
       "goal": "Restore usable Yahoo futures candles and preserve truthful Icarus paper feed health",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-31T05:10:23Z",
-      "latest_summary": "Verified and published Yahoo paper-feed recovery. Owner runtime and provider freshness are the remaining gates.",
-      "latest_type": "HANDOFF",
+      "last_event_at_utc": "2026-12-31T05:15:40Z",
+      "latest_summary": "Owner reports HTTP 422 on all futures. Resume the Yahoo adapter repair and verify recovery when Yahoo explicitly rejects dated candle requests.",
+      "latest_type": "CLAIM",
       "model_family": "openai",
-      "phase": "owner-runtime-and-provider-freshness",
+      "phase": "yahoo-http-422-recovery",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
         "icarus_engine/feeds/yahoo.py",
-        "icarus_engine/runtime.py",
         "tests_engine/test_yahoo_request_pacing.py"
       ],
       "reserved_targets": [
         {
           "path": "icarus_engine/feeds/yahoo.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "icarus_engine/runtime.py",
           "repo": "reppiks490/Icarus"
         },
         {
@@ -6136,7 +6124,7 @@
     "stale": 105,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-31T05:11:52.767124Z",
+  "generated_at_utc": "2026-12-31T05:16:03.654252Z",
   "owner_status": {
     "claude": {
       "active": false,
