@@ -5528,15 +5528,16 @@
         }
       ],
       "dependencies": [
+        "external:owner-PC-runtime-access",
         "pr:reppiks490/Icarus#670"
       ],
       "goal": "Restore usable Yahoo futures candles and preserve truthful Icarus paper feed health",
       "home_repo": "reppiks490/Icarus",
-      "last_event_at_utc": "2026-12-31T05:15:40Z",
-      "latest_summary": "Owner reports HTTP 422 on all futures. Resume the Yahoo adapter repair and verify recovery when Yahoo explicitly rejects dated candle requests.",
-      "latest_type": "CLAIM",
+      "last_event_at_utc": "2026-12-31T05:20:06Z",
+      "latest_summary": "Verified bounded recovery from Yahoo HTTP 422 and published the updated PR.",
+      "latest_type": "HANDOFF",
       "model_family": "openai",
-      "phase": "yahoo-http-422-recovery",
+      "phase": "owner-rollout-blocked",
       "pr": null,
       "reclaimable": false,
       "reserved_paths": [
@@ -6124,7 +6125,7 @@
     "stale": 105,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-31T05:16:44.972341Z",
+  "generated_at_utc": "2026-12-31T05:20:22.867196Z",
   "owner_status": {
     "claude": {
       "active": false,
