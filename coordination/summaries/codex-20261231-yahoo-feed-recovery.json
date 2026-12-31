@@ -1,0 +1,14 @@
+{
+  "schema_version": "icarus-coordination-summary-v2",
+  "session_id": "codex-20261231-yahoo-feed-recovery",
+  "completed_at_utc": "2026-12-31T05:10:23Z",
+  "result": "blocked",
+  "summary": "Yahoo candles recovered in isolated Cloud paper runtime. Private owner runtime is offline and Yahoo freshness remains degraded.",
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/670",
+    "head:12e707e61a5604a056d6e45f5dd8ed46917396f2",
+    "Cloud warm NQ/ES/GC and Yahoo minute receipts 6005/6005/6025 at 2026-12-31 05:09:34 UTC, source lag ~65 minutes",
+    "234 local tests passed, 2 skipped; 10 pinned-release regressions passed",
+    "Final runtime receipt SHA-256 0609880884ccea0f4bf0b259be1f3c74598be952f2a85123928ee52797c6f1d1"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261231T051023Z-handoff-yahoo-feed-recovery",
+  "session_id": "codex-20261231-yahoo-feed-recovery",
+  "at_utc": "2026-12-31T05:10:23Z",
+  "type": "HANDOFF",
+  "phase": "owner-runtime-and-provider-freshness",
+  "summary": "Verified and published Yahoo paper-feed recovery. Owner runtime and provider freshness are the remaining gates.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "dependencies": [
+    "external:owner-PC-runtime-access",
+    "external:Yahoo-futures-data-freshness",
+    "pr:reppiks490/Icarus#670"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/670",
+    "head:12e707e61a5604a056d6e45f5dd8ed46917396f2",
+    "Cloud warm NQ/ES/GC and Yahoo minute receipts 6005/6005/6025 at 2026-12-31 05:09:34 UTC, source lag ~65 minutes",
+    "234 local tests passed, 2 skipped; 10 pinned-release regressions passed",
+    "Final runtime receipt SHA-256 0609880884ccea0f4bf0b259be1f3c74598be952f2a85123928ee52797c6f1d1"
+  ],
+  "next_action": "After the owner PC reconnects, verify its runtime revision and state, review CI for PR 670, adopt through the paper release process, and observe warm local health and Yahoo freshness."
+}
