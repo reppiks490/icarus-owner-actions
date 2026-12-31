@@ -5539,23 +5539,11 @@
       "model_family": "openai",
       "phase": "owner-rollout-blocked",
       "pr": null,
-      "reclaimable": false,
-      "reserved_paths": [
-        "icarus_engine/feeds/yahoo.py",
-        "tests_engine/test_yahoo_request_pacing.py"
-      ],
-      "reserved_targets": [
-        {
-          "path": "icarus_engine/feeds/yahoo.py",
-          "repo": "reppiks490/Icarus"
-        },
-        {
-          "path": "tests_engine/test_yahoo_request_pacing.py",
-          "repo": "reppiks490/Icarus"
-        }
-      ],
+      "reclaimable": true,
+      "reserved_paths": [],
+      "reserved_targets": [],
       "session_id": "codex-20261231-yahoo-feed-recovery",
-      "stale": false,
+      "stale": true,
       "status": "active"
     },
     {
@@ -6122,10 +6110,10 @@
   "counts": {
     "active": 106,
     "collisions": 0,
-    "stale": 105,
+    "stale": 106,
     "terminal": 62
   },
-  "generated_at_utc": "2026-12-31T05:51:17.770874Z",
+  "generated_at_utc": "2026-12-31T09:41:01.420902Z",
   "owner_status": {
     "claude": {
       "active": false,
