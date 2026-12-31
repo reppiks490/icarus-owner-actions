@@ -1,0 +1,20 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261231T050807Z-waiting-yahoo-feed-recovery",
+  "session_id": "codex-20261231-yahoo-feed-recovery",
+  "at_utc": "2026-12-31T05:08:07Z",
+  "type": "WAITING",
+  "phase": "focused-regression-and-runtime-verification",
+  "summary": "Candidate recovered recent Yahoo candles in isolated Cloud paper runtime. A compatibility check from the broader suite showed the fresh-data rule needed CME futures scope. Focused rerun and hosted checks pending; owner remote machine offline.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#670",
+    "external:owner-PC-runtime-access"
+  ],
+  "evidence": [
+    "cloud:three-warm-assets-real-Yahoo-minute-bars"
+  ],
+  "next_action": "Confirm final focused pass and publish final scoped change."
+}
