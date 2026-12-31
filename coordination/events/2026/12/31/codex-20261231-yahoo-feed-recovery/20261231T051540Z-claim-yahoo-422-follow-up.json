@@ -1,0 +1,29 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261231T051540Z-claim-yahoo-422-follow-up",
+  "session_id": "codex-20261231-yahoo-feed-recovery",
+  "at_utc": "2026-12-31T05:15:40Z",
+  "type": "CLAIM",
+  "phase": "yahoo-http-422-recovery",
+  "summary": "Owner reports HTTP 422 on all futures. Resume the Yahoo adapter repair and verify recovery when Yahoo explicitly rejects dated candle requests.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/feeds/yahoo.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_yahoo_request_pacing.py"
+    }
+  ],
+  "dependencies": [
+    "pr:reppiks490/Icarus#670"
+  ],
+  "evidence": [
+    "base:12e707e61a5604a056d6e45f5dd8ed46917396f2"
+  ],
+  "next_action": "Reproduce the upstream 422 and test bounded recovery through the actual adapter."
+}
