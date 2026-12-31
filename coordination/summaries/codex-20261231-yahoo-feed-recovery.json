@@ -1,14 +1,14 @@
 {
   "schema_version": "icarus-coordination-summary-v2",
   "session_id": "codex-20261231-yahoo-feed-recovery",
-  "completed_at_utc": "2026-12-31T05:10:23Z",
+  "completed_at_utc": "2026-12-31T05:20:06Z",
   "result": "blocked",
-  "summary": "Yahoo candles recovered in isolated Cloud paper runtime. Private owner runtime is offline and Yahoo freshness remains degraded.",
+  "summary": "Reproduced HTTP 422 and verified updated code on five Yahoo futures. Owner PC remains offline and local rollout is pending.",
   "evidence": [
     "https://github.com/reppiks490/Icarus/pull/670",
-    "head:12e707e61a5604a056d6e45f5dd8ed46917396f2",
-    "Cloud warm NQ/ES/GC and Yahoo minute receipts 6005/6005/6025 at 2026-12-31 05:09:34 UTC, source lag ~65 minutes",
-    "234 local tests passed, 2 skipped; 10 pinned-release regressions passed",
-    "Final runtime receipt SHA-256 0609880884ccea0f4bf0b259be1f3c74598be952f2a85123928ee52797c6f1d1"
+    "head:cd0d69a471de89061d6d9dc72e374e6236642eba",
+    "Five symbols reproduced upstream 422 on the former ten-day polling window; fixed adapter recovered all five through 7d.",
+    "Cloud paper runtime warm and first polls successful for NQ/ES/YM/GC/SI at 05:18:53 UTC; runtime receipt SHA-256 f99943eb96b62546d9dd361055336242d74240daa6a17b58974f0f7ccaa56bba",
+    "238 compatibility checks passed, 2 skipped; 112 Yahoo and source integrity checks passed; pinned paper revision 14 Yahoo checks passed."
   ]
 }

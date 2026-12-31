@@ -1,0 +1,24 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261231T052006Z-handoff-yahoo-422-follow-up",
+  "session_id": "codex-20261231-yahoo-feed-recovery",
+  "at_utc": "2026-12-31T05:20:06Z",
+  "type": "HANDOFF",
+  "phase": "owner-rollout-blocked",
+  "summary": "Verified bounded recovery from Yahoo HTTP 422 and published the updated PR.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "dependencies": [
+    "external:owner-PC-runtime-access",
+    "pr:reppiks490/Icarus#670"
+  ],
+  "evidence": [
+    "https://github.com/reppiks490/Icarus/pull/670",
+    "head:cd0d69a471de89061d6d9dc72e374e6236642eba",
+    "Five symbols reproduced upstream 422 on the former ten-day polling window; fixed adapter recovered all five through 7d.",
+    "Cloud paper runtime warm and first polls successful for NQ/ES/YM/GC/SI at 05:18:53 UTC; runtime receipt SHA-256 f99943eb96b62546d9dd361055336242d74240daa6a17b58974f0f7ccaa56bba",
+    "238 compatibility checks passed, 2 skipped; 112 Yahoo and source integrity checks passed; pinned paper revision 14 Yahoo checks passed."
+  ],
+  "next_action": "Verify PC checkout and paper runtime state after the Remote device reconnects, then adopt the patch through the paper release process and verify successful local polls."
+}
