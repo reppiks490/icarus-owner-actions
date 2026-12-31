@@ -1,0 +1,33 @@
+{
+  "schema_version": "icarus-coordination-event-v2",
+  "event_id": "20261231T050214Z-claim-yahoo-feed-recovery",
+  "session_id": "codex-20261231-yahoo-feed-recovery",
+  "at_utc": "2026-12-31T05:02:14Z",
+  "type": "CLAIM",
+  "phase": "yahoo-paper-feed-repair",
+  "summary": "Reproduced metadata-only Yahoo futures responses. Repair bounded same-provider candle recovery and runtime health, then verify a private paper smoke.",
+  "repos": [
+    "reppiks490/Icarus"
+  ],
+  "targets": [
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/feeds/yahoo.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "icarus_engine/runtime.py"
+    },
+    {
+      "repo": "reppiks490/Icarus",
+      "path": "tests_engine/test_yahoo_request_pacing.py"
+    }
+  ],
+  "dependencies": [],
+  "evidence": [
+    "base:53fae4c8ba7e33c3a251473c610bb6a93617db69"
+  ],
+  "next_action": "Capture a failing regression and verify with real delayed Yahoo candles where available.",
+  "coordination_mode": "independent",
+  "cooperates_with": []
+}
