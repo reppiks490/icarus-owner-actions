@@ -503,14 +503,39 @@ def _mutual_cooperation(a: dict[str, Any], b: dict[str, Any]) -> bool:
     )
 
 
-def compile_state(root: Path | str, *, now: datetime | None = None) -> dict[str, Any]:
+def compile_state(
+    root: Path | str, *, now: datetime | None = None, records_through: datetime | None = None,
+) -> dict[str, Any]:
+    """Compile live state, or restrict retained evidence to a historical clock."""
     tree = validate_tree(root)
     now = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
     sessions = dict(tree["sessions"])
+    events_by_path = tree["events"]
+    summaries = tree["summaries"]
+    if records_through is not None:
+        # Validate all records above, then limit the historical projection before
+        # choosing a latest event or applying releases. Record timestamps do not
+        # establish membership in the tree that originally published the board.
+        earlier = [(path, event) for path, event in events_by_path
+                   if _stamp(event["at_utc"]) <= records_through]
+        historical_ids = {event["session_id"] for _, event in earlier}
+        later_only = {event["session_id"] for _, event in events_by_path} - historical_ids
+        later_summary = {sid for sid, summary in summaries.items()
+                         if _stamp(summary["completed_at_utc"]) > records_through}
+        summaries = {sid: summary for sid, summary in summaries.items() if sid not in later_summary}
+        sessions = {
+            sid: session for sid, session in sessions.items()
+            if _stamp(session["started_at_utc"]) <= records_through
+            and (sid in historical_ids or (sid not in later_only and sid not in later_summary))
+        }
+        completed_orphans = {event["session_id"] for _, event in earlier
+                             if event["type"] == "COMPLETE" and event["session_id"] not in tree["sessions"]}
+        events_by_path = [(path, event) for path, event in earlier
+                          if event["session_id"] in sessions or event["session_id"] in completed_orphans]
     # Completed evidence can outlive an omitted/pruned stable session record.
     # Synthesize the minimal terminal identity so those receipts remain visible
     # in the terminal projection without inventing active reservations.
-    for _, event in tree["events"]:
+    for _, event in events_by_path:
         sid = event["session_id"]
         if sid in sessions:
             continue
@@ -526,7 +551,7 @@ def compile_state(root: Path | str, *, now: datetime | None = None) -> dict[str,
             "initial_dependencies": [],
         }
     by_session: dict[str, list[dict[str, Any]]] = {sid: [] for sid in sessions}
-    for _, event in tree["events"]:
+    for _, event in events_by_path:
         by_session[event["session_id"]].append(event)
     for events in by_session.values():
         events.sort(key=lambda e: (_stamp(e["at_utc"]), e["event_id"]))
@@ -543,7 +568,7 @@ def compile_state(root: Path | str, *, now: datetime | None = None) -> dict[str,
         # by design, so the projection must read it: without this, removing the
         # event files made a completed session reappear as active and, since the
         # only surviving timestamp was started_at_utc, reclaimable.
-        summary = tree["summaries"].get(sid)
+        summary = summaries.get(sid)
         summary_result = summary.get("result") if summary else None
         terminal_by_summary = latest is None and summary_result in TERMINAL_RESULTS
         if terminal_by_summary:

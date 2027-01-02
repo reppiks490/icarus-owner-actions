@@ -224,6 +224,36 @@ class CoordinationBoardGateTests(unittest.TestCase):
             result = check_state(root, max_age_minutes=30, now=published + timedelta(minutes=1))
             self.assertTrue(result["ok"], result["problems"])
 
+    def test_later_release_or_completion_preserves_historical_collision(self):
+        from coordination_fabric import compile_state
+
+        check_state = self._gate()
+        for event_type in ("RELEASE", "COMPLETE"):
+            with self.subTest(event_type=event_type):
+                with tempfile.TemporaryDirectory() as td:
+                    root = self._fixture(td)
+                    _session(root, "beta")
+                    _event(root, "beta", "2026-10-16T02:12:00Z", "PLAN",
+                           paths=["icarus_engine/assets.py"])
+                    published = datetime(2026, 10, 16, 2, 30, tzinfo=timezone.utc)
+                    _publish_board(root, published)
+                    index_file = root / "coordination/index.json"
+                    historical = json.loads(index_file.read_text())
+                    self.assertEqual(len(historical["active_sessions"]), 2)
+                    self.assertEqual(len(historical["collisions"]), 1)
+
+                    _event(root, "alpha", "2026-10-16T02:31:00Z", event_type)
+                    now = published + timedelta(minutes=2)
+                    self.assertEqual(compile_state(root, now=now)["collisions"], [])
+                    result = check_state(root, max_age_minutes=30, now=now)
+                    self.assertTrue(result["ok"], result["problems"])
+
+                    historical["active_sessions"][0]["phase"] = "synthetically edited"
+                    index_file.write_text(json.dumps(historical), encoding="utf-8")
+                    bad = check_state(root, max_age_minutes=30, now=now)
+                    self.assertFalse(bad["ok"])
+                    self.assertTrue(any("session rows disagree" in s for s in bad["problems"]))
+
 
 if __name__ == "__main__":
     unittest.main()

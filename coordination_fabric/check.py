@@ -48,32 +48,6 @@ def _stamp_text(value: datetime) -> str:
     return value.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
 
 
-def _as_of(state: dict[str, Any], stamp: datetime) -> dict[str, Any]:
-    """Restrict a compiled state to records that existed when the board was written."""
-    rows = {
-        key: [row for row in state.get(key, [])
-              if _stamp(row.get("last_event_at_utc"), "last_event_at_utc") <= stamp]
-        for key in _SESSION_KEYS
-    }
-    known = {row["session_id"] for key_rows in rows.values() for row in key_rows}
-    collisions = [
-        item for item in state.get("collisions", [])
-        if set(item.get("sessions", [])) <= known
-    ]
-    return {
-        **state,
-        "active_sessions": rows["active_sessions"],
-        "terminal_sessions": rows["terminal_sessions"],
-        "collisions": collisions,
-        "counts": {
-            "active": len(rows["active_sessions"]),
-            "terminal": len(rows["terminal_sessions"]),
-            "stale": sum(bool(row.get("stale")) for row in rows["active_sessions"]),
-            "collisions": len(collisions),
-        },
-    }
-
-
 def _read(path: Path) -> str:
     return path.read_text(encoding="utf-8")
 
@@ -195,7 +169,7 @@ def check_state(
     # 4. Recompute the board from the records at the board's own clock and
     # compare. Compiling at the committed timestamp keeps the result
     # deterministic, so a mismatch is drift rather than elapsed time.
-    expected = _as_of(compile_state(root, now=generated), generated)
+    expected = compile_state(root, now=generated, records_through=generated)
     if collisions_doc.get("collisions") != expected["collisions"]:
         problems.append(
             "collisions.json disagrees with a fresh compile: committed "
